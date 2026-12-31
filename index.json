@@ -4,7 +4,7 @@
   "name": "杭州市",
   "nameEn": "Hangzhou, Zhejiang, China",
   "adcode": "330100",
-  "updatedAt": "2026-12-31T12:51:16.970Z",
+  "updatedAt": "2026-12-31T12:55:25.468Z",
   "districts": [
     {
       "id": "asia/china/zhejiang/hangzhou/xiaoshan",
@@ -17,7 +17,7 @@
       "city": "hangzhou",
       "district": "xiaoshan",
       "status": "ready",
-      "mount": "inline",
+      "mount": "submodule",
       "path": "asia/china/zhejiang/hangzhou/xiaoshan",
       "manifest": "manifest.json",
       "bounds": [
