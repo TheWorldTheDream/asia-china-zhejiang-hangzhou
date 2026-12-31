@@ -1,0 +1,280 @@
+{
+  "schemaVersion": "theworld.building-references/v1",
+  "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
+  "scoutedAt": "2026-12-31T11:16:43Z",
+  "landmarks": [
+    {
+      "id": "olympic-big-lotus",
+      "name": "杭州奥体中心“大莲花”",
+      "nameEn": "Hangzhou Olympic Sports Center (Big Lotus)",
+      "lon": 120.2286,
+      "lat": 30.2298,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.229800&lng=120.228600&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.229800&mlon=120.228600#map=18/30.229800/120.228600",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.2286,
+            "camLat": 30.229031,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.227716,
+            "camLat": 30.2298,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.2286,
+            "camLat": 30.230569,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.229484,
+            "camLat": 30.2298,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "hangzhou-gate",
+      "name": "杭州之门 · 世纪中心双塔",
+      "nameEn": "Hangzhou Gate Twin Towers (310m)",
+      "lon": 120.23256,
+      "lat": 30.22975,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.229750&lng=120.232560&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.229750&mlon=120.232560#map=18/30.229750/120.232560",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.23256,
+            "camLat": 30.228981,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.231676,
+            "camLat": 30.22975,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.23256,
+            "camLat": 30.230519,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.233444,
+            "camLat": 30.22975,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "hangzhou-intl-expo",
+      "name": "杭州国际博览中心 (G20 主会场)",
+      "nameEn": "Hangzhou Int'l Expo Center (G20 Venue)",
+      "lon": 120.2351,
+      "lat": 30.23195,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.231950&lng=120.235100&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.231950&mlon=120.235100#map=18/30.231950/120.235100",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.2351,
+            "camLat": 30.231181,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.234216,
+            "camLat": 30.23195,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.2351,
+            "camLat": 30.232719,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.235984,
+            "camLat": 30.23195,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "olympic-small-lotus",
+      "name": "奥体网球中心“小莲花”",
+      "nameEn": "Olympic Tennis Finals (Small Lotus)",
+      "lon": 120.2244,
+      "lat": 30.2262,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.226200&lng=120.224400&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.226200&mlon=120.224400#map=18/30.226200/120.224400",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.2244,
+            "camLat": 30.225431,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.223516,
+            "camLat": 30.2262,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.2244,
+            "camLat": 30.226969,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.225284,
+            "camLat": 30.2262,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "qiantang-bridge",
+      "name": "钱塘江双层跨江斜拉大桥",
+      "nameEn": "Qiantang Double-Deck Cable-Stayed Bridge",
+      "lon": 120.2215,
+      "lat": 30.2355,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.235500&lng=120.221500&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.235500&mlon=120.221500#map=18/30.235500/120.221500",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.2215,
+            "camLat": 30.234731,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.220616,
+            "camLat": 30.2355,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.2215,
+            "camLat": 30.236269,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.222384,
+            "camLat": 30.2355,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "xiaoshan-civic-center",
+      "name": "萧山区行政中心与人民广场",
+      "nameEn": "Xiaoshan Civic Center & Plaza",
+      "lon": 120.26145,
+      "lat": 30.18355,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.183550&lng=120.261450&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.183550&mlon=120.261450#map=18/30.183550/120.261450",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.26145,
+            "camLat": 30.182781,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.260567,
+            "camLat": 30.18355,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.26145,
+            "camLat": 30.184319,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.262333,
+            "camLat": 30.18355,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "xianghu-water-gate",
+      "name": "湘湖城山阁与跨湖桥古建群",
+      "nameEn": "Xianghu Vaulted Bridge & Pavilions",
+      "lon": 120.2265,
+      "lat": 30.1455,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.145500&lng=120.226500&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.145500&mlon=120.226500#map=18/30.145500/120.226500",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.2265,
+            "camLat": 30.144731,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.225617,
+            "camLat": 30.1455,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.2265,
+            "camLat": 30.146269,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.227383,
+            "camLat": 30.1455,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    }
+  ]
+}

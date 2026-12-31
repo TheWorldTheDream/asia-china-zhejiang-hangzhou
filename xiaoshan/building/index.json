@@ -1,0 +1,175 @@
+{
+  "schemaVersion": "theworld.building-index/v1",
+  "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
+  "adcode": "330109",
+  "name": "杭州市萧山区（核心城区 · 钱江世纪城 · 湘湖）",
+  "nameEn": "Xiaoshan District, Hangzhou (Core · Qianjiang Century City · Xianghu)",
+  "updatedAt": "2026-12-31T12:51:16Z",
+  "summary": {
+    "heroLandmarksCount": 7,
+    "batchBuildingsCount": 2096
+  },
+  "landmarks": [
+    {
+      "buildingId": "cn-330109-olympic-big-lotus",
+      "slug": "olympic-big-lotus",
+      "tier": "LoD3-Hero",
+      "name": "杭州奥体中心“大莲花”",
+      "nameEn": "Hangzhou Olympic Sports Center (Big Lotus)",
+      "lon": 120.22335,
+      "lat": 30.23075,
+      "heightM": 64.0,
+      "triangles": 38018,
+      "bytes": 2047528,
+      "sha256": "faa01664a529d9a5f6796763b9bd4db022d293d5eb27977239e4c3fba2dc8ec3",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/olympic-big-lotus.json",
+      "glbFile": "landmarks/olympic-big-lotus.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-330109-hangzhou-gate",
+      "slug": "hangzhou-gate",
+      "tier": "LoD3-Hero",
+      "name": "杭州之门 · 世纪中心双塔",
+      "nameEn": "Hangzhou Gate Twin Towers (310m)",
+      "lon": 120.23258,
+      "lat": 30.22975,
+      "heightM": 310.0,
+      "triangles": 55450,
+      "bytes": 3500252,
+      "sha256": "b7da088418ebda751d76332c6296771aeb002542848c8c9981ddf593bbeb4ee2",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hangzhou-gate.json",
+      "glbFile": "landmarks/hangzhou-gate.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-330109-hangzhou-intl-expo",
+      "slug": "hangzhou-intl-expo",
+      "tier": "LoD3-Hero",
+      "name": "杭州国际博览中心 (G20 主会场)",
+      "nameEn": "Hangzhou Int'l Expo Center (G20 Venue)",
+      "lon": 120.23445,
+      "lat": 30.23205,
+      "heightM": 82.0,
+      "triangles": 37342,
+      "bytes": 2333108,
+      "sha256": "524b67f2c5f664c50d1b5cab327f0e4a04951ac21fffe1c04cc8bd6b38063c3b",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hangzhou-intl-expo.json",
+      "glbFile": "landmarks/hangzhou-intl-expo.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-330109-olympic-small-lotus",
+      "slug": "olympic-small-lotus",
+      "tier": "LoD3-Hero",
+      "name": "奥体网球中心“小莲花”",
+      "nameEn": "Olympic Tennis Finals (Small Lotus)",
+      "lon": 120.22085,
+      "lat": 30.22855,
+      "heightM": 42.0,
+      "triangles": 17304,
+      "bytes": 830308,
+      "sha256": "a889e6206131a18528bd1cc120d1a9cab3a4b3eff3c426023ac1b12b39130cad",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/olympic-small-lotus.json",
+      "glbFile": "landmarks/olympic-small-lotus.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-330109-qiantang-bridge",
+      "slug": "qiantang-bridge",
+      "tier": "LoD3-Hero",
+      "name": "钱塘江双层跨江斜拉大桥",
+      "nameEn": "Qiantang Double-Deck Cable-Stayed Bridge",
+      "lon": 120.2092,
+      "lat": 30.2268,
+      "heightM": 126.0,
+      "triangles": 16268,
+      "bytes": 1128644,
+      "sha256": "84b049a15945c4e3620fed0eebd977fafa19538fe2a5ec5d647c2fe154616430",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/qiantang-bridge.json",
+      "glbFile": "landmarks/qiantang-bridge.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-330109-xiaoshan-civic-center",
+      "slug": "xiaoshan-civic-center",
+      "tier": "LoD3-Hero",
+      "name": "萧山区行政中心与人民广场",
+      "nameEn": "Xiaoshan Civic Center & Plaza",
+      "lon": 120.25982,
+      "lat": 30.18626,
+      "heightM": 92.0,
+      "triangles": 40552,
+      "bytes": 2739080,
+      "sha256": "3a2d8d79e1d76ca79052458899b94c6a9c3c962b80129f01239c26ebc0f131b2",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/xiaoshan-civic-center.json",
+      "glbFile": "landmarks/xiaoshan-civic-center.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-330109-xianghu-water-gate",
+      "slug": "xianghu-water-gate",
+      "tier": "LoD3-Hero",
+      "name": "湘湖城山阁与跨湖桥古建群",
+      "nameEn": "Xianghu Vaulted Bridge & Pavilions",
+      "lon": 120.22118,
+      "lat": 30.14735,
+      "heightM": 36.0,
+      "triangles": 23728,
+      "bytes": 1328840,
+      "sha256": "b70a3f1e54b456760202cefe6559792eb5a44d18452b5f0042bd4072df960a0c",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/xianghu-water-gate.json",
+      "glbFile": "landmarks/xianghu-water-gate.glb",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "batches": [
+    {
+      "batchId": "cn-330109-osm-dsm-urban-buildings",
+      "buildingsCount": 2096,
+      "recordFile": "building/batch-lod2-buildings.json"
+    }
+  ]
+}

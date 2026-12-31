@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330109-hangzhou-gate",
+  "slug": "hangzhou-gate",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
+  "adcode": "330109",
+  "name": "杭州之门 · 世纪中心双塔",
+  "nameEn": "Hangzhou Gate Twin Towers (310m)",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.23258,
+    "lat": 30.22975,
+    "baseAltM": 6.2,
+    "yawDeg": 52,
+    "cutoutRadiusM": 138,
+    "replacesOsmIds": [
+      "1015040645",
+      "1015040647",
+      "1015040646",
+      "1015040644",
+      "1015040643",
+      "1034395930",
+      "1034395939",
+      "919127980",
+      "962239462",
+      "962239463"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "绿地杭州世纪中心（杭州之门）",
+    "officialNameEn": "Greenland Hangzhou Century Center (The Gate of Hangzhou / Hangzhou Arch)",
+    "architect": "SOM (Skidmore, Owings & Merrill) + 华东建筑设计研究院 (ECADI)",
+    "structuralHeightM": 282.0,
+    "architecturalHeightM": 310.0,
+    "floors": 64,
+    "clearSpanM": 60.0,
+    "archClearHeightM": 22.0,
+    "structuralSystem": "刚性钢筋混凝土核心筒双塔 + 底部 60m×22m 钢结构月洞门拱连桥 + 上方双曲马鞍面悬链线玻璃钢索垂幕（刚柔并济抗震体系）",
+    "keyFeaturesVerified": [
+      "64 层双塔结构高 282m，外侧展翅斜切塔冠升至 310m（呼应‘双峰插云’与杭州首字母 H）",
+      "双塔之间中央 60m 地面轴线完全敞开并设镜面水池，绝无实心裙房封堵门洞",
+      "底部跨度 60m、净高 22m 拱形钢连桥，下缘与水面倒影围合成江南传统‘月洞门’",
+      "连桥上方悬挂双曲马鞍面形悬链线玻璃与菱形钢索网格垂幕（非外部笨重交叉钢笼）",
+      "立面采用流畅竖向铝合金窗框肋条，内嵌连续竖向线性 LED 灯带直达 310m 塔冠"
+    ],
+    "nightLighting": {
+      "signature": "竖向幕墙窗框线性 LED 轮廓阵列 + 310m 斜切翼冠光带 + 悬链线垂幕与月洞门拱腹洗墙灯",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_curtain_sky",
+        "mat_led_accent_primary",
+        "mat_led_accent_secondary"
+      ]
+    },
+    "referenceSources": [
+      "SOM (Skidmore, Owings & Merrill) Hangzhou Century Center Project Monograph",
+      "CTBUH Skyscraper Center — Greenland Hangzhou Century Center (310m, 64F)",
+      "华东建筑设计研究院《绿地杭州世纪中心超限高层与悬链线垂幕结构设计》"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/hangzhou-gate.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hangzhou-gate.glb",
+    "sha256": "b7da088418ebda751d76332c6296771aeb002542848c8c9981ddf593bbeb4ee2",
+    "bytes": 3500252,
+    "vertices": 88109,
+    "triangles": 55450,
+    "primitives": 11,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "gate_mirror_pool",
+      "mat_glass_curtain_sky",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_foliage_canopy_lush",
+      "gate_tree_bark",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_hangzhou_landmarks.py (v4 WebGPU-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUseAllowed": true,
+    "verifiedAt": "2026-12-31T12:51:16Z"
+  }
+}

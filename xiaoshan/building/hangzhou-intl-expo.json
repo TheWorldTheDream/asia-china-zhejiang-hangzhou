@@ -1,0 +1,91 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330109-hangzhou-intl-expo",
+  "slug": "hangzhou-intl-expo",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
+  "adcode": "330109",
+  "name": "杭州国际博览中心 (G20 主会场)",
+  "nameEn": "Hangzhou Int'l Expo Center (G20 Venue)",
+  "category": "expo",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.23445,
+    "lat": 30.23205,
+    "baseAltM": 6.2,
+    "yawDeg": 38,
+    "cutoutRadiusM": 168,
+    "replacesOsmIds": [
+      "582090764",
+      "582242842",
+      "581734185",
+      "582090760",
+      "582090761",
+      "582090762",
+      "582090763",
+      "582090776",
+      "582090789",
+      "582090766"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "杭州国际博览中心（G20 杭州峰会主会场）",
+    "officialNameEn": "Hangzhou International Expo Center (G20 Summit Main Venue)",
+    "architect": "北京市建筑设计研究院 (BIAD)",
+    "structuralHeightM": 62.0,
+    "architecturalHeightM": 82.0,
+    "floors": 5,
+    "structuralSystem": "大跨度钢结构波浪悬挑屋面 + 屋顶 44m 直径球形单层钢网壳空中花园穹顶（城市客厅）",
+    "keyFeaturesVerified": [
+      "全四周真 3D 内凹玻璃幕墙展厅与 42 根香槟金礼仪巨柱柱廊",
+      "飘逸双波浪悬挑大屋面及底部外露钢结构空间桁架梁",
+      "屋顶标志性 44m 球形香槟金菱形钢网玻璃穹顶（内含空中花园露台与绿植树木）"
+    ],
+    "nightLighting": {
+      "signature": "屋顶 44m 球形城市客厅晶莹金光透射 + 香槟金柱廊洗墙暖光 + 展厅内透",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "g20_warm_lights"
+      ]
+    },
+    "referenceSources": [
+      "北京市建筑设计研究院《G20 杭州峰会主会场——杭州国际博览中心建筑设计》"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/hangzhou-intl-expo.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hangzhou-intl-expo.glb",
+    "sha256": "524b67f2c5f664c50d1b5cab327f0e4a04951ac21fffe1c04cc8bd6b38063c3b",
+    "bytes": 2333108,
+    "vertices": 58435,
+    "triangles": 37342,
+    "primitives": 10,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_shell_ptfe_perforated",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_foliage_canopy_lush",
+      "expo_tree_bark",
+      "g20_warm_lights"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_hangzhou_landmarks.py (v4 WebGPU-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUseAllowed": true,
+    "verifiedAt": "2026-12-31T12:51:16Z"
+  }
+}

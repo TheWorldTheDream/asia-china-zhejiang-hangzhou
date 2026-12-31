@@ -1,0 +1,201 @@
+{
+  "schemaVersion": "theworld.city-index/v1",
+  "id": "asia/china/zhejiang/hangzhou",
+  "name": "杭州市",
+  "nameEn": "Hangzhou, Zhejiang, China",
+  "adcode": "330100",
+  "updatedAt": "2026-12-31T12:51:16.970Z",
+  "districts": [
+    {
+      "id": "asia/china/zhejiang/hangzhou/xiaoshan",
+      "name": "杭州市萧山区（核心城区 · 钱江世纪城 · 湘湖）",
+      "nameEn": "Xiaoshan District, Hangzhou (Core · Qianjiang Century City · Xianghu)",
+      "adcode": "330109",
+      "continent": "asia",
+      "country": "china",
+      "province": "zhejiang",
+      "city": "hangzhou",
+      "district": "xiaoshan",
+      "status": "ready",
+      "mount": "inline",
+      "path": "asia/china/zhejiang/hangzhou/xiaoshan",
+      "manifest": "manifest.json",
+      "bounds": [
+        120.2,
+        30.13,
+        120.32,
+        30.24
+      ],
+      "origin": {
+        "lon": 120.26,
+        "lat": 30.185,
+        "altM": 0
+      },
+      "lods": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "stats": {
+        "buildingsCount": 2096,
+        "buildingsMidCount": 2057,
+        "landmarkCutouts": 39,
+        "landmarksCount": 7,
+        "heightSources": {
+          "osm": 902,
+          "dsm": 21,
+          "typology": 1173
+        },
+        "buildingArchetypes": {
+          "industrial_depot": 142,
+          "residential_balcony_tower": 1189,
+          "commercial_office": 139,
+          "modern_curtain_tower": 338,
+          "civic_arena_hub": 11,
+          "jiangnan_heritage": 32,
+          "academic_campus": 151,
+          "financial_gold_tower": 17,
+          "tech_headquarters": 14,
+          "commercial_mall": 24
+        },
+        "maxBuildingHeightM": 310,
+        "elevationRangeM": [
+          0.2,
+          217.9
+        ],
+        "bytes": {
+          "terrainLow": 535140,
+          "terrainMid": 3773060,
+          "water": 505936,
+          "roads": 2152860,
+          "buildingsLow": 3254544,
+          "buildingsMid": 10605268
+        },
+        "triangles": {
+          "terrainLow": 15470,
+          "terrainMid": 110322,
+          "water": 15032,
+          "roads": 21504,
+          "buildingsLow": 34520,
+          "buildingsMid": 142416
+        }
+      },
+      "tags": [
+        "threejs",
+        "glb",
+        "terrain",
+        "lod1",
+        "lod2",
+        "lod3-landmarks"
+      ]
+    },
+    {
+      "id": "asia/china/zhejiang/hangzhou/binjiang",
+      "name": "杭州市滨江区",
+      "nameEn": "Binjiang District, Hangzhou",
+      "adcode": "330108",
+      "continent": "asia",
+      "country": "china",
+      "province": "zhejiang",
+      "city": "hangzhou",
+      "district": "binjiang",
+      "status": "open-bounty",
+      "mount": "submodule",
+      "path": "asia/china/zhejiang/hangzhou/binjiang",
+      "manifest": "manifest.json",
+      "bounds": [
+        120.12,
+        30.15,
+        120.23,
+        30.23
+      ],
+      "origin": {
+        "lon": 120.185,
+        "lat": 30.195,
+        "altM": 0
+      },
+      "lods": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "tags": [
+        "bounty",
+        "internet-valley",
+        "qiantang-south"
+      ]
+    },
+    {
+      "id": "asia/china/zhejiang/hangzhou/shangcheng",
+      "name": "杭州市上城区（钱江新城）",
+      "nameEn": "Shangcheng District, Hangzhou (Qianjiang CBD)",
+      "adcode": "330102",
+      "continent": "asia",
+      "country": "china",
+      "province": "zhejiang",
+      "city": "hangzhou",
+      "district": "shangcheng",
+      "status": "open-bounty",
+      "mount": "submodule",
+      "path": "asia/china/zhejiang/hangzhou/shangcheng",
+      "manifest": "manifest.json",
+      "bounds": [
+        120.15,
+        30.21,
+        120.26,
+        30.31
+      ],
+      "origin": {
+        "lon": 120.212,
+        "lat": 30.252,
+        "altM": 0
+      },
+      "lods": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "tags": [
+        "bounty",
+        "qianjiang-cbd",
+        "civic-center"
+      ]
+    },
+    {
+      "id": "asia/china/zhejiang/hangzhou/xihu",
+      "name": "杭州市西湖区",
+      "nameEn": "Xihu District, Hangzhou",
+      "adcode": "330106",
+      "continent": "asia",
+      "country": "china",
+      "province": "zhejiang",
+      "city": "hangzhou",
+      "district": "xihu",
+      "status": "open-bounty",
+      "mount": "submodule",
+      "path": "asia/china/zhejiang/hangzhou/xihu",
+      "manifest": "manifest.json",
+      "bounds": [
+        120.05,
+        30.16,
+        120.18,
+        30.31
+      ],
+      "origin": {
+        "lon": 120.135,
+        "lat": 30.245,
+        "altM": 0
+      },
+      "lods": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "tags": [
+        "bounty",
+        "west-lake",
+        "leifeng-pagoda"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330109-xianghu-water-gate",
+  "slug": "xianghu-water-gate",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
+  "adcode": "330109",
+  "name": "湘湖城山阁与跨湖桥古建群",
+  "nameEn": "Xianghu Vaulted Bridge & Pavilions",
+  "category": "hub",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.22118,
+    "lat": 30.14735,
+    "baseAltM": 4.15,
+    "yawDeg": -48,
+    "cutoutRadiusM": 88,
+    "replacesOsmIds": []
+  },
+  "architecturalAudit": {
+    "officialName": "湘湖城山阁与跨湖桥水岸古建群",
+    "officialNameEn": "Xianghu Vaulted Stone Bridge & Chengshan Jiangnan Pavilions",
+    "architect": "江南宋韵传统水岸石拱廊桥与重檐歇山楼阁",
+    "structuralHeightM": 33.0,
+    "architecturalHeightM": 36.0,
+    "floors": 3,
+    "structuralSystem": "五孔镂空圆拱石券古桥 + 汉白玉望柱石栏 + 中央三重檐与两侧二重檐飞檐翘角木构楼阁",
+    "keyFeaturesVerified": [
+      "五座完全镂空贯通的半圆石拱桥洞（游船视线通透），桥面呈江南传统弧形拱背",
+      "屋面采用立体小青瓦法线贴图、四条暗木戗脊起翘与檐口斗拱，首层桥面中央穿堂敞开",
+      "每层翼角下悬挂传统暖黄宫灯，顶部设鎏金葫芦宝顶"
+    ],
+    "nightLighting": {
+      "signature": "飞檐翼角悬垂宫灯暖金光晕 + 桥栏望柱夜航灯 + 楼阁花格木窗暖黄内透",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "palace_lantern_warm"
+      ]
+    },
+    "referenceSources": [
+      "杭州萧山湘湖国家旅游度假区跨湖桥与城山阁传统江南营造形制参考"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/xianghu-water-gate.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/xianghu-water-gate.glb",
+    "sha256": "b70a3f1e54b456760202cefe6559792eb5a44d18452b5f0042bd4072df960a0c",
+    "bytes": 1328840,
+    "vertices": 32258,
+    "triangles": 23728,
+    "primitives": 9,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "jiangnan_vermilion_wood",
+      "jiangnan_carved_ebony",
+      "mat_roof_clay_tile_jiangnan",
+      "mat_metal_champagne_bronze",
+      "mat_foliage_canopy_lush",
+      "xianghu_tree_bark",
+      "palace_lantern_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_hangzhou_landmarks.py (v4 WebGPU-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUseAllowed": true,
+    "verifiedAt": "2026-12-31T12:51:16Z"
+  }
+}

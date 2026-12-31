@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330109-qiantang-bridge",
+  "slug": "qiantang-bridge",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
+  "adcode": "330109",
+  "name": "钱塘江双层跨江斜拉大桥",
+  "nameEn": "Qiantang Double-Deck Cable-Stayed Bridge",
+  "category": "bridge",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.2092,
+    "lat": 30.2268,
+    "baseAltM": 4.15,
+    "yawDeg": 64,
+    "cutoutRadiusM": 68,
+    "replacesOsmIds": []
+  },
+  "architecturalAudit": {
+    "officialName": "钱塘江双层跨江斜拉景观大桥（钱江世纪城段）",
+    "officialNameEn": "Qiantang River Double-Deck Cable-Stayed Bridge",
+    "architect": "市政与桥梁工程标准双层钢桁梁斜拉桥",
+    "structuralHeightM": 123.0,
+    "architecturalHeightM": 126.0,
+    "floors": 2,
+    "structuralSystem": "126m 钻石型清水混凝土双主塔 + 80 根双索面扇形斜拉索 + 64 节双层华伦式钢桁架主梁",
+    "keyFeaturesVerified": [
+      "上层双向六车道沥青高速桥面（含中央防撞护栏、标线与全桥单臂路灯），下层轨交与慢行观景层",
+      "钻石型收腰主塔顶部设纯透玻璃肋观景舱与航标灯，水中流线型破冰分水桥墩"
+    ],
+    "nightLighting": {
+      "signature": "双塔冠航标与观景舱内透 + 桥面连续金色路灯链与护栏轮廓光带",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "bridge_luminaires",
+        "mat_glass_clear_structural"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap Qiantang River Crossing Alignment + Municipal Double-Deck Truss Specification"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/qiantang-bridge.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/qiantang-bridge.glb",
+    "sha256": "84b049a15945c4e3620fed0eebd977fafa19538fe2a5ec5d647c2fe154616430",
+    "bytes": 1128644,
+    "vertices": 28902,
+    "triangles": 16268,
+    "primitives": 6,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_road_asphalt_marked",
+      "bridge_luminaires"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_hangzhou_landmarks.py (v4 WebGPU-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUseAllowed": true,
+    "verifiedAt": "2026-12-31T12:51:16Z"
+  }
+}

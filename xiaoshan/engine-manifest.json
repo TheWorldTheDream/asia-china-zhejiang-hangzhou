@@ -1,0 +1,495 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
+  "name": "杭州市萧山区（核心城区 · 钱江世纪城 · 湘湖）",
+  "nameEn": "Xiaoshan District, Hangzhou (Core · Qianjiang Century City · Xianghu)",
+  "wgs84Origin": {
+    "lon": 120.26,
+    "lat": 30.185,
+    "altM": 0.0
+  },
+  "bounds": [
+    120.2,
+    30.13,
+    120.32,
+    30.24
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "olympic-big-lotus",
+      "name": "杭州奥体中心“大莲花”",
+      "nameEn": "Hangzhou Olympic Sports Center (Big Lotus)",
+      "file": "landmarks/olympic-big-lotus.glb",
+      "wgs84": {
+        "lon": 120.22335,
+        "lat": 30.23075,
+        "baseAltM": 5.8
+      },
+      "threejs": {
+        "positionM": [
+          -3529.647,
+          5.8,
+          -5071.641
+        ],
+        "rotationYDeg": 26.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "Unity Left-Handed Y-Up Meters (+X East, +Y Up, +Z North) when root glTFast node uses standard glTF-to-Unity Z flip",
+        "positionM": [
+          3529.647,
+          5.8,
+          -5071.641
+        ],
+        "worldEnuPositionM": [
+          -3529.647,
+          5.8,
+          5071.641
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -26.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          507164.12,
+          -352964.73,
+          580.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -26.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hangzhou-gate",
+      "name": "杭州之门 · 世纪中心双塔",
+      "nameEn": "Hangzhou Gate Twin Towers (310m)",
+      "file": "landmarks/hangzhou-gate.glb",
+      "wgs84": {
+        "lon": 120.23258,
+        "lat": 30.22975,
+        "baseAltM": 6.2
+      },
+      "threejs": {
+        "positionM": [
+          -2640.735,
+          6.2,
+          -4960.786
+        ],
+        "rotationYDeg": 52.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "Unity Left-Handed Y-Up Meters (+X East, +Y Up, +Z North) when root glTFast node uses standard glTF-to-Unity Z flip",
+        "positionM": [
+          2640.735,
+          6.2,
+          -4960.786
+        ],
+        "worldEnuPositionM": [
+          -2640.735,
+          6.2,
+          4960.786
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -52.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          496078.57,
+          -264073.48,
+          620.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -52.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hangzhou-intl-expo",
+      "name": "杭州国际博览中心 (G20 主会场)",
+      "nameEn": "Hangzhou Int'l Expo Center (G20 Venue)",
+      "file": "landmarks/hangzhou-intl-expo.glb",
+      "wgs84": {
+        "lon": 120.23445,
+        "lat": 30.23205,
+        "baseAltM": 6.2
+      },
+      "threejs": {
+        "positionM": [
+          -2460.641,
+          6.2,
+          -5215.753
+        ],
+        "rotationYDeg": 38.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "Unity Left-Handed Y-Up Meters (+X East, +Y Up, +Z North) when root glTFast node uses standard glTF-to-Unity Z flip",
+        "positionM": [
+          2460.641,
+          6.2,
+          -5215.753
+        ],
+        "worldEnuPositionM": [
+          -2460.641,
+          6.2,
+          5215.753
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -38.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          521575.34,
+          -246064.09,
+          620.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -38.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "olympic-small-lotus",
+      "name": "奥体网球中心“小莲花”",
+      "nameEn": "Olympic Tennis Finals (Small Lotus)",
+      "file": "landmarks/olympic-small-lotus.glb",
+      "wgs84": {
+        "lon": 120.22085,
+        "lat": 30.22855,
+        "baseAltM": 5.8
+      },
+      "threejs": {
+        "positionM": [
+          -3770.415,
+          5.8,
+          -4827.759
+        ],
+        "rotationYDeg": 26.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "Unity Left-Handed Y-Up Meters (+X East, +Y Up, +Z North) when root glTFast node uses standard glTF-to-Unity Z flip",
+        "positionM": [
+          3770.415,
+          5.8,
+          -4827.759
+        ],
+        "worldEnuPositionM": [
+          -3770.415,
+          5.8,
+          4827.759
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -26.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          482775.9,
+          -377041.45,
+          580.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -26.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "qiantang-bridge",
+      "name": "钱塘江双层跨江斜拉大桥",
+      "nameEn": "Qiantang Double-Deck Cable-Stayed Bridge",
+      "file": "landmarks/qiantang-bridge.glb",
+      "wgs84": {
+        "lon": 120.2092,
+        "lat": 30.2268,
+        "baseAltM": 4.15
+      },
+      "threejs": {
+        "positionM": [
+          -4892.39,
+          4.15,
+          -4633.762
+        ],
+        "rotationYDeg": 64.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "Unity Left-Handed Y-Up Meters (+X East, +Y Up, +Z North) when root glTFast node uses standard glTF-to-Unity Z flip",
+        "positionM": [
+          4892.39,
+          4.15,
+          -4633.762
+        ],
+        "worldEnuPositionM": [
+          -4892.39,
+          4.15,
+          4633.762
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -64.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          463376.18,
+          -489238.97,
+          415.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -64.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "xiaoshan-civic-center",
+      "name": "萧山区行政中心与人民广场",
+      "nameEn": "Xiaoshan Civic Center & Plaza",
+      "file": "landmarks/xiaoshan-civic-center.glb",
+      "wgs84": {
+        "lon": 120.25982,
+        "lat": 30.18626,
+        "baseAltM": 6.8
+      },
+      "threejs": {
+        "positionM": [
+          -17.335,
+          6.8,
+          -139.678
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "Unity Left-Handed Y-Up Meters (+X East, +Y Up, +Z North) when root glTFast node uses standard glTF-to-Unity Z flip",
+        "positionM": [
+          17.335,
+          6.8,
+          -139.678
+        ],
+        "worldEnuPositionM": [
+          -17.335,
+          6.8,
+          139.678
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          13967.8,
+          -1733.52,
+          680.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "xianghu-water-gate",
+      "name": "湘湖城山阁与跨湖桥古建群",
+      "nameEn": "Xianghu Vaulted Bridge & Pavilions",
+      "file": "landmarks/xianghu-water-gate.glb",
+      "wgs84": {
+        "lon": 120.22118,
+        "lat": 30.14735,
+        "baseAltM": 4.15
+      },
+      "threejs": {
+        "positionM": [
+          -3738.633,
+          4.15,
+          4173.711
+        ],
+        "rotationYDeg": -48.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "Unity Left-Handed Y-Up Meters (+X East, +Y Up, +Z North) when root glTFast node uses standard glTF-to-Unity Z flip",
+        "positionM": [
+          3738.633,
+          4.15,
+          4173.711
+        ],
+        "worldEnuPositionM": [
+          -3738.633,
+          4.15,
+          -4173.711
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          48.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -417371.13,
+          -373863.33,
+          415.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          48.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

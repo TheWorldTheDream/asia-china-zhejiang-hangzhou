@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v5-b47c668a1b",
+  "id": "asia/china/zhejiang/hangzhou/xiaoshan",
+  "adcode": "330109",
+  "name": "杭州市萧山区（核心城区 · 钱江世纪城 · 湘湖）",
+  "nameEn": "Xiaoshan District, Hangzhou (Core · Qianjiang Century City · Xianghu)",
+  "description": "无缝 28km 钱塘江与湘湖三维山水基底、2,277 条 PBR 沥青路网、2,096 栋实景风貌城市建筑及 7 座考证级 LoD3 地标精模。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "EGM2008 orthometric"
+  },
+  "origin": {
+    "lon": 120.26,
+    "lat": 30.185,
+    "altM": 0.0
+  },
+  "bounds": [
+    120.2,
+    30.13,
+    120.32,
+    30.24
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "钱江两岸天际线总览",
+      "lon": 120.2285,
+      "lat": 30.2305,
+      "altM": 520.0,
+      "headingDeg": 125,
+      "pitchDeg": -22
+    },
+    "walk": {
+      "name": "奔竞大道 · 摩天峡谷街头漫步",
+      "lon": 120.2304,
+      "lat": 30.2283,
+      "altM": 6.2,
+      "headingDeg": 48,
+      "pitchDeg": 4
+    },
+    "cruise": {
+      "name": "黄金水道 · 江轮甲板观景巡航",
+      "lon": 120.2155,
+      "lat": 30.2362,
+      "altM": 13.5,
+      "headingDeg": 140,
+      "pitchDeg": 3
+    },
+    "drone": {
+      "name": "双塔月洞门 & 跨江斜拉索塔低空穿越",
+      "lon": 120.2225,
+      "lat": 30.2315,
+      "altM": 115.0,
+      "headingDeg": 55,
+      "pitchDeg": -10
+    },
+    "drive": {
+      "name": "市心中路 · 城市干道超跑巡航",
+      "lon": 120.2598,
+      "lat": 30.183,
+      "altM": 7.0,
+      "headingDeg": 0,
+      "pitchDeg": -4
+    },
+    "rafting": {
+      "name": "大江快艇劈波竞速",
+      "lon": 120.2142,
+      "lat": 30.2342,
+      "altM": 4.8,
+      "headingDeg": 26,
+      "pitchDeg": -5
+    },
+    "xianghu": {
+      "name": "湘湖跨湖桥古建山水",
+      "lon": 120.2212,
+      "lat": 30.1474,
+      "altM": 28.0,
+      "headingDeg": 40,
+      "pitchDeg": -14
+    }
+  },
+  "stats": {
+    "buildingsCount": 2096,
+    "buildingsMidCount": 2057,
+    "landmarkCutouts": 39,
+    "landmarksCount": 7,
+    "heightSources": {
+      "osm": 902,
+      "dsm": 21,
+      "typology": 1173
+    },
+    "buildingArchetypes": {
+      "industrial_depot": 142,
+      "residential_balcony_tower": 1189,
+      "commercial_office": 139,
+      "modern_curtain_tower": 338,
+      "civic_arena_hub": 11,
+      "jiangnan_heritage": 32,
+      "academic_campus": 151,
+      "financial_gold_tower": 17,
+      "tech_headquarters": 14,
+      "commercial_mall": 24
+    },
+    "maxBuildingHeightM": 310.0,
+    "elevationRangeM": [
+      0.2,
+      217.9
+    ],
+    "bytes": {
+      "terrainLow": 535140,
+      "terrainMid": 3773060,
+      "water": 505936,
+      "roads": 2152860,
+      "buildingsLow": 3254544,
+      "buildingsMid": 10605268
+    },
+    "triangles": {
+      "terrainLow": 15470,
+      "terrainMid": 110322,
+      "water": 15032,
+      "roads": 21504,
+      "buildingsLow": 34520,
+      "buildingsMid": 142416
+    }
+  },
+  "license": "ODbL-1.0 + CC-BY-4.0 (assets) / MIT (pipeline & SDK)",
+  "attribution": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Building footprints, roads, water bodies, and waterways (WGS84)."
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (ESA / DLR / Airbus)",
+      "license": "COP-DEM-GLO-30-F (Full, Free & Open)",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65",
+      "notes": "30m elevation grid (EGM2008 orthometric height)."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200",
+      "license": "CC-BY-4.0",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "notes": "10m global landcover classification used for biome terrain shading."
+    },
+    {
+      "name": "TheWorld Contributors (LoD3 Procedural Landmarks)",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/theworld-3d/theworld",
+      "notes": "Hangzhou Gate, Olympic Big Lotus, Xiaoshan Civic Center, Qiantang Bridge, Xianghu Water Hub."
+    }
+  ]
+}
