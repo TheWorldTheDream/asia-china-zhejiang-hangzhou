@@ -12,7 +12,7 @@
     "crs": "EPSG:4326",
     "lon": 120.149134,
     "lat": 30.193619,
-    "baseAltM": 6.2,
+    "baseAltM": 6.78,
     "yawDeg": 0.0,
     "cutoutRadiusM": 8.0,
     "replacesOsmIds": [
@@ -43,8 +43,8 @@
   "modelArtifact": {
     "file": "landmarks/hz-tall-binjiang-020-443566684.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/binjiang/landmarks/hz-tall-binjiang-020-443566684.glb",
-    "sha256": "9e7ab65bbdbec5bc15af96ebc72764bc96970f446270958f1bdc31b867de34cb",
-    "bytes": 89796,
+    "sha256": "138a65b721ee74055ec023e1fdfb98634001cad2987b3ba034f7093d586ccbab",
+    "bytes": 89792,
     "vertices": 1806,
     "triangles": 1164,
     "primitives": 11,
@@ -69,6 +69,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T15:14:39Z"
+    "verifiedAt": "2026-12-31T16:14:02Z"
   }
 }

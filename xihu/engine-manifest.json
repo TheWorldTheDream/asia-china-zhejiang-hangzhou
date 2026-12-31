@@ -44,12 +44,12 @@
       "wgs84": {
         "lon": 120.14498,
         "lat": 30.233876,
-        "baseAltM": 40.13
+        "baseAltM": 40.15
       },
       "threejs": {
         "positionM": [
           3174.114,
-          40.13,
+          40.15,
           1787.453
         ],
         "rotationYDeg": 0.0,
@@ -63,12 +63,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -3174.114,
-          40.13,
+          40.15,
           1787.453
         ],
         "worldEnuPositionM": [
           3174.114,
-          40.13,
+          40.15,
           -1787.453
         ],
         "rotationEulerDeg": [
@@ -87,7 +87,7 @@
         "locationCm": [
           -178745.26,
           317411.36,
-          4013.0
+          4015.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -109,12 +109,12 @@
       "wgs84": {
         "lon": 120.143381,
         "lat": 30.263341,
-        "baseAltM": 59.33
+        "baseAltM": 59.42
       },
       "threejs": {
         "positionM": [
           3020.22,
-          59.33,
+          59.42,
           -1478.939
         ],
         "rotationYDeg": 8.0,
@@ -128,12 +128,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -3020.22,
-          59.33,
+          59.42,
           -1478.939
         ],
         "worldEnuPositionM": [
           3020.22,
-          59.33,
+          59.42,
           1478.939
         ],
         "rotationEulerDeg": [
@@ -152,7 +152,7 @@
         "locationCm": [
           147893.85,
           302022.01,
-          5933.0
+          5942.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -174,12 +174,12 @@
       "wgs84": {
         "lon": 120.14585,
         "lat": 30.25935,
-        "baseAltM": 4.15
+        "baseAltM": 7.42
       },
       "threejs": {
         "positionM": [
           3257.846,
-          4.15,
+          7.42,
           -1036.51
         ],
         "rotationYDeg": 38.0,
@@ -193,12 +193,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -3257.846,
-          4.15,
+          7.42,
           -1036.51
         ],
         "worldEnuPositionM": [
           3257.846,
-          4.15,
+          7.42,
           1036.51
         ],
         "rotationEulerDeg": [
@@ -217,7 +217,7 @@
         "locationCm": [
           103650.96,
           325784.55,
-          415.0
+          742.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -239,12 +239,12 @@
       "wgs84": {
         "lon": 120.14015,
         "lat": 30.24035,
-        "baseAltM": 4.15
+        "baseAltM": 7.99
       },
       "threejs": {
         "positionM": [
           2709.257,
-          4.15,
+          7.99,
           1069.767
         ],
         "rotationYDeg": 0.0,
@@ -258,12 +258,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -2709.257,
-          4.15,
+          7.99,
           1069.767
         ],
         "worldEnuPositionM": [
           2709.257,
-          4.15,
+          7.99,
           -1069.767
         ],
         "rotationEulerDeg": [
@@ -282,7 +282,7 @@
         "locationCm": [
           -106976.66,
           270925.71,
-          415.0
+          799.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -304,12 +304,12 @@
       "wgs84": {
         "lon": 120.133984,
         "lat": 30.244202,
-        "baseAltM": 4.15
+        "baseAltM": 6.94
       },
       "threejs": {
         "positionM": [
           2115.819,
-          4.15,
+          6.94,
           642.747
         ],
         "rotationYDeg": -16.0,
@@ -323,12 +323,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -2115.819,
-          4.15,
+          6.94,
           642.747
         ],
         "worldEnuPositionM": [
           2115.819,
-          4.15,
+          6.94,
           -642.747
         ],
         "rotationEulerDeg": [
@@ -347,7 +347,7 @@
         "locationCm": [
           -64274.68,
           211581.91,
-          415.0
+          694.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -369,12 +369,12 @@
       "wgs84": {
         "lon": 120.15502,
         "lat": 30.251336,
-        "baseAltM": 4.15
+        "baseAltM": 9.0
       },
       "threejs": {
         "positionM": [
           4140.399,
-          4.15,
+          9.0,
           -148.104
         ],
         "rotationYDeg": 12.0,
@@ -388,12 +388,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -4140.399,
-          4.15,
+          9.0,
           -148.104
         ],
         "worldEnuPositionM": [
           4140.399,
-          4.15,
+          9.0,
           148.104
         ],
         "rotationEulerDeg": [
@@ -412,7 +412,7 @@
         "locationCm": [
           14810.45,
           414039.93,
-          415.0
+          900.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -434,12 +434,12 @@
       "wgs84": {
         "lon": 120.096619,
         "lat": 30.243097,
-        "baseAltM": 69.65
+        "baseAltM": 70.1
       },
       "threejs": {
         "positionM": [
           -1480.323,
-          69.65,
+          70.1,
           765.243
         ],
         "rotationYDeg": 18.0,
@@ -453,12 +453,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           1480.323,
-          69.65,
+          70.1,
           765.243
         ],
         "worldEnuPositionM": [
           -1480.323,
-          69.65,
+          70.1,
           -765.243
         ],
         "rotationEulerDeg": [
@@ -477,7 +477,7 @@
         "locationCm": [
           -76524.34,
           -148032.27,
-          6965.0
+          7010.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -564,12 +564,12 @@
       "wgs84": {
         "lon": 120.102907,
         "lat": 30.269299,
-        "baseAltM": 13.28
+        "baseAltM": 13.57
       },
       "threejs": {
         "positionM": [
           -875.143,
-          13.28,
+          13.57,
           -2139.422
         ],
         "rotationYDeg": 30.0,
@@ -583,12 +583,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           875.143,
-          13.28,
+          13.57,
           -2139.422
         ],
         "worldEnuPositionM": [
           -875.143,
-          13.28,
+          13.57,
           2139.422
         ],
         "rotationEulerDeg": [
@@ -607,7 +607,7 @@
         "locationCm": [
           213942.24,
           -87514.3,
-          1328.0
+          1357.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -629,12 +629,12 @@
       "wgs84": {
         "lon": 120.0762,
         "lat": 30.30395,
-        "baseAltM": 5.04
+        "baseAltM": 5.12
       },
       "threejs": {
         "positionM": [
           -3445.521,
-          5.04,
+          5.12,
           -5980.716
         ],
         "rotationYDeg": 0.0,
@@ -648,12 +648,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           3445.521,
-          5.04,
+          5.12,
           -5980.716
         ],
         "worldEnuPositionM": [
           -3445.521,
-          5.04,
+          5.12,
           5980.716
         ],
         "rotationEulerDeg": [
@@ -672,7 +672,7 @@
         "locationCm": [
           598071.61,
           -344552.06,
-          504.0
+          512.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -759,12 +759,12 @@
       "wgs84": {
         "lon": 120.06456,
         "lat": 30.200235,
-        "baseAltM": 54.86
+        "baseAltM": 61.81
       },
       "threejs": {
         "positionM": [
           -4565.796,
-          54.86,
+          61.81,
           5516.781
         ],
         "rotationYDeg": 18.0,
@@ -778,12 +778,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           4565.796,
-          54.86,
+          61.81,
           5516.781
         ],
         "worldEnuPositionM": [
           -4565.796,
-          54.86,
+          61.81,
           -5516.781
         ],
         "rotationEulerDeg": [
@@ -802,7 +802,7 @@
         "locationCm": [
           -551678.1,
           -456579.59,
-          5486.0
+          6181.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -824,12 +824,12 @@
       "wgs84": {
         "lon": 120.071785,
         "lat": 30.26442,
-        "baseAltM": 4.15
+        "baseAltM": 5.59
       },
       "threejs": {
         "positionM": [
           -3870.436,
-          4.15,
+          5.59,
           -1598.553
         ],
         "rotationYDeg": 12.0,
@@ -843,12 +843,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           3870.436,
-          4.15,
+          5.59,
           -1598.553
         ],
         "worldEnuPositionM": [
           -3870.436,
-          4.15,
+          5.59,
           1598.553
         ],
         "rotationEulerDeg": [
@@ -867,7 +867,7 @@
         "locationCm": [
           159855.28,
           -387043.6,
-          415.0
+          559.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -889,12 +889,12 @@
       "wgs84": {
         "lon": 120.110794,
         "lat": 30.196,
-        "baseAltM": 22.38
+        "baseAltM": 26.39
       },
       "threejs": {
         "positionM": [
           -116.07,
-          22.38,
+          26.39,
           5986.259
         ],
         "rotationYDeg": 8.0,
@@ -908,12 +908,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           116.07,
-          22.38,
+          26.39,
           5986.259
         ],
         "worldEnuPositionM": [
           -116.07,
-          22.38,
+          26.39,
           -5986.259
         ],
         "rotationEulerDeg": [
@@ -932,7 +932,7 @@
         "locationCm": [
           -598625.89,
           -11606.98,
-          2238.0
+          2639.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -954,12 +954,12 @@
       "wgs84": {
         "lon": 120.133615,
         "lat": 30.255928,
-        "baseAltM": 38.88
+        "baseAltM": 39.79
       },
       "threejs": {
         "positionM": [
           2080.305,
-          38.88,
+          39.79,
           -657.158
         ],
         "rotationYDeg": 21.0,
@@ -973,12 +973,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -2080.305,
-          38.88,
+          39.79,
           -657.158
         ],
         "worldEnuPositionM": [
           2080.305,
-          38.88,
+          39.79,
           657.158
         ],
         "rotationEulerDeg": [
@@ -997,7 +997,7 @@
         "locationCm": [
           65715.82,
           208030.52,
-          3888.0
+          3979.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -1019,12 +1019,12 @@
       "wgs84": {
         "lon": 120.144393,
         "lat": 30.230929,
-        "baseAltM": 24.92
+        "baseAltM": 26.19
       },
       "threejs": {
         "positionM": [
           3117.619,
-          24.92,
+          26.19,
           2114.147
         ],
         "rotationYDeg": 7.3,
@@ -1038,12 +1038,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -3117.619,
-          24.92,
+          26.19,
           2114.147
         ],
         "worldEnuPositionM": [
           3117.619,
-          24.92,
+          26.19,
           -2114.147
         ],
         "rotationEulerDeg": [
@@ -1062,7 +1062,7 @@
         "locationCm": [
           -211414.71,
           311761.86,
-          2492.0
+          2619.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -1084,12 +1084,12 @@
       "wgs84": {
         "lon": 120.141264,
         "lat": 30.254846,
-        "baseAltM": 5.57
+        "baseAltM": 11.34
       },
       "threejs": {
         "positionM": [
           2816.472,
-          5.57,
+          11.34,
           -537.211
         ],
         "rotationYDeg": -45.0,
@@ -1103,12 +1103,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -2816.472,
-          5.57,
+          11.34,
           -537.211
         ],
         "worldEnuPositionM": [
           2816.472,
-          5.57,
+          11.34,
           537.211
         ],
         "rotationEulerDeg": [
@@ -1127,7 +1127,7 @@
         "locationCm": [
           53721.13,
           281647.24,
-          557.0
+          1134.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -1149,12 +1149,12 @@
       "wgs84": {
         "lon": 120.137235,
         "lat": 30.233521,
-        "baseAltM": 1.13
+        "baseAltM": 8.6
       },
       "threejs": {
         "positionM": [
           2428.707,
-          1.13,
+          8.6,
           1826.807
         ],
         "rotationYDeg": -156.9,
@@ -1168,12 +1168,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -2428.707,
-          1.13,
+          8.6,
           1826.807
         ],
         "worldEnuPositionM": [
           2428.707,
-          1.13,
+          8.6,
           -1826.807
         ],
         "rotationEulerDeg": [
@@ -1192,7 +1192,7 @@
         "locationCm": [
           -182680.67,
           242870.7,
-          113.0
+          860.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -1214,12 +1214,12 @@
       "wgs84": {
         "lon": 120.137884,
         "lat": 30.253325,
-        "baseAltM": 19.44
+        "baseAltM": 20.52
       },
       "threejs": {
         "positionM": [
           2491.169,
-          19.44,
+          20.52,
           -368.598
         ],
         "rotationYDeg": 14.1,
@@ -1233,12 +1233,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -2491.169,
-          19.44,
+          20.52,
           -368.598
         ],
         "worldEnuPositionM": [
           2491.169,
-          19.44,
+          20.52,
           368.598
         ],
         "rotationEulerDeg": [
@@ -1257,7 +1257,7 @@
         "locationCm": [
           36859.83,
           249116.91,
-          1944.0
+          2052.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -1279,12 +1279,12 @@
       "wgs84": {
         "lon": 120.135466,
         "lat": 30.253057,
-        "baseAltM": 14.0
+        "baseAltM": 16.87
       },
       "threejs": {
         "positionM": [
           2258.452,
-          14.0,
+          16.87,
           -338.889
         ],
         "rotationYDeg": 105.0,
@@ -1298,12 +1298,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -2258.452,
-          14.0,
+          16.87,
           -338.889
         ],
         "worldEnuPositionM": [
           2258.452,
-          14.0,
+          16.87,
           338.889
         ],
         "rotationEulerDeg": [
@@ -1322,7 +1322,7 @@
         "locationCm": [
           33888.88,
           225845.21,
-          1400.0
+          1687.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -1344,12 +1344,12 @@
       "wgs84": {
         "lon": 120.139663,
         "lat": 30.248587,
-        "baseAltM": 4.15
+        "baseAltM": 6.96
       },
       "threejs": {
         "positionM": [
           2662.386,
-          4.15,
+          6.96,
           156.64
         ],
         "rotationYDeg": 12.1,
@@ -1363,12 +1363,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -2662.386,
-          4.15,
+          6.96,
           156.64
         ],
         "worldEnuPositionM": [
           2662.386,
-          4.15,
+          6.96,
           -156.64
         ],
         "rotationEulerDeg": [
@@ -1387,7 +1387,7 @@
         "locationCm": [
           -15664.04,
           266238.65,
-          415.0
+          696.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -1409,12 +1409,12 @@
       "wgs84": {
         "lon": 120.126606,
         "lat": 30.198329,
-        "baseAltM": 38.55
+        "baseAltM": 39.79
       },
       "threejs": {
         "positionM": [
           1405.734,
-          38.55,
+          39.79,
           5728.074
         ],
         "rotationYDeg": 65.2,
@@ -1428,12 +1428,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -1405.734,
-          38.55,
+          39.79,
           5728.074
         ],
         "worldEnuPositionM": [
           1405.734,
-          38.55,
+          39.79,
           -5728.074
         ],
         "rotationEulerDeg": [
@@ -1452,7 +1452,7 @@
         "locationCm": [
           -572807.38,
           140573.39,
-          3855.0
+          3979.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -1539,12 +1539,12 @@
       "wgs84": {
         "lon": 120.138351,
         "lat": 30.262153,
-        "baseAltM": 98.26
+        "baseAltM": 98.25
       },
       "threejs": {
         "positionM": [
           2536.115,
-          98.26,
+          98.25,
           -1347.241
         ],
         "rotationYDeg": 146.2,
@@ -1558,12 +1558,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -2536.115,
-          98.26,
+          98.25,
           -1347.241
         ],
         "worldEnuPositionM": [
           2536.115,
-          98.26,
+          98.25,
           1347.241
         ],
         "rotationEulerDeg": [
@@ -1582,7 +1582,7 @@
         "locationCm": [
           134724.08,
           253611.49,
-          9826.0
+          9825.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -1604,12 +1604,12 @@
       "wgs84": {
         "lon": 120.136553,
         "lat": 30.258401,
-        "baseAltM": 29.85
+        "baseAltM": 31.65
       },
       "threejs": {
         "positionM": [
           2363.069,
-          29.85,
+          31.65,
           -931.307
         ],
         "rotationYDeg": 27.0,
@@ -1623,12 +1623,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -2363.069,
-          29.85,
+          31.65,
           -931.307
         ],
         "worldEnuPositionM": [
           2363.069,
-          29.85,
+          31.65,
           931.307
         ],
         "rotationEulerDeg": [
@@ -1647,7 +1647,7 @@
         "locationCm": [
           93130.67,
           236306.89,
-          2985.0
+          3165.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -1669,12 +1669,12 @@
       "wgs84": {
         "lon": 120.139025,
         "lat": 30.258201,
-        "baseAltM": 8.0
+        "baseAltM": 15.61
       },
       "threejs": {
         "positionM": [
           2600.983,
-          8.0,
+          15.61,
           -909.135
         ],
         "rotationYDeg": -58.0,
@@ -1688,12 +1688,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -2600.983,
-          8.0,
+          15.61,
           -909.135
         ],
         "worldEnuPositionM": [
           2600.983,
-          8.0,
+          15.61,
           909.135
         ],
         "rotationEulerDeg": [
@@ -1712,7 +1712,7 @@
         "locationCm": [
           90913.54,
           260098.3,
-          800.0
+          1561.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -1734,12 +1734,12 @@
       "wgs84": {
         "lon": 120.130556,
         "lat": 30.201282,
-        "baseAltM": 26.87
+        "baseAltM": 26.94
       },
       "threejs": {
         "positionM": [
           1785.896,
-          26.87,
+          26.94,
           5400.714
         ],
         "rotationYDeg": -162.7,
@@ -1753,12 +1753,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -1785.896,
-          26.87,
+          26.94,
           5400.714
         ],
         "worldEnuPositionM": [
           1785.896,
-          26.87,
+          26.94,
           -5400.714
         ],
         "rotationEulerDeg": [
@@ -1777,7 +1777,7 @@
         "locationCm": [
           -540071.41,
           178589.61,
-          2687.0
+          2694.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -1799,12 +1799,12 @@
       "wgs84": {
         "lon": 120.152291,
         "lat": 30.233482,
-        "baseAltM": 17.88
+        "baseAltM": 17.92
       },
       "threejs": {
         "positionM": [
           3877.751,
-          17.88,
+          17.92,
           1831.13
         ],
         "rotationYDeg": 7.8,
@@ -1818,12 +1818,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -3877.751,
-          17.88,
+          17.92,
           1831.13
         ],
         "worldEnuPositionM": [
           3877.751,
-          17.88,
+          17.92,
           -1831.13
         ],
         "rotationEulerDeg": [
@@ -1842,7 +1842,7 @@
         "locationCm": [
           -183113.01,
           387775.05,
-          1788.0
+          1792.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -1864,12 +1864,12 @@
       "wgs84": {
         "lon": 120.082587,
         "lat": 30.266564,
-        "baseAltM": 4.08
+        "baseAltM": 4.72
       },
       "threejs": {
         "positionM": [
           -2830.813,
-          4.08,
+          4.72,
           -1836.229
         ],
         "rotationYDeg": -10.6,
@@ -1883,12 +1883,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           2830.813,
-          4.08,
+          4.72,
           -1836.229
         ],
         "worldEnuPositionM": [
           -2830.813,
-          4.08,
+          4.72,
           1836.229
         ],
         "rotationEulerDeg": [
@@ -1907,7 +1907,7 @@
         "locationCm": [
           183622.95,
           -283081.27,
-          408.0
+          472.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -1929,12 +1929,12 @@
       "wgs84": {
         "lon": 120.132215,
         "lat": 30.265507,
-        "baseAltM": 11.25
+        "baseAltM": 11.7
       },
       "threejs": {
         "positionM": [
           1945.564,
-          11.25,
+          11.7,
           -1719.054
         ],
         "rotationYDeg": 18.6,
@@ -1948,12 +1948,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -1945.564,
-          11.25,
+          11.7,
           -1719.054
         ],
         "worldEnuPositionM": [
           1945.564,
-          11.25,
+          11.7,
           1719.054
         ],
         "rotationEulerDeg": [
@@ -1972,7 +1972,7 @@
         "locationCm": [
           171905.4,
           194556.42,
-          1125.0
+          1170.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -1994,12 +1994,12 @@
       "wgs84": {
         "lon": 120.149549,
         "lat": 30.266439,
-        "baseAltM": 11.7
+        "baseAltM": 11.93
       },
       "threejs": {
         "positionM": [
           3613.851,
-          11.7,
+          11.93,
           -1822.372
         ],
         "rotationYDeg": 17.9,
@@ -2013,12 +2013,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -3613.851,
-          11.7,
+          11.93,
           -1822.372
         ],
         "worldEnuPositionM": [
           3613.851,
-          11.7,
+          11.93,
           1822.372
         ],
         "rotationEulerDeg": [
@@ -2037,7 +2037,7 @@
         "locationCm": [
           182237.24,
           361385.06,
-          1170.0
+          1193.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -2059,12 +2059,12 @@
       "wgs84": {
         "lon": 120.140912,
         "lat": 30.26857,
-        "baseAltM": 15.12
+        "baseAltM": 15.1
       },
       "threejs": {
         "positionM": [
           2782.595,
-          15.12,
+          15.1,
           -2058.608
         ],
         "rotationYDeg": 0.0,
@@ -2078,12 +2078,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -2782.595,
-          15.12,
+          15.1,
           -2058.608
         ],
         "worldEnuPositionM": [
           2782.595,
-          15.12,
+          15.1,
           2058.608
         ],
         "rotationEulerDeg": [
@@ -2102,7 +2102,7 @@
         "locationCm": [
           205860.79,
           278259.47,
-          1512.0
+          1510.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -2124,12 +2124,12 @@
       "wgs84": {
         "lon": 120.130442,
         "lat": 30.270276,
-        "baseAltM": 10.23
+        "baseAltM": 10.48
       },
       "threejs": {
         "positionM": [
           1774.924,
-          10.23,
+          10.48,
           -2247.729
         ],
         "rotationYDeg": -8.6,
@@ -2143,12 +2143,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -1774.924,
-          10.23,
+          10.48,
           -2247.729
         ],
         "worldEnuPositionM": [
           1774.924,
-          10.23,
+          10.48,
           2247.729
         ],
         "rotationEulerDeg": [
@@ -2167,7 +2167,7 @@
         "locationCm": [
           224772.94,
           177492.43,
-          1023.0
+          1048.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -2189,12 +2189,12 @@
       "wgs84": {
         "lon": 120.129635,
         "lat": 30.271636,
-        "baseAltM": 10.32
+        "baseAltM": 10.53
       },
       "threejs": {
         "positionM": [
           1697.256,
-          10.32,
+          10.53,
           -2398.494
         ],
         "rotationYDeg": -90.0,
@@ -2208,12 +2208,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -1697.256,
-          10.32,
+          10.53,
           -2398.494
         ],
         "worldEnuPositionM": [
           1697.256,
-          10.32,
+          10.53,
           2398.494
         ],
         "rotationEulerDeg": [
@@ -2232,7 +2232,7 @@
         "locationCm": [
           239849.44,
           169725.57,
-          1032.0
+          1053.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -2254,12 +2254,12 @@
       "wgs84": {
         "lon": 120.130733,
         "lat": 30.275702,
-        "baseAltM": 14.74
+        "baseAltM": 14.68
       },
       "threejs": {
         "positionM": [
           1802.931,
-          14.74,
+          14.68,
           -2849.238
         ],
         "rotationYDeg": 3.8,
@@ -2273,12 +2273,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -1802.931,
-          14.74,
+          14.68,
           -2849.238
         ],
         "worldEnuPositionM": [
           1802.931,
-          14.74,
+          14.68,
           2849.238
         ],
         "rotationEulerDeg": [
@@ -2297,7 +2297,7 @@
         "locationCm": [
           284923.75,
           180293.12,
-          1474.0
+          1468.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -2384,12 +2384,12 @@
       "wgs84": {
         "lon": 120.138323,
         "lat": 30.269064,
-        "baseAltM": 12.9
+        "baseAltM": 13.34
       },
       "threejs": {
         "positionM": [
           2533.42,
-          12.9,
+          13.34,
           -2113.371
         ],
         "rotationYDeg": 17.2,
@@ -2403,12 +2403,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -2533.42,
-          12.9,
+          13.34,
           -2113.371
         ],
         "worldEnuPositionM": [
           2533.42,
-          12.9,
+          13.34,
           2113.371
         ],
         "rotationEulerDeg": [
@@ -2427,7 +2427,7 @@
         "locationCm": [
           211337.11,
           253342.0,
-          1290.0
+          1334.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -2449,12 +2449,12 @@
       "wgs84": {
         "lon": 120.064183,
         "lat": 30.296087,
-        "baseAltM": 6.67
+        "baseAltM": 6.69
       },
       "threejs": {
         "positionM": [
           -4602.08,
-          6.67,
+          6.69,
           -5109.05
         ],
         "rotationYDeg": -38.0,
@@ -2468,12 +2468,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           4602.08,
-          6.67,
+          6.69,
           -5109.05
         ],
         "worldEnuPositionM": [
           -4602.08,
-          6.67,
+          6.69,
           5109.05
         ],
         "rotationEulerDeg": [
@@ -2492,7 +2492,7 @@
         "locationCm": [
           510905.03,
           -460207.98,
-          667.0
+          669.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -2514,12 +2514,12 @@
       "wgs84": {
         "lon": 120.094316,
         "lat": 30.296163,
-        "baseAltM": 4.38
+        "baseAltM": 5.17
       },
       "threejs": {
         "positionM": [
           -1701.972,
-          4.38,
+          5.17,
           -5117.475
         ],
         "rotationYDeg": -10.0,
@@ -2533,12 +2533,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           1701.972,
-          4.38,
+          5.17,
           -5117.475
         ],
         "worldEnuPositionM": [
           -1701.972,
-          4.38,
+          5.17,
           5117.475
         ],
         "rotationEulerDeg": [
@@ -2557,7 +2557,7 @@
         "locationCm": [
           511747.54,
           -170197.17,
-          438.0
+          517.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -2579,12 +2579,12 @@
       "wgs84": {
         "lon": 120.08988,
         "lat": 30.282753,
-        "baseAltM": 7.98
+        "baseAltM": 8.21
       },
       "threejs": {
         "positionM": [
           -2128.908,
-          7.98,
+          8.21,
           -3630.888
         ],
         "rotationYDeg": 4.7,
@@ -2598,12 +2598,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           2128.908,
-          7.98,
+          8.21,
           -3630.888
         ],
         "worldEnuPositionM": [
           -2128.908,
-          7.98,
+          8.21,
           3630.888
         ],
         "rotationEulerDeg": [
@@ -2622,7 +2622,7 @@
         "locationCm": [
           363088.77,
           -212890.82,
-          798.0
+          821.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -2644,12 +2644,12 @@
       "wgs84": {
         "lon": 120.119581,
         "lat": 30.250592,
-        "baseAltM": 19.02
+        "baseAltM": 19.68
       },
       "threejs": {
         "positionM": [
           729.623,
-          19.02,
+          19.68,
           -65.627
         ],
         "rotationYDeg": 13.1,
@@ -2663,12 +2663,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -729.623,
-          19.02,
+          19.68,
           -65.627
         ],
         "worldEnuPositionM": [
           729.623,
-          19.02,
+          19.68,
           65.627
         ],
         "rotationEulerDeg": [
@@ -2687,7 +2687,7 @@
         "locationCm": [
           6562.71,
           72962.27,
-          1902.0
+          1968.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -2709,12 +2709,12 @@
       "wgs84": {
         "lon": 120.142871,
         "lat": 30.274767,
-        "baseAltM": 17.08
+        "baseAltM": 17.09
       },
       "threejs": {
         "positionM": [
           2971.136,
-          17.08,
+          17.09,
           -2745.587
         ],
         "rotationYDeg": 5.8,
@@ -2728,12 +2728,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -2971.136,
-          17.08,
+          17.09,
           -2745.587
         ],
         "worldEnuPositionM": [
           2971.136,
-          17.08,
+          17.09,
           2745.587
         ],
         "rotationEulerDeg": [
@@ -2752,7 +2752,7 @@
         "locationCm": [
           274558.66,
           297113.59,
-          1708.0
+          1709.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -2774,12 +2774,12 @@
       "wgs84": {
         "lon": 120.146838,
         "lat": 30.278959,
-        "baseAltM": 16.64
+        "baseAltM": 16.55
       },
       "threejs": {
         "positionM": [
           3352.934,
-          16.64,
+          16.55,
           -3210.298
         ],
         "rotationYDeg": -70.0,
@@ -2793,12 +2793,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -3352.934,
-          16.64,
+          16.55,
           -3210.298
         ],
         "worldEnuPositionM": [
           3352.934,
-          16.64,
+          16.55,
           3210.298
         ],
         "rotationEulerDeg": [
@@ -2817,7 +2817,7 @@
         "locationCm": [
           321029.76,
           335293.42,
-          1664.0
+          1655.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -2839,12 +2839,12 @@
       "wgs84": {
         "lon": 120.12716,
         "lat": 30.278439,
-        "baseAltM": 12.04
+        "baseAltM": 12.22
       },
       "threejs": {
         "positionM": [
           1459.053,
-          12.04,
+          12.22,
           -3152.652
         ],
         "rotationYDeg": -86.2,
@@ -2858,12 +2858,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -1459.053,
-          12.04,
+          12.22,
           -3152.652
         ],
         "worldEnuPositionM": [
           1459.053,
-          12.04,
+          12.22,
           3152.652
         ],
         "rotationEulerDeg": [
@@ -2882,7 +2882,7 @@
         "locationCm": [
           315265.22,
           145905.28,
-          1204.0
+          1222.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -2969,12 +2969,12 @@
       "wgs84": {
         "lon": 120.111402,
         "lat": 30.291964,
-        "baseAltM": 7.71
+        "baseAltM": 8.32
       },
       "threejs": {
         "positionM": [
           -57.554,
-          7.71,
+          8.32,
           -4651.988
         ],
         "rotationYDeg": 5.2,
@@ -2988,12 +2988,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           57.554,
-          7.71,
+          8.32,
           -4651.988
         ],
         "worldEnuPositionM": [
           -57.554,
-          7.71,
+          8.32,
           4651.988
         ],
         "rotationEulerDeg": [
@@ -3012,7 +3012,7 @@
         "locationCm": [
           465198.83,
           -5755.37,
-          771.0
+          832.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -3034,12 +3034,12 @@
       "wgs84": {
         "lon": 120.079432,
         "lat": 30.298507,
-        "baseAltM": 5.81
+        "baseAltM": 5.64
       },
       "threejs": {
         "positionM": [
           -3134.461,
-          5.81,
+          5.64,
           -5377.323
         ],
         "rotationYDeg": 0.1,
@@ -3053,12 +3053,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           3134.461,
-          5.81,
+          5.64,
           -5377.323
         ],
         "worldEnuPositionM": [
           -3134.461,
-          5.81,
+          5.64,
           5377.323
         ],
         "rotationEulerDeg": [
@@ -3077,7 +3077,7 @@
         "locationCm": [
           537732.33,
           -313446.13,
-          581.0
+          564.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -3099,12 +3099,12 @@
       "wgs84": {
         "lon": 120.066642,
         "lat": 30.30002,
-        "baseAltM": 5.27
+        "baseAltM": 5.07
       },
       "threejs": {
         "positionM": [
           -4365.417,
-          5.27,
+          5.07,
           -5545.049
         ],
         "rotationYDeg": 0.2,
@@ -3118,12 +3118,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           4365.417,
-          5.27,
+          5.07,
           -5545.049
         ],
         "worldEnuPositionM": [
           -4365.417,
-          5.27,
+          5.07,
           5545.049
         ],
         "rotationEulerDeg": [
@@ -3142,7 +3142,7 @@
         "locationCm": [
           554504.94,
           -436541.68,
-          527.0
+          507.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -3164,12 +3164,12 @@
       "wgs84": {
         "lon": 120.115654,
         "lat": 30.265252,
-        "baseAltM": 32.06
+        "baseAltM": 31.91
       },
       "threejs": {
         "positionM": [
           351.674,
-          32.06,
+          31.91,
           -1690.786
         ],
         "rotationYDeg": 70.8,
@@ -3183,12 +3183,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -351.674,
-          32.06,
+          31.91,
           -1690.786
         ],
         "worldEnuPositionM": [
           351.674,
-          32.06,
+          31.91,
           1690.786
         ],
         "rotationEulerDeg": [
@@ -3207,7 +3207,7 @@
         "locationCm": [
           169078.56,
           35167.41,
-          3206.0
+          3191.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -3229,12 +3229,12 @@
       "wgs84": {
         "lon": 120.137224,
         "lat": 30.276528,
-        "baseAltM": 16.14
+        "baseAltM": 16.04
       },
       "threejs": {
         "positionM": [
           2427.648,
-          16.14,
+          16.04,
           -2940.805
         ],
         "rotationYDeg": 3.9,
@@ -3248,12 +3248,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -2427.648,
-          16.14,
+          16.04,
           -2940.805
         ],
         "worldEnuPositionM": [
           2427.648,
-          16.14,
+          16.04,
           2940.805
         ],
         "rotationEulerDeg": [
@@ -3272,7 +3272,7 @@
         "locationCm": [
           294080.51,
           242764.83,
-          1614.0
+          1604.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -3294,12 +3294,12 @@
       "wgs84": {
         "lon": 120.083804,
         "lat": 30.270102,
-        "baseAltM": 5.76
+        "baseAltM": 6.38
       },
       "threejs": {
         "positionM": [
           -2713.684,
-          5.76,
+          6.38,
           -2228.44
         ],
         "rotationYDeg": 3.8,
@@ -3313,12 +3313,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           2713.684,
-          5.76,
+          6.38,
           -2228.44
         ],
         "worldEnuPositionM": [
           -2713.684,
-          5.76,
+          6.38,
           2228.44
         ],
         "rotationEulerDeg": [
@@ -3337,7 +3337,7 @@
         "locationCm": [
           222844.03,
           -271368.43,
-          576.0
+          638.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -3359,12 +3359,12 @@
       "wgs84": {
         "lon": 120.123647,
         "lat": 30.253616,
-        "baseAltM": 12.03
+        "baseAltM": 14.61
       },
       "threejs": {
         "positionM": [
           1120.949,
-          12.03,
+          14.61,
           -400.858
         ],
         "rotationYDeg": 21.1,
@@ -3378,12 +3378,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -1120.949,
-          12.03,
+          14.61,
           -400.858
         ],
         "worldEnuPositionM": [
           1120.949,
-          12.03,
+          14.61,
           400.858
         ],
         "rotationEulerDeg": [
@@ -3402,7 +3402,7 @@
         "locationCm": [
           40085.76,
           112094.91,
-          1203.0
+          1461.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -3424,12 +3424,12 @@
       "wgs84": {
         "lon": 120.131906,
         "lat": 30.254835,
-        "baseAltM": 25.59
+        "baseAltM": 27.44
       },
       "threejs": {
         "positionM": [
           1915.825,
-          25.59,
+          27.44,
           -535.992
         ],
         "rotationYDeg": 5.4,
@@ -3443,12 +3443,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -1915.825,
-          25.59,
+          27.44,
           -535.992
         ],
         "worldEnuPositionM": [
           1915.825,
-          25.59,
+          27.44,
           535.992
         ],
         "rotationEulerDeg": [
@@ -3467,7 +3467,7 @@
         "locationCm": [
           53599.19,
           191582.49,
-          2559.0
+          2744.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -3489,12 +3489,12 @@
       "wgs84": {
         "lon": 120.131897,
         "lat": 30.230651,
-        "baseAltM": 13.52
+        "baseAltM": 16.61
       },
       "threejs": {
         "positionM": [
           1914.959,
-          13.52,
+          16.61,
           2144.965
         ],
         "rotationYDeg": -90.0,
@@ -3508,12 +3508,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -1914.959,
-          13.52,
+          16.61,
           2144.965
         ],
         "worldEnuPositionM": [
           1914.959,
-          13.52,
+          16.61,
           -2144.965
         ],
         "rotationEulerDeg": [
@@ -3532,7 +3532,7 @@
         "locationCm": [
           -214496.52,
           191495.87,
-          1352.0
+          1661.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -3554,12 +3554,12 @@
       "wgs84": {
         "lon": 120.116361,
         "lat": 30.281634,
-        "baseAltM": 9.83
+        "baseAltM": 10.26
       },
       "threejs": {
         "positionM": [
           419.718,
-          9.83,
+          10.26,
           -3506.839
         ],
         "rotationYDeg": 0.3,
@@ -3573,12 +3573,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -419.718,
-          9.83,
+          10.26,
           -3506.839
         ],
         "worldEnuPositionM": [
           419.718,
-          9.83,
+          10.26,
           3506.839
         ],
         "rotationEulerDeg": [
@@ -3597,7 +3597,7 @@
         "locationCm": [
           350683.91,
           41971.83,
-          983.0
+          1026.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -3619,12 +3619,12 @@
       "wgs84": {
         "lon": 120.096252,
         "lat": 30.269637,
-        "baseAltM": 8.02
+        "baseAltM": 7.99
       },
       "threejs": {
         "positionM": [
           -1515.644,
-          8.02,
+          7.99,
           -2176.892
         ],
         "rotationYDeg": -76.0,
@@ -3638,12 +3638,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           1515.644,
-          8.02,
+          7.99,
           -2176.892
         ],
         "worldEnuPositionM": [
           -1515.644,
-          8.02,
+          7.99,
           2176.892
         ],
         "rotationEulerDeg": [
@@ -3662,7 +3662,7 @@
         "locationCm": [
           217689.2,
           -151564.41,
-          802.0
+          799.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -3684,12 +3684,12 @@
       "wgs84": {
         "lon": 120.094426,
         "lat": 30.271838,
-        "baseAltM": 6.71
+        "baseAltM": 6.82
       },
       "threejs": {
         "positionM": [
           -1691.385,
-          6.71,
+          6.82,
           -2420.887
         ],
         "rotationYDeg": 10.0,
@@ -3703,12 +3703,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           1691.385,
-          6.71,
+          6.82,
           -2420.887
         ],
         "worldEnuPositionM": [
           -1691.385,
-          6.71,
+          6.82,
           2420.887
         ],
         "rotationEulerDeg": [
@@ -3727,7 +3727,7 @@
         "locationCm": [
           242088.74,
           -169138.49,
-          671.0
+          682.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -3749,12 +3749,12 @@
       "wgs84": {
         "lon": 120.122695,
         "lat": 30.27782,
-        "baseAltM": 12.19
+        "baseAltM": 12.37
       },
       "threejs": {
         "positionM": [
           1029.325,
-          12.19,
+          12.37,
           -3084.032
         ],
         "rotationYDeg": 4.2,
@@ -3768,12 +3768,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -1029.325,
-          12.19,
+          12.37,
           -3084.032
         ],
         "worldEnuPositionM": [
           1029.325,
-          12.19,
+          12.37,
           3084.032
         ],
         "rotationEulerDeg": [
@@ -3792,7 +3792,7 @@
         "locationCm": [
           308403.19,
           102932.52,
-          1219.0
+          1237.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -3814,12 +3814,12 @@
       "wgs84": {
         "lon": 120.119907,
         "lat": 30.279458,
-        "baseAltM": 11.81
+        "baseAltM": 12.28
       },
       "threejs": {
         "positionM": [
           760.998,
-          11.81,
+          12.28,
           -3265.615
         ],
         "rotationYDeg": -85.6,
@@ -3833,12 +3833,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -760.998,
-          11.81,
+          12.28,
           -3265.615
         ],
         "worldEnuPositionM": [
           760.998,
-          11.81,
+          12.28,
           3265.615
         ],
         "rotationEulerDeg": [
@@ -3857,7 +3857,7 @@
         "locationCm": [
           326561.51,
           76099.81,
-          1181.0
+          1228.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -3879,12 +3879,12 @@
       "wgs84": {
         "lon": 120.124053,
         "lat": 30.278316,
-        "baseAltM": 14.01
+        "baseAltM": 14.03
       },
       "threejs": {
         "positionM": [
           1160.024,
-          14.01,
+          14.03,
           -3139.017
         ],
         "rotationYDeg": -87.1,
@@ -3898,12 +3898,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -1160.024,
-          14.01,
+          14.03,
           -3139.017
         ],
         "worldEnuPositionM": [
           1160.024,
-          14.01,
+          14.03,
           3139.017
         ],
         "rotationEulerDeg": [
@@ -3922,7 +3922,7 @@
         "locationCm": [
           313901.68,
           116002.4,
-          1401.0
+          1403.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -3944,12 +3944,12 @@
       "wgs84": {
         "lon": 120.136405,
         "lat": 30.266988,
-        "baseAltM": 15.18
+        "baseAltM": 16.94
       },
       "threejs": {
         "positionM": [
           2348.825,
-          15.18,
+          16.94,
           -1883.233
         ],
         "rotationYDeg": 19.0,
@@ -3963,12 +3963,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -2348.825,
-          15.18,
+          16.94,
           -1883.233
         ],
         "worldEnuPositionM": [
           2348.825,
-          15.18,
+          16.94,
           1883.233
         ],
         "rotationEulerDeg": [
@@ -3987,7 +3987,7 @@
         "locationCm": [
           188323.27,
           234882.48,
-          1518.0
+          1694.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -4009,12 +4009,12 @@
       "wgs84": {
         "lon": 120.125411,
         "lat": 30.270856,
-        "baseAltM": 9.24
+        "baseAltM": 9.29
       },
       "threejs": {
         "positionM": [
           1290.723,
-          9.24,
+          9.29,
           -2312.026
         ],
         "rotationYDeg": 63.5,
@@ -4028,12 +4028,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -1290.723,
-          9.24,
+          9.29,
           -2312.026
         ],
         "worldEnuPositionM": [
           1290.723,
-          9.24,
+          9.29,
           2312.026
         ],
         "rotationEulerDeg": [
@@ -4052,7 +4052,7 @@
         "locationCm": [
           231202.62,
           129072.28,
-          924.0
+          929.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -4074,12 +4074,12 @@
       "wgs84": {
         "lon": 120.135777,
         "lat": 30.270191,
-        "baseAltM": 11.04
+        "baseAltM": 11.26
       },
       "threejs": {
         "positionM": [
           2288.384,
-          11.04,
+          11.26,
           -2238.307
         ],
         "rotationYDeg": 8.1,
@@ -4093,12 +4093,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -2288.384,
-          11.04,
+          11.26,
           -2238.307
         ],
         "worldEnuPositionM": [
           2288.384,
-          11.04,
+          11.26,
           2238.307
         ],
         "rotationEulerDeg": [
@@ -4117,7 +4117,7 @@
         "locationCm": [
           223830.65,
           228838.39,
-          1104.0
+          1126.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -4139,12 +4139,12 @@
       "wgs84": {
         "lon": 120.088478,
         "lat": 30.293693,
-        "baseAltM": 5.77
+        "baseAltM": 5.58
       },
       "threejs": {
         "positionM": [
           -2263.842,
-          5.77,
+          5.58,
           -4843.659
         ],
         "rotationYDeg": -90.0,
@@ -4158,12 +4158,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           2263.842,
-          5.77,
+          5.58,
           -4843.659
         ],
         "worldEnuPositionM": [
           -2263.842,
-          5.77,
+          5.58,
           4843.659
         ],
         "rotationEulerDeg": [
@@ -4182,7 +4182,7 @@
         "locationCm": [
           484365.94,
           -226384.17,
-          577.0
+          558.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -4269,12 +4269,12 @@
       "wgs84": {
         "lon": 120.096131,
         "lat": 30.272121,
-        "baseAltM": 7.28
+        "baseAltM": 7.29
       },
       "threejs": {
         "positionM": [
           -1527.29,
-          7.28,
+          7.29,
           -2452.26
         ],
         "rotationYDeg": -88.4,
@@ -4288,12 +4288,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           1527.29,
-          7.28,
+          7.29,
           -2452.26
         ],
         "worldEnuPositionM": [
           -1527.29,
-          7.28,
+          7.29,
           2452.26
         ],
         "rotationEulerDeg": [
@@ -4312,7 +4312,7 @@
         "locationCm": [
           245225.99,
           -152728.95,
-          728.0
+          729.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -4334,12 +4334,12 @@
       "wgs84": {
         "lon": 120.116424,
         "lat": 30.283137,
-        "baseAltM": 14.82
+        "baseAltM": 14.94
       },
       "threejs": {
         "positionM": [
           425.782,
-          14.82,
+          14.94,
           -3673.457
         ],
         "rotationYDeg": -87.3,
@@ -4353,12 +4353,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -425.782,
-          14.82,
+          14.94,
           -3673.457
         ],
         "worldEnuPositionM": [
           425.782,
-          14.82,
+          14.94,
           3673.457
         ],
         "rotationEulerDeg": [
@@ -4377,7 +4377,7 @@
         "locationCm": [
           367345.67,
           42578.16,
-          1482.0
+          1494.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -4399,12 +4399,12 @@
       "wgs84": {
         "lon": 120.127774,
         "lat": 30.277748,
-        "baseAltM": 10.16
+        "baseAltM": 11.37
       },
       "threejs": {
         "positionM": [
           1518.146,
-          10.16,
+          11.37,
           -3076.05
         ],
         "rotationYDeg": 0.0,
@@ -4418,12 +4418,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -1518.146,
-          10.16,
+          11.37,
           -3076.05
         ],
         "worldEnuPositionM": [
           1518.146,
-          10.16,
+          11.37,
           3076.05
         ],
         "rotationEulerDeg": [
@@ -4442,7 +4442,7 @@
         "locationCm": [
           307605.02,
           151814.64,
-          1016.0
+          1137.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -4464,12 +4464,12 @@
       "wgs84": {
         "lon": 120.11205,
         "lat": 30.272476,
-        "baseAltM": 21.53
+        "baseAltM": 22.28
       },
       "threejs": {
         "positionM": [
           4.812,
-          21.53,
+          22.28,
           -2491.614
         ],
         "rotationYDeg": 4.3,
@@ -4483,12 +4483,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -4.812,
-          21.53,
+          22.28,
           -2491.614
         ],
         "worldEnuPositionM": [
           4.812,
-          21.53,
+          22.28,
           2491.614
         ],
         "rotationEulerDeg": [
@@ -4507,7 +4507,7 @@
         "locationCm": [
           249161.4,
           481.22,
-          2153.0
+          2228.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -4529,12 +4529,12 @@
       "wgs84": {
         "lon": 120.108719,
         "lat": 30.282263,
-        "baseAltM": 10.92
+        "baseAltM": 10.87
       },
       "threejs": {
         "positionM": [
           -315.775,
-          10.92,
+          10.87,
           -3576.568
         ],
         "rotationYDeg": 0.4,
@@ -4548,12 +4548,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           315.775,
-          10.92,
+          10.87,
           -3576.568
         ],
         "worldEnuPositionM": [
           -315.775,
-          10.92,
+          10.87,
           3576.568
         ],
         "rotationEulerDeg": [
@@ -4572,7 +4572,7 @@
         "locationCm": [
           357656.8,
           -31577.52,
-          1092.0
+          1087.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -4594,12 +4594,12 @@
       "wgs84": {
         "lon": 120.119542,
         "lat": 30.285115,
-        "baseAltM": 12.52
+        "baseAltM": 12.4
       },
       "threejs": {
         "positionM": [
           725.869,
-          12.52,
+          12.4,
           -3892.731
         ],
         "rotationYDeg": 0.0,
@@ -4613,12 +4613,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -725.869,
-          12.52,
+          12.4,
           -3892.731
         ],
         "worldEnuPositionM": [
           725.869,
-          12.52,
+          12.4,
           3892.731
         ],
         "rotationEulerDeg": [
@@ -4637,7 +4637,7 @@
         "locationCm": [
           389273.11,
           72586.92,
-          1252.0
+          1240.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -4659,12 +4659,12 @@
       "wgs84": {
         "lon": 120.147832,
         "lat": 30.277276,
-        "baseAltM": 17.03
+        "baseAltM": 16.95
       },
       "threejs": {
         "positionM": [
           3448.6,
-          17.03,
+          16.95,
           -3023.726
         ],
         "rotationYDeg": 15.5,
@@ -4678,12 +4678,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -3448.6,
-          17.03,
+          16.95,
           -3023.726
         ],
         "worldEnuPositionM": [
           3448.6,
-          17.03,
+          16.95,
           3023.726
         ],
         "rotationEulerDeg": [
@@ -4702,7 +4702,7 @@
         "locationCm": [
           302372.59,
           344860.03,
-          1703.0
+          1695.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -4724,12 +4724,12 @@
       "wgs84": {
         "lon": 120.144226,
         "lat": 30.283873,
-        "baseAltM": 13.38
+        "baseAltM": 13.5
       },
       "threejs": {
         "positionM": [
           3101.546,
-          13.38,
+          13.5,
           -3755.047
         ],
         "rotationYDeg": -69.5,
@@ -4743,12 +4743,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -3101.546,
-          13.38,
+          13.5,
           -3755.047
         ],
         "worldEnuPositionM": [
           3101.546,
-          13.38,
+          13.5,
           3755.047
         ],
         "rotationEulerDeg": [
@@ -4767,7 +4767,7 @@
         "locationCm": [
           375504.72,
           310154.6,
-          1338.0
+          1350.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -4789,12 +4789,12 @@
       "wgs84": {
         "lon": 120.129321,
         "lat": 30.278979,
-        "baseAltM": 9.91
+        "baseAltM": 11.26
       },
       "threejs": {
         "positionM": [
           1667.035,
-          9.91,
+          11.26,
           -3212.515
         ],
         "rotationYDeg": 5.3,
@@ -4808,12 +4808,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -1667.035,
-          9.91,
+          11.26,
           -3212.515
         ],
         "worldEnuPositionM": [
           1667.035,
-          9.91,
+          11.26,
           3212.515
         ],
         "rotationEulerDeg": [
@@ -4832,7 +4832,7 @@
         "locationCm": [
           321251.48,
           166703.52,
-          991.0
+          1126.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -4854,12 +4854,12 @@
       "wgs84": {
         "lon": 120.118827,
         "lat": 30.277232,
-        "baseAltM": 11.13
+        "baseAltM": 12.5
       },
       "threejs": {
         "positionM": [
           657.055,
-          11.13,
+          12.5,
           -3018.848
         ],
         "rotationYDeg": 0.3,
@@ -4873,12 +4873,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -657.055,
-          11.13,
+          12.5,
           -3018.848
         ],
         "worldEnuPositionM": [
           657.055,
-          11.13,
+          12.5,
           3018.848
         ],
         "rotationEulerDeg": [
@@ -4897,7 +4897,7 @@
         "locationCm": [
           301884.82,
           65705.5,
-          1113.0
+          1250.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -4919,12 +4919,12 @@
       "wgs84": {
         "lon": 120.082682,
         "lat": 30.298417,
-        "baseAltM": 6.14
+        "baseAltM": 6.31
       },
       "threejs": {
         "positionM": [
           -2821.67,
-          6.14,
+          6.31,
           -5367.346
         ],
         "rotationYDeg": -89.0,
@@ -4938,12 +4938,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           2821.67,
-          6.14,
+          6.31,
           -5367.346
         ],
         "worldEnuPositionM": [
           -2821.67,
-          6.14,
+          6.31,
           5367.346
         ],
         "rotationEulerDeg": [
@@ -4962,7 +4962,7 @@
         "locationCm": [
           536734.62,
           -282166.96,
-          614.0
+          631.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -4984,12 +4984,12 @@
       "wgs84": {
         "lon": 120.11897,
         "lat": 30.267468,
-        "baseAltM": 17.44
+        "baseAltM": 17.37
       },
       "threejs": {
         "positionM": [
           670.818,
-          17.44,
+          17.37,
           -1936.444
         ],
         "rotationYDeg": -17.1,
@@ -5003,12 +5003,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -670.818,
-          17.44,
+          17.37,
           -1936.444
         ],
         "worldEnuPositionM": [
           670.818,
-          17.44,
+          17.37,
           1936.444
         ],
         "rotationEulerDeg": [
@@ -5027,7 +5027,7 @@
         "locationCm": [
           193644.39,
           67081.78,
-          1744.0
+          1737.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -5049,12 +5049,12 @@
       "wgs84": {
         "lon": 120.150004,
         "lat": 30.231409,
-        "baseAltM": 14.99
+        "baseAltM": 16.05
       },
       "threejs": {
         "positionM": [
           3657.641,
-          14.99,
+          16.05,
           2060.936
         ],
         "rotationYDeg": -83.8,
@@ -5068,12 +5068,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -3657.641,
-          14.99,
+          16.05,
           2060.936
         ],
         "worldEnuPositionM": [
           3657.641,
-          14.99,
+          16.05,
           -2060.936
         ],
         "rotationEulerDeg": [
@@ -5092,7 +5092,7 @@
         "locationCm": [
           -206093.59,
           365764.14,
-          1499.0
+          1605.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -5114,12 +5114,12 @@
       "wgs84": {
         "lon": 120.129159,
         "lat": 30.2666,
-        "baseAltM": 13.89
+        "baseAltM": 13.85
       },
       "threejs": {
         "positionM": [
           1651.444,
-          13.89,
+          13.85,
           -1840.22
         ],
         "rotationYDeg": 0.0,
@@ -5133,12 +5133,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -1651.444,
-          13.89,
+          13.85,
           -1840.22
         ],
         "worldEnuPositionM": [
           1651.444,
-          13.89,
+          13.85,
           1840.22
         ],
         "rotationEulerDeg": [
@@ -5157,7 +5157,7 @@
         "locationCm": [
           184022.03,
           165144.38,
-          1389.0
+          1385.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -5179,12 +5179,12 @@
       "wgs84": {
         "lon": 120.06619,
         "lat": 30.285416,
-        "baseAltM": 9.31
+        "baseAltM": 9.55
       },
       "threejs": {
         "positionM": [
           -4408.919,
-          9.31,
+          9.55,
           -3926.099
         ],
         "rotationYDeg": 0.0,
@@ -5198,12 +5198,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           4408.919,
-          9.31,
+          9.55,
           -3926.099
         ],
         "worldEnuPositionM": [
           -4408.919,
-          9.31,
+          9.55,
           3926.099
         ],
         "rotationEulerDeg": [
@@ -5222,7 +5222,7 @@
         "locationCm": [
           392609.9,
           -440891.89,
-          931.0
+          955.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -5244,12 +5244,12 @@
       "wgs84": {
         "lon": 120.085122,
         "lat": 30.290688,
-        "baseAltM": 9.58
+        "baseAltM": 9.62
       },
       "threejs": {
         "positionM": [
           -2586.835,
-          9.58,
+          9.62,
           -4510.535
         ],
         "rotationYDeg": 0.0,
@@ -5263,12 +5263,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           2586.835,
-          9.58,
+          9.62,
           -4510.535
         ],
         "worldEnuPositionM": [
           -2586.835,
-          9.58,
+          9.62,
           4510.535
         ],
         "rotationEulerDeg": [
@@ -5287,7 +5287,7 @@
         "locationCm": [
           451053.52,
           -258683.52,
-          958.0
+          962.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -5309,12 +5309,12 @@
       "wgs84": {
         "lon": 120.09281,
         "lat": 30.27029,
-        "baseAltM": 10.17
+        "baseAltM": 10.33
       },
       "threejs": {
         "positionM": [
           -1846.915,
-          10.17,
+          10.33,
           -2249.281
         ],
         "rotationYDeg": 0.0,
@@ -5328,12 +5328,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           1846.915,
-          10.17,
+          10.33,
           -2249.281
         ],
         "worldEnuPositionM": [
           -1846.915,
-          10.17,
+          10.33,
           2249.281
         ],
         "rotationEulerDeg": [
@@ -5352,7 +5352,7 @@
         "locationCm": [
           224928.14,
           -184691.45,
-          1017.0
+          1033.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -5374,12 +5374,12 @@
       "wgs84": {
         "lon": 120.128844,
         "lat": 30.23695,
-        "baseAltM": 9.83
+        "baseAltM": 14.4
       },
       "threejs": {
         "positionM": [
           1621.127,
-          9.83,
+          14.4,
           1446.679
         ],
         "rotationYDeg": 0.0,
@@ -5393,12 +5393,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -1621.127,
-          9.83,
+          14.4,
           1446.679
         ],
         "worldEnuPositionM": [
           1621.127,
-          9.83,
+          14.4,
           -1446.679
         ],
         "rotationEulerDeg": [
@@ -5417,7 +5417,7 @@
         "locationCm": [
           -144667.92,
           162112.7,
-          983.0
+          1440.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -5439,12 +5439,12 @@
       "wgs84": {
         "lon": 120.116517,
         "lat": 30.279997,
-        "baseAltM": 12.35
+        "baseAltM": 11.85
       },
       "threejs": {
         "positionM": [
           434.732,
-          12.35,
+          11.85,
           -3325.367
         ],
         "rotationYDeg": 0.0,
@@ -5458,12 +5458,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -434.732,
-          12.35,
+          11.85,
           -3325.367
         ],
         "worldEnuPositionM": [
           434.732,
-          12.35,
+          11.85,
           3325.367
         ],
         "rotationEulerDeg": [
@@ -5482,7 +5482,7 @@
         "locationCm": [
           332536.68,
           43473.23,
-          1235.0
+          1185.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -5504,12 +5504,12 @@
       "wgs84": {
         "lon": 120.122079,
         "lat": 30.276036,
-        "baseAltM": 10.0
+        "baseAltM": 10.11
       },
       "threejs": {
         "positionM": [
           970.039,
-          10.0,
+          10.11,
           -2886.264
         ],
         "rotationYDeg": 0.0,
@@ -5523,12 +5523,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -970.039,
-          10.0,
+          10.11,
           -2886.264
         ],
         "worldEnuPositionM": [
           970.039,
-          10.0,
+          10.11,
           2886.264
         ],
         "rotationEulerDeg": [
@@ -5547,7 +5547,7 @@
         "locationCm": [
           288626.36,
           97003.92,
-          1000.0
+          1011.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -5569,12 +5569,12 @@
       "wgs84": {
         "lon": 120.063839,
         "lat": 30.290211,
-        "baseAltM": 6.65
+        "baseAltM": 6.62
       },
       "threejs": {
         "positionM": [
           -4635.188,
-          6.65,
+          6.62,
           -4457.657
         ],
         "rotationYDeg": 0.0,
@@ -5588,12 +5588,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           4635.188,
-          6.65,
+          6.62,
           -4457.657
         ],
         "worldEnuPositionM": [
           -4635.188,
-          6.65,
+          6.62,
           4457.657
         ],
         "rotationEulerDeg": [
@@ -5612,7 +5612,7 @@
         "locationCm": [
           445765.66,
           -463518.76,
-          665.0
+          662.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -5634,12 +5634,12 @@
       "wgs84": {
         "lon": 120.086351,
         "lat": 30.303191,
-        "baseAltM": 4.93
+        "baseAltM": 4.8
       },
       "threejs": {
         "positionM": [
           -2468.552,
-          4.93,
+          4.8,
           -5896.576
         ],
         "rotationYDeg": 0.0,
@@ -5653,12 +5653,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           2468.552,
-          4.93,
+          4.8,
           -5896.576
         ],
         "worldEnuPositionM": [
           -2468.552,
-          4.93,
+          4.8,
           5896.576
         ],
         "rotationEulerDeg": [
@@ -5677,7 +5677,7 @@
         "locationCm": [
           589657.59,
           -246855.19,
-          493.0
+          480.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -5699,12 +5699,12 @@
       "wgs84": {
         "lon": 120.084197,
         "lat": 30.301544,
-        "baseAltM": 6.56
+        "baseAltM": 6.63
       },
       "threejs": {
         "positionM": [
           -2675.861,
-          6.56,
+          6.63,
           -5713.995
         ],
         "rotationYDeg": 0.0,
@@ -5718,12 +5718,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           2675.861,
-          6.56,
+          6.63,
           -5713.995
         ],
         "worldEnuPositionM": [
           -2675.861,
-          6.56,
+          6.63,
           5713.995
         ],
         "rotationEulerDeg": [
@@ -5742,7 +5742,7 @@
         "locationCm": [
           571399.5,
           -267586.06,
-          656.0
+          663.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -5764,12 +5764,12 @@
       "wgs84": {
         "lon": 120.078586,
         "lat": 30.301361,
-        "baseAltM": 5.79
+        "baseAltM": 4.8
       },
       "threejs": {
         "positionM": [
           -3215.883,
-          5.79,
+          4.8,
           -5693.708
         ],
         "rotationYDeg": 0.0,
@@ -5783,12 +5783,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           3215.883,
-          5.79,
+          4.8,
           -5693.708
         ],
         "worldEnuPositionM": [
           -3215.883,
-          5.79,
+          4.8,
           5693.708
         ],
         "rotationEulerDeg": [
@@ -5807,7 +5807,7 @@
         "locationCm": [
           569370.82,
           -321588.33,
-          579.0
+          480.0
         ],
         "rotationPYRDeg": [
           0.0,

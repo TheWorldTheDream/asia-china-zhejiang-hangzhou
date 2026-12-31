@@ -12,7 +12,7 @@
     "crs": "EPSG:4326",
     "lon": 120.200961,
     "lat": 30.243061,
-    "baseAltM": 9.72,
+    "baseAltM": 10.23,
     "yawDeg": 0.0,
     "cutoutRadiusM": 8.0,
     "replacesOsmIds": [
@@ -42,7 +42,7 @@
   "modelArtifact": {
     "file": "landmarks/hz-tall-shangcheng-001-627090473.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/hz-tall-shangcheng-001-627090473.glb",
-    "sha256": "e84b9e66ae4aebdba3c11b31b15bc91d8cdf163979419bc0a879100ffb502b96",
+    "sha256": "ea2d86f9f9a312efac89db36f4f10a5f12f8a2d043ac5b5016d156868ada7904",
     "bytes": 393812,
     "vertices": 9807,
     "triangles": 5088,
@@ -69,6 +69,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T15:14:39Z"
+    "verifiedAt": "2026-12-31T16:14:12Z"
   }
 }

@@ -18,8 +18,8 @@
     "landmarkCutoutsExcluded": 206,
     "heightInferenceBreakdown": {
       "osm": 746,
-      "dsm": 2,
-      "typology": 3252
+      "dsm": 1,
+      "typology": 3253
     },
     "maxInferredHeightM": 231.8
   },
@@ -52,7 +52,7 @@
   "artifacts": {
     "lod1": {
       "file": "buildings/low.glb",
-      "sha256": "727220b06059a78d5cebdfeeb5ccd8283d4740778e3d7b134e1545d6676f43aa",
+      "sha256": "287c64a8bcafad0aee1d16231fb0e1fdcd051a5ee699cf075a928e2bb2ef325f",
       "bytes": 7916420,
       "vertices": 156465,
       "triangles": 85879,
@@ -64,10 +64,10 @@
     },
     "lod2": {
       "file": "buildings/mid.glb",
-      "sha256": "41d2c78b21f584b60abee47e103470cc54755912dfc96121cfdd85cce79c9558",
-      "bytes": 19817208,
-      "vertices": 517122,
-      "triangles": 269978,
+      "sha256": "4ee0b6283a5b1cb33b33b239a5563fde8fa69295ff33db792462ae5d41556022",
+      "bytes": 19820468,
+      "vertices": 517206,
+      "triangles": 270026,
       "primitives": 17,
       "materialSlots": [
         "mat_glass_curtain_sky",
@@ -91,5 +91,5 @@
       "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
     }
   },
-  "verifiedAt": "2026-12-31T15:14:39Z"
+  "verifiedAt": "2026-12-31T16:14:02Z"
 }

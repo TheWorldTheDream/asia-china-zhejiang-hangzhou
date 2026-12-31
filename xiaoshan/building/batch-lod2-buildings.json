@@ -4,22 +4,22 @@
   "tier": "LoD1+LoD2-Batch",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "杭州市萧山区（钱江世纪城 · 奥体博览城 · 湘湖） 1,976 栋开源矢量三维化建筑群",
-  "nameEn": "Xiaoshan District, Hangzhou (Qianjiang Century City · Olympic Center · Xianghu) 1,976 Open-Data 3D Buildings (LoD1 & LoD2)",
+  "name": "杭州市萧山区（钱江世纪城 · 萧山国际机场 · 亚运村 · 湘湖 · 全域） 3,913 栋开源矢量三维化建筑群",
+  "nameEn": "Xiaoshan District, Hangzhou (Century City · Xiaoshan Int'l Airport · Asian Games Village · Xianghu) 3,913 Open-Data 3D Buildings (LoD1 & LoD2)",
   "bounds": [
-    120.2,
-    30.13,
-    120.32,
-    30.24
+    120.135,
+    29.95,
+    120.595,
+    30.285
   ],
   "buildingCounts": {
-    "lod1Total": 1976,
-    "lod2WithLandmarkCutouts": 1256,
-    "landmarkCutoutsExcluded": 720,
+    "lod1Total": 3913,
+    "lod2WithLandmarkCutouts": 2567,
+    "landmarkCutoutsExcluded": 1346,
     "heightInferenceBreakdown": {
-      "osm": 902,
-      "dsm": 21,
-      "typology": 1053
+      "osm": 1533,
+      "dsm": 16,
+      "typology": 2364
     },
     "maxInferredHeightM": 310.0
   },
@@ -52,10 +52,10 @@
   "artifacts": {
     "lod1": {
       "file": "buildings/low.glb",
-      "sha256": "6c2fc13a3c6a5a04640277f908b4687a85cc5cbd38eadfb3bbc32ccf4a207b32",
-      "bytes": 2960440,
-      "vertices": 58720,
-      "triangles": 31280,
+      "sha256": "6fe5d9557dd57e8104bc3c7c627ece849a82415419e059328189c82f901d9e37",
+      "bytes": 5936292,
+      "vertices": 117750,
+      "triangles": 62824,
       "primitives": 1,
       "materialSlots": [
         "buildings_lod1_massing"
@@ -64,10 +64,10 @@
     },
     "lod2": {
       "file": "buildings/mid.glb",
-      "sha256": "4946df5a9c3d431820ea26f39100e60061097563dadc4898c2e1bb1f4744178c",
-      "bytes": 5548668,
-      "vertices": 144800,
-      "triangles": 73798,
+      "sha256": "4548f48c749b3331d79f8d06c77516c5373c8af30a443599408690f4885d6500",
+      "bytes": 10737500,
+      "vertices": 280952,
+      "triangles": 143128,
       "primitives": 17,
       "materialSlots": [
         "mat_glass_curtain_sky",
@@ -91,5 +91,5 @@
       "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
     }
   },
-  "verifiedAt": "2026-12-31T15:14:38Z"
+  "verifiedAt": "2026-12-31T16:13:48Z"
 }

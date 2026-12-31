@@ -1,6 +1,6 @@
 {
   "schemaVersion": "theworld.region/v1",
-  "buildId": "v5-6caf02fe4173",
+  "buildId": "v5-1b4532066b04",
   "id": "asia/china/zhejiang/hangzhou/xihu",
   "adcode": "330106",
   "name": "杭州市西湖区（西湖十景 · 灵隐群山 · 浙大黄龙 · 西溪）",
@@ -86,42 +86,43 @@
     "landmarkCutouts": 220,
     "landmarksCount": 89,
     "landmarkBuildingsCount": 89,
+    "unmodeledOver100mCount": 0,
     "heightSources": {
       "osm": 42,
-      "dsm": 446,
-      "typology": 6244
+      "dsm": 37,
+      "typology": 6653
     },
     "buildingArchetypes": {
       "tech_headquarters": 26,
-      "modern_curtain_tower": 1361,
-      "residential_balcony_tower": 3039,
-      "academic_campus": 606,
+      "modern_curtain_tower": 1408,
+      "residential_balcony_tower": 3137,
+      "academic_campus": 634,
       "civic_arena_hub": 17,
-      "jiangnan_heritage": 1434,
+      "jiangnan_heritage": 1261,
       "financial_gold_tower": 10,
       "industrial_depot": 12,
       "commercial_mall": 7
     },
     "maxBuildingHeightM": 78.0,
     "elevationRangeM": [
-      0.95,
+      -0.501,
       392.112
     ],
     "bytes": {
-      "terrainLow": 535144,
+      "terrainLow": 535148,
       "terrainMid": 3773064,
-      "water": 1229748,
-      "roads": 3682508,
+      "water": 1178016,
+      "roads": 3355180,
       "buildingsLow": 9961312,
-      "buildingsMid": 23614844
+      "buildingsMid": 24025912
     },
     "triangles": {
       "terrainLow": 15470,
       "terrainMid": 110322,
-      "water": 33240,
-      "roads": 36792,
+      "water": 30152,
+      "roads": 54292,
       "buildingsLow": 105147,
-      "buildingsMid": 314513
+      "buildingsMid": 320420
     }
   },
   "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",

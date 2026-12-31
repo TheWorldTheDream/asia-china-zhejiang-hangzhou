@@ -12,7 +12,7 @@
     "crs": "EPSG:4326",
     "lon": 120.147832,
     "lat": 30.277276,
-    "baseAltM": 17.03,
+    "baseAltM": 16.95,
     "yawDeg": 15.5,
     "cutoutRadiusM": 35.2,
     "replacesOsmIds": [
@@ -74,6 +74,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T15:14:39Z"
+    "verifiedAt": "2026-12-31T16:14:23Z"
   }
 }

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330109-hz-xs-refined-173-626882295",
+  "slug": "hz-xs-refined-173-626882295",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
+  "adcode": "330109",
+  "name": "11",
+  "nameEn": "Xiaoshan Refined Urban Building #173 (36m)",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.241645,
+    "lat": 30.233123,
+    "baseAltM": 11.61,
+    "yawDeg": 0.0,
+    "cutoutRadiusM": 4.0,
+    "replacesOsmIds": [
+      "626882295"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "11",
+    "officialNameEn": "Xiaoshan Refined Urban Building #173 (36m)",
+    "architecturalHeightM": 36.0,
+    "keyFeaturesVerified": [
+      "萧山 30%+ 精修覆盖：OSM way/626882295 1:1 基底校准"
+    ],
+    "nightLighting": {
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap way/626882295"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/hz-xs-refined-173-626882295.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-xs-refined-173-626882295.glb",
+    "sha256": "9e118cb8f5759720da3722a61cced88b67f79ac608818faebc220c6aeebf4f9a",
+    "bytes": 33928,
+    "vertices": 482,
+    "triangles": 328,
+    "primitives": 9,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_facade_retail_podium",
+      "mat_facade_residential_balcony",
+      "mat_glass_curtain_sky",
+      "mat_metal_champagne_bronze",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:13:48Z"
+  }
+}

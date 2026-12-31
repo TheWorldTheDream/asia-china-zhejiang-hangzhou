@@ -1,6 +1,6 @@
 {
   "schemaVersion": "theworld.region/v1",
-  "buildId": "v5-51eef70aad51",
+  "buildId": "v5-8843356cfd80",
   "id": "asia/china/zhejiang/hangzhou/binjiang",
   "adcode": "330108",
   "name": "杭州市滨江区（国际滨 · 互联网小镇 · 白马湖）",
@@ -86,15 +86,16 @@
     "landmarkCutouts": 206,
     "landmarksCount": 103,
     "landmarkBuildingsCount": 102,
+    "unmodeledOver100mCount": 0,
     "heightSources": {
       "osm": 746,
-      "dsm": 2,
-      "typology": 3252
+      "dsm": 1,
+      "typology": 3253
     },
     "buildingArchetypes": {
       "residential_balcony_tower": 2525,
-      "modern_curtain_tower": 849,
-      "jiangnan_heritage": 25,
+      "modern_curtain_tower": 848,
+      "jiangnan_heritage": 26,
       "academic_campus": 293,
       "tech_headquarters": 31,
       "financial_gold_tower": 18,
@@ -104,24 +105,24 @@
     },
     "maxBuildingHeightM": 231.8,
     "elevationRangeM": [
-      0.95,
+      -0.367,
       230.553
     ],
     "bytes": {
       "terrainLow": 535136,
-      "terrainMid": 3773060,
-      "water": 874624,
-      "roads": 3116508,
+      "terrainMid": 3773064,
+      "water": 979564,
+      "roads": 3761820,
       "buildingsLow": 7916420,
-      "buildingsMid": 19817208
+      "buildingsMid": 19820468
     },
     "triangles": {
       "terrainLow": 15470,
       "terrainMid": 110322,
-      "water": 27236,
-      "roads": 31132,
+      "water": 26788,
+      "roads": 61492,
       "buildingsLow": 85879,
-      "buildingsMid": 269978
+      "buildingsMid": 270026
     }
   },
   "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",

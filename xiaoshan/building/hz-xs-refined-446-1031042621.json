@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330109-hz-xs-refined-446-1031042621",
+  "slug": "hz-xs-refined-446-1031042621",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
+  "adcode": "330109",
+  "name": "21栋",
+  "nameEn": "Xiaoshan Refined Urban Building #446 (22m)",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.246471,
+    "lat": 30.176226,
+    "baseAltM": 10.46,
+    "yawDeg": 0.0,
+    "cutoutRadiusM": 4.0,
+    "replacesOsmIds": [
+      "1031042621"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "21栋",
+    "officialNameEn": "Xiaoshan Refined Urban Building #446 (22m)",
+    "architecturalHeightM": 22.0,
+    "keyFeaturesVerified": [
+      "萧山 30%+ 精修覆盖：OSM way/1031042621 1:1 基底校准"
+    ],
+    "nightLighting": {
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap way/1031042621"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/hz-xs-refined-446-1031042621.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-xs-refined-446-1031042621.glb",
+    "sha256": "340be850e2a790d75f004480d334e8026932499bf39d4bc3de653dec01004e3c",
+    "bytes": 63656,
+    "vertices": 1029,
+    "triangles": 1350,
+    "primitives": 9,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_facade_retail_podium",
+      "mat_glass_curtain_gold",
+      "mat_glass_clear_structural",
+      "mat_metal_champagne_bronze",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:13:48Z"
+  }
+}

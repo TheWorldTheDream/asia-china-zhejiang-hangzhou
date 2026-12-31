@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330109-hz-xs-refined-524-1161290684",
+  "slug": "hz-xs-refined-524-1161290684",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
+  "adcode": "330109",
+  "name": "先锋村",
+  "nameEn": "Xiaoshan Refined Urban Building #524 (22m)",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.562122,
+    "lat": 30.225167,
+    "baseAltM": 9.89,
+    "yawDeg": 0.0,
+    "cutoutRadiusM": 4.0,
+    "replacesOsmIds": [
+      "1161290684"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "先锋村",
+    "officialNameEn": "Xiaoshan Refined Urban Building #524 (22m)",
+    "architecturalHeightM": 22.0,
+    "keyFeaturesVerified": [
+      "萧山 30%+ 精修覆盖：OSM way/1161290684 1:1 基底校准"
+    ],
+    "nightLighting": {
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap way/1161290684"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/hz-xs-refined-524-1161290684.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-xs-refined-524-1161290684.glb",
+    "sha256": "a6d3482ff4a1bdfd990334f6beb114cc2b277ccb1bc07a6b1e44e759e3a74450",
+    "bytes": 40936,
+    "vertices": 602,
+    "triangles": 388,
+    "primitives": 11,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_facade_retail_podium",
+      "mat_glass_curtain_charcoal",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:13:48Z"
+  }
+}

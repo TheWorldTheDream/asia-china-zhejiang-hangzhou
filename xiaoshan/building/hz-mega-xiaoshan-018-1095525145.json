@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330109-hz-mega-xiaoshan-018-1095525145",
+  "slug": "hz-mega-xiaoshan-018-1095525145",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
+  "adcode": "330109",
+  "name": "宴花海·喜宴园",
+  "nameEn": "Xiaoshan Mega Complex #18 (46,279 m²)",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.204856,
+    "lat": 30.116866,
+    "baseAltM": 7.8,
+    "yawDeg": 0.0,
+    "cutoutRadiusM": 6.0,
+    "replacesOsmIds": [
+      "1095525145"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "宴花海·喜宴园",
+    "officialNameEn": "Xiaoshan Mega Complex #18 (46,279 m²)",
+    "architecturalHeightM": 22.0,
+    "keyFeaturesVerified": [
+      "大截面单体实测轮廓精修 (way/1095525145, 46,279㎡)"
+    ],
+    "nightLighting": {
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap way/1095525145"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/hz-mega-xiaoshan-018-1095525145.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-mega-xiaoshan-018-1095525145.glb",
+    "sha256": "b77a0b4d67d0468a94d9dce6b39ebd4fcaeaa9a68373e8efffaf2061717e41d8",
+    "bytes": 36676,
+    "vertices": 454,
+    "triangles": 518,
+    "primitives": 10,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_shell_ptfe_perforated",
+      "mat_facade_brick_academic",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:13:48Z"
+  }
+}

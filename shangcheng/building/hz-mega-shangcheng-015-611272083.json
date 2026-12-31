@@ -12,7 +12,7 @@
     "crs": "EPSG:4326",
     "lon": 120.194571,
     "lat": 30.308692,
-    "baseAltM": 10.85,
+    "baseAltM": 10.87,
     "yawDeg": 0.0,
     "cutoutRadiusM": 10.0,
     "replacesOsmIds": [
@@ -41,8 +41,8 @@
   "modelArtifact": {
     "file": "landmarks/hz-mega-shangcheng-015-611272083.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/hz-mega-shangcheng-015-611272083.glb",
-    "sha256": "c4e68e383aa0659b4d26053c8f7643f16a3cfdaf682c94d9352227d755085111",
-    "bytes": 84664,
+    "sha256": "be96b949ef9cdec6afc546a89cbe8b4fa73008607d2849db805318754c656fe7",
+    "bytes": 84628,
     "vertices": 1710,
     "triangles": 1146,
     "primitives": 10,
@@ -66,6 +66,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T15:14:39Z"
+    "verifiedAt": "2026-12-31T16:14:12Z"
   }
 }
