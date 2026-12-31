@@ -4,7 +4,7 @@
   "name": "杭州市",
   "nameEn": "Hangzhou, Zhejiang, China",
   "adcode": "330100",
-  "updatedAt": "2026-12-31T14:17:35.685Z",
+  "updatedAt": "2026-12-31T14:21:52.157Z",
   "districts": [
     {
       "id": "asia/china/zhejiang/hangzhou/binjiang",
@@ -65,7 +65,7 @@
         "bytes": {
           "terrainLow": 535136,
           "terrainMid": 3773060,
-          "water": 953416,
+          "water": 887336,
           "roads": 3285512,
           "buildingsLow": 8167476,
           "buildingsMid": 21001508
@@ -73,7 +73,7 @@
         "triangles": {
           "terrainLow": 15470,
           "terrainMid": 110322,
-          "water": 29370,
+          "water": 27522,
           "roads": 32822,
           "buildingsLow": 88632,
           "buildingsMid": 286376
@@ -147,7 +147,7 @@
         "bytes": {
           "terrainLow": 535140,
           "terrainMid": 3773060,
-          "water": 773996,
+          "water": 655644,
           "roads": 4938512,
           "buildingsLow": 9860164,
           "buildingsMid": 30443344
@@ -155,7 +155,7 @@
         "triangles": {
           "terrainLow": 15470,
           "terrainMid": 110322,
-          "water": 24269,
+          "water": 21041,
           "roads": 49352,
           "buildingsLow": 104290,
           "buildingsMid": 409703
@@ -229,7 +229,7 @@
         "bytes": {
           "terrainLow": 535140,
           "terrainMid": 3773060,
-          "water": 697048,
+          "water": 609384,
           "roads": 3652108,
           "buildingsLow": 3254520,
           "buildingsMid": 10139788
@@ -237,7 +237,7 @@
         "triangles": {
           "terrainLow": 15470,
           "terrainMid": 110322,
-          "water": 20662,
+          "water": 18122,
           "roads": 36488,
           "buildingsLow": 34520,
           "buildingsMid": 135938
@@ -311,7 +311,7 @@
         "bytes": {
           "terrainLow": 535144,
           "terrainMid": 3773064,
-          "water": 1401412,
+          "water": 1229748,
           "roads": 4098712,
           "buildingsLow": 10233064,
           "buildingsMid": 23946876
@@ -319,7 +319,7 @@
         "triangles": {
           "terrainLow": 15470,
           "terrainMid": 110322,
-          "water": 38164,
+          "water": 33240,
           "roads": 40954,
           "buildingsLow": 108158,
           "buildingsMid": 319067
