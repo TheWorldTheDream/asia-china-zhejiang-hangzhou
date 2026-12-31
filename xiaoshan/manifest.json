@@ -1,6 +1,6 @@
 {
   "schemaVersion": "theworld.region/v1",
-  "buildId": "v5-1743feacaa90",
+  "buildId": "v5-7899b7abd1c1",
   "id": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
   "name": "杭州市萧山区（钱江世纪城 · 萧山国际机场 · 亚运村 · 湘湖 · 全域）",
@@ -110,7 +110,7 @@
     "bytes": {
       "terrainLow": 535136,
       "terrainMid": 3773052,
-      "water": 2711372,
+      "water": 2996752,
       "roads": 6388908,
       "buildingsLow": 5936292,
       "buildingsMid": 10737500
@@ -118,7 +118,7 @@
     "triangles": {
       "terrainLow": 15470,
       "terrainMid": 110322,
-      "water": 48919,
+      "water": 64704,
       "roads": 103926,
       "buildingsLow": 62824,
       "buildingsMid": 143128
@@ -184,5 +184,16 @@
       120.29,
       30.085
     ]
-  ]
+  ],
+  "waterModel": {
+    "source": "OpenStreetMap water polygons and open waterways (ODbL-1.0)",
+    "method": "Constrained triangulation of mapped banks and polygon holes; width-tagged streams and conservative river/canal buffers where banks are unmapped; no raster-cell water planes.",
+    "shorelineSimplificationM": {
+      "detailed": 3.0,
+      "context": 6.0
+    },
+    "mappedAreaM2": 178850756.65,
+    "surfaceAreaM2": 181691418.68,
+    "elevationMethod": "Local source DEM-derived hydraulic field and rendered terrain clearance; approximate, not surveyed water-level measurements."
+  }
 }

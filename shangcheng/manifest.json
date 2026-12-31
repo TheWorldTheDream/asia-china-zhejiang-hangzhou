@@ -1,6 +1,6 @@
 {
   "schemaVersion": "theworld.region/v1",
-  "buildId": "v5-6eaa64299a90",
+  "buildId": "v5-03d0cc59781c",
   "id": "asia/china/zhejiang/hangzhou/shangcheng",
   "adcode": "330102",
   "name": "杭州市上城区（钱江新城 · 湖滨吴山 · 杭州东站）",
@@ -111,7 +111,7 @@
     "bytes": {
       "terrainLow": 535140,
       "terrainMid": 3773064,
-      "water": 723420,
+      "water": 1507680,
       "roads": 5348308,
       "buildingsLow": 9406252,
       "buildingsMid": 29041028
@@ -119,7 +119,7 @@
     "triangles": {
       "terrainLow": 15470,
       "terrainMid": 110322,
-      "water": 20435,
+      "water": 32785,
       "roads": 86574,
       "buildingsLow": 99299,
       "buildingsMid": 390564
@@ -173,5 +173,16 @@
       120.176,
       30.25
     ]
-  ]
+  ],
+  "waterModel": {
+    "source": "OpenStreetMap water polygons and open waterways (ODbL-1.0)",
+    "method": "Constrained triangulation of mapped banks and polygon holes; width-tagged streams and conservative river/canal buffers where banks are unmapped; no raster-cell water planes.",
+    "shorelineSimplificationM": {
+      "detailed": 0.75,
+      "context": 6.0
+    },
+    "mappedAreaM2": 94871242.06,
+    "surfaceAreaM2": 95017916.47,
+    "elevationMethod": "Local source DEM-derived hydraulic field and rendered terrain clearance; approximate, not surveyed water-level measurements."
+  }
 }
