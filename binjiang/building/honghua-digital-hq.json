@@ -49,9 +49,9 @@
   "modelArtifact": {
     "file": "landmarks/honghua-digital-hq.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/binjiang/landmarks/honghua-digital-hq.glb",
-    "sha256": "68845c499a1b48e249a536ee37a1694a0ef074ab0e045c63b57e6ddfc88a1776",
-    "bytes": 264252,
-    "vertices": 8485,
+    "sha256": "a7142bbb9f54a6b7a3802ef81966735943c49e6938c3e45c0ec4605a23979728",
+    "bytes": 263844,
+    "vertices": 8468,
     "triangles": 4993,
     "primitives": 11,
     "materialSlots": [
@@ -73,8 +73,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:38:59Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

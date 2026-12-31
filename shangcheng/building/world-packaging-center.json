@@ -49,8 +49,8 @@
   "modelArtifact": {
     "file": "landmarks/world-packaging-center.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/world-packaging-center.glb",
-    "sha256": "4a1f72ca2f62f249ff9d7b3c50c2920d0ef5ad4735ae6a740c5c6741b7c09490",
-    "bytes": 305912,
+    "sha256": "8ccec887874c29587dd897c3ca0846f95571e15362d821ed91dc2d674226bccd",
+    "bytes": 305916,
     "vertices": 7334,
     "triangles": 4484,
     "primitives": 12,
@@ -74,8 +74,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:39:05Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

@@ -49,9 +49,9 @@
   "modelArtifact": {
     "file": "landmarks/inventronics-hq.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/binjiang/landmarks/inventronics-hq.glb",
-    "sha256": "dd0891a718c50ceb21db0976635afd1a168799aa60b4a03477587529b83c9852",
-    "bytes": 328968,
-    "vertices": 9241,
+    "sha256": "a56fa5f874c7e76fe15b95280fc6b7efe2890832b32bc74f99753f334a87d88f",
+    "bytes": 328564,
+    "vertices": 9224,
     "triangles": 5353,
     "primitives": 11,
     "materialSlots": [
@@ -73,8 +73,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:38:59Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

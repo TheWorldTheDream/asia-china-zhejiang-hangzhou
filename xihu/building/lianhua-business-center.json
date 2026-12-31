@@ -47,7 +47,7 @@
   "modelArtifact": {
     "file": "landmarks/lianhua-business-center.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xihu/landmarks/lianhua-business-center.glb",
-    "sha256": "c55787000d7e7d4e5c2840009d8e50b4e67e73f45d38cc7c71e1fe2cdca0230e",
+    "sha256": "36faec1938ed4af54d862db6e4ef55cac75f1cd95f399a2f4d9c6b0d6183fb36",
     "bytes": 394308,
     "vertices": 9632,
     "triangles": 5750,
@@ -73,8 +73,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:39:11Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

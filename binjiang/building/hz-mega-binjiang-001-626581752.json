@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330108-hz-mega-binjiang-001-626581752",
+  "slug": "hz-mega-binjiang-001-626581752",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/binjiang",
+  "adcode": "330108",
+  "name": "滨江大型城市综合体 #01 (35,258㎡)",
+  "nameEn": "Binjiang Mega Complex #01 (35,258 m²)",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.172595,
+    "lat": 30.181514,
+    "baseAltM": 9.65,
+    "yawDeg": 0.0,
+    "cutoutRadiusM": 10.0,
+    "replacesOsmIds": [
+      "626581752"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "滨江大型城市综合体 #01 (35,258㎡)",
+    "officialNameEn": "Binjiang Mega Complex #01 (35,258 m²)",
+    "architecturalHeightM": 20.0,
+    "keyFeaturesVerified": [
+      "大截面单体实测轮廓精修: 626581752"
+    ],
+    "nightLighting": {
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap (35,258 m²)"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/hz-mega-binjiang-001-626581752.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/binjiang/landmarks/hz-mega-binjiang-001-626581752.glb",
+    "sha256": "3688f97df127d2fc74c96ed00f03b4e24f5424e19ab8fa488375193e64abbdb9",
+    "bytes": 92244,
+    "vertices": 1910,
+    "triangles": 1246,
+    "primitives": 10,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_glass_curtain_sky",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_shell_ptfe_perforated",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T15:14:39Z"
+  }
+}

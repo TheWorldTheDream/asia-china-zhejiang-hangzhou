@@ -49,7 +49,7 @@
   "modelArtifact": {
     "file": "landmarks/ffc-fortune-twins.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/ffc-fortune-twins.glb",
-    "sha256": "d80da15b5bdc273e4f2ee20defdf424596406887e26b12a094b92fa1e2454f6f",
+    "sha256": "98dc3d036edbf66b213d4bc54bc7e62b9a9607c7c12eb316226910e6e64b2b91",
     "bytes": 1072412,
     "vertices": 26580,
     "triangles": 16926,
@@ -75,8 +75,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:39:05Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

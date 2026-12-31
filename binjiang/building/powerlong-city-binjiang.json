@@ -49,9 +49,9 @@
   "modelArtifact": {
     "file": "landmarks/powerlong-city-binjiang.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/binjiang/landmarks/powerlong-city-binjiang.glb",
-    "sha256": "f7152225056f01f95c4c2d34ff29197f18f39d25e754c3035aed0009cc980003",
-    "bytes": 246912,
-    "vertices": 6710,
+    "sha256": "5812cf88c8170c18e3743f2be4e8b75ec1ff619ff8efa9529ae6345eea7622cf",
+    "bytes": 246524,
+    "vertices": 6694,
     "triangles": 4422,
     "primitives": 13,
     "materialSlots": [
@@ -75,8 +75,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:38:59Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

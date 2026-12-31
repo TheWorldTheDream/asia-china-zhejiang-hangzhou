@@ -51,9 +51,9 @@
   "modelArtifact": {
     "file": "landmarks/yake-center-towers.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/binjiang/landmarks/yake-center-towers.glb",
-    "sha256": "cdfe486ef6e6851a88aa300b97d645d0d6f6612b703f4fa984bf99c0d697c79e",
-    "bytes": 293236,
-    "vertices": 8162,
+    "sha256": "55c54179c617b59a66e5d890500421523e67610b58a0a0018cc1a766060d6963",
+    "bytes": 292828,
+    "vertices": 8145,
     "triangles": 4796,
     "primitives": 12,
     "materialSlots": [
@@ -76,8 +76,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:38:59Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

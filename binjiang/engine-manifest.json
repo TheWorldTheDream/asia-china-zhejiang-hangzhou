@@ -3155,6 +3155,3581 @@
           1.0
         ]
       }
+    },
+    {
+      "id": "hz-tall-binjiang-001-626581832",
+      "name": "滨江天际线高层建筑群 #01 (192m · 1栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #01 (192m · 1 Towers)",
+      "file": "landmarks/hz-tall-binjiang-001-626581832.glb",
+      "wgs84": {
+        "lon": 120.157646,
+        "lat": 30.187316,
+        "baseAltM": 8.47
+      },
+      "threejs": {
+        "positionM": [
+          -1767.527,
+          8.47,
+          297.537
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1767.527,
+          8.47,
+          297.537
+        ],
+        "worldEnuPositionM": [
+          -1767.527,
+          8.47,
+          -297.537
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -29753.65,
+          -176752.73,
+          847.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-002-626585834",
+      "name": "滨江天际线高层建筑群 #02 (180m · 1栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #02 (180m · 1 Towers)",
+      "file": "landmarks/hz-tall-binjiang-002-626585834.glb",
+      "wgs84": {
+        "lon": 120.162442,
+        "lat": 30.19276,
+        "baseAltM": 8.99
+      },
+      "threejs": {
+        "positionM": [
+          -1305.663,
+          8.99,
+          -305.962
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1305.663,
+          8.99,
+          -305.962
+        ],
+        "worldEnuPositionM": [
+          -1305.663,
+          8.99,
+          305.962
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          30596.15,
+          -130566.28,
+          899.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-003-627162077",
+      "name": "滨江天际线高层建筑群 #03 (180m · 2栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #03 (180m · 2 Towers)",
+      "file": "landmarks/hz-tall-binjiang-003-627162077.glb",
+      "wgs84": {
+        "lon": 120.160357,
+        "lat": 30.189664,
+        "baseAltM": 10.15
+      },
+      "threejs": {
+        "positionM": [
+          -1506.453,
+          10.15,
+          37.247
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1506.453,
+          10.15,
+          37.247
+        ],
+        "worldEnuPositionM": [
+          -1506.453,
+          10.15,
+          -37.247
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -3724.75,
+          -150645.25,
+          1015.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-004-626573869",
+      "name": "滨江天际线高层建筑群 #04 (160m · 2栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #04 (160m · 2 Towers)",
+      "file": "landmarks/hz-tall-binjiang-004-626573869.glb",
+      "wgs84": {
+        "lon": 120.134215,
+        "lat": 30.181648,
+        "baseAltM": 8.25
+      },
+      "threejs": {
+        "positionM": [
+          -4023.98,
+          8.25,
+          925.866
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          4023.98,
+          8.25,
+          925.866
+        ],
+        "worldEnuPositionM": [
+          -4023.98,
+          8.25,
+          -925.866
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -92586.62,
+          -402397.99,
+          825.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-005-601252867",
+      "name": "滨江天际线高层建筑群 #05 (148m · 1栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #05 (148m · 1 Towers)",
+      "file": "landmarks/hz-tall-binjiang-005-601252867.glb",
+      "wgs84": {
+        "lon": 120.200914,
+        "lat": 30.213759,
+        "baseAltM": 8.05
+      },
+      "threejs": {
+        "positionM": [
+          2399.269,
+          8.05,
+          -2633.819
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2399.269,
+          8.05,
+          -2633.819
+        ],
+        "worldEnuPositionM": [
+          2399.269,
+          8.05,
+          2633.819
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          263381.89,
+          239926.85,
+          805.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-006-544761193",
+      "name": "滨江天际线高层建筑群 #06 (140m · 1栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #06 (140m · 1 Towers)",
+      "file": "landmarks/hz-tall-binjiang-006-544761193.glb",
+      "wgs84": {
+        "lon": 120.134276,
+        "lat": 30.17795,
+        "baseAltM": 10.29
+      },
+      "threejs": {
+        "positionM": [
+          -4018.105,
+          10.29,
+          1335.81
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          4018.105,
+          10.29,
+          1335.81
+        ],
+        "worldEnuPositionM": [
+          -4018.105,
+          10.29,
+          -1335.81
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -133581.03,
+          -401810.55,
+          1029.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-007-544761188",
+      "name": "滨江天际线高层建筑群 #07 (120m · 1栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #07 (120m · 1 Towers)",
+      "file": "landmarks/hz-tall-binjiang-007-544761188.glb",
+      "wgs84": {
+        "lon": 120.130773,
+        "lat": 30.177859,
+        "baseAltM": 8.63
+      },
+      "threejs": {
+        "positionM": [
+          -4355.451,
+          8.63,
+          1345.898
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          4355.451,
+          8.63,
+          1345.898
+        ],
+        "worldEnuPositionM": [
+          -4355.451,
+          8.63,
+          -1345.898
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -134589.82,
+          -435545.15,
+          863.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-008-337812361",
+      "name": "滨江天际线高层建筑群 #08 (192m · 1栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #08 (192m · 1 Towers)",
+      "file": "landmarks/hz-tall-binjiang-008-337812361.glb",
+      "wgs84": {
+        "lon": 120.191498,
+        "lat": 30.1956,
+        "baseAltM": 12.3
+      },
+      "threejs": {
+        "positionM": [
+          1492.489,
+          12.3,
+          -620.792
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1492.489,
+          12.3,
+          -620.792
+        ],
+        "worldEnuPositionM": [
+          1492.489,
+          12.3,
+          620.792
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          62079.15,
+          149248.87,
+          1230.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-009-443566691",
+      "name": "滨江天际线高层建筑群 #09 (180m · 1栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #09 (180m · 1 Towers)",
+      "file": "landmarks/hz-tall-binjiang-009-443566691.glb",
+      "wgs84": {
+        "lon": 120.152498,
+        "lat": 30.193832,
+        "baseAltM": 6.43
+      },
+      "threejs": {
+        "positionM": [
+          -2263.29,
+          6.43,
+          -424.799
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          2263.29,
+          6.43,
+          -424.799
+        ],
+        "worldEnuPositionM": [
+          -2263.29,
+          6.43,
+          424.799
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          42479.88,
+          -226329.01,
+          643.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-010-626581819",
+      "name": "滨江天际线高层建筑群 #10 (180m · 5栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #10 (180m · 5 Towers)",
+      "file": "landmarks/hz-tall-binjiang-010-626581819.glb",
+      "wgs84": {
+        "lon": 120.163635,
+        "lat": 30.194864,
+        "baseAltM": 9.61
+      },
+      "threejs": {
+        "positionM": [
+          -1190.774,
+          9.61,
+          -539.202
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1190.774,
+          9.61,
+          -539.202
+        ],
+        "worldEnuPositionM": [
+          -1190.774,
+          9.61,
+          539.202
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          53920.18,
+          -119077.45,
+          961.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-011-626581822",
+      "name": "滨江天际线高层建筑群 #11 (180m · 3栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #11 (180m · 3 Towers)",
+      "file": "landmarks/hz-tall-binjiang-011-626581822.glb",
+      "wgs84": {
+        "lon": 120.165637,
+        "lat": 30.195048,
+        "baseAltM": 9.68
+      },
+      "threejs": {
+        "positionM": [
+          -997.978,
+          9.68,
+          -559.599
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          997.978,
+          9.68,
+          -559.599
+        ],
+        "worldEnuPositionM": [
+          -997.978,
+          9.68,
+          559.599
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          55959.92,
+          -99797.78,
+          968.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-012-626585810",
+      "name": "滨江天际线高层建筑群 #12 (180m · 3栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #12 (180m · 3 Towers)",
+      "file": "landmarks/hz-tall-binjiang-012-626585810.glb",
+      "wgs84": {
+        "lon": 120.15544,
+        "lat": 30.193213,
+        "baseAltM": 8.71
+      },
+      "threejs": {
+        "positionM": [
+          -1979.97,
+          8.71,
+          -356.179
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1979.97,
+          8.71,
+          -356.179
+        ],
+        "worldEnuPositionM": [
+          -1979.97,
+          8.71,
+          356.179
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          35617.91,
+          -197996.95,
+          871.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-013-626585815",
+      "name": "滨江天际线高层建筑群 #13 (180m · 2栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #13 (180m · 2 Towers)",
+      "file": "landmarks/hz-tall-binjiang-013-626585815.glb",
+      "wgs84": {
+        "lon": 120.158445,
+        "lat": 30.194313,
+        "baseAltM": 6.69
+      },
+      "threejs": {
+        "positionM": [
+          -1690.582,
+          6.69,
+          -478.12
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1690.582,
+          6.69,
+          -478.12
+        ],
+        "worldEnuPositionM": [
+          -1690.582,
+          6.69,
+          478.12
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          47812.03,
+          -169058.2,
+          669.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-014-626585817",
+      "name": "滨江天际线高层建筑群 #14 (180m · 2栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #14 (180m · 2 Towers)",
+      "file": "landmarks/hz-tall-binjiang-014-626585817.glb",
+      "wgs84": {
+        "lon": 120.159701,
+        "lat": 30.192458,
+        "baseAltM": 7.44
+      },
+      "threejs": {
+        "positionM": [
+          -1569.627,
+          7.44,
+          -272.483
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1569.627,
+          7.44,
+          -272.483
+        ],
+        "worldEnuPositionM": [
+          -1569.627,
+          7.44,
+          272.483
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          27248.31,
+          -156962.66,
+          744.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-015-626585822",
+      "name": "滨江天际线高层建筑群 #15 (180m · 3栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #15 (180m · 3 Towers)",
+      "file": "landmarks/hz-tall-binjiang-015-626585822.glb",
+      "wgs84": {
+        "lon": 120.161481,
+        "lat": 30.195081,
+        "baseAltM": 7.65
+      },
+      "threejs": {
+        "positionM": [
+          -1398.209,
+          7.65,
+          -563.257
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1398.209,
+          7.65,
+          -563.257
+        ],
+        "worldEnuPositionM": [
+          -1398.209,
+          7.65,
+          563.257
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          56325.75,
+          -139820.9,
+          765.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-016-626585830",
+      "name": "滨江天际线高层建筑群 #16 (180m · 3栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #16 (180m · 3 Towers)",
+      "file": "landmarks/hz-tall-binjiang-016-626585830.glb",
+      "wgs84": {
+        "lon": 120.161713,
+        "lat": 30.193004,
+        "baseAltM": 8.76
+      },
+      "threejs": {
+        "positionM": [
+          -1375.867,
+          8.76,
+          -333.01
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1375.867,
+          8.76,
+          -333.01
+        ],
+        "worldEnuPositionM": [
+          -1375.867,
+          8.76,
+          333.01
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          33301.03,
+          -137586.7,
+          876.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-017-626585831",
+      "name": "滨江天际线高层建筑群 #17 (180m · 1栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #17 (180m · 1 Towers)",
+      "file": "landmarks/hz-tall-binjiang-017-626585831.glb",
+      "wgs84": {
+        "lon": 120.163262,
+        "lat": 30.19332,
+        "baseAltM": 9.6
+      },
+      "threejs": {
+        "positionM": [
+          -1226.695,
+          9.6,
+          -368.041
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1226.695,
+          9.6,
+          -368.041
+        ],
+        "worldEnuPositionM": [
+          -1226.695,
+          9.6,
+          368.041
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          36804.07,
+          -122669.51,
+          960.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-018-626600808",
+      "name": "3号楼等超高层建筑群 (3塔)",
+      "nameEn": "Binjiang 3号楼 (3 Towers)",
+      "file": "landmarks/hz-tall-binjiang-018-626600808.glb",
+      "wgs84": {
+        "lon": 120.220647,
+        "lat": 30.223097,
+        "baseAltM": 11.06
+      },
+      "threejs": {
+        "positionM": [
+          4299.596,
+          11.06,
+          -3668.989
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -4299.596,
+          11.06,
+          -3668.989
+        ],
+        "worldEnuPositionM": [
+          4299.596,
+          11.06,
+          3668.989
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          366898.88,
+          429959.63,
+          1106.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-019-626600859",
+      "name": "9号楼",
+      "nameEn": "Binjiang 9号楼 (180m)",
+      "file": "landmarks/hz-tall-binjiang-019-626600859.glb",
+      "wgs84": {
+        "lon": 120.219423,
+        "lat": 30.222984,
+        "baseAltM": 12.92
+      },
+      "threejs": {
+        "positionM": [
+          4181.723,
+          12.92,
+          -3656.462
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -4181.723,
+          12.92,
+          -3656.462
+        ],
+        "worldEnuPositionM": [
+          4181.723,
+          12.92,
+          3656.462
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          365646.21,
+          418172.26,
+          1292.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-020-443566684",
+      "name": "滨江天际线高层建筑群 #20 (160m · 3栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #20 (160m · 3 Towers)",
+      "file": "landmarks/hz-tall-binjiang-020-443566684.glb",
+      "wgs84": {
+        "lon": 120.149134,
+        "lat": 30.193619,
+        "baseAltM": 6.2
+      },
+      "threejs": {
+        "positionM": [
+          -2587.25,
+          6.2,
+          -401.187
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          2587.25,
+          6.2,
+          -401.187
+        ],
+        "worldEnuPositionM": [
+          -2587.25,
+          6.2,
+          401.187
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          40118.65,
+          -258725.01,
+          620.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-021-626573877",
+      "name": "滨江天际线高层建筑群 #21 (160m · 3栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #21 (160m · 3 Towers)",
+      "file": "landmarks/hz-tall-binjiang-021-626573877.glb",
+      "wgs84": {
+        "lon": 120.128591,
+        "lat": 30.183424,
+        "baseAltM": 8.61
+      },
+      "threejs": {
+        "positionM": [
+          -4565.582,
+          8.61,
+          728.987
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          4565.582,
+          8.61,
+          728.987
+        ],
+        "worldEnuPositionM": [
+          -4565.582,
+          8.61,
+          -728.987
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -72898.66,
+          -456558.25,
+          861.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-022-1416036333",
+      "name": "滨江天际线高层建筑群 #22 (160m · 2栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #22 (160m · 2 Towers)",
+      "file": "landmarks/hz-tall-binjiang-022-1416036333.glb",
+      "wgs84": {
+        "lon": 120.150328,
+        "lat": 30.193329,
+        "baseAltM": 6.71
+      },
+      "threejs": {
+        "positionM": [
+          -2472.265,
+          6.71,
+          -369.038
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          2472.265,
+          6.71,
+          -369.038
+        ],
+        "worldEnuPositionM": [
+          -2472.265,
+          6.71,
+          369.038
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          36903.84,
+          -247226.55,
+          671.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-023-545008820",
+      "name": "滨江天际线高层建筑群 #23 (150m · 3栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #23 (150m · 3 Towers)",
+      "file": "landmarks/hz-tall-binjiang-023-545008820.glb",
+      "wgs84": {
+        "lon": 120.136181,
+        "lat": 30.177929,
+        "baseAltM": 8.74
+      },
+      "threejs": {
+        "positionM": [
+          -3834.65,
+          8.74,
+          1338.138
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          3834.65,
+          8.74,
+          1338.138
+        ],
+        "worldEnuPositionM": [
+          -3834.65,
+          8.74,
+          -1338.138
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -133813.83,
+          -383465.01,
+          874.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-024-627052906",
+      "name": "滨江天际线高层建筑群 #24 (145m · 2栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #24 (145m · 2 Towers)",
+      "file": "landmarks/hz-tall-binjiang-024-627052906.glb",
+      "wgs84": {
+        "lon": 120.128042,
+        "lat": 30.184909,
+        "baseAltM": 8.32
+      },
+      "threejs": {
+        "positionM": [
+          -4618.452,
+          8.32,
+          564.366
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          4618.452,
+          8.32,
+          564.366
+        ],
+        "worldEnuPositionM": [
+          -4618.452,
+          8.32,
+          -564.366
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -56436.6,
+          -461845.23,
+          832.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-001-626581752",
+      "name": "滨江大型城市综合体 #01 (35,258㎡)",
+      "nameEn": "Binjiang Mega Complex #01 (35,258 m²)",
+      "file": "landmarks/hz-mega-binjiang-001-626581752.glb",
+      "wgs84": {
+        "lon": 120.172595,
+        "lat": 30.181514,
+        "baseAltM": 9.65
+      },
+      "threejs": {
+        "positionM": [
+          -327.908,
+          9.65,
+          940.721
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          327.908,
+          9.65,
+          940.721
+        ],
+        "worldEnuPositionM": [
+          -327.908,
+          9.65,
+          -940.721
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -94072.09,
+          -32790.84,
+          965.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-002-157967260",
+      "name": "滨江大型城市综合体 #02 (32,305㎡)",
+      "nameEn": "Binjiang Mega Complex #02 (32,305 m²)",
+      "file": "landmarks/hz-mega-binjiang-002-157967260.glb",
+      "wgs84": {
+        "lon": 120.136904,
+        "lat": 30.185277,
+        "baseAltM": 7.98
+      },
+      "threejs": {
+        "positionM": [
+          -3765.024,
+          7.98,
+          523.571
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          3765.024,
+          7.98,
+          523.571
+        ],
+        "worldEnuPositionM": [
+          -3765.024,
+          7.98,
+          -523.571
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -52357.11,
+          -376502.38,
+          798.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-003-392752209",
+      "name": "滨江大型城市综合体 #03 (24,232㎡)",
+      "nameEn": "Binjiang Mega Complex #03 (24,232 m²)",
+      "file": "landmarks/hz-mega-binjiang-003-392752209.glb",
+      "wgs84": {
+        "lon": 120.196344,
+        "lat": 30.182151,
+        "baseAltM": 10.57
+      },
+      "threejs": {
+        "positionM": [
+          1959.168,
+          10.57,
+          870.106
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1959.168,
+          10.57,
+          870.106
+        ],
+        "worldEnuPositionM": [
+          1959.168,
+          10.57,
+          -870.106
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -87010.58,
+          195916.83,
+          1057.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-004-1024121558",
+      "name": "滨江大型城市综合体 #04 (22,774㎡)",
+      "nameEn": "Binjiang Mega Complex #04 (22,774 m²)",
+      "file": "landmarks/hz-mega-binjiang-004-1024121558.glb",
+      "wgs84": {
+        "lon": 120.201911,
+        "lat": 30.213842,
+        "baseAltM": 7.79
+      },
+      "threejs": {
+        "positionM": [
+          2495.282,
+          7.79,
+          -2643.02
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2495.282,
+          7.79,
+          -2643.02
+        ],
+        "worldEnuPositionM": [
+          2495.282,
+          7.79,
+          2643.02
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          264301.99,
+          249528.16,
+          779.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-005-1472141609",
+      "name": "滨江大型城市综合体 #05 (20,693㎡)",
+      "nameEn": "Binjiang Mega Complex #05 (20,693 m²)",
+      "file": "landmarks/hz-mega-binjiang-005-1472141609.glb",
+      "wgs84": {
+        "lon": 120.195019,
+        "lat": 30.154285,
+        "baseAltM": 8.16
+      },
+      "threejs": {
+        "positionM": [
+          1831.568,
+          8.16,
+          3959.209
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1831.568,
+          8.16,
+          3959.209
+        ],
+        "worldEnuPositionM": [
+          1831.568,
+          8.16,
+          -3959.209
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -395920.88,
+          183156.81,
+          816.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-006-1006336283",
+      "name": "滨江大型城市综合体 #06 (19,355㎡)",
+      "nameEn": "Binjiang Mega Complex #06 (19,355 m²)",
+      "file": "landmarks/hz-mega-binjiang-006-1006336283.glb",
+      "wgs84": {
+        "lon": 120.207782,
+        "lat": 30.187515,
+        "baseAltM": 12.61
+      },
+      "threejs": {
+        "positionM": [
+          3060.671,
+          12.61,
+          275.476
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -3060.671,
+          12.61,
+          275.476
+        ],
+        "worldEnuPositionM": [
+          3060.671,
+          12.61,
+          -275.476
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -27547.62,
+          306067.08,
+          1261.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-007-1006336284",
+      "name": "滨江大型城市综合体 #07 (18,316㎡)",
+      "nameEn": "Binjiang Mega Complex #07 (18,316 m²)",
+      "file": "landmarks/hz-mega-binjiang-007-1006336284.glb",
+      "wgs84": {
+        "lon": 120.212073,
+        "lat": 30.185429,
+        "baseAltM": 8.9
+      },
+      "threejs": {
+        "positionM": [
+          3473.903,
+          8.9,
+          506.721
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -3473.903,
+          8.9,
+          506.721
+        ],
+        "worldEnuPositionM": [
+          3473.903,
+          8.9,
+          -506.721
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -50672.11,
+          347390.28,
+          890.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-008-20582062",
+      "name": "滨江大型城市综合体 #08 (18,278㎡)",
+      "nameEn": "Binjiang Mega Complex #08 (18,278 m²)",
+      "file": "landmarks/hz-mega-binjiang-008-20582062.glb",
+      "wgs84": {
+        "lon": 120.178109,
+        "lat": 30.197159,
+        "baseAltM": 9.77
+      },
+      "threejs": {
+        "positionM": [
+          203.101,
+          9.77,
+          -793.615
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -203.101,
+          9.77,
+          -793.615
+        ],
+        "worldEnuPositionM": [
+          203.101,
+          9.77,
+          793.615
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          79361.55,
+          20310.1,
+          977.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-009-1120923139",
+      "name": "杭州第十一机动车检测站",
+      "nameEn": "Binjiang 杭州第十一机动车检测站",
+      "file": "landmarks/hz-mega-binjiang-009-1120923139.glb",
+      "wgs84": {
+        "lon": 120.172959,
+        "lat": 30.186479,
+        "baseAltM": 9.84
+      },
+      "threejs": {
+        "positionM": [
+          -292.854,
+          9.84,
+          390.323
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          292.854,
+          9.84,
+          390.323
+        ],
+        "worldEnuPositionM": [
+          -292.854,
+          9.84,
+          -390.323
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -39032.27,
+          -29285.44,
+          984.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-010-1370046076",
+      "name": "保利时光里",
+      "nameEn": "Binjiang 保利时光里",
+      "file": "landmarks/hz-mega-binjiang-010-1370046076.glb",
+      "wgs84": {
+        "lon": 120.193524,
+        "lat": 30.184716,
+        "baseAltM": 11.54
+      },
+      "threejs": {
+        "positionM": [
+          1687.597,
+          11.54,
+          585.761
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1687.597,
+          11.54,
+          585.761
+        ],
+        "worldEnuPositionM": [
+          1687.597,
+          11.54,
+          -585.761
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -58576.12,
+          168759.66,
+          1154.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-011-441775176",
+      "name": "慧而特(中国)餐饮设备有限公司",
+      "nameEn": "Binjiang 慧而特(中国)餐饮设备有限公司",
+      "file": "landmarks/hz-mega-binjiang-011-441775176.glb",
+      "wgs84": {
+        "lon": 120.175801,
+        "lat": 30.182747,
+        "baseAltM": 10.11
+      },
+      "threejs": {
+        "positionM": [
+          -19.164,
+          10.11,
+          804.036
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          19.164,
+          10.11,
+          804.036
+        ],
+        "worldEnuPositionM": [
+          -19.164,
+          10.11,
+          -804.036
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -80403.59,
+          -1916.41,
+          1011.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-012-1057868969",
+      "name": "滨江大型城市综合体 #12 (17,055㎡)",
+      "nameEn": "Binjiang Mega Complex #12 (17,055 m²)",
+      "file": "landmarks/hz-mega-binjiang-012-1057868969.glb",
+      "wgs84": {
+        "lon": 120.180684,
+        "lat": 30.191433,
+        "baseAltM": 9.19
+      },
+      "threejs": {
+        "positionM": [
+          451.079,
+          9.19,
+          -158.856
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -451.079,
+          9.19,
+          -158.856
+        ],
+        "worldEnuPositionM": [
+          451.079,
+          9.19,
+          158.856
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          15885.61,
+          45107.87,
+          919.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-013-1566496339",
+      "name": "滨江大型城市综合体 #13 (16,433㎡)",
+      "nameEn": "Binjiang Mega Complex #13 (16,433 m²)",
+      "file": "landmarks/hz-mega-binjiang-013-1566496339.glb",
+      "wgs84": {
+        "lon": 120.130005,
+        "lat": 30.171033,
+        "baseAltM": 8.57
+      },
+      "threejs": {
+        "positionM": [
+          -4429.411,
+          8.57,
+          2102.599
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          4429.411,
+          8.57,
+          2102.599
+        ],
+        "worldEnuPositionM": [
+          -4429.411,
+          8.57,
+          -2102.599
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -210259.87,
+          -442941.14,
+          857.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-014-302764062",
+      "name": "滨江大型城市综合体 #14 (16,407㎡)",
+      "nameEn": "Binjiang Mega Complex #14 (16,407 m²)",
+      "file": "landmarks/hz-mega-binjiang-014-302764062.glb",
+      "wgs84": {
+        "lon": 120.21431,
+        "lat": 30.182955,
+        "baseAltM": 8.99
+      },
+      "threejs": {
+        "positionM": [
+          3689.33,
+          8.99,
+          780.978
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -3689.33,
+          8.99,
+          780.978
+        ],
+        "worldEnuPositionM": [
+          3689.33,
+          8.99,
+          -780.978
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -78097.79,
+          368933.04,
+          899.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-015-1034395927",
+      "name": "滨江大型城市综合体 #15 (15,017㎡)",
+      "nameEn": "Binjiang Mega Complex #15 (15,017 m²)",
+      "file": "landmarks/hz-mega-binjiang-015-1034395927.glb",
+      "wgs84": {
+        "lon": 120.228885,
+        "lat": 30.22752,
+        "baseAltM": 11.62
+      },
+      "threejs": {
+        "positionM": [
+          5092.932,
+          11.62,
+          -4159.303
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -5092.932,
+          11.62,
+          -4159.303
+        ],
+        "worldEnuPositionM": [
+          5092.932,
+          11.62,
+          4159.303
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          415930.33,
+          509293.23,
+          1162.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-016-626581762",
+      "name": "滨江大型城市综合体 #16 (14,845㎡)",
+      "nameEn": "Binjiang Mega Complex #16 (14,845 m²)",
+      "file": "landmarks/hz-mega-binjiang-016-626581762.glb",
+      "wgs84": {
+        "lon": 120.171703,
+        "lat": 30.184664,
+        "baseAltM": 10.77
+      },
+      "threejs": {
+        "positionM": [
+          -413.81,
+          10.77,
+          591.526
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          413.81,
+          10.77,
+          591.526
+        ],
+        "worldEnuPositionM": [
+          -413.81,
+          10.77,
+          -591.526
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -59152.56,
+          -41380.98,
+          1077.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-017-9874418",
+      "name": "网球中心总决赛大厅",
+      "nameEn": "Tennis Centre Finals Hall",
+      "file": "landmarks/hz-mega-binjiang-017-9874418.glb",
+      "wgs84": {
+        "lon": 120.228989,
+        "lat": 30.229821,
+        "baseAltM": 10.23
+      },
+      "threejs": {
+        "positionM": [
+          5102.948,
+          10.23,
+          -4414.382
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -5102.948,
+          10.23,
+          -4414.382
+        ],
+        "worldEnuPositionM": [
+          5102.948,
+          10.23,
+          4414.382
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          441438.21,
+          510294.78,
+          1023.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-018-626581806",
+      "name": "滨江大型城市综合体 #18 (14,121㎡)",
+      "nameEn": "Binjiang Mega Complex #18 (14,121 m²)",
+      "file": "landmarks/hz-mega-binjiang-018-626581806.glb",
+      "wgs84": {
+        "lon": 120.169849,
+        "lat": 30.193208,
+        "baseAltM": 9.27
+      },
+      "threejs": {
+        "positionM": [
+          -592.354,
+          9.27,
+          -355.625
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          592.354,
+          9.27,
+          -355.625
+        ],
+        "worldEnuPositionM": [
+          -592.354,
+          9.27,
+          355.625
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          35562.49,
+          -59235.37,
+          927.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-019-429904046",
+      "name": "滨江大型城市综合体 #19 (13,765㎡)",
+      "nameEn": "Binjiang Mega Complex #19 (13,765 m²)",
+      "file": "landmarks/hz-mega-binjiang-019-429904046.glb",
+      "wgs84": {
+        "lon": 120.138513,
+        "lat": 30.182487,
+        "baseAltM": 13.38
+      },
+      "threejs": {
+        "positionM": [
+          -3610.074,
+          13.38,
+          832.858
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          3610.074,
+          13.38,
+          832.858
+        ],
+        "worldEnuPositionM": [
+          -3610.074,
+          13.38,
+          -832.858
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -83285.84,
+          -361007.38,
+          1338.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-020-626581812",
+      "name": "滨江大型城市综合体 #20 (13,657㎡)",
+      "nameEn": "Binjiang Mega Complex #20 (13,657 m²)",
+      "file": "landmarks/hz-mega-binjiang-020-626581812.glb",
+      "wgs84": {
+        "lon": 120.164248,
+        "lat": 30.196196,
+        "baseAltM": 7.12
+      },
+      "threejs": {
+        "positionM": [
+          -1131.741,
+          7.12,
+          -686.861
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1131.741,
+          7.12,
+          -686.861
+        ],
+        "worldEnuPositionM": [
+          -1131.741,
+          7.12,
+          686.861
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          68686.15,
+          -113174.13,
+          712.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-021-1006336285",
+      "name": "浙江百腾",
+      "nameEn": "Binjiang 浙江百腾",
+      "file": "landmarks/hz-mega-binjiang-021-1006336285.glb",
+      "wgs84": {
+        "lon": 120.216244,
+        "lat": 30.182652,
+        "baseAltM": 8.84
+      },
+      "threejs": {
+        "positionM": [
+          3875.579,
+          8.84,
+          814.567
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -3875.579,
+          8.84,
+          814.567
+        ],
+        "worldEnuPositionM": [
+          3875.579,
+          8.84,
+          -814.567
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -81456.72,
+          387557.85,
+          884.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-022-589377309",
+      "name": "滨江大型城市综合体 #22 (13,569㎡)",
+      "nameEn": "Binjiang Mega Complex #22 (13,569 m²)",
+      "file": "landmarks/hz-mega-binjiang-022-589377309.glb",
+      "wgs84": {
+        "lon": 120.157371,
+        "lat": 30.154517,
+        "baseAltM": 9.13
+      },
+      "threejs": {
+        "positionM": [
+          -1794.01,
+          9.13,
+          3933.49
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1794.01,
+          9.13,
+          3933.49
+        ],
+        "worldEnuPositionM": [
+          -1794.01,
+          9.13,
+          -3933.49
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -393349.03,
+          -179401.03,
+          913.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-023-342431202",
+      "name": "滨江大型城市综合体 #23 (13,363㎡)",
+      "nameEn": "Binjiang Mega Complex #23 (13,363 m²)",
+      "file": "landmarks/hz-mega-binjiang-023-342431202.glb",
+      "wgs84": {
+        "lon": 120.204008,
+        "lat": 30.187158,
+        "baseAltM": 9.0
+      },
+      "threejs": {
+        "positionM": [
+          2697.227,
+          9.0,
+          315.052
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2697.227,
+          9.0,
+          315.052
+        ],
+        "worldEnuPositionM": [
+          2697.227,
+          9.0,
+          -315.052
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -31505.17,
+          269722.7,
+          900.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-024-589667758",
+      "name": "滨江大型城市综合体 #24 (13,262㎡)",
+      "nameEn": "Binjiang Mega Complex #24 (13,262 m²)",
+      "file": "landmarks/hz-mega-binjiang-024-589667758.glb",
+      "wgs84": {
+        "lon": 120.201507,
+        "lat": 30.190909,
+        "baseAltM": 9.05
+      },
+      "threejs": {
+        "positionM": [
+          2456.376,
+          9.05,
+          -100.768
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2456.376,
+          9.05,
+          -100.768
+        ],
+        "worldEnuPositionM": [
+          2456.376,
+          9.05,
+          100.768
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          10076.78,
+          245637.56,
+          905.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-025-338154567",
+      "name": "滨江大型城市综合体 #25 (12,964㎡)",
+      "nameEn": "Binjiang Mega Complex #25 (12,964 m²)",
+      "file": "landmarks/hz-mega-binjiang-025-338154567.glb",
+      "wgs84": {
+        "lon": 120.189527,
+        "lat": 30.191803,
+        "baseAltM": 10.21
+      },
+      "threejs": {
+        "positionM": [
+          1302.677,
+          10.21,
+          -199.873
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1302.677,
+          10.21,
+          -199.873
+        ],
+        "worldEnuPositionM": [
+          1302.677,
+          10.21,
+          199.873
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          19987.27,
+          130267.74,
+          1021.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-026-429904045",
+      "name": "滨江大型城市综合体 #26 (12,858㎡)",
+      "nameEn": "Binjiang Mega Complex #26 (12,858 m²)",
+      "file": "landmarks/hz-mega-binjiang-026-429904045.glb",
+      "wgs84": {
+        "lon": 120.136678,
+        "lat": 30.18196,
+        "baseAltM": 12.64
+      },
+      "threejs": {
+        "positionM": [
+          -3786.788,
+          12.64,
+          891.279
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          3786.788,
+          12.64,
+          891.279
+        ],
+        "worldEnuPositionM": [
+          -3786.788,
+          12.64,
+          -891.279
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -89127.93,
+          -378678.8,
+          1264.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-027-533720350",
+      "name": "彩钢瓦钢材",
+      "nameEn": "Binjiang 彩钢瓦钢材",
+      "file": "landmarks/hz-mega-binjiang-027-533720350.glb",
+      "wgs84": {
+        "lon": 120.167647,
+        "lat": 30.178242,
+        "baseAltM": 8.42
+      },
+      "threejs": {
+        "positionM": [
+          -804.411,
+          8.42,
+          1303.441
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          804.411,
+          8.42,
+          1303.441
+        ],
+        "worldEnuPositionM": [
+          -804.411,
+          8.42,
+          -1303.441
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -130344.05,
+          -80441.08,
+          842.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-028-1120244683",
+      "name": "白马湖摄影基地",
+      "nameEn": "Binjiang 白马湖摄影基地",
+      "file": "landmarks/hz-mega-binjiang-028-1120244683.glb",
+      "wgs84": {
+        "lon": 120.193203,
+        "lat": 30.164155,
+        "baseAltM": 11.49
+      },
+      "threejs": {
+        "positionM": [
+          1656.684,
+          11.49,
+          2865.064
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1656.684,
+          11.49,
+          2865.064
+        ],
+        "worldEnuPositionM": [
+          1656.684,
+          11.49,
+          -2865.064
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -286506.38,
+          165668.37,
+          1149.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-029-1468678384",
+      "name": "滨江大型城市综合体 #29 (11,121㎡)",
+      "nameEn": "Binjiang Mega Complex #29 (11,121 m²)",
+      "file": "landmarks/hz-mega-binjiang-029-1468678384.glb",
+      "wgs84": {
+        "lon": 120.147821,
+        "lat": 30.187671,
+        "baseAltM": 12.28
+      },
+      "threejs": {
+        "positionM": [
+          -2713.695,
+          12.28,
+          258.183
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          2713.695,
+          12.28,
+          258.183
+        ],
+        "worldEnuPositionM": [
+          -2713.695,
+          12.28,
+          -258.183
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -25818.28,
+          -271369.46,
+          1228.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-030-1119515729",
+      "name": "浦沿街道办事处",
+      "nameEn": "Binjiang 浦沿街道办事处",
+      "file": "landmarks/hz-mega-binjiang-030-1119515729.glb",
+      "wgs84": {
+        "lon": 120.157051,
+        "lat": 30.167221,
+        "baseAltM": 12.27
+      },
+      "threejs": {
+        "positionM": [
+          -1824.827,
+          12.27,
+          2525.18
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1824.827,
+          12.27,
+          2525.18
+        ],
+        "worldEnuPositionM": [
+          -1824.827,
+          12.27,
+          -2525.18
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -252518.04,
+          -182482.7,
+          1227.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-031-1119515743",
+      "name": "杭州市滨江区行政复议局",
+      "nameEn": "Binjiang 杭州市滨江区行政复议局",
+      "file": "landmarks/hz-mega-binjiang-031-1119515743.glb",
+      "wgs84": {
+        "lon": 120.163517,
+        "lat": 30.162975,
+        "baseAltM": 15.71
+      },
+      "threejs": {
+        "positionM": [
+          -1202.138,
+          15.71,
+          2995.873
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1202.138,
+          15.71,
+          2995.873
+        ],
+        "worldEnuPositionM": [
+          -1202.138,
+          15.71,
+          -2995.873
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -299587.34,
+          -120213.81,
+          1571.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
     }
   ]
 }

@@ -33,7 +33,7 @@
       "descriptionEn": "Qianjiang CBD central axis: 6 radial curved 106m glass towers connected by a 360° suspended sky-ring bridge, flanked by 4 square stone/glass civic halls & mirror pool.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州市民中心（天圆地方）",
         "officialNameEn": "Hangzhou Citizen Center",
@@ -92,7 +92,7 @@
       "descriptionEn": "Sun of Qianjiang CBD: 85m-diameter golden faceted spherical hotel with 3D champagne-bronze meridian ribs, top atrium oculus & arc-shaped conference podium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州国际会议中心（杭州洲际酒店 · 大金球）",
         "officialNameEn": "Hangzhou International Conference Center & InterContinental Hangzhou",
@@ -125,7 +125,7 @@
         "triangles": 21064,
         "primitives": 12,
         "textures": 23,
-        "bytes": 994052
+        "bytes": 994064
       }
     },
     {
@@ -150,7 +150,7 @@
       "descriptionEn": "Moon of Qianjiang CBD: sweeping titanium double-curved crescent shell roof overhanging an inclined clear-glass cone opera hall & semicircular sunken reflecting pool.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州大剧院（银色弯月）",
         "officialNameEn": "Hangzhou Grand Theatre",
@@ -183,7 +183,7 @@
         "triangles": 13806,
         "primitives": 15,
         "textures": 27,
-        "bytes": 762872
+        "bytes": 762884
       }
     },
     {
@@ -206,7 +206,7 @@
       "descriptionEn": "UNStudio fluid icon: 250m & 244m helically twisting silver-blue glass twin skyscrapers with 3D spiraling aluminum fins rising from a figure-8 wave atrium mall.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州来福士中心（双子流体扭转塔）",
         "officialNameEn": "Raffles City Hangzhou",
@@ -263,7 +263,7 @@
       "descriptionEn": "320m seawall promenade with twin 82m cantilevered V-wing riverfront viewing decks over Qiantang River, glass art pavilions, stepped amphitheater & LED edge ribbons.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "钱江新城城市阳台（一主二副跨江观景平台）",
         "officialNameEn": "Hangzhou Qianjiang New City Urban Balcony",
@@ -321,7 +321,7 @@
       "descriptionEn": "328m-wide sweeping silver-white hyperbolic wave truss roof ('Qiantang Tide') with 12 elliptical skylight oculi, 3D bifurcated V-piers & elevated departure viaduct ramps.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "铁路杭州东站综合交通枢纽",
         "officialNameEn": "Hangzhou East Railway Station",
@@ -354,7 +354,7 @@
         "triangles": 13570,
         "primitives": 10,
         "textures": 24,
-        "bytes": 706020
+        "bytes": 706016
       }
     },
     {
@@ -378,7 +378,7 @@
       "descriptionEn": "Atop Wushan Hill (66m DEM ridge): 41.6m 7-story Song/Yuan imperial multi-gabled cruciform flying-eave pavilion with 4 cantilevered viewing verandas, stone terrace & golden lanterns.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州吴山城隍阁（江湖汇观亭历史景区核心楼阁）",
         "officialNameEn": "Chenghuang Pavilion on Wushan Hill",
@@ -432,7 +432,7 @@
       "descriptionEn": "Double-deck expressway + Airport Express metro continuous 6-arch 'Qianjiang Tide Wave' steel truss bridge spanning Qiantang River with rainbow/gold night lighting.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州新彭埠大桥（新建钱江二桥 · 空港高架路与地铁19号线公轨合建桥）",
         "officialNameEn": "New Pengbu Bridge (Qianjiang Second Bridge)",
@@ -494,7 +494,7 @@
       "descriptionEn": "Qianjiang CBD flagship commercial complex: luxury shopping podium with faceted crystal rotunda & ice-rink skylight dome, topped by 222m & 186m supertall towers.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州华润万象城一期及悦府超高层城市综合体",
         "officialNameEn": "The MixC Hangzhou & Parklane Residences",
@@ -549,7 +549,7 @@
       "descriptionEn": "John Portman-designed 258m & 188m curved lenticular ('sail-plan') glass twin skyscrapers withchampagne-gold ribs & iconic diagonal single-slope illuminated crowns.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "浙江财富金融中心（FFC 东西双塔）",
         "officialNameEn": "Zhejiang Fortune Financial Center (FFC)",
@@ -605,7 +605,7 @@
       "descriptionEn": "West Lake East Shore icon: 15m column-free structural clear-glass flagship pavilion with razor-thin cantilevered roof + pitched Jiangnan grey-tile courtyard blocks & glass skybridges.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州湖滨银泰 in77 滨湖商业街区与全玻璃悬挑旗舰馆",
         "officialNameEn": "Hangzhou Hubin Yintai in77 Lakeside Flagship District",
@@ -636,7 +636,7 @@
         "triangles": 9434,
         "primitives": 15,
         "textures": 33,
-        "bytes": 504072
+        "bytes": 504096
       }
     },
     {
@@ -660,7 +660,7 @@
       "descriptionEn": "Southern Song Imperial Street south gate: battered ashlar stone fortress wall with hollow walkable vaulted archway, double-eave wooden Drum Watchtower, red lanterns & Qinghefang Paifang.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州鼓楼（朝天门）与清河坊南宋御街历史街区入口",
         "officialNameEn": "Hangzhou Drum Tower (Chaotian Gate) & Qinghefang Imperial Street",
@@ -692,7 +692,7 @@
         "triangles": 10768,
         "primitives": 13,
         "textures": 26,
-        "bytes": 550164
+        "bytes": 550160
       }
     },
     {
@@ -719,7 +719,7 @@
       "descriptionEn": "Quad symmetrical classical-stone-ribbed financial towers (148m–162m) framing the glazed Ping An Yuefang retail atrium directly west of MixC.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州平安金融中心",
         "officialNameEn": "Ping An Finance Center Hangzhou",
@@ -741,7 +741,7 @@
         "triangles": 6596,
         "primitives": 15,
         "textures": 35,
-        "bytes": 464868
+        "bytes": 464880
       }
     },
     {
@@ -771,7 +771,7 @@
       "descriptionEn": "182m twin sky-glass corporate towers & shopping mall podium anchoring Qingchun Square northwest of MixC.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "西子国际中心",
         "officialNameEn": "Xizi International Center",
@@ -821,7 +821,7 @@
       "descriptionEn": "Iconic trio of 198m/168m/132m curved dark-obsidian & champagne-gold cylindrical hotel/office towers east of MixC.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "钱江国际时代广场",
         "officialNameEn": "Qianjiang International Times Square",
@@ -843,7 +843,7 @@
         "triangles": 6350,
         "primitives": 11,
         "textures": 23,
-        "bytes": 266380
+        "bytes": 266376
       }
     },
     {
@@ -867,7 +867,7 @@
       "descriptionEn": "260m twin octagonal gold & silver supertalls crowned with tall illuminated pyramidal crystal spires.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "尊宝大厦（金尊·银尊）",
         "officialNameEn": "Zunbao Mansion Twin Towers",
@@ -912,7 +912,7 @@
       "descriptionEn": "200m asymmetric silver-sky portal supertall complex with high-altitude cantilevered sky-bridge.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州高德置地广场",
         "officialNameEn": "GT Land Plaza Hangzhou",
@@ -957,7 +957,7 @@
       "descriptionEn": "180m azure-blue curtain-wall banking headquarters on Fuchun Road between MixC and Raffles City.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "交通银行浙江省分行金融大厦",
         "officialNameEn": "Bank of Communications Tower",
@@ -1003,7 +1003,7 @@
       "descriptionEn": "210m stepped sky-gold financial skyscraper on Fuchun Road with illuminated portal crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "迪凯银座",
         "officialNameEn": "Dikai Ginza",
@@ -1049,7 +1049,7 @@
       "descriptionEn": "138m twin teal-glass corporate towers with skybridge podium immediately southeast of MixC.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "万银国际大厦",
         "officialNameEn": "Wanyin International",
@@ -1096,7 +1096,7 @@
       "descriptionEn": "148m monumental stone-and-emerald curtain-wall banking headquarters east of MixC.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "中国农业银行浙江省分行大楼",
         "officialNameEn": "ABC Zhejiang HQ",
@@ -1147,7 +1147,7 @@
       "descriptionEn": "Modern high-rise glazed balcony residential towers & central water courtyard immediately north of MixC.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "新城国际花园",
         "officialNameEn": "Xincheng International",
@@ -1196,7 +1196,7 @@
       "descriptionEn": "158m panoramic riverfront luxury twin residential towers east of MixC.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "东方润园江景高层群",
         "officialNameEn": "Oriental Runyuan Towers",
@@ -1241,7 +1241,7 @@
       "descriptionEn": "Sweeping silver wave-canopy glazed civic service hall between Citizen Center and Raffles City.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州市民之家（L座）",
         "officialNameEn": "Hangzhou Citizen Home",
@@ -1286,7 +1286,7 @@
       "descriptionEn": "OSM-calibrated (52m×34m, 280m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州绿发中心",
         "officialNameEn": "Hangzhou Lvfa Center Supertall (280m)",
@@ -1342,7 +1342,7 @@
       "descriptionEn": "OSM-calibrated (124m×50m, 220m) twin high-rise towers linked by an elevated glazed skybridge & retail podium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "UDC时代大厦",
         "officialNameEn": "UDC Times Twin Towers (220m)",
@@ -1398,7 +1398,7 @@
       "descriptionEn": "OSM-calibrated (53m×20m, 240m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "宋都大厦",
         "officialNameEn": "Songdu Headquarters Tower (240m)",
@@ -1454,7 +1454,7 @@
       "descriptionEn": "OSM-calibrated (82m×44m, 200m) twin high-rise towers linked by an elevated glazed skybridge & retail podium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "宏程国际大厦",
         "officialNameEn": "Hongcheng International Tower (200m)",
@@ -1510,7 +1510,7 @@
       "descriptionEn": "OSM-calibrated (48m×45m, 220m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "浙江国贸商业金融总部大楼",
         "officialNameEn": "Zhejiang International Trade & Finance HQ (220m)",
@@ -1566,7 +1566,7 @@
       "descriptionEn": "OSM-calibrated (45m×43m, 220m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "钱江国际时代广场",
         "officialNameEn": "Qianjiang International Times Square (220m)",
@@ -1622,7 +1622,7 @@
       "descriptionEn": "OSM-calibrated (38m×35m, 200m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "泛海国际中心",
         "officialNameEn": "Oceanwide International Center (200m)",
@@ -1678,7 +1678,7 @@
       "descriptionEn": "OSM-calibrated (36m×33m, 180m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "华成国际发展大厦",
         "officialNameEn": "Huacheng International Development Tower (180m)",
@@ -1734,7 +1734,7 @@
       "descriptionEn": "OSM-calibrated (92m×28m, 220m) twin high-rise towers linked by an elevated glazed skybridge & retail podium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "东方润园",
         "officialNameEn": "Oriental Runyuan Riverfront High-Rise (220m)",
@@ -1790,7 +1790,7 @@
       "descriptionEn": "OSM-calibrated (131m×43m, 120m) twin high-rise towers linked by an elevated glazed skybridge & retail podium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "利有商务大厦",
         "officialNameEn": "Liyou Commercial Plaza (120m)",
@@ -1846,7 +1846,7 @@
       "descriptionEn": "OSM-calibrated (38m×36m, 137m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "尊宝大厦金尊",
         "officialNameEn": "Zunbao Mansion Gold Tower",
@@ -1902,7 +1902,7 @@
       "descriptionEn": "OSM-calibrated (38m×34m, 137m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "尊宝大厦银尊",
         "officialNameEn": "Zunbao Mansion Silver Tower",
@@ -1958,7 +1958,7 @@
       "descriptionEn": "OSM-calibrated (39m×34m, 137m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "中天国开大厦",
         "officialNameEn": "Zhongtian Guokai Financial Tower",
@@ -2014,7 +2014,7 @@
       "descriptionEn": "OSM-calibrated (176m×149m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "高德置地广场",
         "officialNameEn": "GT Land Plaza Hangzhou",
@@ -2047,7 +2047,7 @@
         "triangles": 4342,
         "primitives": 14,
         "textures": 35,
-        "bytes": 282448
+        "bytes": 282444
       }
     },
     {
@@ -2070,7 +2070,7 @@
       "descriptionEn": "OSM-calibrated (124m×55m, 78m) twin high-rise towers linked by an elevated glazed skybridge & retail podium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "迪凯·城星国际",
         "officialNameEn": "Dikai City Star International",
@@ -2126,7 +2126,7 @@
       "descriptionEn": "OSM-calibrated (111m×49m, 78m) twin high-rise towers linked by an elevated glazed skybridge & retail podium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "钱塘航空大厦",
         "officialNameEn": "Qiantang Aviation Mansion",
@@ -2159,7 +2159,7 @@
         "triangles": 5510,
         "primitives": 13,
         "textures": 28,
-        "bytes": 377316
+        "bytes": 377320
       }
     },
     {
@@ -2182,7 +2182,7 @@
       "descriptionEn": "OSM-calibrated (119m×28m, 78m) twin high-rise towers linked by an elevated glazed skybridge & retail podium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "民生金融中心",
         "officialNameEn": "Minsheng Financial Center",
@@ -2238,7 +2238,7 @@
       "descriptionEn": "OSM-calibrated (52m×51m, 68m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "世包国际中心",
         "officialNameEn": "World Packaging International Center",
@@ -2271,7 +2271,7 @@
         "triangles": 4484,
         "primitives": 12,
         "textures": 28,
-        "bytes": 305912
+        "bytes": 305916
       }
     },
     {
@@ -2294,7 +2294,7 @@
       "descriptionEn": "OSM-calibrated (62m×49m, 120m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "浙江农商联合银行大楼",
         "officialNameEn": "Zhejiang Rural Commercial United Bank HQ",
@@ -2350,7 +2350,7 @@
       "descriptionEn": "OSM-calibrated (84m×21m, 120m) twin high-rise towers linked by an elevated glazed skybridge & retail podium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "泰和大厦",
         "officialNameEn": "Taihe Mansion High-Rise",
@@ -2406,7 +2406,7 @@
       "descriptionEn": "OSM-calibrated (112m×32m) terracotta-brick & warm stone colonnade complex with classical portico & central tower.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "浙江民政康复中心",
         "officialNameEn": "Zhejiang Civil Rehabilitation Medical Center",
@@ -2462,7 +2462,7 @@
       "descriptionEn": "OSM-calibrated (269m×196m) double-curved spatial canopy hall with V-column colonnade & 3D recessed glass concourse.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州站",
         "officialNameEn": "Hangzhou Railway Station (Chengzhan Hub)",
@@ -2518,7 +2518,7 @@
       "descriptionEn": "OSM-calibrated (442m×114m) double-curved spatial canopy hall with V-column colonnade & 3D recessed glass concourse.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "火车东站（东广场）",
         "officialNameEn": "Hangzhou East Station East Concourse Plaza",
@@ -2574,7 +2574,7 @@
       "descriptionEn": "OSM-calibrated (97m×71m) double-curved spatial canopy hall with V-column colonnade & 3D recessed glass concourse.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州萧山国际机场火车东站航站楼",
         "officialNameEn": "Hangzhou East Station City Air Terminal",
@@ -2630,7 +2630,7 @@
       "descriptionEn": "OSM-calibrated (119m×117m) double-curved spatial canopy hall with V-column colonnade & 3D recessed glass concourse.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "旅游集散中心",
         "officialNameEn": "Hangzhou East Hub Tourist Dispatch Center",
@@ -2686,7 +2686,7 @@
       "descriptionEn": "OSM-calibrated (148m×96m) R&D courtyard HQ with anodized horizontal sun-louvers, sunken reflecting pool & aerial skybridge.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州地铁第二控制中心（OCC）",
         "officialNameEn": "Hangzhou Metro 2nd Operations Control Center (OCC)",
@@ -2742,7 +2742,7 @@
       "descriptionEn": "OSM-calibrated (135m×80m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "江和美海洋生活广场",
         "officialNameEn": "Jianghemei Ocean Park Lifestyle Plaza",
@@ -2775,7 +2775,7 @@
         "triangles": 3234,
         "primitives": 13,
         "textures": 31,
-        "bytes": 198248
+        "bytes": 198240
       }
     },
     {
@@ -2798,7 +2798,7 @@
       "descriptionEn": "OSM-calibrated (197m×64m) terracotta-brick & warm stone colonnade complex with classical portico & central tower.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "浙江大学医学院附属第二医院",
         "officialNameEn": "ZJU School of Medicine 2nd Affiliated Hospital",
@@ -2854,7 +2854,7 @@
       "descriptionEn": "OSM-calibrated (128m×14m) terracotta-brick & warm stone colonnade complex with classical portico & central tower.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "浙江省第一医院教学科研中心",
         "officialNameEn": "ZJU 1st Affiliated Hospital Teaching & Research Center",
@@ -2910,7 +2910,7 @@
       "descriptionEn": "OSM-calibrated (74m×51m) terracotta-brick & warm stone colonnade complex with classical portico & central tower.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州市第一人民医院教学楼",
         "officialNameEn": "Hangzhou First People's Hospital",
@@ -2966,7 +2966,7 @@
       "descriptionEn": "OSM-calibrated (114m×101m) terracotta-brick & warm stone colonnade complex with classical portico & central tower.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州市妇产科医院",
         "officialNameEn": "Hangzhou Women's & Obstetrics Hospital",
@@ -3022,7 +3022,7 @@
       "descriptionEn": "OSM-calibrated (86m×66m) terracotta-brick & warm stone colonnade complex with classical portico & central tower.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州市第三人民医院急诊楼&住院部",
         "officialNameEn": "Hangzhou Third People's Hospital Inpatient Complex",
@@ -3078,7 +3078,7 @@
       "descriptionEn": "OSM-calibrated (140m×137m) double-curved spatial canopy hall with V-column colonnade & 3D recessed glass concourse.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州市图书馆（市民中心J座）",
         "officialNameEn": "Hangzhou Public Library (Citizen Center Hall J)",
@@ -3134,7 +3134,7 @@
       "descriptionEn": "OSM-calibrated (140m×135m) double-curved spatial canopy hall with V-column colonnade & 3D recessed glass concourse.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州青少年发展中心（K座）",
         "officialNameEn": "Hangzhou Youth Development Center (Hall K)",
@@ -3190,7 +3190,7 @@
       "descriptionEn": "OSM-calibrated (109m×90m) double-curved spatial canopy hall with V-column colonnade & 3D recessed glass concourse.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州清真寺",
         "officialNameEn": "Hangzhou Grand Mosque",
@@ -3246,7 +3246,7 @@
       "descriptionEn": "OSM-calibrated (215m×212m) double-curved spatial canopy hall with V-column colonnade & 3D recessed glass concourse.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "上城体育中心",
         "officialNameEn": "Shangcheng District Sports Center Arena",
@@ -3279,7 +3279,7 @@
         "triangles": 4798,
         "primitives": 12,
         "textures": 27,
-        "bytes": 277660
+        "bytes": 277664
       }
     },
     {
@@ -3302,7 +3302,7 @@
       "descriptionEn": "OSM-calibrated (211m×135m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "西湖银泰",
         "officialNameEn": "West Lake Yintai Lifestyle Mall",
@@ -3335,7 +3335,7 @@
         "triangles": 3434,
         "primitives": 13,
         "textures": 31,
-        "bytes": 213412
+        "bytes": 213408
       }
     },
     {
@@ -3358,7 +3358,7 @@
       "descriptionEn": "OSM-calibrated (181m×174m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "利星名品广场",
         "officialNameEn": "Lixing Luxury Shopping Plaza",
@@ -3391,7 +3391,7 @@
         "triangles": 3434,
         "primitives": 13,
         "textures": 31,
-        "bytes": 213408
+        "bytes": 213404
       }
     },
     {
@@ -3414,7 +3414,7 @@
       "descriptionEn": "OSM-calibrated (134m×125m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "涌金广场",
         "officialNameEn": "Yongjin Plaza West Lake",
@@ -3447,7 +3447,7 @@
         "triangles": 3354,
         "primitives": 13,
         "textures": 31,
-        "bytes": 207300
+        "bytes": 207296
       }
     },
     {
@@ -3470,7 +3470,7 @@
       "descriptionEn": "OSM-calibrated (138m×82m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州君悦酒店",
         "officialNameEn": "Grand Hyatt Hangzhou Lakeside",
@@ -3526,7 +3526,7 @@
       "descriptionEn": "OSM-calibrated (134m×100m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "西湖时代广场",
         "officialNameEn": "West Lake Times Square",
@@ -3582,7 +3582,7 @@
       "descriptionEn": "OSM-calibrated (106m×97m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "湖滨银泰in77 A区",
         "officialNameEn": "Hubin Yintai in77 Zone A Luxury Courtyard",
@@ -3615,7 +3615,7 @@
         "triangles": 3194,
         "primitives": 12,
         "textures": 28,
-        "bytes": 193628
+        "bytes": 193632
       }
     },
     {
@@ -3638,7 +3638,7 @@
       "descriptionEn": "OSM-calibrated (109m×84m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "解百新世纪",
         "officialNameEn": "Hangzhou Jiebai New Century Shopping Complex",
@@ -3694,7 +3694,7 @@
       "descriptionEn": "OSM-calibrated (99m×46m) Jiangnan white-wall & dark clay-tile courtyard pavilion with flying eaves, timber colonnade & warm lanterns.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "胡庆余堂",
         "officialNameEn": "Hu Qing Yu Tang Traditional Chinese Pharmacy Museum",
@@ -3727,7 +3727,7 @@
         "triangles": 6516,
         "primitives": 11,
         "textures": 26,
-        "bytes": 372340
+        "bytes": 372344
       }
     },
     {
@@ -3750,7 +3750,7 @@
       "descriptionEn": "OSM-calibrated (68m×56m) Jiangnan white-wall & dark clay-tile courtyard pavilion with flying eaves, timber colonnade & warm lanterns.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州博物馆南馆",
         "officialNameEn": "Hangzhou Museum South Hall (Wushan)",
@@ -3806,7 +3806,7 @@
       "descriptionEn": "OSM-calibrated (123m×87m) Jiangnan white-wall & dark clay-tile courtyard pavilion with flying eaves, timber colonnade & warm lanterns.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "中国财税博物馆",
         "officialNameEn": "China Finance and Taxation Museum",
@@ -3839,7 +3839,7 @@
         "triangles": 6716,
         "primitives": 11,
         "textures": 26,
-        "bytes": 387620
+        "bytes": 387624
       }
     },
     {
@@ -3862,7 +3862,7 @@
       "descriptionEn": "OSM-calibrated (83m×59m) double-curved spatial canopy hall with V-column colonnade & 3D recessed glass concourse.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "浙江胜利剧院",
         "officialNameEn": "Zhejiang Shengli Historic Theatre",
@@ -3918,7 +3918,7 @@
       "descriptionEn": "OSM-calibrated (67m×65m) terracotta-brick & warm stone colonnade complex with classical portico & central tower.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "中国人民银行 杭州中心支行",
         "officialNameEn": "People's Bank of China Hangzhou Central Branch",
@@ -3951,7 +3951,7 @@
         "triangles": 3130,
         "primitives": 11,
         "textures": 27,
-        "bytes": 206996
+        "bytes": 207000
       }
     },
     {
@@ -3974,7 +3974,7 @@
       "descriptionEn": "OSM-calibrated (69m×62m, 86m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "浙江人寿大厦",
         "officialNameEn": "Zhejiang Life Insurance Tower",
@@ -4030,7 +4030,7 @@
       "descriptionEn": "OSM-calibrated (284m×40m, 78m) twin high-rise towers linked by an elevated glazed skybridge & retail podium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "定安名都商务大厦",
         "officialNameEn": "Ding'an Mingdu Commercial Mansion",
@@ -4086,7 +4086,7 @@
       "descriptionEn": "OSM-calibrated (73m×34m, 58m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "金泰商务大厦",
         "officialNameEn": "Jintai Commercial Tower",
@@ -4142,7 +4142,7 @@
       "descriptionEn": "OSM-calibrated (72m×62m, 68m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "娃哈哈大厦",
         "officialNameEn": "Wahaha Headquarters Mansion",
@@ -4198,7 +4198,7 @@
       "descriptionEn": "OSM-calibrated (154m×65m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州大厦501",
         "officialNameEn": "Hangzhou Tower 501 Urban Plaza",
@@ -4231,7 +4231,7 @@
         "triangles": 4142,
         "primitives": 14,
         "textures": 35,
-        "bytes": 267228
+        "bytes": 267232
       }
     },
     {
@@ -4254,7 +4254,7 @@
       "descriptionEn": "OSM-calibrated (115m×84m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "银泰百货",
         "officialNameEn": "Qingchun Yintai Department Store",
@@ -4310,7 +4310,7 @@
       "descriptionEn": "OSM-calibrated (184m×76m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "九天国际",
         "officialNameEn": "Jiutian International Commercial Plaza",
@@ -4343,7 +4343,7 @@
         "triangles": 3274,
         "primitives": 13,
         "textures": 31,
-        "bytes": 201252
+        "bytes": 201256
       }
     },
     {
@@ -4366,7 +4366,7 @@
       "descriptionEn": "OSM-calibrated (118m×105m, 68m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "海运国际大厦",
         "officialNameEn": "Haiyun International Maritime Mansion",
@@ -4422,7 +4422,7 @@
       "descriptionEn": "OSM-calibrated (132m×66m, 68m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "稠银大厦",
         "officialNameEn": "Chouzhou Bank Mansion",
@@ -4478,7 +4478,7 @@
       "descriptionEn": "OSM-calibrated (121m×92m, 68m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "新东方大厦",
         "officialNameEn": "Xindongfang Commercial Mansion",
@@ -4534,7 +4534,7 @@
       "descriptionEn": "OSM-calibrated (105m×70m) R&D courtyard HQ with anodized horizontal sun-louvers, sunken reflecting pool & aerial skybridge.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州城投大厦",
         "officialNameEn": "Hangzhou Urban Construction Investment HQ",
@@ -4590,7 +4590,7 @@
       "descriptionEn": "OSM-calibrated (104m×66m) terracotta-brick & warm stone colonnade complex with classical portico & central tower.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州市上城区综合服务中心",
         "officialNameEn": "Shangcheng District Integrated Civic Service Center",
@@ -4624,6 +4624,1818 @@
         "primitives": 10,
         "textures": 24,
         "bytes": 187396
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-001-627090473",
+      "name": "上城天际线高层建筑群 #01 (220m · 2栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #01 (220m · 2 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-shangcheng-001-627090473.glb",
+      "lon": 120.200961,
+      "lat": 30.243061,
+      "baseAltM": 9.72,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "627090473",
+        "627090474"
+      ],
+      "heightM": 220.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 2 栋 OSM 实测轮廓 (最高 220m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (2 OSM footprint(s), peak 220m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "上城天际线高层建筑群 #01 (220m · 2栋)",
+        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #01 (220m · 2 Towers)",
+        "architecturalHeightM": 220.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 627090473, 627090474"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.20096E, 30.24306N)"
+        ]
+      },
+      "stats": {
+        "vertices": 9807,
+        "triangles": 5088,
+        "primitives": 12,
+        "textures": 35,
+        "bytes": 393812
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-002-293000743",
+      "name": "泛海国际中心等超高层建筑群 (2塔)",
+      "nameEn": "Shangcheng 泛海国际中心 (2 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-shangcheng-002-293000743.glb",
+      "lon": 120.206797,
+      "lat": 30.243845,
+      "baseAltM": 11.12,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "293000743",
+        "921144017"
+      ],
+      "heightM": 200.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 2 栋 OSM 实测轮廓 (最高 200m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (2 OSM footprint(s), peak 200m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "泛海国际中心等超高层建筑群 (2塔)",
+        "officialNameEn": "Shangcheng 泛海国际中心 (2 Towers)",
+        "architecturalHeightM": 200.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 293000743, 921144017"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.20680E, 30.24385N)"
+        ]
+      },
+      "stats": {
+        "vertices": 2112,
+        "triangles": 2748,
+        "primitives": 12,
+        "textures": 35,
+        "bytes": 119472
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-003-293132114",
+      "name": "迪凯国际中心等超高层建筑群 (2塔)",
+      "nameEn": "Shangcheng 迪凯国际中心 (2 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-shangcheng-003-293132114.glb",
+      "lon": 120.211882,
+      "lat": 30.249605,
+      "baseAltM": 12.33,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "293132114",
+        "600800337"
+      ],
+      "heightM": 200.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 2 栋 OSM 实测轮廓 (最高 200m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (2 OSM footprint(s), peak 200m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "迪凯国际中心等超高层建筑群 (2塔)",
+        "officialNameEn": "Shangcheng 迪凯国际中心 (2 Towers)",
+        "architecturalHeightM": 200.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 293132114, 600800337"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.21188E, 30.24960N)"
+        ]
+      },
+      "stats": {
+        "vertices": 6286,
+        "triangles": 4076,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 268100
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-004-627124372",
+      "name": "泛海国际中心",
+      "nameEn": "Shangcheng 泛海国际中心 (200m)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-shangcheng-004-627124372.glb",
+      "lon": 120.206886,
+      "lat": 30.243013,
+      "baseAltM": 12.5,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "627124372"
+      ],
+      "heightM": 200.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 1 栋 OSM 实测轮廓 (最高 200m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (1 OSM footprint(s), peak 200m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "泛海国际中心",
+        "officialNameEn": "Shangcheng 泛海国际中心 (200m)",
+        "architecturalHeightM": 200.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 627124372"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.20689E, 30.24301N)"
+        ]
+      },
+      "stats": {
+        "vertices": 1056,
+        "triangles": 1374,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 66448
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-005-293132502",
+      "name": "上城天际线高层建筑群 #05 (160m · 1栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #05 (160m · 1 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-shangcheng-005-293132502.glb",
+      "lon": 120.220203,
+      "lat": 30.257896,
+      "baseAltM": 14.36,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "293132502"
+      ],
+      "heightM": 160.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 1 栋 OSM 实测轮廓 (最高 160m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (1 OSM footprint(s), peak 160m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "上城天际线高层建筑群 #05 (160m · 1栋)",
+        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #05 (160m · 1 Towers)",
+        "architecturalHeightM": 160.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 293132502"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.22020E, 30.25790N)"
+        ]
+      },
+      "stats": {
+        "vertices": 4697,
+        "triangles": 2446,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 195820
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-006-612729809",
+      "name": "东方润园会所等超高层建筑群 (5塔)",
+      "nameEn": "Shangcheng 东方润园会所 (5 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-shangcheng-006-612729809.glb",
+      "lon": 120.218259,
+      "lat": 30.254834,
+      "baseAltM": 16.09,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "612729809",
+        "612729810",
+        "612729812",
+        "612729811",
+        "612729813"
+      ],
+      "heightM": 160.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 5 栋 OSM 实测轮廓 (最高 160m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (5 OSM footprint(s), peak 160m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "东方润园会所等超高层建筑群 (5塔)",
+        "officialNameEn": "Shangcheng 东方润园会所 (5 Towers)",
+        "architecturalHeightM": 160.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 612729809, 612729810, 612729812, 612729811, 612729813"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.21826E, 30.25483N)"
+        ]
+      },
+      "stats": {
+        "vertices": 21271,
+        "triangles": 11338,
+        "primitives": 14,
+        "textures": 43,
+        "bytes": 839292
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-007-627093792",
+      "name": "上城天际线高层建筑群 #07 (160m · 1栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #07 (160m · 1 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-shangcheng-007-627093792.glb",
+      "lon": 120.202441,
+      "lat": 30.244727,
+      "baseAltM": 11.17,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "627093792"
+      ],
+      "heightM": 160.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 1 栋 OSM 实测轮廓 (最高 160m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (1 OSM footprint(s), peak 160m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "上城天际线高层建筑群 #07 (160m · 1栋)",
+        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #07 (160m · 1 Towers)",
+        "architecturalHeightM": 160.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 627093792"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.20244E, 30.24473N)"
+        ]
+      },
+      "stats": {
+        "vertices": 1056,
+        "triangles": 1374,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 66404
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-008-895437247",
+      "name": "上城天际线高层建筑群 #08 (160m · 1栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #08 (160m · 1 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-shangcheng-008-895437247.glb",
+      "lon": 120.219392,
+      "lat": 30.257021,
+      "baseAltM": 15.68,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "895437247"
+      ],
+      "heightM": 160.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 1 栋 OSM 实测轮廓 (最高 160m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (1 OSM footprint(s), peak 160m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "上城天际线高层建筑群 #08 (160m · 1栋)",
+        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #08 (160m · 1 Towers)",
+        "architecturalHeightM": 160.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 895437247"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.21939E, 30.25702N)"
+        ]
+      },
+      "stats": {
+        "vertices": 4977,
+        "triangles": 2586,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 206512
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-009-605335716",
+      "name": "东杭大厦",
+      "nameEn": "Shangcheng 东杭大厦 (137m)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-shangcheng-009-605335716.glb",
+      "lon": 120.205289,
+      "lat": 30.240372,
+      "baseAltM": 8.93,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "605335716"
+      ],
+      "heightM": 136.8,
+      "description": "杭州高于 100m 建筑专项精修：锚定 1 栋 OSM 实测轮廓 (最高 137m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (1 OSM footprint(s), peak 137m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "东杭大厦",
+        "officialNameEn": "Shangcheng 东杭大厦 (137m)",
+        "architecturalHeightM": 136.8,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 605335716"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.20529E, 30.24037N)"
+        ]
+      },
+      "stats": {
+        "vertices": 1056,
+        "triangles": 1374,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 66372
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-010-293132504",
+      "name": "上城天际线高层建筑群 #10 (120m · 2栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #10 (120m · 2 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-shangcheng-010-293132504.glb",
+      "lon": 120.218021,
+      "lat": 30.258216,
+      "baseAltM": 14.65,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "293132504",
+        "293132505"
+      ],
+      "heightM": 120.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 2 栋 OSM 实测轮廓 (最高 120m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (2 OSM footprint(s), peak 120m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "上城天际线高层建筑群 #10 (120m · 2栋)",
+        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #10 (120m · 2 Towers)",
+        "architecturalHeightM": 120.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 293132504, 293132505"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.21802E, 30.25822N)"
+        ]
+      },
+      "stats": {
+        "vertices": 5433,
+        "triangles": 3660,
+        "primitives": 12,
+        "textures": 35,
+        "bytes": 236720
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-011-293132497",
+      "name": "上城天际线高层建筑群 #11 (220m · 2栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #11 (220m · 2 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-shangcheng-011-293132497.glb",
+      "lon": 120.218804,
+      "lat": 30.25601,
+      "baseAltM": 16.16,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "293132497",
+        "293132498"
+      ],
+      "heightM": 220.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 2 栋 OSM 实测轮廓 (最高 220m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (2 OSM footprint(s), peak 220m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "上城天际线高层建筑群 #11 (220m · 2栋)",
+        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #11 (220m · 2 Towers)",
+        "architecturalHeightM": 220.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 293132497, 293132498"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.21880E, 30.25601N)"
+        ]
+      },
+      "stats": {
+        "vertices": 1244,
+        "triangles": 796,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 67392
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-012-627148993",
+      "name": "上城天际线高层建筑群 #12 (220m · 9栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #12 (220m · 9 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-shangcheng-012-627148993.glb",
+      "lon": 120.209397,
+      "lat": 30.264151,
+      "baseAltM": 12.49,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "627148993",
+        "627148994",
+        "627148995",
+        "627148996",
+        "627148997",
+        "627148998",
+        "627148999",
+        "627149000",
+        "627149001"
+      ],
+      "heightM": 220.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 9 栋 OSM 实测轮廓 (最高 220m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (9 OSM footprint(s), peak 220m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "上城天际线高层建筑群 #12 (220m · 9栋)",
+        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #12 (220m · 9 Towers)",
+        "architecturalHeightM": 220.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 627148993, 627148994, 627148995, 627148996, 627148997, 627148998"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.20940E, 30.26415N)"
+        ]
+      },
+      "stats": {
+        "vertices": 5598,
+        "triangles": 3582,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 240244
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-013-627149015",
+      "name": "上城天际线高层建筑群 #13 (220m · 5栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #13 (220m · 5 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-shangcheng-013-627149015.glb",
+      "lon": 120.205637,
+      "lat": 30.26099,
+      "baseAltM": 15.46,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "627149015",
+        "627149016",
+        "627149017",
+        "627149018",
+        "627149019"
+      ],
+      "heightM": 220.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 5 栋 OSM 实测轮廓 (最高 220m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (5 OSM footprint(s), peak 220m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "上城天际线高层建筑群 #13 (220m · 5栋)",
+        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #13 (220m · 5 Towers)",
+        "architecturalHeightM": 220.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 627149015, 627149016, 627149017, 627149018, 627149019"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.20564E, 30.26099N)"
+        ]
+      },
+      "stats": {
+        "vertices": 3110,
+        "triangles": 1990,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 141476
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-014-627149020",
+      "name": "上城天际线高层建筑群 #14 (220m · 1栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #14 (220m · 1 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-shangcheng-014-627149020.glb",
+      "lon": 120.206583,
+      "lat": 30.260162,
+      "baseAltM": 13.72,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "627149020"
+      ],
+      "heightM": 220.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 1 栋 OSM 实测轮廓 (最高 220m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (1 OSM footprint(s), peak 220m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "上城天际线高层建筑群 #14 (220m · 1栋)",
+        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #14 (220m · 1 Towers)",
+        "architecturalHeightM": 220.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 627149020"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.20658E, 30.26016N)"
+        ]
+      },
+      "stats": {
+        "vertices": 622,
+        "triangles": 398,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 40828
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-015-627149021",
+      "name": "上城天际线高层建筑群 #15 (220m · 1栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #15 (220m · 1 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-shangcheng-015-627149021.glb",
+      "lon": 120.209605,
+      "lat": 30.260132,
+      "baseAltM": 13.03,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "627149021"
+      ],
+      "heightM": 220.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 1 栋 OSM 实测轮廓 (最高 220m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (1 OSM footprint(s), peak 220m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "上城天际线高层建筑群 #15 (220m · 1栋)",
+        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #15 (220m · 1 Towers)",
+        "architecturalHeightM": 220.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 627149021"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.20960E, 30.26013N)"
+        ]
+      },
+      "stats": {
+        "vertices": 622,
+        "triangles": 398,
+        "primitives": 9,
+        "textures": 28,
+        "bytes": 39268
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-016-627104714",
+      "name": "上城天际线高层建筑群 #16 (180m · 5栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #16 (180m · 5 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-shangcheng-016-627104714.glb",
+      "lon": 120.195867,
+      "lat": 30.246131,
+      "baseAltM": 16.38,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "627104714",
+        "627104715",
+        "627104716",
+        "627104717",
+        "627104718"
+      ],
+      "heightM": 180.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 5 栋 OSM 实测轮廓 (最高 180m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (5 OSM footprint(s), peak 180m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "上城天际线高层建筑群 #16 (180m · 5栋)",
+        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #16 (180m · 5 Towers)",
+        "architecturalHeightM": 180.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 627104714, 627104715, 627104716, 627104717, 627104718"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.19587E, 30.24613N)"
+        ]
+      },
+      "stats": {
+        "vertices": 3110,
+        "triangles": 1990,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 141484
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-017-517711594",
+      "name": "上城天际线高层建筑群 #17 (140m · 2栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #17 (140m · 2 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-shangcheng-017-517711594.glb",
+      "lon": 120.166534,
+      "lat": 30.212421,
+      "baseAltM": 14.55,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "517711594",
+        "517711595"
+      ],
+      "heightM": 140.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 2 栋 OSM 实测轮廓 (最高 140m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (2 OSM footprint(s), peak 140m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "上城天际线高层建筑群 #17 (140m · 2栋)",
+        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #17 (140m · 2 Towers)",
+        "architecturalHeightM": 140.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 517711594, 517711595"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.16653E, 30.21242N)"
+        ]
+      },
+      "stats": {
+        "vertices": 1124,
+        "triangles": 736,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 62848
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-018-521052973",
+      "name": "上城天际线高层建筑群 #18 (120m · 7栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #18 (120m · 7 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-shangcheng-018-521052973.glb",
+      "lon": 120.161691,
+      "lat": 30.213393,
+      "baseAltM": 14.3,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "521052973",
+        "521052977",
+        "521052979",
+        "521052984",
+        "521052990",
+        "521052992",
+        "521052995"
+      ],
+      "heightM": 120.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 7 栋 OSM 实测轮廓 (最高 120m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (7 OSM footprint(s), peak 120m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "上城天际线高层建筑群 #18 (120m · 7栋)",
+        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #18 (120m · 7 Towers)",
+        "architecturalHeightM": 120.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 521052973, 521052977, 521052979, 521052984, 521052990, 521052992"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.16169E, 30.21339N)"
+        ]
+      },
+      "stats": {
+        "vertices": 3794,
+        "triangles": 2506,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 169564
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-019-555039730",
+      "name": "上城天际线高层建筑群 #19 (120m · 5栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #19 (120m · 5 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-shangcheng-019-555039730.glb",
+      "lon": 120.200605,
+      "lat": 30.247973,
+      "baseAltM": 14.68,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "555039730",
+        "555039731",
+        "555039732",
+        "555039733",
+        "555039734"
+      ],
+      "heightM": 120.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 5 栋 OSM 实测轮廓 (最高 120m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (5 OSM footprint(s), peak 120m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "上城天际线高层建筑群 #19 (120m · 5栋)",
+        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #19 (120m · 5 Towers)",
+        "architecturalHeightM": 120.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 555039730, 555039731, 555039732, 555039733, 555039734"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.20060E, 30.24797N)"
+        ]
+      },
+      "stats": {
+        "vertices": 2710,
+        "triangles": 1790,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 126272
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-020-555039785",
+      "name": "上城天际线高层建筑群 #20 (120m · 1栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #20 (120m · 1 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-shangcheng-020-555039785.glb",
+      "lon": 120.199035,
+      "lat": 30.248606,
+      "baseAltM": 12.92,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "555039785"
+      ],
+      "heightM": 120.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 1 栋 OSM 实测轮廓 (最高 120m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (1 OSM footprint(s), peak 120m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "上城天际线高层建筑群 #20 (120m · 1栋)",
+        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #20 (120m · 1 Towers)",
+        "architecturalHeightM": 120.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 555039785"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.19903E, 30.24861N)"
+        ]
+      },
+      "stats": {
+        "vertices": 542,
+        "triangles": 358,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 37792
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-001-611775872",
+      "name": "上城大型城市综合体 #01 (20,704㎡)",
+      "nameEn": "Shangcheng Mega Complex #01 (20,704 m²)",
+      "category": "civic",
+      "file": "landmarks/hz-mega-shangcheng-001-611775872.glb",
+      "lon": 120.254171,
+      "lat": 30.290269,
+      "baseAltM": 15.58,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "611775872"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 20,704㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (20,704 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "上城大型城市综合体 #01 (20,704㎡)",
+        "officialNameEn": "Shangcheng Mega Complex #01 (20,704 m²)",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 611775872"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (20,704 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1910,
+        "triangles": 1246,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 92236
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-002-1469988920",
+      "name": "上城大型城市综合体 #02 (17,269㎡)",
+      "nameEn": "Shangcheng Mega Complex #02 (17,269 m²)",
+      "category": "civic",
+      "file": "landmarks/hz-mega-shangcheng-002-1469988920.glb",
+      "lon": 120.212921,
+      "lat": 30.292978,
+      "baseAltM": 10.91,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "1469988920"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 17,269㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (17,269 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "上城大型城市综合体 #02 (17,269㎡)",
+        "officialNameEn": "Shangcheng Mega Complex #02 (17,269 m²)",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 1469988920"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (17,269 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1910,
+        "triangles": 1246,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 94020
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-003-533803783",
+      "name": "上城大型城市综合体 #03 (16,992㎡)",
+      "nameEn": "Shangcheng Mega Complex #03 (16,992 m²)",
+      "category": "civic",
+      "file": "landmarks/hz-mega-shangcheng-003-533803783.glb",
+      "lon": 120.207196,
+      "lat": 30.289931,
+      "baseAltM": 15.57,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "533803783"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 16,992㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (16,992 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "上城大型城市综合体 #03 (16,992㎡)",
+        "officialNameEn": "Shangcheng Mega Complex #03 (16,992 m²)",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 533803783"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (16,992 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1910,
+        "triangles": 1246,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 92248
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-004-611645479",
+      "name": "上城大型城市综合体 #04 (16,725㎡)",
+      "nameEn": "Shangcheng Mega Complex #04 (16,725 m²)",
+      "category": "civic",
+      "file": "landmarks/hz-mega-shangcheng-004-611645479.glb",
+      "lon": 120.248745,
+      "lat": 30.309874,
+      "baseAltM": 10.54,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "611645479"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 16,725㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (16,725 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "上城大型城市综合体 #04 (16,725㎡)",
+        "officialNameEn": "Shangcheng Mega Complex #04 (16,725 m²)",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 611645479"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (16,725 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1910,
+        "triangles": 1246,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 94008
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-005-1497302780",
+      "name": "杭州七堡花园城",
+      "nameEn": "Shangcheng 杭州七堡花园城",
+      "category": "commercial",
+      "file": "landmarks/hz-mega-shangcheng-005-1497302780.glb",
+      "lon": 120.238059,
+      "lat": 30.302414,
+      "baseAltM": 11.68,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "1497302780"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 13,800㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (13,800 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "杭州七堡花园城",
+        "officialNameEn": "Shangcheng 杭州七堡花园城",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 1497302780"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (13,800 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 2857,
+        "triangles": 1742,
+        "primitives": 9,
+        "textures": 28,
+        "bytes": 126984
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-006-1498154486",
+      "name": "上城大型城市综合体 #06 (12,368㎡)",
+      "nameEn": "Shangcheng Mega Complex #06 (12,368 m²)",
+      "category": "civic",
+      "file": "landmarks/hz-mega-shangcheng-006-1498154486.glb",
+      "lon": 120.182666,
+      "lat": 30.237484,
+      "baseAltM": 12.17,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "1498154486"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 12,368㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (12,368 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "上城大型城市综合体 #06 (12,368㎡)",
+        "officialNameEn": "Shangcheng Mega Complex #06 (12,368 m²)",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 1498154486"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (12,368 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1830,
+        "triangles": 1206,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 90980
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-007-1468629792",
+      "name": "上城大型城市综合体 #07 (12,201㎡)",
+      "nameEn": "Shangcheng Mega Complex #07 (12,201 m²)",
+      "category": "civic",
+      "file": "landmarks/hz-mega-shangcheng-007-1468629792.glb",
+      "lon": 120.221908,
+      "lat": 30.295987,
+      "baseAltM": 11.46,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "1468629792"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 12,201㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (12,201 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "上城大型城市综合体 #07 (12,201㎡)",
+        "officialNameEn": "Shangcheng Mega Complex #07 (12,201 m²)",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 1468629792"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (12,201 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1750,
+        "triangles": 1166,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 86152
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-008-613063889",
+      "name": "杭州四季青面料市场",
+      "nameEn": "Shangcheng 杭州四季青面料市场",
+      "category": "commercial",
+      "file": "landmarks/hz-mega-shangcheng-008-613063889.glb",
+      "lon": 120.197545,
+      "lat": 30.256102,
+      "baseAltM": 18.84,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "613063889"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 11,844㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (11,844 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "杭州四季青面料市场",
+        "officialNameEn": "Shangcheng 杭州四季青面料市场",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 613063889"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (11,844 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 2977,
+        "triangles": 1802,
+        "primitives": 9,
+        "textures": 28,
+        "bytes": 131508
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-009-292998657",
+      "name": "杭州电视台／杭州广播电台",
+      "nameEn": "Shangcheng 杭州电视台／杭州广播电台",
+      "category": "civic",
+      "file": "landmarks/hz-mega-shangcheng-009-292998657.glb",
+      "lon": 120.195633,
+      "lat": 30.230098,
+      "baseAltM": 12.2,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "292998657"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 11,448㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (11,448 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "杭州电视台／杭州广播电台",
+        "officialNameEn": "Shangcheng 杭州电视台／杭州广播电台",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 292998657"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (11,448 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1830,
+        "triangles": 1206,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 89192
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-010-888309132",
+      "name": "杭州大勇招待所",
+      "nameEn": "Shangcheng 杭州大勇招待所",
+      "category": "civic",
+      "file": "landmarks/hz-mega-shangcheng-010-888309132.glb",
+      "lon": 120.191391,
+      "lat": 30.287204,
+      "baseAltM": 13.94,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "888309132"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 10,659㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (10,659 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "杭州大勇招待所",
+        "officialNameEn": "Shangcheng 杭州大勇招待所",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 888309132"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (10,659 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1830,
+        "triangles": 1206,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 90964
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-011-29993233",
+      "name": "龙翔服饰城",
+      "nameEn": "Longxiang",
+      "category": "civic",
+      "file": "landmarks/hz-mega-shangcheng-011-29993233.glb",
+      "lon": 120.159993,
+      "lat": 30.258671,
+      "baseAltM": 20.75,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "29993233"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 9,632㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (9,632 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "龙翔服饰城",
+        "officialNameEn": "Longxiang",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 29993233"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (9,632 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1670,
+        "triangles": 1126,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 83116
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-012-529830175",
+      "name": "杭州市公安局指挥大楼",
+      "nameEn": "Shangcheng 杭州市公安局指挥大楼",
+      "category": "civic",
+      "file": "landmarks/hz-mega-shangcheng-012-529830175.glb",
+      "lon": 120.193888,
+      "lat": 30.231732,
+      "baseAltM": 8.34,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "529830175"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 9,625㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (9,625 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "杭州市公安局指挥大楼",
+        "officialNameEn": "Shangcheng 杭州市公安局指挥大楼",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 529830175"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (9,625 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1710,
+        "triangles": 1146,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 86384
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-013-611757907",
+      "name": "欧亚达家居",
+      "nameEn": "Shangcheng 欧亚达家居",
+      "category": "civic",
+      "file": "landmarks/hz-mega-shangcheng-013-611757907.glb",
+      "lon": 120.197665,
+      "lat": 30.262074,
+      "baseAltM": 13.14,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "611757907"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 9,369㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (9,369 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "欧亚达家居",
+        "officialNameEn": "Shangcheng 欧亚达家居",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 611757907"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (9,369 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1790,
+        "triangles": 1186,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 87664
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-014-546775127",
+      "name": "杭州近江食品市场",
+      "nameEn": "Shangcheng 杭州近江食品市场",
+      "category": "commercial",
+      "file": "landmarks/hz-mega-shangcheng-014-546775127.glb",
+      "lon": 120.191855,
+      "lat": 30.24388,
+      "baseAltM": 15.32,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "546775127"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 9,321㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (9,321 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "杭州近江食品市场",
+        "officialNameEn": "Shangcheng 杭州近江食品市场",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 546775127"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (9,321 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 2857,
+        "triangles": 1742,
+        "primitives": 9,
+        "textures": 28,
+        "bytes": 126972
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-015-611272083",
+      "name": "1号楼",
+      "nameEn": "Shangcheng 1号楼",
+      "category": "civic",
+      "file": "landmarks/hz-mega-shangcheng-015-611272083.glb",
+      "lon": 120.194571,
+      "lat": 30.308692,
+      "baseAltM": 10.85,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "611272083"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 9,134㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (9,134 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "1号楼",
+        "officialNameEn": "Shangcheng 1号楼",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 611272083"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (9,134 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1710,
+        "triangles": 1146,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 84664
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-016-8467511",
+      "name": "杭州地铁七堡OCC/七堡车辆段DCC",
+      "nameEn": "Shangcheng 杭州地铁七堡OCC/七堡车辆段DCC",
+      "category": "civic",
+      "file": "landmarks/hz-mega-shangcheng-016-8467511.glb",
+      "lon": 120.239685,
+      "lat": 30.306322,
+      "baseAltM": 10.31,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "8467511"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 9,012㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (9,012 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "杭州地铁七堡OCC/七堡车辆段DCC",
+        "officialNameEn": "Shangcheng 杭州地铁七堡OCC/七堡车辆段DCC",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 8467511"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (9,012 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1710,
+        "triangles": 1146,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 86392
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-017-516172072",
+      "name": "乐购",
+      "nameEn": "Shangcheng 乐购",
+      "category": "civic",
+      "file": "landmarks/hz-mega-shangcheng-017-516172072.glb",
+      "lon": 120.202584,
+      "lat": 30.262069,
+      "baseAltM": 10.37,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "516172072"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 8,514㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (8,514 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "乐购",
+        "officialNameEn": "Shangcheng 乐购",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 516172072"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (8,514 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1590,
+        "triangles": 1086,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 80080
       }
     }
   ]

@@ -14,8 +14,8 @@
   ],
   "buildingCounts": {
     "lod1Total": 6732,
-    "lod2WithLandmarkCutouts": 6523,
-    "landmarkCutoutsExcluded": 209,
+    "lod2WithLandmarkCutouts": 6512,
+    "landmarkCutoutsExcluded": 220,
     "heightInferenceBreakdown": {
       "osm": 42,
       "dsm": 446,
@@ -64,10 +64,10 @@
     },
     "lod2": {
       "file": "buildings/mid.glb",
-      "sha256": "c096c7134c8bfbb5a13ff8a0939da8eaef5ebee69a67d6d71da3b058763ba5f3",
-      "bytes": 23686384,
-      "vertices": 620951,
-      "triangles": 315531,
+      "sha256": "c84e164dd040f9c236d1d47e9253b837103bf8383cab50c940aa79b9c0e4fa6a",
+      "bytes": 23614844,
+      "vertices": 619097,
+      "triangles": 314513,
       "primitives": 17,
       "materialSlots": [
         "mat_glass_curtain_sky",
@@ -91,5 +91,5 @@
       "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
     }
   },
-  "verifiedAt": "2026-12-31T14:39:11Z"
+  "verifiedAt": "2026-12-31T15:14:39Z"
 }

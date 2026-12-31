@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330102-hz-mega-shangcheng-005-1497302780",
+  "slug": "hz-mega-shangcheng-005-1497302780",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/shangcheng",
+  "adcode": "330102",
+  "name": "杭州七堡花园城",
+  "nameEn": "Shangcheng 杭州七堡花园城",
+  "category": "commercial",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.238059,
+    "lat": 30.302414,
+    "baseAltM": 11.68,
+    "yawDeg": 0.0,
+    "cutoutRadiusM": 10.0,
+    "replacesOsmIds": [
+      "1497302780"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "杭州七堡花园城",
+    "officialNameEn": "Shangcheng 杭州七堡花园城",
+    "architecturalHeightM": 22.0,
+    "keyFeaturesVerified": [
+      "大截面单体实测轮廓精修: 1497302780"
+    ],
+    "nightLighting": {
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap (13,800 m²)"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/hz-mega-shangcheng-005-1497302780.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/hz-mega-shangcheng-005-1497302780.glb",
+    "sha256": "ea9f71f21de4953d2ac9b176686587a1a802522cc55fd80b10886991710eb0f1",
+    "bytes": 126984,
+    "vertices": 2857,
+    "triangles": 1742,
+    "primitives": 9,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_facade_retail_podium",
+      "mat_glass_curtain_gold",
+      "mat_glass_clear_structural",
+      "mat_metal_champagne_bronze",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T15:14:39Z"
+  }
+}

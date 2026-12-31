@@ -49,7 +49,7 @@
   "modelArtifact": {
     "file": "landmarks/hangzhou-public-library.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/hangzhou-public-library.glb",
-    "sha256": "2cd4cea8378e65c3bf0b457d5f65b46c72ad5b2d562c660450c06ea34236bb5a",
+    "sha256": "3b5d26fe3a55e5a7cbf97e29b48dc1acbda57a73e3184c3dc8e2326e41a0eda5",
     "bytes": 257812,
     "vertices": 5938,
     "triangles": 4342,
@@ -73,8 +73,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:39:05Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

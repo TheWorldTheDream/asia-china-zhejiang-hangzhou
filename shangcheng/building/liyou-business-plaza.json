@@ -49,7 +49,7 @@
   "modelArtifact": {
     "file": "landmarks/liyou-business-plaza.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/liyou-business-plaza.glb",
-    "sha256": "5aa178cc30619bc4e454deb2d7bb2f990a989ffaf8d08cec4f1adc3eeb6f3241",
+    "sha256": "24f28a743ea1879736bde106590471aa4a72759cbdcca40904f0a81c4b222e04",
     "bytes": 435064,
     "vertices": 10672,
     "triangles": 6270,
@@ -75,8 +75,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:39:05Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

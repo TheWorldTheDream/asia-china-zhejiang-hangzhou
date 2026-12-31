@@ -49,8 +49,8 @@
   "modelArtifact": {
     "file": "landmarks/china-finance-tax-museum.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/china-finance-tax-museum.glb",
-    "sha256": "1d4874083d873c6b596b286b9f715caaf6ed78f7d475001bc2835ce5d6b5195a",
-    "bytes": 387620,
+    "sha256": "791183fe67b874f246ba706a6fca3134be7bb67bd2410d977ee0bfae9d450035",
+    "bytes": 387624,
     "vertices": 9090,
     "triangles": 6716,
     "primitives": 11,
@@ -73,8 +73,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:39:05Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

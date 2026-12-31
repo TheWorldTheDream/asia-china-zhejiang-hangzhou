@@ -50,9 +50,9 @@
   "modelArtifact": {
     "file": "landmarks/silergy-semiconductor-hq.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/binjiang/landmarks/silergy-semiconductor-hq.glb",
-    "sha256": "ed5c10f89f1af70e0243492949bc3d7f2a7eda764374371ed50483350ef2bab0",
-    "bytes": 251252,
-    "vertices": 6962,
+    "sha256": "1fb608f86f40b6e513bb1d5fbc28b7c34317025340f6d9e8b92c3109a14bf077",
+    "bytes": 250844,
+    "vertices": 6945,
     "triangles": 4196,
     "primitives": 12,
     "materialSlots": [
@@ -75,8 +75,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:38:59Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

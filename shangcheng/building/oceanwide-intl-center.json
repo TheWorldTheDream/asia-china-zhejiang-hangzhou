@@ -49,7 +49,7 @@
   "modelArtifact": {
     "file": "landmarks/oceanwide-intl-center.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/oceanwide-intl-center.glb",
-    "sha256": "2b0ed61e80c6996f536cfa271a750742c06dd5fecd7321646bb6699abdf13a82",
+    "sha256": "62ecf0e06e60ec44f19e08af902d512062fabeb5c8c736c8eb9e4fcbf9671692",
     "bytes": 366916,
     "vertices": 8846,
     "triangles": 5330,
@@ -76,8 +76,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:39:05Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

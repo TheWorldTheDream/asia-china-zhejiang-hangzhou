@@ -49,8 +49,8 @@
   "modelArtifact": {
     "file": "landmarks/hu-qing-yu-tang.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/hu-qing-yu-tang.glb",
-    "sha256": "26511fb4ee27620acbbe8acded1d23386c3169421ff87ebda19016059406c2e6",
-    "bytes": 372340,
+    "sha256": "d203123339f7da874410fbd20b9db0a21df5a7236288248f9cdd50f15c114a9d",
+    "bytes": 372344,
     "vertices": 8690,
     "triangles": 6516,
     "primitives": 11,
@@ -73,8 +73,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:39:05Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

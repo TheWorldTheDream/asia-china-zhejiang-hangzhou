@@ -47,7 +47,7 @@
   "modelArtifact": {
     "file": "landmarks/qiantang-bridge-memorial.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xihu/landmarks/qiantang-bridge-memorial.glb",
-    "sha256": "a7bc18e536b1b599e2120169d1ceae5a4d423bcc9b0d51691d21cd9f607db5e7",
+    "sha256": "bcec72e1fd1f7ca9d9bd1d01f0235294380bfed7d842dcd15a3ed1e0d881a6e2",
     "bytes": 187868,
     "vertices": 4130,
     "triangles": 3438,
@@ -71,8 +71,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:39:11Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

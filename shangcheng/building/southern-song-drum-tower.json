@@ -49,8 +49,8 @@
   "modelArtifact": {
     "file": "landmarks/southern-song-drum-tower.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/southern-song-drum-tower.glb",
-    "sha256": "76d686689a6a01e2863d28bd79c86445f3ef878e69fa4fa42e2780e0e491cd06",
-    "bytes": 550164,
+    "sha256": "e56e9dff5d0fc56d988c7fdc7c4a84b36392006b65c79425f7d56d3aadbe5831",
+    "bytes": 550160,
     "vertices": 12596,
     "triangles": 10768,
     "primitives": 13,
@@ -75,8 +75,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:39:05Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

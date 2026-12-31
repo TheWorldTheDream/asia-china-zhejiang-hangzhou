@@ -47,7 +47,7 @@
   "modelArtifact": {
     "file": "landmarks/beishan-xinxin-hotel.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xihu/landmarks/beishan-xinxin-hotel.glb",
-    "sha256": "983a969cb752e9b182f7d86fde387cb83b0a28e3430c645d882661609e7bd470",
+    "sha256": "57e86033e31e896d328cc439728083a61f639440445028c8a198f7ba73a77fa9",
     "bytes": 189724,
     "vertices": 4146,
     "triangles": 3516,
@@ -71,8 +71,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:39:11Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

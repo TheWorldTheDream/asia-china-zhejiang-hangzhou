@@ -1,6 +1,6 @@
 {
   "schemaVersion": "theworld.region/v1",
-  "buildId": "v5-854215f33eea",
+  "buildId": "v5-03de47cc9d2d",
   "id": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
   "name": "杭州市萧山区（钱江世纪城 · 奥体博览城 · 湘湖）",
@@ -82,24 +82,25 @@
   },
   "stats": {
     "buildingsCount": 1976,
-    "buildingsMidCount": 1882,
-    "landmarkCutouts": 94,
-    "landmarksCount": 25,
+    "buildingsMidCount": 1256,
+    "landmarkCutouts": 720,
+    "landmarksCount": 650,
+    "landmarkBuildingsCount": 649,
     "heightSources": {
       "osm": 902,
       "dsm": 21,
       "typology": 1053
     },
     "buildingArchetypes": {
-      "industrial_depot": 28,
-      "residential_balcony_tower": 1161,
-      "modern_curtain_tower": 455,
-      "civic_arena_hub": 7,
-      "academic_campus": 150,
-      "financial_gold_tower": 20,
-      "tech_headquarters": 15,
-      "jiangnan_heritage": 29,
-      "commercial_mall": 17
+      "industrial_depot": 20,
+      "residential_balcony_tower": 742,
+      "modern_curtain_tower": 302,
+      "academic_campus": 138,
+      "jiangnan_heritage": 25,
+      "tech_headquarters": 8,
+      "financial_gold_tower": 10,
+      "commercial_mall": 10,
+      "civic_arena_hub": 1
     },
     "maxBuildingHeightM": 310.0,
     "elevationRangeM": [
@@ -112,7 +113,7 @@
       "water": 609384,
       "roads": 3429904,
       "buildingsLow": 2960440,
-      "buildingsMid": 9896668
+      "buildingsMid": 5548668
     },
     "triangles": {
       "terrainLow": 15470,
@@ -120,7 +121,7 @@
       "water": 18122,
       "roads": 34266,
       "buildingsLow": 31280,
-      "buildingsMid": 132676
+      "buildingsMid": 73798
     }
   },
   "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
@@ -149,5 +150,27 @@
       "url": "https://github.com/theworld-3d/theworld",
       "notes": "Hangzhou Gate, Olympic Big Lotus, Xiaoshan Civic Center, Qiantang Bridge, Xianghu Water Hub."
     }
+  ],
+  "cbdBoxes": [
+    [
+      120.205,
+      30.215,
+      120.262,
+      30.24
+    ],
+    [
+      120.248,
+      30.174,
+      120.278,
+      30.2
+    ]
+  ],
+  "scenicBoxes": [
+    [
+      120.2,
+      30.13,
+      120.246,
+      30.168
+    ]
   ]
 }

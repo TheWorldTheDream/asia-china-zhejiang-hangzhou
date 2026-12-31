@@ -1,6 +1,6 @@
 {
   "schemaVersion": "theworld.region/v1",
-  "buildId": "v5-4dfd31bafb95",
+  "buildId": "v5-6caf02fe4173",
   "id": "asia/china/zhejiang/hangzhou/xihu",
   "adcode": "330106",
   "name": "杭州市西湖区（西湖十景 · 灵隐群山 · 浙大黄龙 · 西溪）",
@@ -82,9 +82,10 @@
   },
   "stats": {
     "buildingsCount": 6732,
-    "buildingsMidCount": 6523,
-    "landmarkCutouts": 209,
-    "landmarksCount": 78,
+    "buildingsMidCount": 6512,
+    "landmarkCutouts": 220,
+    "landmarksCount": 89,
+    "landmarkBuildingsCount": 89,
     "heightSources": {
       "osm": 42,
       "dsm": 446,
@@ -92,13 +93,13 @@
     },
     "buildingArchetypes": {
       "tech_headquarters": 26,
-      "modern_curtain_tower": 1368,
-      "residential_balcony_tower": 3040,
-      "academic_campus": 608,
+      "modern_curtain_tower": 1361,
+      "residential_balcony_tower": 3039,
+      "academic_campus": 606,
       "civic_arena_hub": 17,
       "jiangnan_heritage": 1434,
       "financial_gold_tower": 10,
-      "industrial_depot": 13,
+      "industrial_depot": 12,
       "commercial_mall": 7
     },
     "maxBuildingHeightM": 78.0,
@@ -112,7 +113,7 @@
       "water": 1229748,
       "roads": 3682508,
       "buildingsLow": 9961312,
-      "buildingsMid": 23686384
+      "buildingsMid": 23614844
     },
     "triangles": {
       "terrainLow": 15470,
@@ -120,7 +121,7 @@
       "water": 33240,
       "roads": 36792,
       "buildingsLow": 105147,
-      "buildingsMid": 315531
+      "buildingsMid": 314513
     }
   },
   "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
@@ -149,5 +150,27 @@
       "url": "https://github.com/theworld-3d/theworld",
       "notes": "Hangzhou Gate, Olympic Big Lotus, Xiaoshan Civic Center, Qiantang Bridge, Xianghu Water Hub."
     }
+  ],
+  "cbdBoxes": [
+    [
+      120.118,
+      30.262,
+      120.16,
+      30.292
+    ]
+  ],
+  "scenicBoxes": [
+    [
+      120.082,
+      30.205,
+      120.16,
+      30.265
+    ],
+    [
+      120.062,
+      30.255,
+      120.105,
+      30.285
+    ]
   ]
 }

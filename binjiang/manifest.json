@@ -1,6 +1,6 @@
 {
   "schemaVersion": "theworld.region/v1",
-  "buildId": "v5-80aa45b11ceb",
+  "buildId": "v5-51eef70aad51",
   "id": "asia/china/zhejiang/hangzhou/binjiang",
   "adcode": "330108",
   "name": "杭州市滨江区（国际滨 · 互联网小镇 · 白马湖）",
@@ -82,24 +82,25 @@
   },
   "stats": {
     "buildingsCount": 4000,
-    "buildingsMidCount": 3903,
-    "landmarkCutouts": 97,
-    "landmarksCount": 48,
+    "buildingsMidCount": 3794,
+    "landmarkCutouts": 206,
+    "landmarksCount": 103,
+    "landmarkBuildingsCount": 102,
     "heightSources": {
       "osm": 746,
       "dsm": 2,
       "typology": 3252
     },
     "buildingArchetypes": {
-      "residential_balcony_tower": 2595,
-      "modern_curtain_tower": 875,
+      "residential_balcony_tower": 2525,
+      "modern_curtain_tower": 849,
       "jiangnan_heritage": 25,
-      "academic_campus": 297,
-      "tech_headquarters": 32,
-      "financial_gold_tower": 19,
-      "industrial_depot": 41,
+      "academic_campus": 293,
+      "tech_headquarters": 31,
+      "financial_gold_tower": 18,
+      "industrial_depot": 35,
       "commercial_mall": 10,
-      "civic_arena_hub": 9
+      "civic_arena_hub": 8
     },
     "maxBuildingHeightM": 231.8,
     "elevationRangeM": [
@@ -109,18 +110,18 @@
     "bytes": {
       "terrainLow": 535136,
       "terrainMid": 3773060,
-      "water": 887336,
+      "water": 874624,
       "roads": 3116508,
       "buildingsLow": 7916420,
-      "buildingsMid": 20758548
+      "buildingsMid": 19817208
     },
     "triangles": {
       "terrainLow": 15470,
       "terrainMid": 110322,
-      "water": 27522,
+      "water": 27236,
       "roads": 31132,
       "buildingsLow": 85879,
-      "buildingsMid": 283123
+      "buildingsMid": 269978
     }
   },
   "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
@@ -149,5 +150,33 @@
       "url": "https://github.com/theworld-3d/theworld",
       "notes": "Hangzhou Gate, Olympic Big Lotus, Xiaoshan Civic Center, Qiantang Bridge, Xianghu Water Hub."
     }
+  ],
+  "cbdBoxes": [
+    [
+      120.175,
+      30.185,
+      120.228,
+      30.228
+    ],
+    [
+      120.132,
+      30.175,
+      120.175,
+      30.205
+    ]
+  ],
+  "scenicBoxes": [
+    [
+      120.158,
+      30.148,
+      120.205,
+      30.172
+    ],
+    [
+      120.21,
+      30.175,
+      120.23,
+      30.195
+    ]
   ]
 }

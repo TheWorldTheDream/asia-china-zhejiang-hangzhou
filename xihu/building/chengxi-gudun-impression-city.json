@@ -47,7 +47,7 @@
   "modelArtifact": {
     "file": "landmarks/chengxi-gudun-impression-city.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xihu/landmarks/chengxi-gudun-impression-city.glb",
-    "sha256": "55f25ec14812e9bf07addc7b7c8971416a298ded4b415087021f6426b4cab7ad",
+    "sha256": "7a5d5ea7e6570118a951ef1acce433be3f891aa75c1f2e6430e9dfbbc11f1e80",
     "bytes": 198480,
     "vertices": 4468,
     "triangles": 3274,
@@ -72,8 +72,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:39:11Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

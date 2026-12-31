@@ -49,8 +49,8 @@
   "modelArtifact": {
     "file": "landmarks/yongjin-plaza.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/yongjin-plaza.glb",
-    "sha256": "95d69252e70522fb6f7d162f6ae9d53e24abe1a3fdf057403e63c9f2c309b72e",
-    "bytes": 207300,
+    "sha256": "3973cf2ef39dc2c9ef32fe7d83272e1a7f4192d10e1901cf97e994ebb4b019c7",
+    "bytes": 207296,
     "vertices": 4628,
     "triangles": 3354,
     "primitives": 13,
@@ -75,8 +75,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:39:05Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

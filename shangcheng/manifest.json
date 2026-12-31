@@ -1,6 +1,6 @@
 {
   "schemaVersion": "theworld.region/v1",
-  "buildId": "v5-1bb57dce795b",
+  "buildId": "v5-827ccdd57a90",
   "id": "asia/china/zhejiang/hangzhou/shangcheng",
   "adcode": "330102",
   "name": "杭州市上城区（钱江新城 · 湖滨吴山 · 杭州东站）",
@@ -82,20 +82,21 @@
   },
   "stats": {
     "buildingsCount": 6350,
-    "buildingsMidCount": 6164,
-    "landmarkCutouts": 186,
-    "landmarksCount": 84,
+    "buildingsMidCount": 6091,
+    "landmarkCutouts": 259,
+    "landmarksCount": 121,
+    "landmarkBuildingsCount": 120,
     "heightSources": {
       "osm": 301,
       "dsm": 84,
       "typology": 5965
     },
     "buildingArchetypes": {
-      "modern_curtain_tower": 934,
+      "modern_curtain_tower": 905,
       "commercial_mall": 49,
       "academic_campus": 491,
       "jiangnan_heritage": 70,
-      "residential_balcony_tower": 4459,
+      "residential_balcony_tower": 4415,
       "financial_gold_tower": 32,
       "civic_arena_hub": 12,
       "tech_headquarters": 7,
@@ -109,18 +110,18 @@
     "bytes": {
       "terrainLow": 535140,
       "terrainMid": 3773060,
-      "water": 655644,
+      "water": 652984,
       "roads": 4727112,
       "buildingsLow": 9406252,
-      "buildingsMid": 29740268
+      "buildingsMid": 28981260
     },
     "triangles": {
       "terrainLow": 15470,
       "terrainMid": 110322,
-      "water": 21041,
+      "water": 20982,
       "roads": 47238,
       "buildingsLow": 99299,
-      "buildingsMid": 400288
+      "buildingsMid": 389735
     }
   },
   "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
@@ -149,5 +150,27 @@
       "url": "https://github.com/theworld-3d/theworld",
       "notes": "Hangzhou Gate, Olympic Big Lotus, Xiaoshan Civic Center, Qiantang Bridge, Xianghu Water Hub."
     }
+  ],
+  "cbdBoxes": [
+    [
+      120.196,
+      30.236,
+      120.236,
+      30.268
+    ],
+    [
+      120.158,
+      30.246,
+      120.182,
+      30.272
+    ]
+  ],
+  "scenicBoxes": [
+    [
+      120.156,
+      30.222,
+      120.176,
+      30.25
+    ]
   ]
 }

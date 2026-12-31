@@ -4,9 +4,9 @@
   "adcode": "330106",
   "name": "杭州市西湖区（西湖十景 · 灵隐群山 · 浙大黄龙 · 西溪）",
   "nameEn": "Xihu District, Hangzhou (West Lake World Heritage · Lingyin Hills · ZJU & Huanglong · Xixi)",
-  "updatedAt": "2026-12-31T14:39:11Z",
+  "updatedAt": "2026-12-31T15:14:39Z",
   "summary": {
-    "heroLandmarksCount": 78,
+    "heroLandmarksCount": 89,
     "batchBuildingsCount": 6732
   },
   "landmarks": [
@@ -20,8 +20,8 @@
       "lat": 30.233876,
       "heightM": 71.7,
       "triangles": 15975,
-      "bytes": 757256,
-      "sha256": "f12b6504f94357c346a6ccf85643894673ed59a19db0891ecb3df44def0595bb",
+      "bytes": 757252,
+      "sha256": "500feeb49a9c14faef0d8d41d16373de2a2bef7f0841ddd0af8d673b7ea842f3",
       "nightModes": [
         "daily",
         "asian_games",
@@ -30,7 +30,7 @@
       ],
       "recordFile": "building/leifeng-pagoda.json",
       "glbFile": "landmarks/leifeng-pagoda.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-baochu-pagoda",
@@ -42,8 +42,8 @@
       "lat": 30.263341,
       "heightM": 45.3,
       "triangles": 10044,
-      "bytes": 485536,
-      "sha256": "70101ba19bee6c7b68b7541f0ca9b66f0227f997ef4ef7ac1e46395ea62fee03",
+      "bytes": 485568,
+      "sha256": "09c5d174435f901d35eece7d475157552cbce9a0a2f738538670d879ae19a969",
       "nightModes": [
         "daily",
         "asian_games",
@@ -52,7 +52,7 @@
       ],
       "recordFile": "building/baochu-pagoda.json",
       "glbFile": "landmarks/baochu-pagoda.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-broken-bridge-baidi",
@@ -65,7 +65,7 @@
       "heightM": 11.5,
       "triangles": 13444,
       "bytes": 566736,
-      "sha256": "c2eb665a3ad1026f3248368dfb5f2871beca49f4711600a56738f42107e6c474",
+      "sha256": "0eab79308d61c145695e23180a5bc7b7630c701d33f8501c3bf3a8b0ec217784",
       "nightModes": [
         "daily",
         "asian_games",
@@ -74,7 +74,7 @@
       ],
       "recordFile": "building/broken-bridge-baidi.json",
       "glbFile": "landmarks/broken-bridge-baidi.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-three-pools-mirroring-moon",
@@ -87,7 +87,7 @@
       "heightM": 14.0,
       "triangles": 16819,
       "bytes": 675816,
-      "sha256": "d13399ab5cbf7096b9fbfa7d6ce8ff43c951d86f6ab809c8f5b5869d3ed44392",
+      "sha256": "816bd9d670630120b6e3378d82bdccffac47c26b475441ed2b229766747f9b1b",
       "nightModes": [
         "daily",
         "asian_games",
@@ -96,7 +96,7 @@
       ],
       "recordFile": "building/three-pools-mirroring-moon.json",
       "glbFile": "landmarks/three-pools-mirroring-moon.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-su-causeway-chunxiao",
@@ -109,7 +109,7 @@
       "heightM": 12.0,
       "triangles": 13052,
       "bytes": 540388,
-      "sha256": "db82976041dfe090992403ec38dbd550efc028884d7c4d2dee546f82bc36d80c",
+      "sha256": "4f8d718fa88836bc42161efc0effd11b272e841bb37975f5779e4ea81b09b54a",
       "nightModes": [
         "daily",
         "asian_games",
@@ -118,7 +118,7 @@
       ],
       "recordFile": "building/su-causeway-chunxiao.json",
       "glbFile": "landmarks/su-causeway-chunxiao.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-jixian-water-pavilion",
@@ -131,7 +131,7 @@
       "heightM": 14.5,
       "triangles": 9954,
       "bytes": 420448,
-      "sha256": "3d6269e500942ffc5c447f662e81ee0d116375588c87cb4aa149f12e65821c1d",
+      "sha256": "8b1a098ffb226a7c12259d99b114137eebf3893161e824cd72f86d65f77e39cb",
       "nightModes": [
         "daily",
         "asian_games",
@@ -140,7 +140,7 @@
       ],
       "recordFile": "building/jixian-water-pavilion.json",
       "glbFile": "landmarks/jixian-water-pavilion.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-lingyin-temple-mahavira",
@@ -152,8 +152,8 @@
       "lat": 30.243097,
       "heightM": 33.6,
       "triangles": 14658,
-      "bytes": 757668,
-      "sha256": "9672a6258f7189f204571cefc511f97f07ebb3cc2063c4b638634c234e460954",
+      "bytes": 757672,
+      "sha256": "cee0d2043781de43e21a1fae16759e551a452cacce7998a8ef1e91a2b8fd1b3d",
       "nightModes": [
         "daily",
         "asian_games",
@@ -162,7 +162,7 @@
       ],
       "recordFile": "building/lingyin-temple-mahavira.json",
       "glbFile": "landmarks/lingyin-temple-mahavira.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-huanglong-sports-stadium",
@@ -175,7 +175,7 @@
       "heightM": 90.0,
       "triangles": 13764,
       "bytes": 768468,
-      "sha256": "8780df62ae34c6b3bc61926d35ee3de7208b97f4c8ee506645a07d709210e86e",
+      "sha256": "a629531aeaaeaaa31cf5fb8d19116e871738d7326a514114ad828954abd0e2de",
       "nightModes": [
         "daily",
         "asian_games",
@@ -184,7 +184,7 @@
       ],
       "recordFile": "building/huanglong-sports-stadium.json",
       "glbFile": "landmarks/huanglong-sports-stadium.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-ant-a-space-campus",
@@ -197,7 +197,7 @@
       "heightM": 44.0,
       "triangles": 10575,
       "bytes": 734432,
-      "sha256": "f1400a63d6f8bd8aa968a5e6d21027c2d8d88f99df66ee18299ec7de98ef08c5",
+      "sha256": "c4021b83e2033d0de0c8d3dd83a295bc85338cb73b085fef7c21dd418801200b",
       "nightModes": [
         "daily",
         "asian_games",
@@ -206,7 +206,7 @@
       ],
       "recordFile": "building/ant-a-space-campus.json",
       "glbFile": "landmarks/ant-a-space-campus.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-zju-zijingang-main-axis",
@@ -218,8 +218,8 @@
       "lat": 30.30395,
       "heightM": 54.0,
       "triangles": 9602,
-      "bytes": 566296,
-      "sha256": "64c394f8d8ad74eecc445eaa106c522406bfb59232ff7739fa8f124f867915c4",
+      "bytes": 566312,
+      "sha256": "d6da393e8b4c9ad6b8722193c74d77dfdedea68f0720572709667e0aa14e14f9",
       "nightModes": [
         "daily",
         "asian_games",
@@ -228,7 +228,7 @@
       ],
       "recordFile": "building/zju-zijingang-main-axis.json",
       "glbFile": "landmarks/zju-zijingang-main-axis.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-zju-yuquan-qiushi-hall",
@@ -240,8 +240,8 @@
       "lat": 30.26465,
       "heightM": 28.0,
       "triangles": 9162,
-      "bytes": 489100,
-      "sha256": "58219ccd89e54578c5d309edf0652e6e23f86e4bd8a16d7dc8d18a8fc97cdd95",
+      "bytes": 489116,
+      "sha256": "aba4fd176057fc02f71b4166606013ed326c3f25c1a193417b72770210dcc40f",
       "nightModes": [
         "daily",
         "asian_games",
@@ -250,7 +250,7 @@
       ],
       "recordFile": "building/zju-yuquan-qiushi-hall.json",
       "glbFile": "landmarks/zju-yuquan-qiushi-hall.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-caa-xiangshan-washan",
@@ -263,7 +263,7 @@
       "heightM": 24.0,
       "triangles": 10729,
       "bytes": 676884,
-      "sha256": "4e7979ae3bc3a5773e1df1773146bc975630d7404d11fc13088c6e75a7085024",
+      "sha256": "5e84e5ac307eeebcbe98f7469d9efccfb1d7c7123c44217e5047a9c984db65e7",
       "nightModes": [
         "daily",
         "asian_games",
@@ -272,7 +272,7 @@
       ],
       "recordFile": "building/caa-xiangshan-washan.json",
       "glbFile": "landmarks/caa-xiangshan-washan.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-xixi-wetland-water-village",
@@ -284,8 +284,8 @@
       "lat": 30.26442,
       "heightM": 16.5,
       "triangles": 14590,
-      "bytes": 688684,
-      "sha256": "769f1dd2b5662e62d4bb4a8f72e54feed16ca5c2b08fb57c3b65eef2e331195b",
+      "bytes": 688700,
+      "sha256": "566c9981c578094d47e7f63437d07847bbbba0aa9cc7ddf6b120f27d2f3291c4",
       "nightModes": [
         "daily",
         "asian_games",
@@ -294,7 +294,7 @@
       ],
       "recordFile": "building/xixi-wetland-water-village.json",
       "glbFile": "landmarks/xixi-wetland-water-village.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-zhijiang-cultural-four-halls",
@@ -307,7 +307,7 @@
       "heightM": 34.0,
       "triangles": 13416,
       "bytes": 827532,
-      "sha256": "21fe4faeab050474831d7be4231076b4b94383ac8d9d4149e799d569f2810bee",
+      "sha256": "8577bca64b03ce892417f49a1f705f0760d294f852760a7fd2e36ac8b2e8a003",
       "nightModes": [
         "daily",
         "asian_games",
@@ -316,7 +316,7 @@
       ],
       "recordFile": "building/zhijiang-cultural-four-halls.json",
       "glbFile": "landmarks/zhijiang-cultural-four-halls.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-yuewang-temple",
@@ -329,7 +329,7 @@
       "heightM": 18.0,
       "triangles": 6596,
       "bytes": 377172,
-      "sha256": "232b34198a024b22d431dbcccfd68bb55334540f214dd651871620d89b1d02f8",
+      "sha256": "b7fb06603a6f5083f59987a7c53091702b51a0d4d311a6fcb99b9fc47b90995c",
       "nightModes": [
         "daily",
         "asian_games",
@@ -338,7 +338,7 @@
       ],
       "recordFile": "building/yuewang-temple.json",
       "glbFile": "landmarks/yuewang-temple.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-jingci-nanping-bell",
@@ -351,7 +351,7 @@
       "heightM": 22.0,
       "triangles": 5756,
       "bytes": 313384,
-      "sha256": "ed37aa86098bc64dd987d0fd3c9928b5aaa863bb7cb98f9588cd1429ecc4d084",
+      "sha256": "812b8b54fab81c0d8cf2542ab281f7cab4e944dd07d279a70a3130fa16dc1229",
       "nightModes": [
         "daily",
         "asian_games",
@@ -360,7 +360,7 @@
       ],
       "recordFile": "building/jingci-nanping-bell.json",
       "glbFile": "landmarks/jingci-nanping-bell.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-pinghu-qiuyue-pavilion",
@@ -372,8 +372,8 @@
       "lat": 30.254846,
       "heightM": 14.5,
       "triangles": 2536,
-      "bytes": 138500,
-      "sha256": "a22c2b917cb3bef9d8f9fe884198ceac7b95270910b24b94b7012f4c351db48a",
+      "bytes": 138504,
+      "sha256": "b726885087aaffe63f3c15d12e687aa3db1cf26f8549c737cf8709821caa9c73",
       "nightModes": [
         "daily",
         "asian_games",
@@ -382,7 +382,7 @@
       ],
       "recordFile": "building/pinghu-qiuyue-pavilion.json",
       "glbFile": "landmarks/pinghu-qiuyue-pavilion.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-huagang-jiangzhuang",
@@ -395,7 +395,7 @@
       "heightM": 15.5,
       "triangles": 4696,
       "bytes": 256124,
-      "sha256": "b66cd8831fa6a8fb88081439783a583e4bd28561da793f378b99fd85a3bc8d80",
+      "sha256": "577849f363c467ebb55db469d19907b6131a19b4ac18308c91f845122b9f0ef8",
       "nightModes": [
         "daily",
         "asian_games",
@@ -404,7 +404,7 @@
       ],
       "recordFile": "building/huagang-jiangzhuang.json",
       "glbFile": "landmarks/huagang-jiangzhuang.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-zhejiang-museum-wenlange",
@@ -416,8 +416,8 @@
       "lat": 30.253325,
       "heightM": 18.5,
       "triangles": 3516,
-      "bytes": 189708,
-      "sha256": "18133b8454cd1caf0d8fbb6e3ed42ce7e529c1e1d1f45886086ec38fcd911353",
+      "bytes": 189712,
+      "sha256": "d2480bcef5485306c5e27f559c0e47a2952234efa0af5595cbcae7712cff116b",
       "nightModes": [
         "daily",
         "asian_games",
@@ -426,7 +426,7 @@
       ],
       "recordFile": "building/zhejiang-museum-wenlange.json",
       "glbFile": "landmarks/zhejiang-museum-wenlange.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-xiling-seal-society",
@@ -438,8 +438,8 @@
       "lat": 30.253057,
       "heightM": 16.0,
       "triangles": 5564,
-      "bytes": 270936,
-      "sha256": "737e8bd3cad4b2e9e272b2bb7df36b7eee02c7460787b22260f75714628a3991",
+      "bytes": 270932,
+      "sha256": "a5f83f2a09bd3bed8b9c8ca12dbe92525940d52c0d0ef61c3c99372b8f8f1691",
       "nightModes": [
         "daily",
         "asian_games",
@@ -448,7 +448,7 @@
       ],
       "recordFile": "building/xiling-seal-society.json",
       "glbFile": "landmarks/xiling-seal-society.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-mid-lake-pavilion-huxinting",
@@ -460,8 +460,8 @@
       "lat": 30.248587,
       "heightM": 13.5,
       "triangles": 2496,
-      "bytes": 135472,
-      "sha256": "6de8965b6c9530da2fe26628ffb210119bf1daf6bf62a09e80700f2f6b409b51",
+      "bytes": 135476,
+      "sha256": "bf8e2cebf700a7179c4762e24eb2fc6420fe43748327dcf44746a748035ef883",
       "nightModes": [
         "daily",
         "asian_games",
@@ -470,7 +470,7 @@
       ],
       "recordFile": "building/mid-lake-pavilion-huxinting.json",
       "glbFile": "landmarks/mid-lake-pavilion-huxinting.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-liuhe-pagoda",
@@ -482,8 +482,8 @@
       "lat": 30.198329,
       "heightM": 59.9,
       "triangles": 6564,
-      "bytes": 311052,
-      "sha256": "80db1c387045702d9ec6f3864e47af17e055a2e1063ee0754424f2f12aad357c",
+      "bytes": 311056,
+      "sha256": "b37e63d7a1fb3229db4f9352ff07d6c5bf447527e850c915973cee3aaf4c742f",
       "nightModes": [
         "daily",
         "asian_games",
@@ -492,7 +492,7 @@
       ],
       "recordFile": "building/liuhe-pagoda.json",
       "glbFile": "landmarks/liuhe-pagoda.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-lingshun-caishen-temple",
@@ -504,8 +504,8 @@
       "lat": 30.247913,
       "heightM": 21.0,
       "triangles": 3476,
-      "bytes": 184832,
-      "sha256": "8dda7e348ebaa868403eeb67c8aa8329a910884e82cff6bb37ab48beb1053402",
+      "bytes": 184836,
+      "sha256": "328f0b34d1afab805270b872c693d994620d0e3c119291bac867b7f6134c50e1",
       "nightModes": [
         "daily",
         "asian_games",
@@ -514,7 +514,7 @@
       ],
       "recordFile": "building/lingshun-caishen-temple.json",
       "glbFile": "landmarks/lingshun-caishen-temple.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-baopu-taoist-temple",
@@ -526,8 +526,8 @@
       "lat": 30.262153,
       "heightM": 18.0,
       "triangles": 3476,
-      "bytes": 184820,
-      "sha256": "53680696ea9ee30158dd091ea6e496ef569390df31ba2d5292b06a176a88668d",
+      "bytes": 184824,
+      "sha256": "095da497cc040132816c844e68d98d215d5251c349e00c6c95427d935ea0cd47",
       "nightModes": [
         "daily",
         "asian_games",
@@ -536,7 +536,7 @@
       ],
       "recordFile": "building/baopu-taoist-temple.json",
       "glbFile": "landmarks/baopu-taoist-temple.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-constitution-history-museum",
@@ -549,7 +549,7 @@
       "heightM": 16.0,
       "triangles": 3476,
       "bytes": 186680,
-      "sha256": "3e370d784894edeaf15cb7dcb199a391930b18cce98ce773b048f506311297a0",
+      "sha256": "6f3e8dbda29030692c45ff04f7359e018d83fab3785f78209590644da72f3688",
       "nightModes": [
         "daily",
         "asian_games",
@@ -558,7 +558,7 @@
       ],
       "recordFile": "building/constitution-history-museum.json",
       "glbFile": "landmarks/constitution-history-museum.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-beishan-xinxin-hotel",
@@ -571,7 +571,7 @@
       "heightM": 22.0,
       "triangles": 3516,
       "bytes": 189724,
-      "sha256": "983a969cb752e9b182f7d86fde387cb83b0a28e3430c645d882661609e7bd470",
+      "sha256": "57e86033e31e896d328cc439728083a61f639440445028c8a198f7ba73a77fa9",
       "nightModes": [
         "daily",
         "asian_games",
@@ -580,7 +580,7 @@
       ],
       "recordFile": "building/beishan-xinxin-hotel.json",
       "glbFile": "landmarks/beishan-xinxin-hotel.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-qiantang-bridge-memorial",
@@ -593,7 +593,7 @@
       "heightM": 18.5,
       "triangles": 3438,
       "bytes": 187868,
-      "sha256": "a7bc18e536b1b599e2120169d1ceae5a4d423bcc9b0d51691d21cd9f607db5e7",
+      "sha256": "bcec72e1fd1f7ca9d9bd1d01f0235294380bfed7d842dcd15a3ed1e0d881a6e2",
       "nightModes": [
         "daily",
         "asian_games",
@@ -602,7 +602,7 @@
       ],
       "recordFile": "building/qiantang-bridge-memorial.json",
       "glbFile": "landmarks/qiantang-bridge-memorial.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-zhejiang-art-museum",
@@ -615,7 +615,7 @@
       "heightM": 28.0,
       "triangles": 4046,
       "bytes": 234012,
-      "sha256": "742f972f0020f8e65c83688e806fa2b173ed82bf3fe3de4b25d15ac31773a367",
+      "sha256": "83d5da7d843e679941244fdc1b992a02a86c718473d5637ec748c78ab363067a",
       "nightModes": [
         "daily",
         "asian_games",
@@ -624,7 +624,7 @@
       ],
       "recordFile": "building/zhejiang-art-museum.json",
       "glbFile": "landmarks/zhejiang-art-museum.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-china-wetland-museum",
@@ -637,7 +637,7 @@
       "heightM": 32.0,
       "triangles": 4854,
       "bytes": 280632,
-      "sha256": "796a2bd007094a36493ed36a68c1b30e6493d233864d952683d2200d036eefca",
+      "sha256": "08fe76b958cf9c70dadbd7c7b9fe1c75211fc06a826345a758c2fa85f59c16d4",
       "nightModes": [
         "daily",
         "asian_games",
@@ -646,7 +646,7 @@
       ],
       "recordFile": "building/china-wetland-museum.json",
       "glbFile": "landmarks/china-wetland-museum.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-zhejiang-library-shuguang",
@@ -659,7 +659,7 @@
       "heightM": 34.0,
       "triangles": 4454,
       "bytes": 265032,
-      "sha256": "2f4a8323087d1bd4fe522846e92979cdac2e0be4a9b4ae44d62efd22b214fa1f",
+      "sha256": "85b9f314629311db9276232f999ef9fb1ed068fbd00a2d843da26dcb1bfc1a65",
       "nightModes": [
         "daily",
         "asian_games",
@@ -668,7 +668,7 @@
       ],
       "recordFile": "building/zhejiang-library-shuguang.json",
       "glbFile": "landmarks/zhejiang-library-shuguang.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-zhejiang-peoples-great-hall",
@@ -681,7 +681,7 @@
       "heightM": 38.0,
       "triangles": 4542,
       "bytes": 256960,
-      "sha256": "183a40957be2017b4e4ea86edad42bc878b8a1ebb8f89519472046f6216ff2cf",
+      "sha256": "3d109ee1309d230f534d02f15a6ca9b94dc11e93e23efcd67ad028fbd5677dd3",
       "nightModes": [
         "daily",
         "asian_games",
@@ -690,7 +690,7 @@
       ],
       "recordFile": "building/zhejiang-peoples-great-hall.json",
       "glbFile": "landmarks/zhejiang-peoples-great-hall.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-zhejiang-song-dance-theatre",
@@ -703,7 +703,7 @@
       "heightM": 28.0,
       "triangles": 3670,
       "bytes": 205512,
-      "sha256": "2ae596d70817195b4882af0883078d477f1238d299031bf13c7a5b76de03f538",
+      "sha256": "624852f5ea4bc9ec8fcd02d647e80ce242fa3b5a4fdf095e48201c5bf4866cb0",
       "nightModes": [
         "daily",
         "asian_games",
@@ -712,7 +712,7 @@
       ],
       "recordFile": "building/zhejiang-song-dance-theatre.json",
       "glbFile": "landmarks/zhejiang-song-dance-theatre.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-huanglong-indoor-arena",
@@ -725,7 +725,7 @@
       "heightM": 36.0,
       "triangles": 4438,
       "bytes": 263796,
-      "sha256": "69bc7a42ecb8c8d9f540d23fee70eebab3f09693636ff12bffc82ea76b2f9972",
+      "sha256": "39df4adf079b39b813543027fd1f30320f6dde47f217a1536d8d6123e4a82423",
       "nightModes": [
         "daily",
         "asian_games",
@@ -734,7 +734,7 @@
       ],
       "recordFile": "building/huanglong-indoor-arena.json",
       "glbFile": "landmarks/huanglong-indoor-arena.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-huanglong-aquatics-center",
@@ -747,7 +747,7 @@
       "heightM": 32.0,
       "triangles": 4222,
       "bytes": 247432,
-      "sha256": "006d377619bfb931973445f79ead190bf5d14d3e6cdbef01b1c59cc7994da330",
+      "sha256": "b33622e123b0707564096f49400a4dff03fec1bf97b01138c1a57a5f37d06af4",
       "nightModes": [
         "daily",
         "asian_games",
@@ -756,7 +756,7 @@
       ],
       "recordFile": "building/huanglong-aquatics-center.json",
       "glbFile": "landmarks/huanglong-aquatics-center.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-euro-america-center-eac",
@@ -769,7 +769,7 @@
       "heightM": 88.0,
       "triangles": 5590,
       "bytes": 383696,
-      "sha256": "7be17a131bd992bc081172a74c9c1bd0ea7c2e6226b65b4cf3e62dc8ffa1c6c0",
+      "sha256": "d0cfaeaa59275dd3d21967017b8ecdd4ab4be5fb10d26c7e89a6d7e969da8490",
       "nightModes": [
         "daily",
         "asian_games",
@@ -778,7 +778,7 @@
       ],
       "recordFile": "building/euro-america-center-eac.json",
       "glbFile": "landmarks/euro-america-center-eac.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-world-trade-center-zhejiang",
@@ -791,7 +791,7 @@
       "heightM": 96.0,
       "triangles": 6310,
       "bytes": 436860,
-      "sha256": "b649226af8d0b61b8d840137597e109e74ca55106aee126dd5e28e40a68a8e05",
+      "sha256": "2af254969385afd2cab9d94fdd281ca3bc1d471b565fcca8dd61447e6eb30713",
       "nightModes": [
         "daily",
         "asian_games",
@@ -800,7 +800,7 @@
       ],
       "recordFile": "building/world-trade-center-zhejiang.json",
       "glbFile": "landmarks/world-trade-center-zhejiang.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-dragon-hotel-hangzhou",
@@ -813,7 +813,7 @@
       "heightM": 68.0,
       "triangles": 3724,
       "bytes": 246928,
-      "sha256": "f649220befd1a3d1e3f4ed9548b0e984c09a1aa67447b1a413530ad9da39c6c4",
+      "sha256": "9501088f30a1935bee1172b3a064d23957ce0417e595826b0faaa3cf480f0d4d",
       "nightModes": [
         "daily",
         "asian_games",
@@ -822,7 +822,7 @@
       ],
       "recordFile": "building/dragon-hotel-hangzhou.json",
       "glbFile": "landmarks/dragon-hotel-hangzhou.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-longfor-xixi-paradise-walk",
@@ -834,8 +834,8 @@
       "lat": 30.296087,
       "heightM": 42.0,
       "triangles": 3474,
-      "bytes": 215200,
-      "sha256": "17048a1545db2392b936e497a366377f27d2efeb1734aa885d3cfc6218a15de5",
+      "bytes": 215204,
+      "sha256": "101a8f954e2c3df94c0f8e6cdc3f08b114990e9f1ca95fc63daa0b9ecffc4256",
       "nightModes": [
         "daily",
         "asian_games",
@@ -844,7 +844,7 @@
       ],
       "recordFile": "building/longfor-xixi-paradise-walk.json",
       "glbFile": "landmarks/longfor-xixi-paradise-walk.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-chengxi-gudun-impression-city",
@@ -857,7 +857,7 @@
       "heightM": 36.0,
       "triangles": 3274,
       "bytes": 198480,
-      "sha256": "55f25ec14812e9bf07addc7b7c8971416a298ded4b415087021f6426b4cab7ad",
+      "sha256": "7a5d5ea7e6570118a951ef1acce433be3f891aa75c1f2e6430e9dfbbc11f1e80",
       "nightModes": [
         "daily",
         "asian_games",
@@ -866,7 +866,7 @@
       ],
       "recordFile": "building/chengxi-gudun-impression-city.json",
       "glbFile": "landmarks/chengxi-gudun-impression-city.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-chengxi-xicheng-plaza",
@@ -878,8 +878,8 @@
       "lat": 30.282753,
       "heightM": 34.0,
       "triangles": 3234,
-      "bytes": 195376,
-      "sha256": "241db670fa653baf38abd5bb43a93a6f5515f63d3de6fb17d85329a28b37677e",
+      "bytes": 195380,
+      "sha256": "5f0a65b6fa260573475a7018921fa8276e4805702a6261f5b0db84c273a80292",
       "nightModes": [
         "daily",
         "asian_games",
@@ -888,7 +888,7 @@
       ],
       "recordFile": "building/chengxi-xicheng-plaza.json",
       "glbFile": "landmarks/chengxi-xicheng-plaza.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-zhejiang-hospital-lingyin",
@@ -900,8 +900,8 @@
       "lat": 30.250592,
       "heightM": 32.0,
       "triangles": 2556,
-      "bytes": 164856,
-      "sha256": "e48d952a7e5d809bf3d3af9fe6d20b1d1de479cc627b0c12aeb04c56ee964b57",
+      "bytes": 164860,
+      "sha256": "b13a344f65613b16de64a029d027f43a282517e455c808fee0c78f932803e2b5",
       "nightModes": [
         "daily",
         "asian_games",
@@ -910,7 +910,7 @@
       ],
       "recordFile": "building/zhejiang-hospital-lingyin.json",
       "glbFile": "landmarks/zhejiang-hospital-lingyin.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-tongde-hospital-zhejiang",
@@ -923,7 +923,7 @@
       "heightM": 46.0,
       "triangles": 3170,
       "bytes": 208772,
-      "sha256": "6bf9fe829a12ada4b4fba26f6ab50229363f3403b06ba1013bddeea428de3340",
+      "sha256": "2f9c322c5bdc51f1ed2d9f71ef8f92e630c18086758f9e3004940e331feba26a",
       "nightModes": [
         "daily",
         "asian_games",
@@ -932,7 +932,7 @@
       ],
       "recordFile": "building/tongde-hospital-zhejiang.json",
       "glbFile": "landmarks/tongde-hospital-zhejiang.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-zhongshan-hospital-zhejiang",
@@ -945,7 +945,7 @@
       "heightM": 44.0,
       "triangles": 2316,
       "bytes": 146568,
-      "sha256": "46f4775791e4581837aebc14ea6a1a4b25e7f00d5fd428a4d4757572a6c01cb1",
+      "sha256": "30c82a5968da76a73140e2b9ebeb85ba961e4f296cb8f2a68f56366d9a92edc7",
       "nightModes": [
         "daily",
         "asian_games",
@@ -954,7 +954,7 @@
       ],
       "recordFile": "building/zhongshan-hospital-zhejiang.json",
       "glbFile": "landmarks/zhongshan-hospital-zhejiang.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-wensan-digital-plaza",
@@ -967,7 +967,7 @@
       "heightM": 68.0,
       "triangles": 5053,
       "bytes": 350720,
-      "sha256": "ec88112e19e84091ceef012b282aa58db7738b671d1b3dafa650e1bf433d3d4a",
+      "sha256": "13132bc6e235b2280e8b56b3a0d29cc971e66c2920bc413e42f945ce1f050fd5",
       "nightModes": [
         "daily",
         "asian_games",
@@ -976,7 +976,7 @@
       ],
       "recordFile": "building/wensan-digital-plaza.json",
       "glbFile": "landmarks/wensan-digital-plaza.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-eastern-software-park-hq",
@@ -989,7 +989,7 @@
       "heightM": 56.0,
       "triangles": 5273,
       "bytes": 367428,
-      "sha256": "f27ebe95d792be0968779ee3037decf981b6283a26d889815bcbb8da6afdb895",
+      "sha256": "56322eb9dffba31c99a0558705897a5897b20b007c57afc299cede36f73ee579",
       "nightModes": [
         "daily",
         "asian_games",
@@ -998,7 +998,7 @@
       ],
       "recordFile": "building/eastern-software-park-hq.json",
       "glbFile": "landmarks/eastern-software-park-hq.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-paradise-software-park-hq",
@@ -1010,8 +1010,8 @@
       "lat": 30.291964,
       "heightM": 54.0,
       "triangles": 4893,
-      "bytes": 338548,
-      "sha256": "254b3136f368b871505f5aaa97cee444d1a0eeea093b7c3c7c03755b9425491a",
+      "bytes": 338552,
+      "sha256": "d2ec3857422e5097243ea21c1bc5d4919ddfa5e11bdf9c2f4c01b66a10f94e0d",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1020,7 +1020,7 @@
       ],
       "recordFile": "building/paradise-software-park-hq.json",
       "glbFile": "landmarks/paradise-software-park-hq.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-zju-school-of-medicine",
@@ -1032,8 +1032,8 @@
       "lat": 30.298507,
       "heightM": 42.0,
       "triangles": 3036,
-      "bytes": 201304,
-      "sha256": "fd04abb3c92dfe177e765346fa944cbacf161635d1e45204e360223b3cf465f9",
+      "bytes": 201308,
+      "sha256": "f2c60e5af7d78a2c2075302acb02d89ccbf054992fb0d7d38d216f746fc82b36",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1042,7 +1042,7 @@
       ],
       "recordFile": "building/zju-school-of-medicine.json",
       "glbFile": "landmarks/zju-school-of-medicine.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-zju-art-archaeology-museum",
@@ -1055,7 +1055,7 @@
       "heightM": 28.0,
       "triangles": 4638,
       "bytes": 264252,
-      "sha256": "0b2e576baf7fceefd2e4ec01d777988a75efceccba7a3c8340e100b6da78a9d9",
+      "sha256": "6876a3d5587206885b6bca5bb73d542c934dc3d5e2e9c4a7b487e66bf131ac4c",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1064,7 +1064,7 @@
       ],
       "recordFile": "building/zju-art-archaeology-museum.json",
       "glbFile": "landmarks/zju-art-archaeology-museum.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-zju-yuquan-main-library",
@@ -1077,7 +1077,7 @@
       "heightM": 36.0,
       "triangles": 3926,
       "bytes": 224904,
-      "sha256": "8dcb5d2779d9b6d1d7eed4fbd342fb02e32c44066e52a10e223734242061d1e2",
+      "sha256": "13c354ebd937de58875c82dadcb828f72eef9764062d7578e3cec3c3484367d9",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1086,7 +1086,7 @@
       ],
       "recordFile": "building/zju-yuquan-main-library.json",
       "glbFile": "landmarks/zju-yuquan-main-library.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-zju-xixi-academic-tower",
@@ -1099,7 +1099,7 @@
       "heightM": 46.0,
       "triangles": 3290,
       "bytes": 217896,
-      "sha256": "28a047f67b3dc0ac7274bb5020b1e94e313042d3aa8e5ffb8b71fce64527b0a9",
+      "sha256": "c5e7c480ce137b60ee39f0500348377a3b4b8d6b404e2e407e84608cd9948be0",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1108,7 +1108,7 @@
       ],
       "recordFile": "building/zju-xixi-academic-tower.json",
       "glbFile": "landmarks/zju-xixi-academic-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-sheraton-xixi-wetland-resort",
@@ -1121,7 +1121,7 @@
       "heightM": 34.0,
       "triangles": 5133,
       "bytes": 356780,
-      "sha256": "b3135969c3ac94cd843df3dd556e9b2c31765dd2184a7347da292b209490b05c",
+      "sha256": "ad2597e17e775b13f49a2a7191a7dd38d3a495916a0ae25878447402ba035850",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1130,7 +1130,7 @@
       ],
       "recordFile": "building/sheraton-xixi-wetland-resort.json",
       "glbFile": "landmarks/sheraton-xixi-wetland-resort.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-four-seasons-west-lake",
@@ -1143,7 +1143,7 @@
       "heightM": 18.0,
       "triangles": 6756,
       "bytes": 389384,
-      "sha256": "28573b9ee290e9988961037fc17de1477e62cd88697a6cf4099a4c6617599275",
+      "sha256": "624084098edf2f81310fd9879aed17e9a9a5ca46c21cf0a89532f280a5f015aa",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1152,7 +1152,7 @@
       ],
       "recordFile": "building/four-seasons-west-lake.json",
       "glbFile": "landmarks/four-seasons-west-lake.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-shangri-la-hotel-hangzhou",
@@ -1165,7 +1165,7 @@
       "heightM": 34.0,
       "triangles": 5093,
       "bytes": 353772,
-      "sha256": "658067d1915bcbb6208de5c81a98b38e0b8c4069384aa413eec65a2c9b3ef863",
+      "sha256": "965cfb79b09c14d718f09f5a00d79edc0a20c715c267cf29c83ca14350faf58b",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1174,7 +1174,7 @@
       ],
       "recordFile": "building/shangri-la-hotel-hangzhou.json",
       "glbFile": "landmarks/shangri-la-hotel-hangzhou.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-huagang-hnair-resort",
@@ -1187,7 +1187,7 @@
       "heightM": 22.0,
       "triangles": 6756,
       "bytes": 389364,
-      "sha256": "7a1b2acef3f2fb6765bf19e0429380e9f3b81ee4d6993b28bb195cbbc3ac215a",
+      "sha256": "0852c6ac8c9995844a0d4824a4ca65ea5605744aa2aca3a1bb289a6af43d96ab",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1196,7 +1196,7 @@
       ],
       "recordFile": "building/huagang-hnair-resort.json",
       "glbFile": "landmarks/huagang-hnair-resort.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-internet-finance-tower",
@@ -1209,7 +1209,7 @@
       "heightM": 76.0,
       "triangles": 4244,
       "bytes": 286384,
-      "sha256": "1b975c3a2b769271c4a66b9a25586b71e5fae5030c0fedd7d8431cf388f2b615",
+      "sha256": "896d95571bb30838868f9878ebd7cc0a398901f15d4c5590d4c6012608ed23de",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1218,7 +1218,7 @@
       ],
       "recordFile": "building/internet-finance-tower.json",
       "glbFile": "landmarks/internet-finance-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-yunzhou-intl-center",
@@ -1231,7 +1231,7 @@
       "heightM": 72.0,
       "triangles": 5870,
       "bytes": 403384,
-      "sha256": "a9acb76cc801b0f0214602acb3504fb461357b581010995f3ab9683f9e35a7db",
+      "sha256": "c6702ebad3128ab1635fff88650c14885b5a59eba4a8d9d7dd53c7cf586359de",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1240,7 +1240,7 @@
       ],
       "recordFile": "building/yunzhou-intl-center.json",
       "glbFile": "landmarks/yunzhou-intl-center.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-lianhua-business-center",
@@ -1253,7 +1253,7 @@
       "heightM": 64.0,
       "triangles": 5750,
       "bytes": 394308,
-      "sha256": "c55787000d7e7d4e5c2840009d8e50b4e67e73f45d38cc7c71e1fe2cdca0230e",
+      "sha256": "36faec1938ed4af54d862db6e4ef55cac75f1cd95f399a2f4d9c6b0d6183fb36",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1262,7 +1262,7 @@
       ],
       "recordFile": "building/lianhua-business-center.json",
       "glbFile": "landmarks/lianhua-business-center.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-huanglong-intl-center",
@@ -1275,7 +1275,7 @@
       "heightM": 78.0,
       "triangles": 6030,
       "bytes": 415560,
-      "sha256": "9d757e8329c13a1ca979386890fba2a9e55158140124d2b87ff26aa4c9cbfc46",
+      "sha256": "59ab5325cbf0fc9d432109bb22480121bc1f10620767adfee144d0915c26cc4b",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1284,7 +1284,7 @@
       ],
       "recordFile": "building/huanglong-intl-center.json",
       "glbFile": "landmarks/huanglong-intl-center.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-huaxing-times-plaza",
@@ -1297,7 +1297,7 @@
       "heightM": 72.0,
       "triangles": 5670,
       "bytes": 389780,
-      "sha256": "65072443490a4f0f081ab349fbca7d7280e3bf757181cfb97225bdf82b3601e3",
+      "sha256": "ca4f35f88658f30c4031ff0bc01039ff23384bf0f176214b80c6d625452d1c5f",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1306,7 +1306,7 @@
       ],
       "recordFile": "building/huaxing-times-plaza.json",
       "glbFile": "landmarks/huaxing-times-plaza.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-huanglong-vanke-klab",
@@ -1319,7 +1319,7 @@
       "heightM": 58.0,
       "triangles": 5793,
       "bytes": 406944,
-      "sha256": "51700e6c5e743e7ace080c88c1ba153935cdab3038955b20b376ffc760b2951d",
+      "sha256": "58e8f320f628c8c06b58311ad9337f28590e657d92e2ff1c5f03fbcf2b56dc31",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1328,7 +1328,7 @@
       ],
       "recordFile": "building/huanglong-vanke-klab.json",
       "glbFile": "landmarks/huanglong-vanke-klab.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-baihua-arts-center",
@@ -1341,7 +1341,7 @@
       "heightM": 30.0,
       "triangles": 4222,
       "bytes": 247384,
-      "sha256": "3a38fdf1825f9329ccd9701714c384c15e5bacee5ba2d000a4f0e09501a0104c",
+      "sha256": "d5f3573259938f56e5166a53e550b2df6440f09c0b17f2ba3dcf3e66f8e2a053",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1350,7 +1350,7 @@
       ],
       "recordFile": "building/baihua-arts-center.json",
       "glbFile": "landmarks/baihua-arts-center.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-xihu-district-gymnasium",
@@ -1363,7 +1363,7 @@
       "heightM": 28.0,
       "triangles": 3830,
       "bytes": 217632,
-      "sha256": "9359f255256ac7508aab6a3c2b5a051a1a5419b3702ab2b23b0ca90cf11934e1",
+      "sha256": "16f21a0a07a875a2b87e1302c8943ab96104bb3290dc37dce2235d0c2de8f465",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1372,7 +1372,7 @@
       ],
       "recordFile": "building/xihu-district-gymnasium.json",
       "glbFile": "landmarks/xihu-district-gymnasium.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-huanglong-century-plaza",
@@ -1385,7 +1385,7 @@
       "heightM": 68.0,
       "triangles": 4860,
       "bytes": 346372,
-      "sha256": "13fe9233953a38760afb9ce1afc2b2f1e7664b6f4c2445a40916be8efbe7b8be",
+      "sha256": "b0902852636393782cfd5206c510da7b55a6e74d030d57e7b4130a1b56c9f87c",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1394,7 +1394,7 @@
       ],
       "recordFile": "building/huanglong-century-plaza.json",
       "glbFile": "landmarks/huanglong-century-plaza.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-zijin-plaza-tower",
@@ -1407,7 +1407,7 @@
       "heightM": 74.0,
       "triangles": 3730,
       "bytes": 251268,
-      "sha256": "1a285abdf5e47205c5ec30f5e81056eb29d9958e7ff7f54c7a15a136bd6aa57e",
+      "sha256": "4434bbc383385384054c9d424c8fc692a087ab517a56bf429de97d678ebbb0ac",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1416,7 +1416,7 @@
       ],
       "recordFile": "building/zijin-plaza-tower.json",
       "glbFile": "landmarks/zijin-plaza-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-huanglong-times-square",
@@ -1429,7 +1429,7 @@
       "heightM": 76.0,
       "triangles": 5830,
       "bytes": 400368,
-      "sha256": "526bd3d6ee5cd79613fd20afab9ef700c37c761da41d8a804eba6297460299ab",
+      "sha256": "17143394244cd1a23fdb66968fd322ee3b2951612a95e7e7a79d09db7b3f7026",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1438,7 +1438,7 @@
       ],
       "recordFile": "building/huanglong-times-square.json",
       "glbFile": "landmarks/huanglong-times-square.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-zheshang-wealth-center",
@@ -1451,7 +1451,7 @@
       "heightM": 82.0,
       "triangles": 5750,
       "bytes": 394304,
-      "sha256": "3890a372d4b4e676a9c056fdd0e8530ddddea36b3d8c2f26a73a48b90ff9d664",
+      "sha256": "2d664ba5475404e68339d3a48c9ed0d96345aac4b5771c0c944a320e56103753",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1460,7 +1460,7 @@
       ],
       "recordFile": "building/zheshang-wealth-center.json",
       "glbFile": "landmarks/zheshang-wealth-center.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-xihu-intl-tech-plaza",
@@ -1473,7 +1473,7 @@
       "heightM": 52.0,
       "triangles": 4893,
       "bytes": 338540,
-      "sha256": "9648f6729aa15e686ee19dc546009044e671591db872e1ddfc05db6c4666f569",
+      "sha256": "3767b60c5caef052bf4b8481eafab2e99ab6bae294ee47821c2abb6816faa2ad",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1482,7 +1482,7 @@
       ],
       "recordFile": "building/xihu-intl-tech-plaza.json",
       "glbFile": "landmarks/xihu-intl-tech-plaza.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-ego-digital-plaza",
@@ -1495,7 +1495,7 @@
       "heightM": 48.0,
       "triangles": 5093,
       "bytes": 353760,
-      "sha256": "aebcf880f71c354e1c865ccd1a4c67c965ad8704091628ae3288f63f6c94352e",
+      "sha256": "6e504def81dda68cc1ac4e8c281a8fb0d23a8c08c58aec3da7ad246c6bfdc4bc",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1504,7 +1504,7 @@
       ],
       "recordFile": "building/ego-digital-plaza.json",
       "glbFile": "landmarks/ego-digital-plaza.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-guangyinghui-commercial",
@@ -1516,8 +1516,8 @@
       "lat": 30.272476,
       "heightM": 36.0,
       "triangles": 2794,
-      "bytes": 161960,
-      "sha256": "70fa6a181c56709f71bfac01f12f6188387e62209d26f5c0e44ed57670cd2b76",
+      "bytes": 161964,
+      "sha256": "73b4ccc0782b93c9d75a66248a147bcbd49c5b807e63a0f4d7a3499098d888ae",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1526,7 +1526,7 @@
       ],
       "recordFile": "building/guangyinghui-commercial.json",
       "glbFile": "landmarks/guangyinghui-commercial.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-lanhai-times-intl-tower",
@@ -1539,7 +1539,7 @@
       "heightM": 68.0,
       "triangles": 5284,
       "bytes": 367936,
-      "sha256": "f15c14f90cca591e37ee92bcd5d62cfab8db1733b7de1c85bc5922dae1188ce6",
+      "sha256": "323890095ab53c2b04e40578b09fda18b0583a21164f5ecd19068a9046836f4a",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1548,7 +1548,7 @@
       ],
       "recordFile": "building/lanhai-times-intl-tower.json",
       "glbFile": "landmarks/lanhai-times-intl-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-huaxing-development-tower",
@@ -1561,7 +1561,7 @@
       "heightM": 64.0,
       "triangles": 5110,
       "bytes": 347224,
-      "sha256": "4829977cb700aaf6954e01e5847ec8a66d26bc0d4bd93a18d61b75286552e8dc",
+      "sha256": "c0573b7d404640d33478a5f970b5e7eda41f8d2f91811b3b94ac1feb6c2d67ab",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1570,7 +1570,7 @@
       ],
       "recordFile": "building/huaxing-development-tower.json",
       "glbFile": "landmarks/huaxing-development-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-zhejiang-radio-tv-center",
@@ -1583,7 +1583,7 @@
       "heightM": 74.0,
       "triangles": 4100,
       "bytes": 288676,
-      "sha256": "29f47e2d49361bb262f6234684d82469c25d02b5eaae12ef6f110a8fa4c8bc9d",
+      "sha256": "317d2a3fd579ce5f3664ea26b4b4ea8c17826b36e873fd553b0bd418f879c3d1",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1592,7 +1592,7 @@
       ],
       "recordFile": "building/zhejiang-radio-tv-center.json",
       "glbFile": "landmarks/zhejiang-radio-tv-center.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-mylike-commercial-tower",
@@ -1605,7 +1605,7 @@
       "heightM": 66.0,
       "triangles": 4724,
       "bytes": 322920,
-      "sha256": "573b2badcf03b394bf252d96331b551680c38c09ec71ede1b925382e4530bffc",
+      "sha256": "603ab2505101ec9728a309774e9b1428bdcf2cf172237b3159082133d77f051c",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1614,7 +1614,7 @@
       ],
       "recordFile": "building/mylike-commercial-tower.json",
       "glbFile": "landmarks/mylike-commercial-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-changdi-torch-tower",
@@ -1627,7 +1627,7 @@
       "heightM": 62.0,
       "triangles": 5030,
       "bytes": 339580,
-      "sha256": "3f7b2a54dcf65016ce9a0028b026557984bf84bce7246a142270f642045b645c",
+      "sha256": "215ae0a80df9355d94969e2fb9c6939b569967d457d84e8b1c717be1c0a1cd83",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1636,7 +1636,7 @@
       ],
       "recordFile": "building/changdi-torch-tower.json",
       "glbFile": "landmarks/changdi-torch-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-zhejiang-maritime-hq",
@@ -1649,7 +1649,7 @@
       "heightM": 36.0,
       "triangles": 4518,
       "bytes": 269908,
-      "sha256": "584ed6f05d5b0d65a6a64e06c418a1e94427f62382e5c98e1c6737f1a1c1447b",
+      "sha256": "f4747d174428edf16e2ea8ab82ce0957528239413bec50c844ffd009b66d4d4c",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1658,7 +1658,7 @@
       ],
       "recordFile": "building/zhejiang-maritime-hq.json",
       "glbFile": "landmarks/zhejiang-maritime-hq.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-zju-agri-med-library",
@@ -1671,7 +1671,7 @@
       "heightM": 36.0,
       "triangles": 3814,
       "bytes": 216424,
-      "sha256": "29150a155ba7a101f7746211eb00e77048cb83fdf2e3c0530418063a056ac1e7",
+      "sha256": "a13a1f4e1208b982ec8a18eb89a43eed401180da186aeedea84d1f4d0239eacd",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1680,7 +1680,7 @@
       ],
       "recordFile": "building/zju-agri-med-library.json",
       "glbFile": "landmarks/zju-agri-med-library.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-zju-yongqian-student-center",
@@ -1693,7 +1693,7 @@
       "heightM": 34.0,
       "triangles": 2836,
       "bytes": 186152,
-      "sha256": "867775224257b041b2f5a0df023abd638e10bbd4ee8e1a1eacafe69a3f3b4a3a",
+      "sha256": "4a9c68a5f8cc344e6fe0e573ad42988bc341979d4bd0db592edb507b1328e3e5",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1702,7 +1702,7 @@
       ],
       "recordFile": "building/zju-yongqian-student-center.json",
       "glbFile": "landmarks/zju-yongqian-student-center.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330106-intl-small-hydropower-hq",
@@ -1715,7 +1715,7 @@
       "heightM": 24.0,
       "triangles": 2970,
       "bytes": 193552,
-      "sha256": "9713cb662a6eb8d01bae3b5cccef996d8de36b5dac3e96ac98d1bd6d36792fc4",
+      "sha256": "0a7f4aefa3c84982be0135f63c8a3b09b82dff5ee3176bd5e384f99901f5cc47",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1724,7 +1724,249 @@
       ],
       "recordFile": "building/intl-small-hydropower-hq.json",
       "glbFile": "landmarks/intl-small-hydropower-hq.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330106-hz-mega-xihu-001-57179",
+      "slug": "hz-mega-xihu-001-57179",
+      "tier": "LoD3-Hero",
+      "name": "西湖大型城市综合体 #01 (30,556㎡)",
+      "nameEn": "Xihu Mega Complex #01 (30,556 m²)",
+      "lon": 120.129159,
+      "lat": 30.2666,
+      "heightM": 36.0,
+      "triangles": 1962,
+      "bytes": 143696,
+      "sha256": "77943e479a8991bcd9e515d67036c9f00a9782539e0e4b7ff73c401eb2d3b3cc",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-xihu-001-57179.json",
+      "glbFile": "landmarks/hz-mega-xihu-001-57179.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330106-hz-mega-xihu-002-1395445934",
+      "slug": "hz-mega-xihu-002-1395445934",
+      "tier": "LoD3-Hero",
+      "name": "西湖大型城市综合体 #02 (25,969㎡)",
+      "nameEn": "Xihu Mega Complex #02 (25,969 m²)",
+      "lon": 120.06619,
+      "lat": 30.285416,
+      "heightM": 22.0,
+      "triangles": 1204,
+      "bytes": 64116,
+      "sha256": "bcf908ec6a73b5def406f425cfcf4b006fdfcb680863ec56dd6186cace45d51b",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-xihu-002-1395445934.json",
+      "glbFile": "landmarks/hz-mega-xihu-002-1395445934.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330106-hz-mega-xihu-003-1187987030",
+      "slug": "hz-mega-xihu-003-1187987030",
+      "tier": "LoD3-Hero",
+      "name": "浙江金湖机电有限公司",
+      "nameEn": "Xihu 浙江金湖机电有限公司",
+      "lon": 120.085122,
+      "lat": 30.290688,
+      "heightM": 22.0,
+      "triangles": 338,
+      "bytes": 36272,
+      "sha256": "fbf46e7a9308da4c84c6416675949f19ec216f4d09e2329097dde4060fa111e2",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-xihu-003-1187987030.json",
+      "glbFile": "landmarks/hz-mega-xihu-003-1187987030.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330106-hz-mega-xihu-004-674577859",
+      "slug": "hz-mega-xihu-004-674577859",
+      "tier": "LoD3-Hero",
+      "name": "浙江浙能燃料集团有限公司",
+      "nameEn": "Xihu 浙江浙能燃料集团有限公司",
+      "lon": 120.09281,
+      "lat": 30.27029,
+      "heightM": 22.0,
+      "triangles": 338,
+      "bytes": 36240,
+      "sha256": "ba22d137cbcc255f3fae4552c470be643f2adf70d5adf34af5152a0f0e8265d0",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-xihu-004-674577859.json",
+      "glbFile": "landmarks/hz-mega-xihu-004-674577859.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330106-hz-mega-xihu-005-13114675",
+      "slug": "hz-mega-xihu-005-13114675",
+      "tier": "LoD3-Hero",
+      "name": "8号楼",
+      "nameEn": "Xihu 8号楼",
+      "lon": 120.128844,
+      "lat": 30.23695,
+      "heightM": 22.0,
+      "triangles": 1246,
+      "bytes": 92224,
+      "sha256": "b7c27658ef906d710e61c305d2dea02b86b94f3c9f49087f15c9895203c2c926",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-xihu-005-13114675.json",
+      "glbFile": "landmarks/hz-mega-xihu-005-13114675.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330106-hz-mega-xihu-006-29104516",
+      "slug": "hz-mega-xihu-006-29104516",
+      "tier": "LoD3-Hero",
+      "name": "西湖大型城市综合体 #06 (13,460㎡)",
+      "nameEn": "Xihu Mega Complex #06 (13,460 m²)",
+      "lon": 120.116517,
+      "lat": 30.279997,
+      "heightM": 22.0,
+      "triangles": 1186,
+      "bytes": 89420,
+      "sha256": "79c9298e34a5ca41e2cb3b00e6d1bb0e4b3ba463636dbf982707fb9bad334e31",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-xihu-006-29104516.json",
+      "glbFile": "landmarks/hz-mega-xihu-006-29104516.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330106-hz-mega-xihu-007-1413025893",
+      "slug": "hz-mega-xihu-007-1413025893",
+      "tier": "LoD3-Hero",
+      "name": "杭州市电信工程有限公司",
+      "nameEn": "Xihu 杭州市电信工程有限公司",
+      "lon": 120.122079,
+      "lat": 30.276036,
+      "heightM": 22.0,
+      "triangles": 1146,
+      "bytes": 84612,
+      "sha256": "6941960194580c7a86b4907caf29327f27efc59a2f558251f3a4e379677da406",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-xihu-007-1413025893.json",
+      "glbFile": "landmarks/hz-mega-xihu-007-1413025893.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330106-hz-mega-xihu-008-1175565204",
+      "slug": "hz-mega-xihu-008-1175565204",
+      "tier": "LoD3-Hero",
+      "name": "西湖大型城市综合体 #08 (9,382㎡)",
+      "nameEn": "Xihu Mega Complex #08 (9,382 m²)",
+      "lon": 120.063839,
+      "lat": 30.290211,
+      "heightM": 36.0,
+      "triangles": 1742,
+      "bytes": 126948,
+      "sha256": "f0184f0076861f55d7f6e4c51a1b43fb61f2cb3f61e8976efd927207c3caa5ad",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-xihu-008-1175565204.json",
+      "glbFile": "landmarks/hz-mega-xihu-008-1175565204.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330106-hz-mega-xihu-009-232500959",
+      "slug": "hz-mega-xihu-009-232500959",
+      "tier": "LoD3-Hero",
+      "name": "东6东7教学楼",
+      "nameEn": "Xihu 东6东7教学楼",
+      "lon": 120.086351,
+      "lat": 30.303191,
+      "heightM": 22.0,
+      "triangles": 1226,
+      "bytes": 90688,
+      "sha256": "c89a66c93019cba4dea2e2aa5240279415056f19917648d68054046edd3da5dc",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-xihu-009-232500959.json",
+      "glbFile": "landmarks/hz-mega-xihu-009-232500959.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330106-hz-mega-xihu-010-161393066",
+      "slug": "hz-mega-xihu-010-161393066",
+      "tier": "LoD3-Hero",
+      "name": "东4教学楼",
+      "nameEn": "Xihu 东4教学楼",
+      "lon": 120.084197,
+      "lat": 30.301544,
+      "heightM": 22.0,
+      "triangles": 1186,
+      "bytes": 89412,
+      "sha256": "379ec0eaa866563ddacffe4190ee4f9fc4c869c2bdebca5346fb6cbce96da7a8",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-xihu-010-161393066.json",
+      "glbFile": "landmarks/hz-mega-xihu-010-161393066.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330106-hz-mega-xihu-011-255623998",
+      "slug": "hz-mega-xihu-011-255623998",
+      "tier": "LoD3-Hero",
+      "name": "周厚复楼（化学实验中心）",
+      "nameEn": "Chemistry Experimental Center",
+      "lon": 120.078586,
+      "lat": 30.301361,
+      "heightM": 22.0,
+      "triangles": 1106,
+      "bytes": 81580,
+      "sha256": "729abb591944fe489decffadaf47f4895050a97718dbf9ab88053c462feabc04",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-xihu-011-255623998.json",
+      "glbFile": "landmarks/hz-mega-xihu-011-255623998.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     }
   ],
   "batches": [

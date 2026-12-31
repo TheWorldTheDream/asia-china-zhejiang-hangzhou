@@ -4,9 +4,9 @@
   "adcode": "330108",
   "name": "杭州市滨江区（国际滨 · 互联网小镇 · 白马湖）",
   "nameEn": "Binjiang High-Tech District, Hangzhou (Internet Valley · Baimahu · Cherry-Blossom Riverfront)",
-  "updatedAt": "2026-12-31T14:38:59Z",
+  "updatedAt": "2026-12-31T15:14:39Z",
   "summary": {
-    "heroLandmarksCount": 48,
+    "heroLandmarksCount": 103,
     "batchBuildingsCount": 4000
   },
   "landmarks": [
@@ -20,8 +20,8 @@
       "lat": 30.217435,
       "heightM": 272.0,
       "triangles": 26962,
-      "bytes": 1695024,
-      "sha256": "aa6e989beb0f4b4ab204224fcbf19e6c9b553495cbe5e5ce07e3dee336021ef9",
+      "bytes": 1694736,
+      "sha256": "325c9026d2d90e86d21b43eb74409ec0d5adb4778a18500a0823c02eae7fdb4e",
       "nightModes": [
         "daily",
         "asian_games",
@@ -30,7 +30,7 @@
       ],
       "recordFile": "building/shimao-wisdom-gate.json",
       "glbFile": "landmarks/shimao-wisdom-gate.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-alibaba-binjiang-campus",
@@ -42,8 +42,8 @@
       "lat": 30.191972,
       "heightM": 44.0,
       "triangles": 22084,
-      "bytes": 1111076,
-      "sha256": "452437d63457251745a463a95b3d5217c82753b63c77580e87d543e8d1c5c7f2",
+      "bytes": 1110212,
+      "sha256": "179ba644e77a55aa8cc6f9f624eee822149f259b9db6c42afb13d65ad597c471",
       "nightModes": [
         "daily",
         "asian_games",
@@ -52,7 +52,7 @@
       ],
       "recordFile": "building/alibaba-binjiang-campus.json",
       "glbFile": "landmarks/alibaba-binjiang-campus.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-netease-hangzhou-campus",
@@ -64,8 +64,8 @@
       "lat": 30.18755,
       "heightM": 42.0,
       "triangles": 12913,
-      "bytes": 614476,
-      "sha256": "52c3284058b9bdc0c34f0887f234abb8ec67edac17010c3d1c616881b41b15bc",
+      "bytes": 614116,
+      "sha256": "dfb2e01344388ae1bacbd8479c064ac9d79ae588aa6cf3ed8d11726565a17a94",
       "nightModes": [
         "daily",
         "asian_games",
@@ -74,7 +74,7 @@
       ],
       "recordFile": "building/netease-hangzhou-campus.json",
       "glbFile": "landmarks/netease-hangzhou-campus.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-china-cartoon-museum",
@@ -86,8 +86,8 @@
       "lat": 30.164502,
       "heightM": 38.0,
       "triangles": 22996,
-      "bytes": 626928,
-      "sha256": "0b0a4f8d25cb2efea0f07313672ef14f2869b4e55829c545440949e752085d4d",
+      "bytes": 626588,
+      "sha256": "56af8ad3bc25939eb6837290cd2db67a74e6e52adb98b55eac2104d071c45a38",
       "nightModes": [
         "daily",
         "asian_games",
@@ -96,7 +96,7 @@
       ],
       "recordFile": "building/china-cartoon-museum.json",
       "glbFile": "landmarks/china-cartoon-museum.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-fuxing-double-deck-bridge",
@@ -118,7 +118,7 @@
       ],
       "recordFile": "building/fuxing-double-deck-bridge.json",
       "glbFile": "landmarks/fuxing-double-deck-bridge.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-hikvision-global-hq",
@@ -130,8 +130,8 @@
       "lat": 30.211594,
       "heightM": 128.0,
       "triangles": 16934,
-      "bytes": 968320,
-      "sha256": "09f47ea3189350b7fd2f5876aa7c1ac95eb9afb49688e0bf0c6c60dbe10900b8",
+      "bytes": 968316,
+      "sha256": "a048b77247971ea1222d50b20f3e67bfddf7fef79aa54ea2bd53fcbaddd27516",
       "nightModes": [
         "daily",
         "asian_games",
@@ -140,7 +140,7 @@
       ],
       "recordFile": "building/hikvision-global-hq.json",
       "glbFile": "landmarks/hikvision-global-hq.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-geely-holding-hq",
@@ -152,8 +152,8 @@
       "lat": 30.210621,
       "heightM": 118.0,
       "triangles": 13082,
-      "bytes": 587992,
-      "sha256": "549e47c9e6e158bce886f9a1a93747d45654d837a0bba90425fcc82628a06c7c",
+      "bytes": 587604,
+      "sha256": "9b14e60333a4cbafc85764949f21ce17b3041b56f6abbbf9b8bada3aeffb9ef5",
       "nightModes": [
         "daily",
         "asian_games",
@@ -162,7 +162,7 @@
       ],
       "recordFile": "building/geely-holding-hq.json",
       "glbFile": "landmarks/geely-holding-hq.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-star-avenue-skywalk",
@@ -174,8 +174,8 @@
       "lat": 30.20933,
       "heightM": 96.0,
       "triangles": 19378,
-      "bytes": 1061304,
-      "sha256": "9d919536a61b6d749298e1cb6fddf5bca6170a6020f15047c070a2c21e4a8e6e",
+      "bytes": 1059864,
+      "sha256": "34809cff8276c7a800b481a37c30e1946ee18b7a26f2cbafb0591569171f1776",
       "nightModes": [
         "daily",
         "asian_games",
@@ -184,7 +184,7 @@
       ],
       "recordFile": "building/star-avenue-skywalk.json",
       "glbFile": "landmarks/star-avenue-skywalk.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-wentao-cherry-tide-plaza",
@@ -196,8 +196,8 @@
       "lat": 30.21555,
       "heightM": 34.0,
       "triangles": 15548,
-      "bytes": 448220,
-      "sha256": "a12aebf8bd5f3b7f701c34332c4d8c4299ad7562c2ab62dea963af6086191aaf",
+      "bytes": 447116,
+      "sha256": "aaf4ba2c15b1984bb969d999db1e301b26ba32398300521232c5db16f1c3bbe2",
       "nightModes": [
         "daily",
         "asian_games",
@@ -206,7 +206,7 @@
       ],
       "recordFile": "building/wentao-cherry-tide-plaza.json",
       "glbFile": "landmarks/wentao-cherry-tide-plaza.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-xixing-ancient-canal-street",
@@ -218,8 +218,8 @@
       "lat": 30.19004,
       "heightM": 16.5,
       "triangles": 22526,
-      "bytes": 1072604,
-      "sha256": "62c45669543b705429a4383b88b85e4b5137a806ca01b4bb9827838afbfdca5b",
+      "bytes": 1071464,
+      "sha256": "e343c0cb92eb884e94813bbbcd8c75f10f65a60f81b41c323d4915db87dbfb3d",
       "nightModes": [
         "daily",
         "asian_games",
@@ -228,7 +228,7 @@
       ],
       "recordFile": "building/xixing-ancient-canal-street.json",
       "glbFile": "landmarks/xixing-ancient-canal-street.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-dahua-jianghong-hq",
@@ -240,8 +240,8 @@
       "lat": 30.211814,
       "heightM": 92.0,
       "triangles": 5030,
-      "bytes": 294684,
-      "sha256": "4bd4ffbc81faef81a0a7684e3e95134e668ff92e43e86cd3b248472fe299b11a",
+      "bytes": 294252,
+      "sha256": "afc2f5d39bd1e9e3bfa8e4e50e5d6c0f3be2fb70d0178ab57300a16b5215c2e1",
       "nightModes": [
         "daily",
         "asian_games",
@@ -250,7 +250,7 @@
       ],
       "recordFile": "building/dahua-jianghong-hq.json",
       "glbFile": "landmarks/dahua-jianghong-hq.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-hundsun-electronics-hq",
@@ -262,8 +262,8 @@
       "lat": 30.188653,
       "heightM": 180.0,
       "triangles": 4780,
-      "bytes": 301920,
-      "sha256": "2572d786dfbe95ba66c78999a467043389e9294e7f20cc1ff4b7a57195c677a9",
+      "bytes": 301536,
+      "sha256": "2edb87bec53adb7e0cf2a8d0faaf78005f4367e40913e08f47ddae5b803ef5cf",
       "nightModes": [
         "daily",
         "asian_games",
@@ -272,7 +272,7 @@
       ],
       "recordFile": "building/hundsun-electronics-hq.json",
       "glbFile": "landmarks/hundsun-electronics-hq.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-dbappsecurity-tower",
@@ -284,8 +284,8 @@
       "lat": 30.211834,
       "heightM": 88.0,
       "triangles": 4244,
-      "bytes": 214092,
-      "sha256": "c4375d5d06114b97d863cedf534388a4ec0bf30020d72d992bb456adc4ba14ac",
+      "bytes": 213684,
+      "sha256": "a4a7b973f61fb85b99d3cff0876aa8e21908c5fb009fea991549916506119d34",
       "nightModes": [
         "daily",
         "asian_games",
@@ -294,7 +294,7 @@
       ],
       "recordFile": "building/dbappsecurity-tower.json",
       "glbFile": "landmarks/dbappsecurity-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-silergy-semiconductor-hq",
@@ -306,8 +306,8 @@
       "lat": 30.212276,
       "heightM": 84.0,
       "triangles": 4196,
-      "bytes": 251252,
-      "sha256": "ed5c10f89f1af70e0243492949bc3d7f2a7eda764374371ed50483350ef2bab0",
+      "bytes": 250844,
+      "sha256": "1fb608f86f40b6e513bb1d5fbc28b7c34317025340f6d9e8b92c3109a14bf077",
       "nightModes": [
         "daily",
         "asian_games",
@@ -316,7 +316,7 @@
       ],
       "recordFile": "building/silergy-semiconductor-hq.json",
       "glbFile": "landmarks/silergy-semiconductor-hq.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-supor-hq-tower",
@@ -328,8 +328,8 @@
       "lat": 30.209255,
       "heightM": 78.0,
       "triangles": 3900,
-      "bytes": 238720,
-      "sha256": "8d595910c89f29c083b870c1154e96e6839b09f5897e0cecca6a7bd3c93dd6b5",
+      "bytes": 238336,
+      "sha256": "7973d06436bb33abe5f706564d4cf5b1ce97c018048ebf323beb068d9fd536d6",
       "nightModes": [
         "daily",
         "asian_games",
@@ -338,7 +338,7 @@
       ],
       "recordFile": "building/supor-hq-tower.json",
       "glbFile": "landmarks/supor-hq-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-conba-pharma-tower",
@@ -350,8 +350,8 @@
       "lat": 30.208578,
       "heightM": 74.0,
       "triangles": 5350,
-      "bytes": 317112,
-      "sha256": "4790b63c63a07cb16265ec43df97ee05c6d11008e8f676d2769a5d31ddf29ed0",
+      "bytes": 316704,
+      "sha256": "376d43f645ce9a5f305265434339b74fcc7b1a0f27ec6dd15f86077515893f38",
       "nightModes": [
         "daily",
         "asian_games",
@@ -360,7 +360,7 @@
       ],
       "recordFile": "building/conba-pharma-tower.json",
       "glbFile": "landmarks/conba-pharma-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-arcsoft-ai-tower",
@@ -372,8 +372,8 @@
       "lat": 30.195065,
       "heightM": 76.0,
       "triangles": 4610,
-      "bytes": 267516,
-      "sha256": "e8d190168669a9d17aafa6db073e4f3c91b603223f314fef7e7f63a93bc3ce84",
+      "bytes": 267084,
+      "sha256": "f549f367706bb885b8dd6b4073254d75632d539fcd26d2b89d37050d720aff21",
       "nightModes": [
         "daily",
         "asian_games",
@@ -382,7 +382,7 @@
       ],
       "recordFile": "building/arcsoft-ai-tower.json",
       "glbFile": "landmarks/arcsoft-ai-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-arcvideo-danghong-tower",
@@ -394,8 +394,8 @@
       "lat": 30.196822,
       "heightM": 68.0,
       "triangles": 4830,
-      "bytes": 242612,
-      "sha256": "a0aa3cf10be97b53d49cc41e2bb380acb193307849e2f016c17001c587d7799f",
+      "bytes": 242180,
+      "sha256": "7400e9fc8957ea6698a3d66141acb9dcde29e3c644427373a1663d285511c87e",
       "nightModes": [
         "daily",
         "asian_games",
@@ -404,7 +404,7 @@
       ],
       "recordFile": "building/arcvideo-danghong-tower.json",
       "glbFile": "landmarks/arcvideo-danghong-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-unitree-robotics-center",
@@ -416,8 +416,8 @@
       "lat": 30.187039,
       "heightM": 36.0,
       "triangles": 4133,
-      "bytes": 212712,
-      "sha256": "000e5ff76aacb428f4686f20f5182aa2550647e3c49d2e5771683e5f3281aae4",
+      "bytes": 212304,
+      "sha256": "cffa679e6476214a1b716954daf14b8779b565cbd5fd79c7ed575d2d3bbfa763",
       "nightModes": [
         "daily",
         "asian_games",
@@ -426,7 +426,7 @@
       ],
       "recordFile": "building/unitree-robotics-center.json",
       "glbFile": "landmarks/unitree-robotics-center.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-dianhun-network-hq",
@@ -438,8 +438,8 @@
       "lat": 30.188702,
       "heightM": 48.0,
       "triangles": 4373,
-      "bytes": 260404,
-      "sha256": "d4686a36fb14fd7149951750bfecbe6f0634953f1fa1f80cbb90aef9da1fcda2",
+      "bytes": 259996,
+      "sha256": "ad9d7930db143461250f8875d2afb0fb2c3956d6d46676b25d5e5faadaf7a893",
       "nightModes": [
         "daily",
         "asian_games",
@@ -448,7 +448,7 @@
       ],
       "recordFile": "building/dianhun-network-hq.json",
       "glbFile": "landmarks/dianhun-network-hq.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-inventronics-hq",
@@ -460,8 +460,8 @@
       "lat": 30.18745,
       "heightM": 44.0,
       "triangles": 5353,
-      "bytes": 328968,
-      "sha256": "dd0891a718c50ceb21db0976635afd1a168799aa60b4a03477587529b83c9852",
+      "bytes": 328564,
+      "sha256": "a56fa5f874c7e76fe15b95280fc6b7efe2890832b32bc74f99753f334a87d88f",
       "nightModes": [
         "daily",
         "asian_games",
@@ -470,7 +470,7 @@
       ],
       "recordFile": "building/inventronics-hq.json",
       "glbFile": "landmarks/inventronics-hq.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-focused-photonics-center",
@@ -482,8 +482,8 @@
       "lat": 30.209163,
       "heightM": 86.0,
       "triangles": 4244,
-      "bytes": 247400,
-      "sha256": "987f94c80ba9c97df4dd0ff8c90c69bfc836aed71d221c755c38a0f1f46a4b1f",
+      "bytes": 246968,
+      "sha256": "9d585113b6ab8fa67638d7f4e1e0fae5ae5fbabdb9b70d0e2395b5db182ff3d5",
       "nightModes": [
         "daily",
         "asian_games",
@@ -492,7 +492,7 @@
       ],
       "recordFile": "building/focused-photonics-center.json",
       "glbFile": "landmarks/focused-photonics-center.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-sinochem-lantian-tower",
@@ -504,8 +504,8 @@
       "lat": 30.211205,
       "heightM": 98.0,
       "triangles": 4490,
-      "bytes": 260700,
-      "sha256": "4c7921c76ee7d83afb668daa8c3b5af66759b7ab6f2b5421b974630ebd5ad3da",
+      "bytes": 260268,
+      "sha256": "e9b42125fedae4da4197adf0b1cee161f71769e9a306d00f13b324e0a99b3d7d",
       "nightModes": [
         "daily",
         "asian_games",
@@ -514,7 +514,7 @@
       ],
       "recordFile": "building/sinochem-lantian-tower.json",
       "glbFile": "landmarks/sinochem-lantian-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-china-data-valley",
@@ -526,8 +526,8 @@
       "lat": 30.214093,
       "heightM": 52.0,
       "triangles": 5613,
-      "bytes": 347176,
-      "sha256": "acf73bdd6cd4fd9324670115ad922d885100c9bc8c73d54133934b8cb4f955e4",
+      "bytes": 346768,
+      "sha256": "e15af3ee0b510d45fd62860d818505d8767e3dcc641ceb671993aebd62732c60",
       "nightModes": [
         "daily",
         "asian_games",
@@ -536,7 +536,7 @@
       ],
       "recordFile": "building/china-data-valley.json",
       "glbFile": "landmarks/china-data-valley.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-chuangwei-tech-park",
@@ -548,8 +548,8 @@
       "lat": 30.18179,
       "heightM": 114.0,
       "triangles": 6070,
-      "bytes": 367520,
-      "sha256": "883bc5df5d312c23fe568166b218402556eed29f14e6e15900869300a8569d61",
+      "bytes": 367112,
+      "sha256": "91f16b036702173a650b0a6a6b77f4c43d68d0a925a0e4ddc57cd30e806fec24",
       "nightModes": [
         "daily",
         "asian_games",
@@ -558,7 +558,7 @@
       ],
       "recordFile": "building/chuangwei-tech-park.json",
       "glbFile": "landmarks/chuangwei-tech-park.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-yake-center-towers",
@@ -570,8 +570,8 @@
       "lat": 30.190813,
       "heightM": 160.0,
       "triangles": 4796,
-      "bytes": 293236,
-      "sha256": "cdfe486ef6e6851a88aa300b97d645d0d6f6612b703f4fa984bf99c0d697c79e",
+      "bytes": 292828,
+      "sha256": "55c54179c617b59a66e5d890500421523e67610b58a0a0018cc1a766060d6963",
       "nightModes": [
         "daily",
         "asian_games",
@@ -580,7 +580,7 @@
       ],
       "recordFile": "building/yake-center-towers.json",
       "glbFile": "landmarks/yake-center-towers.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-haichuang-overseas-park",
@@ -592,8 +592,8 @@
       "lat": 30.188282,
       "heightM": 42.0,
       "triangles": 5233,
-      "bytes": 320604,
-      "sha256": "7d6b9d807f6ef4c98b0c125bb5efb94ed80b37650a5af91511bf920e8b76f716",
+      "bytes": 320196,
+      "sha256": "ac5fdbd74887fff47e7051a65a35830584404387be8850abaa16a10834351bf7",
       "nightModes": [
         "daily",
         "asian_games",
@@ -602,7 +602,7 @@
       ],
       "recordFile": "building/haichuang-overseas-park.json",
       "glbFile": "landmarks/haichuang-overseas-park.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-servyou-fintech-hq",
@@ -614,8 +614,8 @@
       "lat": 30.18141,
       "heightM": 56.0,
       "triangles": 4750,
-      "bytes": 276660,
-      "sha256": "31cd9fa0701a7420eed54e9fa7544022cb5bb29c9766a6e955d934524afa3031",
+      "bytes": 276228,
+      "sha256": "683490ea009e25d5dc1c3126627f01e26a42566c7267fdd0666d4cde8f18b375",
       "nightModes": [
         "daily",
         "asian_games",
@@ -624,7 +624,7 @@
       ],
       "recordFile": "building/servyou-fintech-hq.json",
       "glbFile": "landmarks/servyou-fintech-hq.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-honghua-digital-hq",
@@ -636,8 +636,8 @@
       "lat": 30.19054,
       "heightM": 46.0,
       "triangles": 4993,
-      "bytes": 264252,
-      "sha256": "68845c499a1b48e249a536ee37a1694a0ef074ab0e045c63b57e6ddfc88a1776",
+      "bytes": 263844,
+      "sha256": "a7142bbb9f54a6b7a3802ef81966735943c49e6938c3e45c0ec4605a23979728",
       "nightModes": [
         "daily",
         "asian_games",
@@ -646,7 +646,7 @@
       ],
       "recordFile": "building/honghua-digital-hq.json",
       "glbFile": "landmarks/honghua-digital-hq.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-zheda-tech-park-binjiang",
@@ -658,8 +658,8 @@
       "lat": 30.190521,
       "heightM": 48.0,
       "triangles": 4573,
-      "bytes": 274404,
-      "sha256": "108f5df345428a6fa09bf5f437a45b75b4c65e292decd7186a2d3c97751c9541",
+      "bytes": 273996,
+      "sha256": "fc138b3d44d3e4d648d9e563c37a9c3ebaa8e3a5b6f7f0a971f7f461b14f040b",
       "nightModes": [
         "daily",
         "asian_games",
@@ -668,7 +668,7 @@
       ],
       "recordFile": "building/zheda-tech-park-binjiang.json",
       "glbFile": "landmarks/zheda-tech-park-binjiang.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-binjiang-district-gov",
@@ -680,8 +680,8 @@
       "lat": 30.210864,
       "heightM": 56.0,
       "triangles": 3490,
-      "bytes": 200844,
-      "sha256": "d1452cd484f84c15b180cc20a6ff86d0c100bd50b12c596602e52a0bee44a0fc",
+      "bytes": 200464,
+      "sha256": "073761151f1fa73b96969a7102a48802e02eba2b93a583fb0a83479182429fe8",
       "nightModes": [
         "daily",
         "asian_games",
@@ -690,7 +690,7 @@
       ],
       "recordFile": "building/binjiang-district-gov.json",
       "glbFile": "landmarks/binjiang-district-gov.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-binjiang-cultural-center",
@@ -702,8 +702,8 @@
       "lat": 30.212249,
       "heightM": 38.0,
       "triangles": 3910,
-      "bytes": 189748,
-      "sha256": "0f6d29f6ccce3724358462d253f7893abe6d4eec548068c711a0ce4403741e6f",
+      "bytes": 189364,
+      "sha256": "9e15218f01cefb3b1ec6e4aa0446491682d23af00c85517d319a9bba4a899e21",
       "nightModes": [
         "daily",
         "asian_games",
@@ -712,7 +712,7 @@
       ],
       "recordFile": "building/binjiang-cultural-center.json",
       "glbFile": "landmarks/binjiang-cultural-center.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-low-carbon-science-museum",
@@ -724,8 +724,8 @@
       "lat": 30.211792,
       "heightM": 38.0,
       "triangles": 4638,
-      "bytes": 225924,
-      "sha256": "03dc92e330957af8fb1daf6d250a05f9466be9ed1d118abebbea739a392dabc9",
+      "bytes": 225544,
+      "sha256": "feea65acc9e73cfe3fde5aad81281c86a711818ce895f42b56e9d7d5cfb109d1",
       "nightModes": [
         "daily",
         "asian_games",
@@ -734,7 +734,7 @@
       ],
       "recordFile": "building/low-carbon-science-museum.json",
       "glbFile": "landmarks/low-carbon-science-museum.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-longfor-paradise-walk",
@@ -746,8 +746,8 @@
       "lat": 30.203249,
       "heightM": 64.0,
       "triangles": 4462,
-      "bytes": 251276,
-      "sha256": "2cd36ec5c2a16101973d9cba508306b115ad0c85d321d48859e3a1b1c558c424",
+      "bytes": 250896,
+      "sha256": "2711f9705c35e455f003a6e393a8170d5f316b94f3f6974b1f430423d77a9317",
       "nightModes": [
         "daily",
         "asian_games",
@@ -756,7 +756,7 @@
       ],
       "recordFile": "building/longfor-paradise-walk.json",
       "glbFile": "landmarks/longfor-paradise-walk.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-powerlong-city-binjiang",
@@ -768,8 +768,8 @@
       "lat": 30.189813,
       "heightM": 62.0,
       "triangles": 4422,
-      "bytes": 246912,
-      "sha256": "f7152225056f01f95c4c2d34ff29197f18f39d25e754c3035aed0009cc980003",
+      "bytes": 246524,
+      "sha256": "5812cf88c8170c18e3743f2be4e8b75ec1ff619ff8efa9529ae6345eea7622cf",
       "nightModes": [
         "daily",
         "asian_games",
@@ -778,7 +778,7 @@
       ],
       "recordFile": "building/powerlong-city-binjiang.json",
       "glbFile": "landmarks/powerlong-city-binjiang.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-binjiang-intime-mall",
@@ -790,8 +790,8 @@
       "lat": 30.204373,
       "heightM": 54.0,
       "triangles": 4142,
-      "bytes": 228880,
-      "sha256": "792fb5dc4568a57a5fd3a04ca44b238cf54c846e559aea50d8ce2f2c72615a81",
+      "bytes": 228512,
+      "sha256": "359089ef19ee494f17a90fa7d47db1013def03a3da114e5f7da1c3e90fff3ad7",
       "nightModes": [
         "daily",
         "asian_games",
@@ -800,7 +800,7 @@
       ],
       "recordFile": "building/binjiang-intime-mall.json",
       "glbFile": "landmarks/binjiang-intime-mall.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-zhongnan-shopping-mall",
@@ -812,8 +812,8 @@
       "lat": 30.197247,
       "heightM": 48.0,
       "triangles": 4302,
-      "bytes": 238516,
-      "sha256": "cceae1ab24195cad6b0389ef5f49b50a61c1080bdfe5a9cbccc584a7bf7234b7",
+      "bytes": 238148,
+      "sha256": "8c5f5ab4a1c241618b457aa315730dac79d8e0fcc3cad9eb524e413723412265",
       "nightModes": [
         "daily",
         "asian_games",
@@ -822,7 +822,7 @@
       ],
       "recordFile": "building/zhongnan-shopping-mall.json",
       "glbFile": "landmarks/zhongnan-shopping-mall.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-baimahu-intl-expo-center",
@@ -834,8 +834,8 @@
       "lat": 30.163718,
       "heightM": 36.0,
       "triangles": 4414,
-      "bytes": 225024,
-      "sha256": "07977d355d6fcf309e23011c81b811eaadee2ce49de148a59c4626e8ddb36a3a",
+      "bytes": 224640,
+      "sha256": "76a93084d48d3c1770525a90b50f56f421ab3e2231aa1bd56c4c3d9e08315a7e",
       "nightModes": [
         "daily",
         "asian_games",
@@ -844,7 +844,7 @@
       ],
       "recordFile": "building/baimahu-intl-expo-center.json",
       "glbFile": "landmarks/baimahu-intl-expo-center.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-baimahu-jianguo-hotel",
@@ -856,8 +856,8 @@
       "lat": 30.16421,
       "heightM": 44.0,
       "triangles": 5310,
-      "bytes": 315892,
-      "sha256": "8a2b19f70829c8241d95711b9a625323f5aa6c946ab917ebfc7b3d43a2d2f9c5",
+      "bytes": 315508,
+      "sha256": "23a7eb1bdc046187b3741f021a3a2980dda24bf413cbca73a59186b339991ad9",
       "nightModes": [
         "daily",
         "asian_games",
@@ -866,7 +866,7 @@
       ],
       "recordFile": "building/baimahu-jianguo-hotel.json",
       "glbFile": "landmarks/baimahu-jianguo-hotel.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-baimahu-zhan-ancestral-hall",
@@ -878,8 +878,8 @@
       "lat": 30.168417,
       "heightM": 17.5,
       "triangles": 6156,
-      "bytes": 256820,
-      "sha256": "1f59cb001283d6fad6e48e00d8425a814a241359ed8721ab1ef32654e99f74f9",
+      "bytes": 255672,
+      "sha256": "25e73fcaaeca9a97d833c500db1e3fb6722a1544e1692f2ee3dd608b97d821ff",
       "nightModes": [
         "daily",
         "asian_games",
@@ -888,7 +888,7 @@
       ],
       "recordFile": "building/baimahu-zhan-ancestral-hall.json",
       "glbFile": "landmarks/baimahu-zhan-ancestral-hall.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-zju-binjiang-hospital",
@@ -900,8 +900,8 @@
       "lat": 30.203377,
       "heightM": 62.0,
       "triangles": 3850,
-      "bytes": 226036,
-      "sha256": "6c72a2102fc3c658e51a5e9b166c07abe71523427bba0331b47a120d624faf8a",
+      "bytes": 225656,
+      "sha256": "bc3182bcd079ce13975bbd37a70373b3e8060c35a4c4ddb043858749fa7b348e",
       "nightModes": [
         "daily",
         "asian_games",
@@ -910,7 +910,7 @@
       ],
       "recordFile": "building/zju-binjiang-hospital.json",
       "glbFile": "landmarks/zju-binjiang-hospital.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-armed-police-hospital-hz",
@@ -922,8 +922,8 @@
       "lat": 30.212219,
       "heightM": 50.0,
       "triangles": 3290,
-      "bytes": 186856,
-      "sha256": "799776f231824a4ebbb2d799929ae171dd44b77ea78bd64a87afefe4cd7c2538",
+      "bytes": 186476,
+      "sha256": "bf28cde113ea43855713e5cb4c29c677a95ab7c3ce6493d674258caa8bd039c2",
       "nightModes": [
         "daily",
         "asian_games",
@@ -932,7 +932,7 @@
       ],
       "recordFile": "building/armed-police-hospital-hz.json",
       "glbFile": "landmarks/armed-police-hospital-hz.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-zcmu-binjiang-campus",
@@ -944,8 +944,8 @@
       "lat": 30.179953,
       "heightM": 38.0,
       "triangles": 2970,
-      "bytes": 164460,
-      "sha256": "f9a49440395fe62bf27eb858a127c968ec15165f7b57b481c4b09b0e1daaaea0",
+      "bytes": 164076,
+      "sha256": "d163ac78c3db1131a721680a3856c2d6b093f317b1c3a968eb922b32a8a8c1d4",
       "nightModes": [
         "daily",
         "asian_games",
@@ -954,7 +954,7 @@
       ],
       "recordFile": "building/zcmu-binjiang-campus.json",
       "glbFile": "landmarks/zcmu-binjiang-campus.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-zime-campus-hall",
@@ -966,8 +966,8 @@
       "lat": 30.175935,
       "heightM": 40.0,
       "triangles": 3090,
-      "bytes": 172852,
-      "sha256": "8bafc5fa101a8b250d315530a1844b92fcce8cb6f7b990b5c989abdd4e43d56c",
+      "bytes": 172468,
+      "sha256": "3fa1b2d6c4b953e2a0a05639be322d816c1e4aece0c35c242ba5c6605f4aa5e4",
       "nightModes": [
         "daily",
         "asian_games",
@@ -976,7 +976,7 @@
       ],
       "recordFile": "building/zime-campus-hall.json",
       "glbFile": "landmarks/zime-campus-hall.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-binjiang-gymnasium",
@@ -988,8 +988,8 @@
       "lat": 30.198063,
       "heightM": 34.0,
       "triangles": 4446,
-      "bytes": 212468,
-      "sha256": "373626d56419dd09ece9f2c65a827e7410fc1ed1e4eb68de4fcfcce6137ffe73",
+      "bytes": 212084,
+      "sha256": "ce814ef46231559dbaefb0f473ee6fef0f745c8a66755a5900514bbeac02533f",
       "nightModes": [
         "daily",
         "asian_games",
@@ -998,7 +998,7 @@
       ],
       "recordFile": "building/binjiang-gymnasium.json",
       "glbFile": "landmarks/binjiang-gymnasium.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-jiangnan-sports-center",
@@ -1010,8 +1010,8 @@
       "lat": 30.204778,
       "heightM": 30.0,
       "triangles": 3558,
-      "bytes": 165096,
-      "sha256": "c2681300bd8987b51224e00bd0b3803ab284b45c2410d1368f7fb78b8842d677",
+      "bytes": 164712,
+      "sha256": "16b00815def043e0e3f26024a93fd02db80e077fafde5818a84df5794e131bf5",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1020,7 +1020,7 @@
       ],
       "recordFile": "building/jiangnan-sports-center.json",
       "glbFile": "landmarks/jiangnan-sports-center.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-huanyu-tianxia-river-tower",
@@ -1032,8 +1032,8 @@
       "lat": 30.222714,
       "heightM": 180.0,
       "triangles": 5410,
-      "bytes": 323560,
-      "sha256": "303e5e31b71fb995e4511d542c1260d2c5cc08f7e239895f34b5bddb75baa1c8",
+      "bytes": 323128,
+      "sha256": "ae1d9449459467b764779b0bdfd56b1934cd8e8f5c9b24352b2589c1e6a64b3a",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1042,7 +1042,7 @@
       ],
       "recordFile": "building/huanyu-tianxia-river-tower.json",
       "glbFile": "landmarks/huanyu-tianxia-river-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     },
     {
       "buildingId": "cn-330108-zheshui-water-hq-tower",
@@ -1054,8 +1054,8 @@
       "lat": 30.209221,
       "heightM": 82.0,
       "triangles": 3700,
-      "bytes": 224752,
-      "sha256": "9bd51b0b947d7c68cf6141a07e9e9f1272eee3faf245448aa3fc224498c5718f",
+      "bytes": 224368,
+      "sha256": "3f11ccc0e41f1aa19a511752648b1c224f2d9e3cf959a1ad94c667925bccf062",
       "nightModes": [
         "daily",
         "asian_games",
@@ -1064,7 +1064,1217 @@
       ],
       "recordFile": "building/zheshui-water-hq-tower.json",
       "glbFile": "landmarks/zheshui-water-hq-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-tall-binjiang-001-626581832",
+      "slug": "hz-tall-binjiang-001-626581832",
+      "tier": "LoD3-Hero",
+      "name": "滨江天际线高层建筑群 #01 (192m · 1栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #01 (192m · 1 Towers)",
+      "lon": 120.157646,
+      "lat": 30.187316,
+      "heightM": 192.0,
+      "triangles": 2462,
+      "bytes": 195916,
+      "sha256": "1e67aaae5de05b89c06b8327135820407f59cb1a126ea26cfb4eff3c15954a27",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-tall-binjiang-001-626581832.json",
+      "glbFile": "landmarks/hz-tall-binjiang-001-626581832.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-tall-binjiang-002-626585834",
+      "slug": "hz-tall-binjiang-002-626585834",
+      "tier": "LoD3-Hero",
+      "name": "滨江天际线高层建筑群 #02 (180m · 1栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #02 (180m · 1 Towers)",
+      "lon": 120.162442,
+      "lat": 30.19276,
+      "heightM": 180.0,
+      "triangles": 2566,
+      "bytes": 203380,
+      "sha256": "e71d447c09dee058d0f8455695d014af4c98363b267909a4fd97168f9c18582b",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-tall-binjiang-002-626585834.json",
+      "glbFile": "landmarks/hz-tall-binjiang-002-626585834.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-tall-binjiang-003-627162077",
+      "slug": "hz-tall-binjiang-003-627162077",
+      "tier": "LoD3-Hero",
+      "name": "滨江天际线高层建筑群 #03 (180m · 2栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #03 (180m · 2 Towers)",
+      "lon": 120.160357,
+      "lat": 30.189664,
+      "heightM": 180.0,
+      "triangles": 4916,
+      "bytes": 370472,
+      "sha256": "013d079f5f20851e68a2ffc6fa3280183731f68dcec77a25e3108b905356e481",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-tall-binjiang-003-627162077.json",
+      "glbFile": "landmarks/hz-tall-binjiang-003-627162077.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-tall-binjiang-004-626573869",
+      "slug": "hz-tall-binjiang-004-626573869",
+      "tier": "LoD3-Hero",
+      "name": "滨江天际线高层建筑群 #04 (160m · 2栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #04 (160m · 2 Towers)",
+      "lon": 120.134215,
+      "lat": 30.181648,
+      "heightM": 160.0,
+      "triangles": 2748,
+      "bytes": 118556,
+      "sha256": "f2354e216e33fa8889a1e63c99da0958f36406479efdb3aaaecc4e0b8368b3f5",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-tall-binjiang-004-626573869.json",
+      "glbFile": "landmarks/hz-tall-binjiang-004-626573869.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-tall-binjiang-005-601252867",
+      "slug": "hz-tall-binjiang-005-601252867",
+      "tier": "LoD3-Hero",
+      "name": "滨江天际线高层建筑群 #05 (148m · 1栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #05 (148m · 1 Towers)",
+      "lon": 120.200914,
+      "lat": 30.213759,
+      "heightM": 148.2,
+      "triangles": 2486,
+      "bytes": 198868,
+      "sha256": "46857f82743b7cd16669b3e79e6c816ef5d9c35bd756e2b6ec1cea08ac513ed7",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-tall-binjiang-005-601252867.json",
+      "glbFile": "landmarks/hz-tall-binjiang-005-601252867.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-tall-binjiang-006-544761193",
+      "slug": "hz-tall-binjiang-006-544761193",
+      "tier": "LoD3-Hero",
+      "name": "滨江天际线高层建筑群 #06 (140m · 1栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #06 (140m · 1 Towers)",
+      "lon": 120.134276,
+      "lat": 30.17795,
+      "heightM": 140.0,
+      "triangles": 2354,
+      "bytes": 177944,
+      "sha256": "b6e31e31abcb2121605151e878f81346b91858d4a68c646b89f160b4539ad1a2",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-tall-binjiang-006-544761193.json",
+      "glbFile": "landmarks/hz-tall-binjiang-006-544761193.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-tall-binjiang-007-544761188",
+      "slug": "hz-tall-binjiang-007-544761188",
+      "tier": "LoD3-Hero",
+      "name": "滨江天际线高层建筑群 #07 (120m · 1栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #07 (120m · 1 Towers)",
+      "lon": 120.130773,
+      "lat": 30.177859,
+      "heightM": 120.0,
+      "triangles": 2222,
+      "bytes": 177668,
+      "sha256": "a2238111c3f938dac68cf99822d24bb6a7aa0b1fcf07c301f383593550114c67",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-tall-binjiang-007-544761188.json",
+      "glbFile": "landmarks/hz-tall-binjiang-007-544761188.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-tall-binjiang-008-337812361",
+      "slug": "hz-tall-binjiang-008-337812361",
+      "tier": "LoD3-Hero",
+      "name": "滨江天际线高层建筑群 #08 (192m · 1栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #08 (192m · 1 Towers)",
+      "lon": 120.191498,
+      "lat": 30.1956,
+      "heightM": 192.0,
+      "triangles": 398,
+      "bytes": 40820,
+      "sha256": "afd98a4885425155befc796e0b01a0a4642babe9f684e9ef524a075956307d7f",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-tall-binjiang-008-337812361.json",
+      "glbFile": "landmarks/hz-tall-binjiang-008-337812361.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-tall-binjiang-009-443566691",
+      "slug": "hz-tall-binjiang-009-443566691",
+      "tier": "LoD3-Hero",
+      "name": "滨江天际线高层建筑群 #09 (180m · 1栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #09 (180m · 1 Towers)",
+      "lon": 120.152498,
+      "lat": 30.193832,
+      "heightM": 180.0,
+      "triangles": 398,
+      "bytes": 39260,
+      "sha256": "b47362b52999a81306de2e90f994f6da558341232bf6fda78a2c9260d95729b4",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-tall-binjiang-009-443566691.json",
+      "glbFile": "landmarks/hz-tall-binjiang-009-443566691.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-tall-binjiang-010-626581819",
+      "slug": "hz-tall-binjiang-010-626581819",
+      "tier": "LoD3-Hero",
+      "name": "滨江天际线高层建筑群 #10 (180m · 5栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #10 (180m · 5 Towers)",
+      "lon": 120.163635,
+      "lat": 30.194864,
+      "heightM": 180.0,
+      "triangles": 1990,
+      "bytes": 141480,
+      "sha256": "a0c24658c5de32db77b4e7627de02be2966cbff45a7303ce4be41633822527c1",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-tall-binjiang-010-626581819.json",
+      "glbFile": "landmarks/hz-tall-binjiang-010-626581819.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-tall-binjiang-011-626581822",
+      "slug": "hz-tall-binjiang-011-626581822",
+      "tier": "LoD3-Hero",
+      "name": "滨江天际线高层建筑群 #11 (180m · 3栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #11 (180m · 3 Towers)",
+      "lon": 120.165637,
+      "lat": 30.195048,
+      "heightM": 180.0,
+      "triangles": 1194,
+      "bytes": 92012,
+      "sha256": "fc8c360bd47f212d3d82f969101815f423a1ad4048498f9c28652ef1a839b8cf",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-tall-binjiang-011-626581822.json",
+      "glbFile": "landmarks/hz-tall-binjiang-011-626581822.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-tall-binjiang-012-626585810",
+      "slug": "hz-tall-binjiang-012-626585810",
+      "tier": "LoD3-Hero",
+      "name": "滨江天际线高层建筑群 #12 (180m · 3栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #12 (180m · 3 Towers)",
+      "lon": 120.15544,
+      "lat": 30.193213,
+      "heightM": 180.0,
+      "triangles": 1194,
+      "bytes": 92068,
+      "sha256": "9183ee58f2bd9d21c5e83a0206187fdbb9314fe94e186484f1f642e737dda656",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-tall-binjiang-012-626585810.json",
+      "glbFile": "landmarks/hz-tall-binjiang-012-626585810.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-tall-binjiang-013-626585815",
+      "slug": "hz-tall-binjiang-013-626585815",
+      "tier": "LoD3-Hero",
+      "name": "滨江天际线高层建筑群 #13 (180m · 2栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #13 (180m · 2 Towers)",
+      "lon": 120.158445,
+      "lat": 30.194313,
+      "heightM": 180.0,
+      "triangles": 796,
+      "bytes": 65568,
+      "sha256": "3f6322f81c8dc4fad91465e084e0c8bac07fa6aec95f3a883041a55889f866f7",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-tall-binjiang-013-626585815.json",
+      "glbFile": "landmarks/hz-tall-binjiang-013-626585815.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-tall-binjiang-014-626585817",
+      "slug": "hz-tall-binjiang-014-626585817",
+      "tier": "LoD3-Hero",
+      "name": "滨江天际线高层建筑群 #14 (180m · 2栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #14 (180m · 2 Towers)",
+      "lon": 120.159701,
+      "lat": 30.192458,
+      "heightM": 180.0,
+      "triangles": 796,
+      "bytes": 67388,
+      "sha256": "3f3685d89f4ae56f7e01dd0f8194a90aa3abe8f9d31ae1d1dceaeccd57a1b1b7",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-tall-binjiang-014-626585817.json",
+      "glbFile": "landmarks/hz-tall-binjiang-014-626585817.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-tall-binjiang-015-626585822",
+      "slug": "hz-tall-binjiang-015-626585822",
+      "tier": "LoD3-Hero",
+      "name": "滨江天际线高层建筑群 #15 (180m · 3栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #15 (180m · 3 Towers)",
+      "lon": 120.161481,
+      "lat": 30.195081,
+      "heightM": 180.0,
+      "triangles": 1194,
+      "bytes": 92080,
+      "sha256": "7ff1700bc727b719749e117d922c378497d30c37be69f63e83bd31b2b98ec5b4",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-tall-binjiang-015-626585822.json",
+      "glbFile": "landmarks/hz-tall-binjiang-015-626585822.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-tall-binjiang-016-626585830",
+      "slug": "hz-tall-binjiang-016-626585830",
+      "tier": "LoD3-Hero",
+      "name": "滨江天际线高层建筑群 #16 (180m · 3栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #16 (180m · 3 Towers)",
+      "lon": 120.161713,
+      "lat": 30.193004,
+      "heightM": 180.0,
+      "triangles": 1194,
+      "bytes": 92064,
+      "sha256": "9504badd444647389ec12f9986ad81f95066322117dc9a98fd209092898b677b",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-tall-binjiang-016-626585830.json",
+      "glbFile": "landmarks/hz-tall-binjiang-016-626585830.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-tall-binjiang-017-626585831",
+      "slug": "hz-tall-binjiang-017-626585831",
+      "tier": "LoD3-Hero",
+      "name": "滨江天际线高层建筑群 #17 (180m · 1栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #17 (180m · 1 Towers)",
+      "lon": 120.163262,
+      "lat": 30.19332,
+      "heightM": 180.0,
+      "triangles": 398,
+      "bytes": 39272,
+      "sha256": "2909a48f0abc752b1299e84d6995f0476715ea56061369f60acf23ca2ebe3b81",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-tall-binjiang-017-626585831.json",
+      "glbFile": "landmarks/hz-tall-binjiang-017-626585831.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-tall-binjiang-018-626600808",
+      "slug": "hz-tall-binjiang-018-626600808",
+      "tier": "LoD3-Hero",
+      "name": "3号楼等超高层建筑群 (3塔)",
+      "nameEn": "Binjiang 3号楼 (3 Towers)",
+      "lon": 120.220647,
+      "lat": 30.223097,
+      "heightM": 180.0,
+      "triangles": 1184,
+      "bytes": 91308,
+      "sha256": "daf8840ebbc42d63efd9d5cfcae4a4332368e854797e3ddd4207c74b295617e8",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-tall-binjiang-018-626600808.json",
+      "glbFile": "landmarks/hz-tall-binjiang-018-626600808.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-tall-binjiang-019-626600859",
+      "slug": "hz-tall-binjiang-019-626600859",
+      "tier": "LoD3-Hero",
+      "name": "9号楼",
+      "nameEn": "Binjiang 9号楼 (180m)",
+      "lon": 120.219423,
+      "lat": 30.222984,
+      "heightM": 180.0,
+      "triangles": 398,
+      "bytes": 39276,
+      "sha256": "167ec70bcb913f713992595e5fe5ba0021aa907570d265db6b7b954041759b47",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-tall-binjiang-019-626600859.json",
+      "glbFile": "landmarks/hz-tall-binjiang-019-626600859.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-tall-binjiang-020-443566684",
+      "slug": "hz-tall-binjiang-020-443566684",
+      "tier": "LoD3-Hero",
+      "name": "滨江天际线高层建筑群 #20 (160m · 3栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #20 (160m · 3 Towers)",
+      "lon": 120.149134,
+      "lat": 30.193619,
+      "heightM": 160.0,
+      "triangles": 1164,
+      "bytes": 89796,
+      "sha256": "9e7ab65bbdbec5bc15af96ebc72764bc96970f446270958f1bdc31b867de34cb",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-tall-binjiang-020-443566684.json",
+      "glbFile": "landmarks/hz-tall-binjiang-020-443566684.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-tall-binjiang-021-626573877",
+      "slug": "hz-tall-binjiang-021-626573877",
+      "tier": "LoD3-Hero",
+      "name": "滨江天际线高层建筑群 #21 (160m · 3栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #21 (160m · 3 Towers)",
+      "lon": 120.128591,
+      "lat": 30.183424,
+      "heightM": 160.0,
+      "triangles": 1134,
+      "bytes": 87532,
+      "sha256": "08a197fc0d99a365b2afffad9fbc665c45be64d0281f09dabafcc4e4657caa61",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-tall-binjiang-021-626573877.json",
+      "glbFile": "landmarks/hz-tall-binjiang-021-626573877.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-tall-binjiang-022-1416036333",
+      "slug": "hz-tall-binjiang-022-1416036333",
+      "tier": "LoD3-Hero",
+      "name": "滨江天际线高层建筑群 #22 (160m · 2栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #22 (160m · 2 Towers)",
+      "lon": 120.150328,
+      "lat": 30.193329,
+      "heightM": 160.0,
+      "triangles": 746,
+      "bytes": 61748,
+      "sha256": "19ab2d78c1c7621706d92c8052ff1d05cc6b10c0c0ab7db035e9b4b83b7194cb",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-tall-binjiang-022-1416036333.json",
+      "glbFile": "landmarks/hz-tall-binjiang-022-1416036333.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-tall-binjiang-023-545008820",
+      "slug": "hz-tall-binjiang-023-545008820",
+      "tier": "LoD3-Hero",
+      "name": "滨江天际线高层建筑群 #23 (150m · 3栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #23 (150m · 3 Towers)",
+      "lon": 120.136181,
+      "lat": 30.177929,
+      "heightM": 150.0,
+      "triangles": 1124,
+      "bytes": 86764,
+      "sha256": "4b3d48604b070d9db0dcf86d41534a1cf2e31a2fc066f5efaffb3a2ccd90cf3f",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-tall-binjiang-023-545008820.json",
+      "glbFile": "landmarks/hz-tall-binjiang-023-545008820.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-tall-binjiang-024-627052906",
+      "slug": "hz-tall-binjiang-024-627052906",
+      "tier": "LoD3-Hero",
+      "name": "滨江天际线高层建筑群 #24 (145m · 2栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #24 (145m · 2 Towers)",
+      "lon": 120.128042,
+      "lat": 30.184909,
+      "heightM": 145.0,
+      "triangles": 756,
+      "bytes": 64360,
+      "sha256": "895f75d94fb203736b0ea54ea039eb721fb535db3c7de050d7ddd3823266ed51",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-tall-binjiang-024-627052906.json",
+      "glbFile": "landmarks/hz-tall-binjiang-024-627052906.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-001-626581752",
+      "slug": "hz-mega-binjiang-001-626581752",
+      "tier": "LoD3-Hero",
+      "name": "滨江大型城市综合体 #01 (35,258㎡)",
+      "nameEn": "Binjiang Mega Complex #01 (35,258 m²)",
+      "lon": 120.172595,
+      "lat": 30.181514,
+      "heightM": 20.0,
+      "triangles": 1246,
+      "bytes": 92244,
+      "sha256": "3688f97df127d2fc74c96ed00f03b4e24f5424e19ab8fa488375193e64abbdb9",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-001-626581752.json",
+      "glbFile": "landmarks/hz-mega-binjiang-001-626581752.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-002-157967260",
+      "slug": "hz-mega-binjiang-002-157967260",
+      "tier": "LoD3-Hero",
+      "name": "滨江大型城市综合体 #02 (32,305㎡)",
+      "nameEn": "Binjiang Mega Complex #02 (32,305 m²)",
+      "lon": 120.136904,
+      "lat": 30.185277,
+      "heightM": 22.0,
+      "triangles": 1246,
+      "bytes": 94044,
+      "sha256": "0369daa4bda1d3cca6eb0f8d9cbcb9740283f23ff3a76c9f5f55f5563b2fd4c8",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-002-157967260.json",
+      "glbFile": "landmarks/hz-mega-binjiang-002-157967260.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-003-392752209",
+      "slug": "hz-mega-binjiang-003-392752209",
+      "tier": "LoD3-Hero",
+      "name": "滨江大型城市综合体 #03 (24,232㎡)",
+      "nameEn": "Binjiang Mega Complex #03 (24,232 m²)",
+      "lon": 120.196344,
+      "lat": 30.182151,
+      "heightM": 22.0,
+      "triangles": 338,
+      "bytes": 36276,
+      "sha256": "337c62451f687b16b5ca15b5202c674f2d50f3df3cf48417abd6f84299cf5533",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-003-392752209.json",
+      "glbFile": "landmarks/hz-mega-binjiang-003-392752209.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-004-1024121558",
+      "slug": "hz-mega-binjiang-004-1024121558",
+      "tier": "LoD3-Hero",
+      "name": "滨江大型城市综合体 #04 (22,774㎡)",
+      "nameEn": "Binjiang Mega Complex #04 (22,774 m²)",
+      "lon": 120.201911,
+      "lat": 30.213842,
+      "heightM": 22.0,
+      "triangles": 1186,
+      "bytes": 89436,
+      "sha256": "8ba2bf21c52baeb18b0c4632d748ae01615fc0e56dead8652a41b9cfddf2ff40",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-004-1024121558.json",
+      "glbFile": "landmarks/hz-mega-binjiang-004-1024121558.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-005-1472141609",
+      "slug": "hz-mega-binjiang-005-1472141609",
+      "tier": "LoD3-Hero",
+      "name": "滨江大型城市综合体 #05 (20,693㎡)",
+      "nameEn": "Binjiang Mega Complex #05 (20,693 m²)",
+      "lon": 120.195019,
+      "lat": 30.154285,
+      "heightM": 22.0,
+      "triangles": 1246,
+      "bytes": 92244,
+      "sha256": "556eff8f05a813fa6a32a11cd5e7c72e89dcdd16339c080f68af28e52612341c",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-005-1472141609.json",
+      "glbFile": "landmarks/hz-mega-binjiang-005-1472141609.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-006-1006336283",
+      "slug": "hz-mega-binjiang-006-1006336283",
+      "tier": "LoD3-Hero",
+      "name": "滨江大型城市综合体 #06 (19,355㎡)",
+      "nameEn": "Binjiang Mega Complex #06 (19,355 m²)",
+      "lon": 120.207782,
+      "lat": 30.187515,
+      "heightM": 22.0,
+      "triangles": 1226,
+      "bytes": 92468,
+      "sha256": "09f78b3bd52d7f657d3e014c346cb05724b8b8a7e4e1eee3df20e8d7b8ce659f",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-006-1006336283.json",
+      "glbFile": "landmarks/hz-mega-binjiang-006-1006336283.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-007-1006336284",
+      "slug": "hz-mega-binjiang-007-1006336284",
+      "tier": "LoD3-Hero",
+      "name": "滨江大型城市综合体 #07 (18,316㎡)",
+      "nameEn": "Binjiang Mega Complex #07 (18,316 m²)",
+      "lon": 120.212073,
+      "lat": 30.185429,
+      "heightM": 22.0,
+      "triangles": 1246,
+      "bytes": 92252,
+      "sha256": "5b3b71dab11435fc4e73687c1f54c1c3e0aa584492f292f66c56d920ab7fbe9b",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-007-1006336284.json",
+      "glbFile": "landmarks/hz-mega-binjiang-007-1006336284.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-008-20582062",
+      "slug": "hz-mega-binjiang-008-20582062",
+      "tier": "LoD3-Hero",
+      "name": "滨江大型城市综合体 #08 (18,278㎡)",
+      "nameEn": "Binjiang Mega Complex #08 (18,278 m²)",
+      "lon": 120.178109,
+      "lat": 30.197159,
+      "heightM": 22.0,
+      "triangles": 1246,
+      "bytes": 94012,
+      "sha256": "119ec20eebae3202564e43a36d312877ae819d9c8d78dc67641b44065a1ab303",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-008-20582062.json",
+      "glbFile": "landmarks/hz-mega-binjiang-008-20582062.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-009-1120923139",
+      "slug": "hz-mega-binjiang-009-1120923139",
+      "tier": "LoD3-Hero",
+      "name": "杭州第十一机动车检测站",
+      "nameEn": "Binjiang 杭州第十一机动车检测站",
+      "lon": 120.172959,
+      "lat": 30.186479,
+      "heightM": 22.0,
+      "triangles": 318,
+      "bytes": 34724,
+      "sha256": "fb25a8168d6424764c46fa3a70b610638107ae23c95ecdf05728ff3ff5448ee5",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-009-1120923139.json",
+      "glbFile": "landmarks/hz-mega-binjiang-009-1120923139.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-010-1370046076",
+      "slug": "hz-mega-binjiang-010-1370046076",
+      "tier": "LoD3-Hero",
+      "name": "保利时光里",
+      "nameEn": "Binjiang 保利时光里",
+      "lon": 120.193524,
+      "lat": 30.184716,
+      "heightM": 22.0,
+      "triangles": 1802,
+      "bytes": 131540,
+      "sha256": "472edd2450fd8f35084511f34b114defd04a3b7bf299080c896ed4ea58a06cd6",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-010-1370046076.json",
+      "glbFile": "landmarks/hz-mega-binjiang-010-1370046076.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-011-441775176",
+      "slug": "hz-mega-binjiang-011-441775176",
+      "tier": "LoD3-Hero",
+      "name": "慧而特(中国)餐饮设备有限公司",
+      "nameEn": "Binjiang 慧而特(中国)餐饮设备有限公司",
+      "lon": 120.175801,
+      "lat": 30.182747,
+      "heightM": 22.0,
+      "triangles": 318,
+      "bytes": 34744,
+      "sha256": "3db5be5af662544bff7edf9090a5d030d16f0eff5f16e53b3932839694bb192d",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-011-441775176.json",
+      "glbFile": "landmarks/hz-mega-binjiang-011-441775176.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-012-1057868969",
+      "slug": "hz-mega-binjiang-012-1057868969",
+      "tier": "LoD3-Hero",
+      "name": "滨江大型城市综合体 #12 (17,055㎡)",
+      "nameEn": "Binjiang Mega Complex #12 (17,055 m²)",
+      "lon": 120.180684,
+      "lat": 30.191433,
+      "heightM": 22.0,
+      "triangles": 1246,
+      "bytes": 93996,
+      "sha256": "ff1d6dbb9a5e29caeb8a5b508e5aa8045e076c30b692a304708c36c7dd8a159e",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-012-1057868969.json",
+      "glbFile": "landmarks/hz-mega-binjiang-012-1057868969.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-013-1566496339",
+      "slug": "hz-mega-binjiang-013-1566496339",
+      "tier": "LoD3-Hero",
+      "name": "滨江大型城市综合体 #13 (16,433㎡)",
+      "nameEn": "Binjiang Mega Complex #13 (16,433 m²)",
+      "lon": 120.130005,
+      "lat": 30.171033,
+      "heightM": 36.0,
+      "triangles": 1882,
+      "bytes": 137612,
+      "sha256": "dbde8db77511e9a93188fd9cb95fee5ee3db62965034af09be74a4f62cd03a67",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-013-1566496339.json",
+      "glbFile": "landmarks/hz-mega-binjiang-013-1566496339.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-014-302764062",
+      "slug": "hz-mega-binjiang-014-302764062",
+      "tier": "LoD3-Hero",
+      "name": "滨江大型城市综合体 #14 (16,407㎡)",
+      "nameEn": "Binjiang Mega Complex #14 (16,407 m²)",
+      "lon": 120.21431,
+      "lat": 30.182955,
+      "heightM": 22.0,
+      "triangles": 1206,
+      "bytes": 90952,
+      "sha256": "7b55f83f9dfdcc1e94621aa67bca95aed8dcd2845da87ec2243e2379fe2d0ac0",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-014-302764062.json",
+      "glbFile": "landmarks/hz-mega-binjiang-014-302764062.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-015-1034395927",
+      "slug": "hz-mega-binjiang-015-1034395927",
+      "tier": "LoD3-Hero",
+      "name": "滨江大型城市综合体 #15 (15,017㎡)",
+      "nameEn": "Binjiang Mega Complex #15 (15,017 m²)",
+      "lon": 120.228885,
+      "lat": 30.22752,
+      "heightM": 22.0,
+      "triangles": 1226,
+      "bytes": 90708,
+      "sha256": "d5282663b00449101053a495e89e7c1bfbfa87f4066299be2c928912edeae7ec",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-015-1034395927.json",
+      "glbFile": "landmarks/hz-mega-binjiang-015-1034395927.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-016-626581762",
+      "slug": "hz-mega-binjiang-016-626581762",
+      "tier": "LoD3-Hero",
+      "name": "滨江大型城市综合体 #16 (14,845㎡)",
+      "nameEn": "Binjiang Mega Complex #16 (14,845 m²)",
+      "lon": 120.171703,
+      "lat": 30.184664,
+      "heightM": 20.0,
+      "triangles": 1246,
+      "bytes": 94004,
+      "sha256": "a74bd834fd0d9f1fb46c2ddde925d4916998dda104e05f1d2bd41b4a743c218a",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-016-626581762.json",
+      "glbFile": "landmarks/hz-mega-binjiang-016-626581762.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-017-9874418",
+      "slug": "hz-mega-binjiang-017-9874418",
+      "tier": "LoD3-Hero",
+      "name": "网球中心总决赛大厅",
+      "nameEn": "Tennis Centre Finals Hall",
+      "lon": 120.228989,
+      "lat": 30.229821,
+      "heightM": 28.0,
+      "triangles": 1204,
+      "bytes": 64112,
+      "sha256": "d22cf3ac744e25ff2ae8c9ff62f27d76457313afd573476050453fbd75d89dff",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-017-9874418.json",
+      "glbFile": "landmarks/hz-mega-binjiang-017-9874418.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-018-626581806",
+      "slug": "hz-mega-binjiang-018-626581806",
+      "tier": "LoD3-Hero",
+      "name": "滨江大型城市综合体 #18 (14,121㎡)",
+      "nameEn": "Binjiang Mega Complex #18 (14,121 m²)",
+      "lon": 120.169849,
+      "lat": 30.193208,
+      "heightM": 20.0,
+      "triangles": 1246,
+      "bytes": 94024,
+      "sha256": "f6c2b807c42da91c81658587ef9774a88e9a93d609ecac1cdf0f205537ddcfac",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-018-626581806.json",
+      "glbFile": "landmarks/hz-mega-binjiang-018-626581806.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-019-429904046",
+      "slug": "hz-mega-binjiang-019-429904046",
+      "tier": "LoD3-Hero",
+      "name": "滨江大型城市综合体 #19 (13,765㎡)",
+      "nameEn": "Binjiang Mega Complex #19 (13,765 m²)",
+      "lon": 120.138513,
+      "lat": 30.182487,
+      "heightM": 20.0,
+      "triangles": 1226,
+      "bytes": 90740,
+      "sha256": "126da2c14434c333866ab86f51baa3fa12f0df505b5b23ef7c4b8787148fbe08",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-019-429904046.json",
+      "glbFile": "landmarks/hz-mega-binjiang-019-429904046.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-020-626581812",
+      "slug": "hz-mega-binjiang-020-626581812",
+      "tier": "LoD3-Hero",
+      "name": "滨江大型城市综合体 #20 (13,657㎡)",
+      "nameEn": "Binjiang Mega Complex #20 (13,657 m²)",
+      "lon": 120.164248,
+      "lat": 30.196196,
+      "heightM": 20.0,
+      "triangles": 1166,
+      "bytes": 87932,
+      "sha256": "058e3022e6fb68b7e316949650dcd44f1711e6c4ef80e8dcfb273d9720808ee5",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-020-626581812.json",
+      "glbFile": "landmarks/hz-mega-binjiang-020-626581812.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-021-1006336285",
+      "slug": "hz-mega-binjiang-021-1006336285",
+      "tier": "LoD3-Hero",
+      "name": "浙江百腾",
+      "nameEn": "Binjiang 浙江百腾",
+      "lon": 120.216244,
+      "lat": 30.182652,
+      "heightM": 22.0,
+      "triangles": 2352,
+      "bytes": 157740,
+      "sha256": "1a60c401b1e0e6e405f06ad36d2a077f5b21737681adf9aea5b2c42505b16431",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-021-1006336285.json",
+      "glbFile": "landmarks/hz-mega-binjiang-021-1006336285.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-022-589377309",
+      "slug": "hz-mega-binjiang-022-589377309",
+      "tier": "LoD3-Hero",
+      "name": "滨江大型城市综合体 #22 (13,569㎡)",
+      "nameEn": "Binjiang Mega Complex #22 (13,569 m²)",
+      "lon": 120.157371,
+      "lat": 30.154517,
+      "heightM": 22.0,
+      "triangles": 1246,
+      "bytes": 94000,
+      "sha256": "fd8d727469e089117c610524b64a2f1545b6a83374bda7d184ea20da055e1ed1",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-022-589377309.json",
+      "glbFile": "landmarks/hz-mega-binjiang-022-589377309.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-023-342431202",
+      "slug": "hz-mega-binjiang-023-342431202",
+      "tier": "LoD3-Hero",
+      "name": "滨江大型城市综合体 #23 (13,363㎡)",
+      "nameEn": "Binjiang Mega Complex #23 (13,363 m²)",
+      "lon": 120.204008,
+      "lat": 30.187158,
+      "heightM": 22.0,
+      "triangles": 338,
+      "bytes": 36260,
+      "sha256": "1033c902e6261b0a7381d7ca53314332e268678f483e946daf167ca2bde40304",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-023-342431202.json",
+      "glbFile": "landmarks/hz-mega-binjiang-023-342431202.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-024-589667758",
+      "slug": "hz-mega-binjiang-024-589667758",
+      "tier": "LoD3-Hero",
+      "name": "滨江大型城市综合体 #24 (13,262㎡)",
+      "nameEn": "Binjiang Mega Complex #24 (13,262 m²)",
+      "lon": 120.201507,
+      "lat": 30.190909,
+      "heightM": 22.0,
+      "triangles": 298,
+      "bytes": 33216,
+      "sha256": "78e78da4b6cc826c3770435b7e996d0762f1f2b85738d65452716240f0d8b672",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-024-589667758.json",
+      "glbFile": "landmarks/hz-mega-binjiang-024-589667758.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-025-338154567",
+      "slug": "hz-mega-binjiang-025-338154567",
+      "tier": "LoD3-Hero",
+      "name": "滨江大型城市综合体 #25 (12,964㎡)",
+      "nameEn": "Binjiang Mega Complex #25 (12,964 m²)",
+      "lon": 120.189527,
+      "lat": 30.191803,
+      "heightM": 22.0,
+      "triangles": 338,
+      "bytes": 36264,
+      "sha256": "5450486102d5932de4ccf5ffda37d79dc4058c3994db9aa1a2de1973401063ae",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-025-338154567.json",
+      "glbFile": "landmarks/hz-mega-binjiang-025-338154567.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-026-429904045",
+      "slug": "hz-mega-binjiang-026-429904045",
+      "tier": "LoD3-Hero",
+      "name": "滨江大型城市综合体 #26 (12,858㎡)",
+      "nameEn": "Binjiang Mega Complex #26 (12,858 m²)",
+      "lon": 120.136678,
+      "lat": 30.18196,
+      "heightM": 20.0,
+      "triangles": 1246,
+      "bytes": 93992,
+      "sha256": "932bfaa76bcc2bf752d7e24a54b2b316af4fe7c13d2b512272966b975bdde1b1",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-026-429904045.json",
+      "glbFile": "landmarks/hz-mega-binjiang-026-429904045.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-027-533720350",
+      "slug": "hz-mega-binjiang-027-533720350",
+      "tier": "LoD3-Hero",
+      "name": "彩钢瓦钢材",
+      "nameEn": "Binjiang 彩钢瓦钢材",
+      "lon": 120.167647,
+      "lat": 30.178242,
+      "heightM": 22.0,
+      "triangles": 2292,
+      "bytes": 153172,
+      "sha256": "81b3d7a923bc97b5e3988bfede79bd3d4e889fca3d306b8c84392d8ec2b401b6",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-027-533720350.json",
+      "glbFile": "landmarks/hz-mega-binjiang-027-533720350.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-028-1120244683",
+      "slug": "hz-mega-binjiang-028-1120244683",
+      "tier": "LoD3-Hero",
+      "name": "白马湖摄影基地",
+      "nameEn": "Binjiang 白马湖摄影基地",
+      "lon": 120.193203,
+      "lat": 30.164155,
+      "heightM": 22.0,
+      "triangles": 1246,
+      "bytes": 93996,
+      "sha256": "ed8bef0b48d974c782e3074158b7a0146a00cddc3e2dd219270e32ca0fe27043",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-028-1120244683.json",
+      "glbFile": "landmarks/hz-mega-binjiang-028-1120244683.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-029-1468678384",
+      "slug": "hz-mega-binjiang-029-1468678384",
+      "tier": "LoD3-Hero",
+      "name": "滨江大型城市综合体 #29 (11,121㎡)",
+      "nameEn": "Binjiang Mega Complex #29 (11,121 m²)",
+      "lon": 120.147821,
+      "lat": 30.187671,
+      "heightM": 36.0,
+      "triangles": 1902,
+      "bytes": 139120,
+      "sha256": "bf4e723845b6b5d2471481a84c3372826652c54858c98bf94be4de4e2bf6ded3",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-029-1468678384.json",
+      "glbFile": "landmarks/hz-mega-binjiang-029-1468678384.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-030-1119515729",
+      "slug": "hz-mega-binjiang-030-1119515729",
+      "tier": "LoD3-Hero",
+      "name": "浦沿街道办事处",
+      "nameEn": "Binjiang 浦沿街道办事处",
+      "lon": 120.157051,
+      "lat": 30.167221,
+      "heightM": 22.0,
+      "triangles": 1226,
+      "bytes": 92468,
+      "sha256": "cc0e919ae61938fadf66eed04164f999ad566fe18c0acbe26160f00520857702",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-030-1119515729.json",
+      "glbFile": "landmarks/hz-mega-binjiang-030-1119515729.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330108-hz-mega-binjiang-031-1119515743",
+      "slug": "hz-mega-binjiang-031-1119515743",
+      "tier": "LoD3-Hero",
+      "name": "杭州市滨江区行政复议局",
+      "nameEn": "Binjiang 杭州市滨江区行政复议局",
+      "lon": 120.163517,
+      "lat": 30.162975,
+      "heightM": 22.0,
+      "triangles": 1186,
+      "bytes": 87672,
+      "sha256": "aa9dd461a25f87eb36d390bd36035d57aba60d3a286cc0799ec12d23cd89fbd2",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hz-mega-binjiang-031-1119515743.json",
+      "glbFile": "landmarks/hz-mega-binjiang-031-1119515743.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     }
   ],
   "batches": [

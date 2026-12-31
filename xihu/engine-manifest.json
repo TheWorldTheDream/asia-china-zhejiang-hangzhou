@@ -5105,6 +5105,721 @@
           1.0
         ]
       }
+    },
+    {
+      "id": "hz-mega-xihu-001-57179",
+      "name": "西湖大型城市综合体 #01 (30,556㎡)",
+      "nameEn": "Xihu Mega Complex #01 (30,556 m²)",
+      "file": "landmarks/hz-mega-xihu-001-57179.glb",
+      "wgs84": {
+        "lon": 120.129159,
+        "lat": 30.2666,
+        "baseAltM": 13.89
+      },
+      "threejs": {
+        "positionM": [
+          1651.444,
+          13.89,
+          -1840.22
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1651.444,
+          13.89,
+          -1840.22
+        ],
+        "worldEnuPositionM": [
+          1651.444,
+          13.89,
+          1840.22
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          184022.03,
+          165144.38,
+          1389.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-xihu-002-1395445934",
+      "name": "西湖大型城市综合体 #02 (25,969㎡)",
+      "nameEn": "Xihu Mega Complex #02 (25,969 m²)",
+      "file": "landmarks/hz-mega-xihu-002-1395445934.glb",
+      "wgs84": {
+        "lon": 120.06619,
+        "lat": 30.285416,
+        "baseAltM": 9.31
+      },
+      "threejs": {
+        "positionM": [
+          -4408.919,
+          9.31,
+          -3926.099
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          4408.919,
+          9.31,
+          -3926.099
+        ],
+        "worldEnuPositionM": [
+          -4408.919,
+          9.31,
+          3926.099
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          392609.9,
+          -440891.89,
+          931.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-xihu-003-1187987030",
+      "name": "浙江金湖机电有限公司",
+      "nameEn": "Xihu 浙江金湖机电有限公司",
+      "file": "landmarks/hz-mega-xihu-003-1187987030.glb",
+      "wgs84": {
+        "lon": 120.085122,
+        "lat": 30.290688,
+        "baseAltM": 9.58
+      },
+      "threejs": {
+        "positionM": [
+          -2586.835,
+          9.58,
+          -4510.535
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          2586.835,
+          9.58,
+          -4510.535
+        ],
+        "worldEnuPositionM": [
+          -2586.835,
+          9.58,
+          4510.535
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          451053.52,
+          -258683.52,
+          958.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-xihu-004-674577859",
+      "name": "浙江浙能燃料集团有限公司",
+      "nameEn": "Xihu 浙江浙能燃料集团有限公司",
+      "file": "landmarks/hz-mega-xihu-004-674577859.glb",
+      "wgs84": {
+        "lon": 120.09281,
+        "lat": 30.27029,
+        "baseAltM": 10.17
+      },
+      "threejs": {
+        "positionM": [
+          -1846.915,
+          10.17,
+          -2249.281
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1846.915,
+          10.17,
+          -2249.281
+        ],
+        "worldEnuPositionM": [
+          -1846.915,
+          10.17,
+          2249.281
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          224928.14,
+          -184691.45,
+          1017.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-xihu-005-13114675",
+      "name": "8号楼",
+      "nameEn": "Xihu 8号楼",
+      "file": "landmarks/hz-mega-xihu-005-13114675.glb",
+      "wgs84": {
+        "lon": 120.128844,
+        "lat": 30.23695,
+        "baseAltM": 9.83
+      },
+      "threejs": {
+        "positionM": [
+          1621.127,
+          9.83,
+          1446.679
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1621.127,
+          9.83,
+          1446.679
+        ],
+        "worldEnuPositionM": [
+          1621.127,
+          9.83,
+          -1446.679
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -144667.92,
+          162112.7,
+          983.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-xihu-006-29104516",
+      "name": "西湖大型城市综合体 #06 (13,460㎡)",
+      "nameEn": "Xihu Mega Complex #06 (13,460 m²)",
+      "file": "landmarks/hz-mega-xihu-006-29104516.glb",
+      "wgs84": {
+        "lon": 120.116517,
+        "lat": 30.279997,
+        "baseAltM": 12.35
+      },
+      "threejs": {
+        "positionM": [
+          434.732,
+          12.35,
+          -3325.367
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -434.732,
+          12.35,
+          -3325.367
+        ],
+        "worldEnuPositionM": [
+          434.732,
+          12.35,
+          3325.367
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          332536.68,
+          43473.23,
+          1235.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-xihu-007-1413025893",
+      "name": "杭州市电信工程有限公司",
+      "nameEn": "Xihu 杭州市电信工程有限公司",
+      "file": "landmarks/hz-mega-xihu-007-1413025893.glb",
+      "wgs84": {
+        "lon": 120.122079,
+        "lat": 30.276036,
+        "baseAltM": 10.0
+      },
+      "threejs": {
+        "positionM": [
+          970.039,
+          10.0,
+          -2886.264
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -970.039,
+          10.0,
+          -2886.264
+        ],
+        "worldEnuPositionM": [
+          970.039,
+          10.0,
+          2886.264
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          288626.36,
+          97003.92,
+          1000.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-xihu-008-1175565204",
+      "name": "西湖大型城市综合体 #08 (9,382㎡)",
+      "nameEn": "Xihu Mega Complex #08 (9,382 m²)",
+      "file": "landmarks/hz-mega-xihu-008-1175565204.glb",
+      "wgs84": {
+        "lon": 120.063839,
+        "lat": 30.290211,
+        "baseAltM": 6.65
+      },
+      "threejs": {
+        "positionM": [
+          -4635.188,
+          6.65,
+          -4457.657
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          4635.188,
+          6.65,
+          -4457.657
+        ],
+        "worldEnuPositionM": [
+          -4635.188,
+          6.65,
+          4457.657
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          445765.66,
+          -463518.76,
+          665.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-xihu-009-232500959",
+      "name": "东6东7教学楼",
+      "nameEn": "Xihu 东6东7教学楼",
+      "file": "landmarks/hz-mega-xihu-009-232500959.glb",
+      "wgs84": {
+        "lon": 120.086351,
+        "lat": 30.303191,
+        "baseAltM": 4.93
+      },
+      "threejs": {
+        "positionM": [
+          -2468.552,
+          4.93,
+          -5896.576
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          2468.552,
+          4.93,
+          -5896.576
+        ],
+        "worldEnuPositionM": [
+          -2468.552,
+          4.93,
+          5896.576
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          589657.59,
+          -246855.19,
+          493.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-xihu-010-161393066",
+      "name": "东4教学楼",
+      "nameEn": "Xihu 东4教学楼",
+      "file": "landmarks/hz-mega-xihu-010-161393066.glb",
+      "wgs84": {
+        "lon": 120.084197,
+        "lat": 30.301544,
+        "baseAltM": 6.56
+      },
+      "threejs": {
+        "positionM": [
+          -2675.861,
+          6.56,
+          -5713.995
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          2675.861,
+          6.56,
+          -5713.995
+        ],
+        "worldEnuPositionM": [
+          -2675.861,
+          6.56,
+          5713.995
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          571399.5,
+          -267586.06,
+          656.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-xihu-011-255623998",
+      "name": "周厚复楼（化学实验中心）",
+      "nameEn": "Chemistry Experimental Center",
+      "file": "landmarks/hz-mega-xihu-011-255623998.glb",
+      "wgs84": {
+        "lon": 120.078586,
+        "lat": 30.301361,
+        "baseAltM": 5.79
+      },
+      "threejs": {
+        "positionM": [
+          -3215.883,
+          5.79,
+          -5693.708
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          3215.883,
+          5.79,
+          -5693.708
+        ],
+        "worldEnuPositionM": [
+          -3215.883,
+          5.79,
+          5693.708
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          569370.82,
+          -321588.33,
+          579.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
     }
   ]
 }

@@ -50,9 +50,9 @@
   "modelArtifact": {
     "file": "landmarks/dahua-jianghong-hq.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/binjiang/landmarks/dahua-jianghong-hq.glb",
-    "sha256": "4bd4ffbc81faef81a0a7684e3e95134e668ff92e43e86cd3b248472fe299b11a",
-    "bytes": 294684,
-    "vertices": 8192,
+    "sha256": "afc2f5d39bd1e9e3bfa8e4e50e5d6c0f3be2fb70d0178ab57300a16b5215c2e1",
+    "bytes": 294252,
+    "vertices": 8174,
     "triangles": 5030,
     "primitives": 13,
     "materialSlots": [
@@ -76,8 +76,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:38:59Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

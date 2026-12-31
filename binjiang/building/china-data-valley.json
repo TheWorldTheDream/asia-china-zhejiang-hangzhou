@@ -49,9 +49,9 @@
   "modelArtifact": {
     "file": "landmarks/china-data-valley.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/binjiang/landmarks/china-data-valley.glb",
-    "sha256": "acf73bdd6cd4fd9324670115ad922d885100c9bc8c73d54133934b8cb4f955e4",
-    "bytes": 347176,
-    "vertices": 9761,
+    "sha256": "e15af3ee0b510d45fd62860d818505d8767e3dcc641ceb671993aebd62732c60",
+    "bytes": 346768,
+    "vertices": 9744,
     "triangles": 5613,
     "primitives": 11,
     "materialSlots": [
@@ -73,8 +73,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:38:59Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

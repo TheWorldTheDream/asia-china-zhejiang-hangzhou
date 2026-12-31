@@ -51,8 +51,8 @@
   "modelArtifact": {
     "file": "landmarks/hangzhou-grand-theatre.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/hangzhou-grand-theatre.glb",
-    "sha256": "d010a774a97463d0942856aabf4853a47755e14948df068552cb600680d0de19",
-    "bytes": 762872,
+    "sha256": "9dc2a4a0ef7285812924978fb1cde92209cbbc7d44457f03d3468a511e7da860",
+    "bytes": 762884,
     "vertices": 18049,
     "triangles": 13806,
     "primitives": 15,
@@ -79,8 +79,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:39:05Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

@@ -49,7 +49,7 @@
   "modelArtifact": {
     "file": "landmarks/zju-second-hospital.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/zju-second-hospital.glb",
-    "sha256": "9a99da740662bce832fe543d8c709c67dfb2d6a9705d08dfcb75ce41c1e6bebb",
+    "sha256": "3c6fe2161ba5a15124af17ff9c1c24d17721dfdf97c5857d92d86f58357342bb",
     "bytes": 193444,
     "vertices": 4492,
     "triangles": 2916,
@@ -72,8 +72,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:39:05Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

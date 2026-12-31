@@ -49,7 +49,7 @@
   "modelArtifact": {
     "file": "landmarks/chouyin-bank-tower.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/chouyin-bank-tower.glb",
-    "sha256": "3a85b3f559f350fbb4ad2e789b35736f1ad60b3865ced5599b52afa28bf4fc22",
+    "sha256": "e8a1c1ade93b128e63d08d05a76336d333821dbb9da2bdb3d94997ccf50b2669",
     "bytes": 327172,
     "vertices": 7894,
     "triangles": 4764,
@@ -74,8 +74,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:39:05Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

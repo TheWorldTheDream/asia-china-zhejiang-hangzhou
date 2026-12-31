@@ -49,9 +49,9 @@
   "modelArtifact": {
     "file": "landmarks/conba-pharma-tower.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/binjiang/landmarks/conba-pharma-tower.glb",
-    "sha256": "4790b63c63a07cb16265ec43df97ee05c6d11008e8f676d2769a5d31ddf29ed0",
-    "bytes": 317112,
-    "vertices": 8832,
+    "sha256": "376d43f645ce9a5f305265434339b74fcc7b1a0f27ec6dd15f86077515893f38",
+    "bytes": 316704,
+    "vertices": 8815,
     "triangles": 5350,
     "primitives": 13,
     "materialSlots": [
@@ -75,8 +75,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:38:59Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

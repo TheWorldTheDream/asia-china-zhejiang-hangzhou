@@ -49,7 +49,7 @@
   "modelArtifact": {
     "file": "landmarks/hangzhou-womens-hospital.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/hangzhou-womens-hospital.glb",
-    "sha256": "20d451b454728a48d5988a099bf807563c3398e4731476bdeac225a440b53b77",
+    "sha256": "092aebdd358453df08f9c096310b4290725a085a7e316033d64511dfa28063fc",
     "bytes": 237432,
     "vertices": 5585,
     "triangles": 3530,
@@ -73,8 +73,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:39:05Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

@@ -23,15 +23,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "61 层 272m 钱塘江三桥南岸门户双子超塔：中央 44m 敞开潮涌镜面水院、三段退台低辐射玻璃幕墙、‘钱塘潮涌’流线竖向金属翼片与展翅斜切发光翼冠。",
       "descriptionEn": "61-story 272m twin river-gateway supertall towers framing an open 44m reflecting pool portal with tidal wave vertical metallic fins & illuminated winged crowns.",
       "stats": {
-        "vertices": 48756,
+        "vertices": 48744,
         "triangles": 26962,
         "primitives": 15,
         "textures": 26,
-        "bytes": 1695024
+        "bytes": 1694736
       },
       "audit": {
         "officialName": "杭州世茂智慧之门（钱塘江岸双子超塔门户）",
@@ -79,15 +79,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "网商路 699 号互联网硅谷地标（Hassell 设计）：六翼炭黑铝板与高透玻璃院落研发楼、连续水平遮阳百叶格栅、四座凌空钢桁架玻璃连廊、下沉水院木栈桥与阿里暖橙夜景光带。",
       "descriptionEn": "Hassell-designed multi-wing charcoal & glass tech courtyard campus with horizontal sun-shading louvers, 4 aerial truss-glass skybridges, sunken water court & warm amber night ribbons.",
       "stats": {
-        "vertices": 35574,
+        "vertices": 35538,
         "triangles": 22084,
         "primitives": 13,
         "textures": 21,
-        "bytes": 1111076
+        "bytes": 1110212
       },
       "audit": {
         "officialName": "阿里巴巴滨江全球总部园区",
@@ -140,15 +140,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "网商路 599 号黑曜石极简主义双庭院研发综合体：南北平行深灰金属格栅研发长廊、交叉凌空玻璃天桥、下沉水景剧场台阶与网易红/暖珀双色夜景灯带。",
       "descriptionEn": "Sleek obsidian-dark courtyard R&D halls on Wangshang Road bridged by criss-crossing diagonal glass sky-corridors, sunken water amphitheater & crimson-amber night strips.",
       "stats": {
-        "vertices": 21035,
+        "vertices": 21020,
         "triangles": 12913,
         "primitives": 12,
         "textures": 14,
-        "bytes": 614476
+        "bytes": 614116
       },
       "audit": {
         "officialName": "网易杭州研发中心园区",
@@ -196,15 +196,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "白马湖生态创意城核心地标：三朵相互交织悬浮的纯白‘祥云’双曲面穿孔铝板壳体、顶部圆形采光天窗、底层全透玻璃圆鼓展厅与跨湖亲水木栈桥。",
       "descriptionEn": "Cluster of 3 interconnected white organic cloud-shaped perforated aluminum shells floating above a Baimahu lakeside water terrace, skylight oculi & boardwalk bridges.",
       "stats": {
-        "vertices": 16153,
+        "vertices": 16139,
         "triangles": 22996,
         "primitives": 11,
         "textures": 14,
-        "bytes": 626928
+        "bytes": 626588
       },
       "audit": {
         "officialName": "中国动漫博物馆（白马湖“祥云”有机曲面巨构）",
@@ -250,7 +250,7 @@
       "replacesOsmIds": [],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "1,380m 钱塘江标志性双层复合系杆钢管混凝土拱桥：2 座 190m 跨度主通航提篮大钢拱 + 6 座 85m 边钢拱（大小拱串联）、上层六车道高架与下层地铁4号线/观景层、主墩玻璃观景台及破冰分水桥墩。",
       "descriptionEn": "1,380m double-deck road+metro cross-river bridge featuring 2 grand 190m tied steel arches, 6 side 85m steel arches, suspender hangers, sightseeing pier blisters & cyan/warm arch floodlights.",
       "stats": {
@@ -283,7 +283,7 @@
           ]
         },
         "referenceSources": [
-          "OpenStreetMap WGS84 实测坐标与基底轮廓 (120.174800E, 30.207200N, OSM IDs: river-span)",
+          "OpenStreetMap WGS84 实测坐标与基底轮廓 (120.173700E, 30.211570N, OSM IDs: river-span)",
           "杭州市高新区（滨江）城市设计导则与钱塘江南岸夜景照明总体规划"
         ]
       }
@@ -306,7 +306,7 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "物联网街核心旗舰：128m/114m 阶梯退台冰蓝晶体双塔、光学取景框式三维内凹金属幕墙、78m 高空 V 撑悬挑玻璃科研连桥与三层球形采光中庭裙房。",
       "descriptionEn": "IoT Street 128m/114m twin stepped crystal towers with 3D optical-aperture curtain-wall frames, 78m V-strut glass sky-lab bridge & glazed atrium podium.",
       "stats": {
@@ -314,7 +314,7 @@
         "triangles": 16934,
         "primitives": 15,
         "textures": 26,
-        "bytes": 968320
+        "bytes": 968316
       },
       "audit": {
         "officialName": "海康威视全球总部双塔与物联网科研园",
@@ -362,15 +362,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "江陵路 1760 号汽车工业旗舰：360° 全景圆柱玻璃汽车旗舰展厅裙楼（内置概念车展台）、空气动力学流线银翼大屋面与 118m 蔚蓝青玻璃圆角速度翼片主塔。",
       "descriptionEn": "Jiangling Road corporate flagship featuring a 360-degree cylindrical glass automotive showcase rotunda, aerodynamic wing canopy & 118m azure-teal streamlined tower.",
       "stats": {
-        "vertices": 16361,
+        "vertices": 16345,
         "triangles": 13082,
         "primitives": 15,
         "textures": 30,
-        "bytes": 587992
+        "bytes": 587604
       },
       "audit": {
         "officialName": "吉利控股集团全球总部大厦",
@@ -418,15 +418,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "贯通江南大道至闻涛路江岸的城市中轴步行街：中央全敞开星光铜章步道、102m 树状钢柱支撑正弦波浪玻璃天幕、三座跨街空中连廊与北端 96m 门户双塔。",
       "descriptionEn": "Open walkable Starlight Pedestrian Promenade crowned by a 102m undulating freeform glass galleria canopy on branching tree-columns, 3 skybridges & twin 96m portal towers.",
       "stats": {
-        "vertices": 30880,
+        "vertices": 30820,
         "triangles": 19378,
         "primitives": 15,
         "textures": 29,
-        "bytes": 1061304
+        "bytes": 1059864
       },
       "audit": {
         "officialName": "星光大道商业文化步行街与江畔双塔天幕",
@@ -472,15 +472,15 @@
       "replacesOsmIds": [],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "钱塘江南岸城市封面：花岗岩临江剧场看台、25.5m‘钱王射潮’巨浪卷云与拉弓青铜雕塑及四尊镇海铜鼎、32.5m 纯白江岸观景灯塔木栈码头，以及双排盛放粉樱的红蓝‘最美樱花跑道’。",
       "descriptionEn": "Qiantang riverfront granite esplanade featuring the 25.5m King Qian Shooting the Tide bronze wave monument, 32.5m white sightseeing lighthouse pier & pink cherry-blossom running track.",
       "stats": {
-        "vertices": 12942,
+        "vertices": 12896,
         "triangles": 15548,
         "primitives": 14,
         "textures": 21,
-        "bytes": 448220
+        "bytes": 447116
       },
       "audit": {
         "officialName": "闻涛路“最美樱花跑道”钱王射潮青铜纪念广场与江岸灯塔码头",
@@ -531,15 +531,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "世界文化遗产浙东运河源头：澄澈官河水道与乌篷船、镂空单孔圆拱青石古桥、两岸十座粉墙黛瓦马头墙‘过塘行’老字号商铺、临水木构美人靠廊棚、青石河埠头与满街红灯笼夜色。",
       "descriptionEn": "UNESCO East Zhejiang Grand Canal headwaters featuring a hollow single-arch stone bridge, 10 whitewashed horse-head-gable waterside merchant houses, timber verandas, canal boats & red palace lanterns.",
       "stats": {
-        "vertices": 32424,
+        "vertices": 32376,
         "triangles": 22526,
         "primitives": 13,
         "textures": 25,
-        "bytes": 1072604
+        "bytes": 1071464
       },
       "audit": {
         "officialName": "西兴古镇官河过塘行江南水街古建群",
@@ -588,15 +588,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "智慧安防龙头大华股份总部：双子冰蓝玻璃幕墙研发塔楼、高空玻璃连廊与首层数字展厅裙房。",
       "descriptionEn": "Dahua Technology smart-vision HQ twin curtain-wall towers with elevated skybridge and digital exhibition podium.",
       "stats": {
-        "vertices": 8192,
+        "vertices": 8174,
         "triangles": 5030,
         "primitives": 13,
         "textures": 22,
-        "bytes": 294684
+        "bytes": 294252
       },
       "audit": {
         "officialName": "大华股份江虹国际总部大厦",
@@ -645,15 +645,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "中国金融科技领军企业恒生电子 180m 摩天总部：香槟金单元式幕墙、避难层金属腰线与发光门户塔冠。",
       "descriptionEn": "180m Hundsun FinTech headquarters skyscraper featuring champagne-gold recessed curtain walls, refuge belt & glowing crown.",
       "stats": {
-        "vertices": 8340,
+        "vertices": 8324,
         "triangles": 4780,
         "primitives": 13,
         "textures": 25,
-        "bytes": 301920
+        "bytes": 301536
       },
       "audit": {
         "officialName": "恒生电子金融科技总部大厦",
@@ -712,15 +712,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "亚运网络安全卫士安恒大厦：深灰黑曜石金属窗框、几何折面晶钻塔冠与赛博青轮廓夜景灯带。",
       "descriptionEn": "88m DBAPPSecurity HQ tower sculpted in charcoal-dark anodized aluminum mullions with crystalline diagrid crown.",
       "stats": {
-        "vertices": 6830,
+        "vertices": 6813,
         "triangles": 4244,
         "primitives": 12,
         "textures": 22,
-        "bytes": 214092
+        "bytes": 213684
       },
       "audit": {
         "officialName": "安恒信息全球网络安全总部大厦",
@@ -769,15 +769,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "模拟芯片龙头矽力杰大厦：晶圆级精密竖向银铝遮阳肋、青蓝低辐射玻璃幕墙与芯片产业化裙楼。",
       "descriptionEn": "84m Silergy Semiconductor HQ tower with precision silver wafer-grid mullions, teal Low-E curtain walls & cleanroom podium.",
       "stats": {
-        "vertices": 6962,
+        "vertices": 6945,
         "triangles": 4196,
         "primitives": 12,
         "textures": 22,
-        "bytes": 251252
+        "bytes": 250844
       },
       "audit": {
         "officialName": "矽力杰半导体全球总部大厦",
@@ -826,15 +826,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "江南大道核心商务地标苏泊尔大厦：挺拔不锈钢质感竖向幕墙线条、通透商业门厅与顶部天际光环。",
       "descriptionEn": "78m Supor Group headquarters on Jiangnan Avenue with brushed-silver vertical mullions and illuminated skyline crown.",
       "stats": {
-        "vertices": 6580,
+        "vertices": 6564,
         "triangles": 3900,
         "primitives": 12,
         "textures": 22,
-        "bytes": 238720
+        "bytes": 238336
       },
       "audit": {
         "officialName": "苏泊尔集团总部大厦",
@@ -882,15 +882,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "江南大道康恩贝大厦：生命科学翠青玻璃双塔、空中生态连廊与现代石材礼仪门廊。",
       "descriptionEn": "74m Conba Pharmaceutical twin headquarters complex linked by an elevated skybridge and stone entrance colonnade.",
       "stats": {
-        "vertices": 8832,
+        "vertices": 8815,
         "triangles": 5350,
         "primitives": 13,
         "textures": 22,
-        "bytes": 317112
+        "bytes": 316704
       },
       "audit": {
         "officialName": "康恩贝现代医药总部大厦",
@@ -938,15 +938,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "计算机视觉科创板第一股虹软大厦：光学棱镜式退台高塔、银白阳极氧化铝幕墙与车规视觉研发裙楼。",
       "descriptionEn": "76m ArcSoft Visual AI headquarters tower with optical-prism setback tiers and anodized silver curtain-wall mullions.",
       "stats": {
-        "vertices": 7406,
+        "vertices": 7388,
         "triangles": 4610,
         "primitives": 13,
         "textures": 22,
-        "bytes": 267516
+        "bytes": 267084
       },
       "audit": {
         "officialName": "虹软科技视觉人工智能总部大厦",
@@ -994,15 +994,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "超高清智能视频龙头当虹大厦：双子深灰科技塔楼、超高清演播中庭连廊与流媒体蓝色光带。",
       "descriptionEn": "68m ArcVideo twin R&D towers connected by a glazed broadcast atrium skybridge and cyber-blue LED accents.",
       "stats": {
-        "vertices": 7768,
+        "vertices": 7750,
         "triangles": 4830,
         "primitives": 13,
         "textures": 22,
-        "bytes": 242612
+        "bytes": 242180
       },
       "audit": {
         "officialName": "当虹科技智能视频总部大厦",
@@ -1050,15 +1050,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "全球四足与人形机器人先锋宇树科技研发基地：极简黑银工业美学庭院、水平金属遮阳翼与机器人测试中庭。",
       "descriptionEn": "Unitree Robotics R&D courtyard campus featuring sleek dark-steel louvers, robotic testing court & glass skywalk.",
       "stats": {
-        "vertices": 6765,
+        "vertices": 6748,
         "triangles": 4133,
         "primitives": 11,
         "textures": 14,
-        "bytes": 212712
+        "bytes": 212304
       },
       "audit": {
         "officialName": "宇树科技具身智能机器人研发中心",
@@ -1106,15 +1106,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "杭州电竞与游戏文创代表电魂网络大厦：围合式创客水景庭院、悬挑遮阳格栅与电竞灯光天际线。",
       "descriptionEn": "Electronic Soul gaming & esports HQ courtyard complex with cantilevered louvers, reflecting pool & vibrant night LEDs.",
       "stats": {
-        "vertices": 7281,
+        "vertices": 7264,
         "triangles": 4373,
         "primitives": 11,
         "textures": 14,
-        "bytes": 260404
+        "bytes": 259996
       },
       "audit": {
         "officialName": "电魂网络数字文创总部大厦",
@@ -1162,15 +1162,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "全球智慧照明驱动龙头英飞特大厦：大尺度生态科研水院、双翼横向铝板百叶研发楼与光影夜景示范幕墙。",
       "descriptionEn": "Inventronics global headquarters courtyard campus showcasing architectural LED facade ribbons, central water court & skywalk.",
       "stats": {
-        "vertices": 9241,
+        "vertices": 9224,
         "triangles": 5353,
         "primitives": 11,
         "textures": 14,
-        "bytes": 328968
+        "bytes": 328564
       },
       "audit": {
         "officialName": "英飞特电子全球研发总部园",
@@ -1218,15 +1218,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "高端科学仪器龙头聚光中心：86m 精密光学青蓝玻璃高塔、竖向铝合金遮阳肋与环境监测科研裙房。",
       "descriptionEn": "86m Focused Photonics scientific instrumentation HQ tower with teal Low-E curtain walls and precision aluminum fins.",
       "stats": {
-        "vertices": 6854,
+        "vertices": 6836,
         "triangles": 4244,
         "primitives": 12,
         "textures": 22,
-        "bytes": 247400
+        "bytes": 246968
       },
       "audit": {
         "officialName": "聚光科技中心总部大厦",
@@ -1275,15 +1275,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "江南大道与江陵路交汇处 98m 中化大厦：典雅暖金石材与蓝金玻璃复合幕墙、退台塔冠与礼仪门廊。",
       "descriptionEn": "98m Sinochem Lantian corporate tower on Jiangnan Avenue with warm gold curtain walls, setback crown & stone podium.",
       "stats": {
-        "vertices": 7166,
+        "vertices": 7148,
         "triangles": 4490,
         "primitives": 14,
         "textures": 25,
-        "bytes": 260700
+        "bytes": 260268
       },
       "audit": {
         "officialName": "中化蓝天集团总部大厦",
@@ -1331,15 +1331,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "国家级数据要素改革核心载体‘中国数谷’：多翼玻璃幕墙数字产业院落、镜面水池与空中数据连廊。",
       "descriptionEn": "China Data Valley digital economy campus featuring multi-wing sky-blue curtain walls, sunken mirror pool & aerial skywalk.",
       "stats": {
-        "vertices": 9761,
+        "vertices": 9744,
         "triangles": 5613,
         "primitives": 11,
         "textures": 14,
-        "bytes": 347176
+        "bytes": 346768
       },
       "audit": {
         "officialName": "中国数谷 · 杭州数据要素产业园",
@@ -1388,15 +1388,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "滨康科创走廊 114m 创伟科技园双塔：高耸冰蓝玻璃幕墙双主楼、高空连桥与智能制造研发裙房。",
       "descriptionEn": "114m Chuangwei Sci-Tech Park twin high-rise towers linked by a glazed skybridge along the Binkang innovation corridor.",
       "stats": {
-        "vertices": 10272,
+        "vertices": 10255,
         "triangles": 6070,
         "primitives": 13,
         "textures": 22,
-        "bytes": 367520
+        "bytes": 367112
       },
       "audit": {
         "officialName": "创伟科技园摩天双子塔",
@@ -1446,15 +1446,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "滨江西翼天际线制高点 160m 亚科中心：挺拔银蓝全玻幕墙超塔、中段避难层光环与顶部直升机坪尖顶。",
       "descriptionEn": "160m Yake Center skyscraper anchoring western Binjiang's riverfront skyline with silver-blue curtain walls & spire crown.",
       "stats": {
-        "vertices": 8162,
+        "vertices": 8145,
         "triangles": 4796,
         "primitives": 12,
         "textures": 22,
-        "bytes": 293236
+        "bytes": 292828
       },
       "audit": {
         "officialName": "亚科中心摩天科创塔群",
@@ -1502,15 +1502,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "六和路海归科创硅谷海创园：院落式青灰玻璃研发楼群、横向遮阳百叶、中央生态水院与人才交流连廊。",
       "descriptionEn": "Overseas High-Level Talent Innovation Park courtyard complex with teal glass R&D wings, louvers & landscaped water court.",
       "stats": {
-        "vertices": 9001,
+        "vertices": 8984,
         "triangles": 5233,
         "primitives": 11,
         "textures": 14,
-        "bytes": 320604
+        "bytes": 320196
       },
       "audit": {
         "officialName": "杭州高新海外高层次人才创新园（海创园）",
@@ -1558,15 +1558,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "浦沿科创带税友大厦：暖金与银灰交织的双塔财税云研发总部、空中玻璃连廊与花园前广场。",
       "descriptionEn": "56m Servyou FinTech headquarters twin-tower complex featuring warm champagne-gold curtain walls and aerial skybridge.",
       "stats": {
-        "vertices": 7632,
+        "vertices": 7614,
         "triangles": 4750,
         "primitives": 14,
         "textures": 25,
-        "bytes": 276660
+        "bytes": 276228
       },
       "audit": {
         "officialName": "税友软件集团财税科技总部大厦",
@@ -1614,15 +1614,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "科创板数码喷印龙头宏华数码大厦：现代工业灰铝板研发院落、大跨度精密实验翼楼与下沉景观水池。",
       "descriptionEn": "Honghua Digital Tech headquarters courtyard complex with charcoal aluminum fins, precision lab wings & reflecting pool.",
       "stats": {
-        "vertices": 8485,
+        "vertices": 8468,
         "triangles": 4993,
         "primitives": 11,
         "textures": 14,
-        "bytes": 264252
+        "bytes": 263844
       },
       "audit": {
         "officialName": "宏华数码科技全球总部园",
@@ -1670,15 +1670,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "产学研转化高地浙大科技园：求是蓝玻璃幕墙创新庭院、水平铝合金百叶与创客空中连廊。",
       "descriptionEn": "Zhejiang University Binjiang Sci-Tech Park featuring sky-blue curtain walls, sun-shading louvers & incubator skywalk.",
       "stats": {
-        "vertices": 7681,
+        "vertices": 7664,
         "triangles": 4573,
         "primitives": 11,
         "textures": 14,
-        "bytes": 274404
+        "bytes": 273996
       },
       "audit": {
         "officialName": "浙江大学国家大学科技园滨江分园",
@@ -1726,15 +1726,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "江南大道政务中轴核心：庄重对称的花岗岩古典柱廊主楼、三维内凹洞石窗龛、中央钟楼冠顶与礼仪广场。",
       "descriptionEn": "Binjiang District Civic Center featuring a symmetrical granite portico colonnade, recessed stone facades & central tower.",
       "stats": {
-        "vertices": 5505,
+        "vertices": 5489,
         "triangles": 3490,
         "primitives": 11,
         "textures": 21,
-        "bytes": 200844
+        "bytes": 200464
       },
       "audit": {
         "officialName": "杭州市滨江区人民政府行政中心",
@@ -1783,15 +1783,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "国际滨公共文化客厅：飘逸波浪形白色钛锌复合大屋面、斜向 V 型钢柱廊与通透玻璃艺术展厅。",
       "descriptionEn": "Binjiang Cultural Center crowned by a sweeping double-curved white wave canopy over V-columns and glazed art halls.",
       "stats": {
-        "vertices": 5074,
+        "vertices": 5058,
         "triangles": 3910,
         "primitives": 11,
         "textures": 18,
-        "bytes": 189748
+        "bytes": 189364
       },
       "audit": {
         "officialName": "滨江区文化中心（大剧院与图书馆综合体）",
@@ -1839,15 +1839,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "全球首座低碳主题科技馆（江汉路闻涛路口）：生态光电波浪悬挑大屋盖、倾斜遮阳玻璃幕墙与绿色科普广场。",
       "descriptionEn": "World's first low-carbon science museum on Jianghan Road featuring a solar-integrated wave canopy and bioclimatic glass hall.",
       "stats": {
-        "vertices": 6019,
+        "vertices": 6003,
         "triangles": 4638,
         "primitives": 12,
         "textures": 21,
-        "bytes": 225924
+        "bytes": 225544
       },
       "audit": {
         "officialName": "中国杭州低碳科技馆",
@@ -1895,15 +1895,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "滨江超人气旗舰购物中心龙湖天街：香槟金与石材拼接商业巨舰、转角水晶玻璃圆厅、屋顶采光穹顶与上盖塔楼。",
       "descriptionEn": "Flagship Longfor Binjiang Paradise Walk lifestyle mall & tower with corner crystal rotunda, elliptical skylight & retail arcades.",
       "stats": {
-        "vertices": 6790,
+        "vertices": 6774,
         "triangles": 4462,
         "primitives": 14,
         "textures": 29,
-        "bytes": 251276
+        "bytes": 250896
       },
       "audit": {
         "officialName": "龙湖杭州滨江天街商业综合体",
@@ -1951,15 +1951,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "火炬大道与江南大道商业核心滨江宝龙城：巨型流线商业裙房、全透转角中庭圆厅、屋顶花园穹顶与商务塔楼。",
       "descriptionEn": "Powerlong City Binjiang commercial complex combining a multi-level retail mall, glass atrium rotunda & office tower.",
       "stats": {
-        "vertices": 6710,
+        "vertices": 6694,
         "triangles": 4422,
         "primitives": 13,
         "textures": 26,
-        "bytes": 246912
+        "bytes": 246524
       },
       "audit": {
         "officialName": "杭州滨江宝龙城商业综合体",
@@ -2008,15 +2008,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "滨和路商圈核心滨江银泰：时尚暖金金属格栅与首层精品橱窗长廊、玻璃采光圆厅及夜间霓虹光环。",
       "descriptionEn": "Binjiang Intime shopping center on Binhe Road featuring warm gold facade panels, boutique storefront arcade & glass rotunda.",
       "stats": {
-        "vertices": 6150,
+        "vertices": 6134,
         "triangles": 4142,
         "primitives": 14,
         "textures": 29,
-        "bytes": 228880
+        "bytes": 228512
       },
       "audit": {
         "officialName": "杭州滨江银泰百货购物中心",
@@ -2066,15 +2066,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "江南大道时代高架门户商业地标中南国际商城：大体量家庭娱乐购物MALL、椭圆穹顶天窗与璀璨商业立面。",
       "descriptionEn": "Zhongnan International Mall at Jiangnan Avenue & Shidai Viaduct featuring wide retail arcades, skylight dome & corner rotunda.",
       "stats": {
-        "vertices": 6470,
+        "vertices": 6454,
         "triangles": 4302,
         "primitives": 13,
         "textures": 26,
-        "bytes": 238516
+        "bytes": 238148
       },
       "audit": {
         "officialName": "中南国际商城与乐游城商业中心",
@@ -2123,15 +2123,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "中国国际动漫节永久主会场：大跨度起伏白色流线会展大屋面、V 型外露钢柱廊与无柱玻璃展览大厅。",
       "descriptionEn": "Permanent main venue of China Int'l Cartoon & Animation Festival with a wide-span undulating white exhibition canopy.",
       "stats": {
-        "vertices": 6082,
+        "vertices": 6066,
         "triangles": 4414,
         "primitives": 11,
         "textures": 18,
-        "bytes": 225024
+        "bytes": 224640
       },
       "audit": {
         "officialName": "白马湖国际会展中心（中国国际动漫节主会场）",
@@ -2179,15 +2179,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "白马湖畔五星级园林会议酒店：双翼香槟金亲水客房主楼、景观连廊、礼仪迎宾门廊与湖景露台。",
       "descriptionEn": "Baimahu Jianguo lakeside conference resort hotel featuring twin champagne-gold wings, sky-link & grand porte-cochere.",
       "stats": {
-        "vertices": 8752,
+        "vertices": 8736,
         "triangles": 5310,
         "primitives": 14,
         "textures": 25,
-        "bytes": 315892
+        "bytes": 315508
       },
       "audit": {
         "officialName": "杭州白马湖建国饭店湖畔会议度假群",
@@ -2235,15 +2235,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "白马湖历史文脉遗存詹氏宗祠：粉墙黛瓦重檐歇山正殿、两侧对称厢房配殿、雕花木构回廊与飞檐红灯笼。",
       "descriptionEn": "Historic Zhan Clan Ancestral Hall at Baimahu crafted with Jiangnan whitewashed walls, double flying-eave clay roofs & lanterns.",
       "stats": {
-        "vertices": 7970,
+        "vertices": 7922,
         "triangles": 6156,
         "primitives": 11,
         "textures": 20,
-        "bytes": 256820
+        "bytes": 255672
       },
       "audit": {
         "officialName": "白马湖詹氏宗祠传统江南古建群",
@@ -2293,15 +2293,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "江虹路国际化三甲医院旗舰浙大二院滨江院区：暖陶砖与浅色石材横带医疗综合体、古典门廊柱列与中央塔楼。",
       "descriptionEn": "Zhejiang University Second Hospital Binjiang medical center with warm terracotta-stone banding, portico colonnade & central tower.",
       "stats": {
-        "vertices": 6225,
+        "vertices": 6209,
         "triangles": 3850,
         "primitives": 11,
         "textures": 21,
-        "bytes": 226036
+        "bytes": 225656
       },
       "audit": {
         "officialName": "浙大二院滨江院区主医疗综合大楼",
@@ -2349,15 +2349,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "江南大道江陵路口医疗地标武警医院：沉稳浅米石材与红砖医疗主楼、六柱礼仪门诊大厅与绿色康复广场。",
       "descriptionEn": "Armed Police Hangzhou Hospital medical hall on Jiangnan Avenue featuring stone-and-brick facades and a 6-column portico.",
       "stats": {
-        "vertices": 5105,
+        "vertices": 5089,
         "triangles": 3290,
         "primitives": 11,
         "textures": 21,
-        "bytes": 186856
+        "bytes": 186476
       },
       "audit": {
         "officialName": "武警浙江省总队杭州医院门诊医疗大楼",
@@ -2405,15 +2405,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "滨文高教园区人文地标浙江中医药大学达夫图书馆：学院派红砖石材立面、巨柱门廊与四面发光钟塔冠顶。",
       "descriptionEn": "Zhejiang Chinese Medical University Dafu Library sculpted in academic terracotta brick, limestone colonnade & clocktower spire.",
       "stats": {
-        "vertices": 4465,
+        "vertices": 4449,
         "triangles": 2970,
         "primitives": 11,
         "textures": 21,
-        "bytes": 164460
+        "bytes": 164076
       },
       "audit": {
         "officialName": "浙江中医药大学滨江高教园达夫图书馆",
@@ -2461,15 +2461,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "滨文路高教走廊浙江机电大学综合主楼：严谨对称的红砖与白石学院立面、六柱礼仪门厅与标志性钟塔。",
       "descriptionEn": "ZIME Binjiang Campus main academic hall featuring classical brick-and-limestone colonnades and an illuminated central tower.",
       "stats": {
-        "vertices": 4705,
+        "vertices": 4689,
         "triangles": 3090,
         "primitives": 11,
         "textures": 21,
-        "bytes": 172852
+        "bytes": 172468
       },
       "audit": {
         "officialName": "浙江机电职业技术大学滨江校区综合主楼",
@@ -2517,15 +2517,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "杭州第 19 届亚运会羽毛球主场馆滨江体育馆：流线波浪形白色金属网壳屋盖、环场全玻观众大厅与亚运流光灯带。",
       "descriptionEn": "Hangzhou Asian Games badminton arena featuring a sweeping white wave space-frame roof, 360-degree glass concourse & LED halo.",
       "stats": {
-        "vertices": 5635,
+        "vertices": 5619,
         "triangles": 4446,
         "primitives": 12,
         "textures": 21,
-        "bytes": 212468
+        "bytes": 212084
       },
       "audit": {
         "officialName": "杭州滨江体育馆（亚运会羽毛球比赛场馆“小白碗”）",
@@ -2573,15 +2573,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "春晓路市民全民健身地标江南体育中心：大跨度弧形金属拱壳屋面、斜向 V 型支撑钢柱与通透游泳球类馆。",
       "descriptionEn": "Jiangnan Sports Center community arena crowned by an arched metallic shell roof, inclined V-columns & glazed sports halls.",
       "stats": {
-        "vertices": 4370,
+        "vertices": 4354,
         "triangles": 3558,
         "primitives": 11,
         "textures": 18,
-        "bytes": 165096
+        "bytes": 164712
       },
       "audit": {
         "officialName": "滨江江南体育中心综合场馆",
@@ -2629,15 +2629,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "闻涛路一线江岸 180m 摩天地标寰宇天下：晶莹冰蓝公建化玻璃幕墙、双段退台金属腰线与钻石发光塔冠。",
       "descriptionEn": "180m riverfront supertall landmark along Wentao Road featuring sky-blue curtain walls, setback refuge bands & diamond crown.",
       "stats": {
-        "vertices": 9006,
+        "vertices": 8988,
         "triangles": 5410,
         "primitives": 13,
         "textures": 22,
-        "bytes": 323560
+        "bytes": 323128
       },
       "audit": {
         "officialName": "中海寰宇天下钱塘江景摩天超高层",
@@ -2685,15 +2685,15 @@
       ],
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "description": "风情大道门户 82m 浙水大厦：呼应水波韵律的碧青玻璃幕墙、银色竖向遮阳格栅与顶部门架式发光冠顶。",
       "descriptionEn": "82m Zhejiang Water Conservancy Design HQ tower sculpted with water-inspired teal curtain walls and portal sky-crown.",
       "stats": {
-        "vertices": 6180,
+        "vertices": 6164,
         "triangles": 3700,
         "primitives": 12,
         "textures": 22,
-        "bytes": 224752
+        "bytes": 224368
       },
       "audit": {
         "officialName": "浙水大厦（浙江省水利水电勘测设计院总部）",
@@ -2721,6 +2721,2674 @@
           "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/728338376)",
           "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
         ]
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-001-626581832",
+      "name": "滨江天际线高层建筑群 #01 (192m · 1栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #01 (192m · 1 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-binjiang-001-626581832.glb",
+      "lon": 120.157646,
+      "lat": 30.187316,
+      "baseAltM": 8.47,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "626581832"
+      ],
+      "heightM": 192.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 1 栋 OSM 实测轮廓 (最高 192m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (1 OSM footprint(s), peak 192m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江天际线高层建筑群 #01 (192m · 1栋)",
+        "officialNameEn": "Binjiang Skyline High-Rise Cluster #01 (192m · 1 Towers)",
+        "architecturalHeightM": 192.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 626581832"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.15765E, 30.18732N)"
+        ]
+      },
+      "stats": {
+        "vertices": 4750,
+        "triangles": 2462,
+        "primitives": 9,
+        "textures": 27,
+        "bytes": 195916
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-002-626585834",
+      "name": "滨江天际线高层建筑群 #02 (180m · 1栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #02 (180m · 1 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-binjiang-002-626585834.glb",
+      "lon": 120.162442,
+      "lat": 30.19276,
+      "baseAltM": 8.99,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "626585834"
+      ],
+      "heightM": 180.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 1 栋 OSM 实测轮廓 (最高 180m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (1 OSM footprint(s), peak 180m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江天际线高层建筑群 #02 (180m · 1栋)",
+        "officialNameEn": "Binjiang Skyline High-Rise Cluster #02 (180m · 1 Towers)",
+        "architecturalHeightM": 180.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 626585834"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.16244E, 30.19276N)"
+        ]
+      },
+      "stats": {
+        "vertices": 4937,
+        "triangles": 2566,
+        "primitives": 9,
+        "textures": 28,
+        "bytes": 203380
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-003-627162077",
+      "name": "滨江天际线高层建筑群 #03 (180m · 2栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #03 (180m · 2 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-binjiang-003-627162077.glb",
+      "lon": 120.160357,
+      "lat": 30.189664,
+      "baseAltM": 10.15,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "627162077",
+        "626581864"
+      ],
+      "heightM": 180.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 2 栋 OSM 实测轮廓 (最高 180m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (2 OSM footprint(s), peak 180m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江天际线高层建筑群 #03 (180m · 2栋)",
+        "officialNameEn": "Binjiang Skyline High-Rise Cluster #03 (180m · 2 Towers)",
+        "architecturalHeightM": 180.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 627162077, 626581864"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.16036E, 30.18966N)"
+        ]
+      },
+      "stats": {
+        "vertices": 9227,
+        "triangles": 4916,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 370472
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-004-626573869",
+      "name": "滨江天际线高层建筑群 #04 (160m · 2栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #04 (160m · 2 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-binjiang-004-626573869.glb",
+      "lon": 120.134215,
+      "lat": 30.181648,
+      "baseAltM": 8.25,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "626573869",
+        "626573870"
+      ],
+      "heightM": 160.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 2 栋 OSM 实测轮廓 (最高 160m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (2 OSM footprint(s), peak 160m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江天际线高层建筑群 #04 (160m · 2栋)",
+        "officialNameEn": "Binjiang Skyline High-Rise Cluster #04 (160m · 2 Towers)",
+        "architecturalHeightM": 160.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 626573869, 626573870"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.13421E, 30.18165N)"
+        ]
+      },
+      "stats": {
+        "vertices": 2112,
+        "triangles": 2748,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 118556
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-005-601252867",
+      "name": "滨江天际线高层建筑群 #05 (148m · 1栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #05 (148m · 1 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-binjiang-005-601252867.glb",
+      "lon": 120.200914,
+      "lat": 30.213759,
+      "baseAltM": 8.05,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "601252867"
+      ],
+      "heightM": 148.2,
+      "description": "杭州高于 100m 建筑专项精修：锚定 1 栋 OSM 实测轮廓 (最高 148m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (1 OSM footprint(s), peak 148m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江天际线高层建筑群 #05 (148m · 1栋)",
+        "officialNameEn": "Binjiang Skyline High-Rise Cluster #05 (148m · 1 Towers)",
+        "architecturalHeightM": 148.2,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 601252867"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.20091E, 30.21376N)"
+        ]
+      },
+      "stats": {
+        "vertices": 4777,
+        "triangles": 2486,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 198868
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-006-544761193",
+      "name": "滨江天际线高层建筑群 #06 (140m · 1栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #06 (140m · 1 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-binjiang-006-544761193.glb",
+      "lon": 120.134276,
+      "lat": 30.17795,
+      "baseAltM": 10.29,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "544761193"
+      ],
+      "heightM": 140.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 1 栋 OSM 实测轮廓 (最高 140m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (1 OSM footprint(s), peak 140m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江天际线高层建筑群 #06 (140m · 1栋)",
+        "officialNameEn": "Binjiang Skyline High-Rise Cluster #06 (140m · 1 Towers)",
+        "architecturalHeightM": 140.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 544761193"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.13428E, 30.17795N)"
+        ]
+      },
+      "stats": {
+        "vertices": 4277,
+        "triangles": 2354,
+        "primitives": 8,
+        "textures": 24,
+        "bytes": 177944
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-007-544761188",
+      "name": "滨江天际线高层建筑群 #07 (120m · 1栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #07 (120m · 1 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-binjiang-007-544761188.glb",
+      "lon": 120.130773,
+      "lat": 30.177859,
+      "baseAltM": 8.63,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "544761188"
+      ],
+      "heightM": 120.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 1 栋 OSM 实测轮廓 (最高 120m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (1 OSM footprint(s), peak 120m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江天际线高层建筑群 #07 (120m · 1栋)",
+        "officialNameEn": "Binjiang Skyline High-Rise Cluster #07 (120m · 1 Towers)",
+        "architecturalHeightM": 120.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 544761188"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.13077E, 30.17786N)"
+        ]
+      },
+      "stats": {
+        "vertices": 4270,
+        "triangles": 2222,
+        "primitives": 9,
+        "textures": 27,
+        "bytes": 177668
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-008-337812361",
+      "name": "滨江天际线高层建筑群 #08 (192m · 1栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #08 (192m · 1 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-binjiang-008-337812361.glb",
+      "lon": 120.191498,
+      "lat": 30.1956,
+      "baseAltM": 12.3,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "337812361"
+      ],
+      "heightM": 192.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 1 栋 OSM 实测轮廓 (最高 192m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (1 OSM footprint(s), peak 192m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江天际线高层建筑群 #08 (192m · 1栋)",
+        "officialNameEn": "Binjiang Skyline High-Rise Cluster #08 (192m · 1 Towers)",
+        "architecturalHeightM": 192.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 337812361"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.19150E, 30.19560N)"
+        ]
+      },
+      "stats": {
+        "vertices": 622,
+        "triangles": 398,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 40820
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-009-443566691",
+      "name": "滨江天际线高层建筑群 #09 (180m · 1栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #09 (180m · 1 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-binjiang-009-443566691.glb",
+      "lon": 120.152498,
+      "lat": 30.193832,
+      "baseAltM": 6.43,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "443566691"
+      ],
+      "heightM": 180.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 1 栋 OSM 实测轮廓 (最高 180m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (1 OSM footprint(s), peak 180m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江天际线高层建筑群 #09 (180m · 1栋)",
+        "officialNameEn": "Binjiang Skyline High-Rise Cluster #09 (180m · 1 Towers)",
+        "architecturalHeightM": 180.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 443566691"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.15250E, 30.19383N)"
+        ]
+      },
+      "stats": {
+        "vertices": 622,
+        "triangles": 398,
+        "primitives": 9,
+        "textures": 28,
+        "bytes": 39260
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-010-626581819",
+      "name": "滨江天际线高层建筑群 #10 (180m · 5栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #10 (180m · 5 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-binjiang-010-626581819.glb",
+      "lon": 120.163635,
+      "lat": 30.194864,
+      "baseAltM": 9.61,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "626581819",
+        "626581820",
+        "626581821",
+        "626585825",
+        "626585826"
+      ],
+      "heightM": 180.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 5 栋 OSM 实测轮廓 (最高 180m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (5 OSM footprint(s), peak 180m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江天际线高层建筑群 #10 (180m · 5栋)",
+        "officialNameEn": "Binjiang Skyline High-Rise Cluster #10 (180m · 5 Towers)",
+        "architecturalHeightM": 180.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 626581819, 626581820, 626581821, 626585825, 626585826"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.16363E, 30.19486N)"
+        ]
+      },
+      "stats": {
+        "vertices": 3110,
+        "triangles": 1990,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 141480
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-011-626581822",
+      "name": "滨江天际线高层建筑群 #11 (180m · 3栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #11 (180m · 3 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-binjiang-011-626581822.glb",
+      "lon": 120.165637,
+      "lat": 30.195048,
+      "baseAltM": 9.68,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "626581822",
+        "626581823",
+        "626581824"
+      ],
+      "heightM": 180.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 3 栋 OSM 实测轮廓 (最高 180m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (3 OSM footprint(s), peak 180m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江天际线高层建筑群 #11 (180m · 3栋)",
+        "officialNameEn": "Binjiang Skyline High-Rise Cluster #11 (180m · 3 Towers)",
+        "architecturalHeightM": 180.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 626581822, 626581823, 626581824"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.16564E, 30.19505N)"
+        ]
+      },
+      "stats": {
+        "vertices": 1866,
+        "triangles": 1194,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 92012
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-012-626585810",
+      "name": "滨江天际线高层建筑群 #12 (180m · 3栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #12 (180m · 3 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-binjiang-012-626585810.glb",
+      "lon": 120.15544,
+      "lat": 30.193213,
+      "baseAltM": 8.71,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "626585810",
+        "626585812",
+        "626585813"
+      ],
+      "heightM": 180.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 3 栋 OSM 实测轮廓 (最高 180m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (3 OSM footprint(s), peak 180m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江天际线高层建筑群 #12 (180m · 3栋)",
+        "officialNameEn": "Binjiang Skyline High-Rise Cluster #12 (180m · 3 Towers)",
+        "architecturalHeightM": 180.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 626585810, 626585812, 626585813"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.15544E, 30.19321N)"
+        ]
+      },
+      "stats": {
+        "vertices": 1866,
+        "triangles": 1194,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 92068
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-013-626585815",
+      "name": "滨江天际线高层建筑群 #13 (180m · 2栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #13 (180m · 2 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-binjiang-013-626585815.glb",
+      "lon": 120.158445,
+      "lat": 30.194313,
+      "baseAltM": 6.69,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "626585815",
+        "626585816"
+      ],
+      "heightM": 180.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 2 栋 OSM 实测轮廓 (最高 180m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (2 OSM footprint(s), peak 180m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江天际线高层建筑群 #13 (180m · 2栋)",
+        "officialNameEn": "Binjiang Skyline High-Rise Cluster #13 (180m · 2 Towers)",
+        "architecturalHeightM": 180.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 626585815, 626585816"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.15845E, 30.19431N)"
+        ]
+      },
+      "stats": {
+        "vertices": 1244,
+        "triangles": 796,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 65568
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-014-626585817",
+      "name": "滨江天际线高层建筑群 #14 (180m · 2栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #14 (180m · 2 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-binjiang-014-626585817.glb",
+      "lon": 120.159701,
+      "lat": 30.192458,
+      "baseAltM": 7.44,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "626585817",
+        "626585819"
+      ],
+      "heightM": 180.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 2 栋 OSM 实测轮廓 (最高 180m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (2 OSM footprint(s), peak 180m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江天际线高层建筑群 #14 (180m · 2栋)",
+        "officialNameEn": "Binjiang Skyline High-Rise Cluster #14 (180m · 2 Towers)",
+        "architecturalHeightM": 180.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 626585817, 626585819"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.15970E, 30.19246N)"
+        ]
+      },
+      "stats": {
+        "vertices": 1244,
+        "triangles": 796,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 67388
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-015-626585822",
+      "name": "滨江天际线高层建筑群 #15 (180m · 3栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #15 (180m · 3 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-binjiang-015-626585822.glb",
+      "lon": 120.161481,
+      "lat": 30.195081,
+      "baseAltM": 7.65,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "626585822",
+        "626585823",
+        "626585828"
+      ],
+      "heightM": 180.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 3 栋 OSM 实测轮廓 (最高 180m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (3 OSM footprint(s), peak 180m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江天际线高层建筑群 #15 (180m · 3栋)",
+        "officialNameEn": "Binjiang Skyline High-Rise Cluster #15 (180m · 3 Towers)",
+        "architecturalHeightM": 180.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 626585822, 626585823, 626585828"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.16148E, 30.19508N)"
+        ]
+      },
+      "stats": {
+        "vertices": 1866,
+        "triangles": 1194,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 92080
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-016-626585830",
+      "name": "滨江天际线高层建筑群 #16 (180m · 3栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #16 (180m · 3 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-binjiang-016-626585830.glb",
+      "lon": 120.161713,
+      "lat": 30.193004,
+      "baseAltM": 8.76,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "626585830",
+        "626585832",
+        "626585833"
+      ],
+      "heightM": 180.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 3 栋 OSM 实测轮廓 (最高 180m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (3 OSM footprint(s), peak 180m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江天际线高层建筑群 #16 (180m · 3栋)",
+        "officialNameEn": "Binjiang Skyline High-Rise Cluster #16 (180m · 3 Towers)",
+        "architecturalHeightM": 180.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 626585830, 626585832, 626585833"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.16171E, 30.19300N)"
+        ]
+      },
+      "stats": {
+        "vertices": 1866,
+        "triangles": 1194,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 92064
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-017-626585831",
+      "name": "滨江天际线高层建筑群 #17 (180m · 1栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #17 (180m · 1 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-binjiang-017-626585831.glb",
+      "lon": 120.163262,
+      "lat": 30.19332,
+      "baseAltM": 9.6,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "626585831"
+      ],
+      "heightM": 180.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 1 栋 OSM 实测轮廓 (最高 180m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (1 OSM footprint(s), peak 180m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江天际线高层建筑群 #17 (180m · 1栋)",
+        "officialNameEn": "Binjiang Skyline High-Rise Cluster #17 (180m · 1 Towers)",
+        "architecturalHeightM": 180.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 626585831"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.16326E, 30.19332N)"
+        ]
+      },
+      "stats": {
+        "vertices": 622,
+        "triangles": 398,
+        "primitives": 9,
+        "textures": 28,
+        "bytes": 39272
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-018-626600808",
+      "name": "3号楼等超高层建筑群 (3塔)",
+      "nameEn": "Binjiang 3号楼 (3 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-binjiang-018-626600808.glb",
+      "lon": 120.220647,
+      "lat": 30.223097,
+      "baseAltM": 11.06,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "626600808",
+        "626600809",
+        "626600806"
+      ],
+      "heightM": 180.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 3 栋 OSM 实测轮廓 (最高 180m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (3 OSM footprint(s), peak 180m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "3号楼等超高层建筑群 (3塔)",
+        "officialNameEn": "Binjiang 3号楼 (3 Towers)",
+        "architecturalHeightM": 180.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 626600808, 626600809, 626600806"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.22065E, 30.22310N)"
+        ]
+      },
+      "stats": {
+        "vertices": 1846,
+        "triangles": 1184,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 91308
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-019-626600859",
+      "name": "9号楼",
+      "nameEn": "Binjiang 9号楼 (180m)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-binjiang-019-626600859.glb",
+      "lon": 120.219423,
+      "lat": 30.222984,
+      "baseAltM": 12.92,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "626600859"
+      ],
+      "heightM": 180.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 1 栋 OSM 实测轮廓 (最高 180m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (1 OSM footprint(s), peak 180m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "9号楼",
+        "officialNameEn": "Binjiang 9号楼 (180m)",
+        "architecturalHeightM": 180.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 626600859"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.21942E, 30.22298N)"
+        ]
+      },
+      "stats": {
+        "vertices": 622,
+        "triangles": 398,
+        "primitives": 9,
+        "textures": 28,
+        "bytes": 39276
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-020-443566684",
+      "name": "滨江天际线高层建筑群 #20 (160m · 3栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #20 (160m · 3 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-binjiang-020-443566684.glb",
+      "lon": 120.149134,
+      "lat": 30.193619,
+      "baseAltM": 6.2,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "443566684",
+        "1416036334",
+        "1416036335"
+      ],
+      "heightM": 160.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 3 栋 OSM 实测轮廓 (最高 160m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (3 OSM footprint(s), peak 160m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江天际线高层建筑群 #20 (160m · 3栋)",
+        "officialNameEn": "Binjiang Skyline High-Rise Cluster #20 (160m · 3 Towers)",
+        "architecturalHeightM": 160.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 443566684, 1416036334, 1416036335"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.14913E, 30.19362N)"
+        ]
+      },
+      "stats": {
+        "vertices": 1806,
+        "triangles": 1164,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 89796
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-021-626573877",
+      "name": "滨江天际线高层建筑群 #21 (160m · 3栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #21 (160m · 3 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-binjiang-021-626573877.glb",
+      "lon": 120.128591,
+      "lat": 30.183424,
+      "baseAltM": 8.61,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "626573877",
+        "627052905",
+        "627053937"
+      ],
+      "heightM": 160.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 3 栋 OSM 实测轮廓 (最高 160m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (3 OSM footprint(s), peak 160m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江天际线高层建筑群 #21 (160m · 3栋)",
+        "officialNameEn": "Binjiang Skyline High-Rise Cluster #21 (160m · 3 Towers)",
+        "architecturalHeightM": 160.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 626573877, 627052905, 627053937"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.12859E, 30.18342N)"
+        ]
+      },
+      "stats": {
+        "vertices": 1746,
+        "triangles": 1134,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 87532
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-022-1416036333",
+      "name": "滨江天际线高层建筑群 #22 (160m · 2栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #22 (160m · 2 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-binjiang-022-1416036333.glb",
+      "lon": 120.150328,
+      "lat": 30.193329,
+      "baseAltM": 6.71,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "1416036333",
+        "443566690"
+      ],
+      "heightM": 160.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 2 栋 OSM 实测轮廓 (最高 160m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (2 OSM footprint(s), peak 160m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江天际线高层建筑群 #22 (160m · 2栋)",
+        "officialNameEn": "Binjiang Skyline High-Rise Cluster #22 (160m · 2 Towers)",
+        "architecturalHeightM": 160.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 1416036333, 443566690"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.15033E, 30.19333N)"
+        ]
+      },
+      "stats": {
+        "vertices": 1144,
+        "triangles": 746,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 61748
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-023-545008820",
+      "name": "滨江天际线高层建筑群 #23 (150m · 3栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #23 (150m · 3 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-binjiang-023-545008820.glb",
+      "lon": 120.136181,
+      "lat": 30.177929,
+      "baseAltM": 8.74,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "545008820",
+        "545008826",
+        "545008821"
+      ],
+      "heightM": 150.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 3 栋 OSM 实测轮廓 (最高 150m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (3 OSM footprint(s), peak 150m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江天际线高层建筑群 #23 (150m · 3栋)",
+        "officialNameEn": "Binjiang Skyline High-Rise Cluster #23 (150m · 3 Towers)",
+        "architecturalHeightM": 150.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 545008820, 545008826, 545008821"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.13618E, 30.17793N)"
+        ]
+      },
+      "stats": {
+        "vertices": 1726,
+        "triangles": 1124,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 86764
+      }
+    },
+    {
+      "id": "hz-tall-binjiang-024-627052906",
+      "name": "滨江天际线高层建筑群 #24 (145m · 2栋)",
+      "nameEn": "Binjiang Skyline High-Rise Cluster #24 (145m · 2 Towers)",
+      "category": "tower",
+      "file": "landmarks/hz-tall-binjiang-024-627052906.glb",
+      "lon": 120.128042,
+      "lat": 30.184909,
+      "baseAltM": 8.32,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 8.0,
+      "replacesOsmIds": [
+        "627052906",
+        "627052908"
+      ],
+      "heightM": 145.0,
+      "description": "杭州高于 100m 建筑专项精修：锚定 2 栋 OSM 实测轮廓 (最高 145m)，配三维立面与夜景发光塔冠。",
+      "descriptionEn": "Refined >100m high-rise landmark (2 OSM footprint(s), peak 145m).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江天际线高层建筑群 #24 (145m · 2栋)",
+        "officialNameEn": "Binjiang Skyline High-Rise Cluster #24 (145m · 2 Towers)",
+        "architecturalHeightM": 145.0,
+        "keyFeaturesVerified": [
+          "OSM >100m 实测多塔校准: 627052906, 627052908"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (120.12804E, 30.18491N)"
+        ]
+      },
+      "stats": {
+        "vertices": 1164,
+        "triangles": 756,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 64360
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-001-626581752",
+      "name": "滨江大型城市综合体 #01 (35,258㎡)",
+      "nameEn": "Binjiang Mega Complex #01 (35,258 m²)",
+      "category": "civic",
+      "file": "landmarks/hz-mega-binjiang-001-626581752.glb",
+      "lon": 120.172595,
+      "lat": 30.181514,
+      "baseAltM": 9.65,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "626581752"
+      ],
+      "heightM": 20.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 35,258㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (35,258 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江大型城市综合体 #01 (35,258㎡)",
+        "officialNameEn": "Binjiang Mega Complex #01 (35,258 m²)",
+        "architecturalHeightM": 20.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 626581752"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (35,258 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1910,
+        "triangles": 1246,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 92244
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-002-157967260",
+      "name": "滨江大型城市综合体 #02 (32,305㎡)",
+      "nameEn": "Binjiang Mega Complex #02 (32,305 m²)",
+      "category": "civic",
+      "file": "landmarks/hz-mega-binjiang-002-157967260.glb",
+      "lon": 120.136904,
+      "lat": 30.185277,
+      "baseAltM": 7.98,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "157967260"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 32,305㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (32,305 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江大型城市综合体 #02 (32,305㎡)",
+        "officialNameEn": "Binjiang Mega Complex #02 (32,305 m²)",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 157967260"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (32,305 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1910,
+        "triangles": 1246,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 94044
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-003-392752209",
+      "name": "滨江大型城市综合体 #03 (24,232㎡)",
+      "nameEn": "Binjiang Mega Complex #03 (24,232 m²)",
+      "category": "industrial",
+      "file": "landmarks/hz-mega-binjiang-003-392752209.glb",
+      "lon": 120.196344,
+      "lat": 30.182151,
+      "baseAltM": 10.57,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "392752209"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 24,232㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (24,232 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江大型城市综合体 #03 (24,232㎡)",
+        "officialNameEn": "Binjiang Mega Complex #03 (24,232 m²)",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 392752209"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (24,232 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 502,
+        "triangles": 338,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 36276
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-004-1024121558",
+      "name": "滨江大型城市综合体 #04 (22,774㎡)",
+      "nameEn": "Binjiang Mega Complex #04 (22,774 m²)",
+      "category": "civic",
+      "file": "landmarks/hz-mega-binjiang-004-1024121558.glb",
+      "lon": 120.201911,
+      "lat": 30.213842,
+      "baseAltM": 7.79,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "1024121558"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 22,774㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (22,774 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江大型城市综合体 #04 (22,774㎡)",
+        "officialNameEn": "Binjiang Mega Complex #04 (22,774 m²)",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 1024121558"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (22,774 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1790,
+        "triangles": 1186,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 89436
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-005-1472141609",
+      "name": "滨江大型城市综合体 #05 (20,693㎡)",
+      "nameEn": "Binjiang Mega Complex #05 (20,693 m²)",
+      "category": "civic",
+      "file": "landmarks/hz-mega-binjiang-005-1472141609.glb",
+      "lon": 120.195019,
+      "lat": 30.154285,
+      "baseAltM": 8.16,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "1472141609"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 20,693㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (20,693 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江大型城市综合体 #05 (20,693㎡)",
+        "officialNameEn": "Binjiang Mega Complex #05 (20,693 m²)",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 1472141609"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (20,693 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1910,
+        "triangles": 1246,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 92244
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-006-1006336283",
+      "name": "滨江大型城市综合体 #06 (19,355㎡)",
+      "nameEn": "Binjiang Mega Complex #06 (19,355 m²)",
+      "category": "civic",
+      "file": "landmarks/hz-mega-binjiang-006-1006336283.glb",
+      "lon": 120.207782,
+      "lat": 30.187515,
+      "baseAltM": 12.61,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "1006336283"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 19,355㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (19,355 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江大型城市综合体 #06 (19,355㎡)",
+        "officialNameEn": "Binjiang Mega Complex #06 (19,355 m²)",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 1006336283"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (19,355 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1870,
+        "triangles": 1226,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 92468
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-007-1006336284",
+      "name": "滨江大型城市综合体 #07 (18,316㎡)",
+      "nameEn": "Binjiang Mega Complex #07 (18,316 m²)",
+      "category": "civic",
+      "file": "landmarks/hz-mega-binjiang-007-1006336284.glb",
+      "lon": 120.212073,
+      "lat": 30.185429,
+      "baseAltM": 8.9,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "1006336284"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 18,316㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (18,316 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江大型城市综合体 #07 (18,316㎡)",
+        "officialNameEn": "Binjiang Mega Complex #07 (18,316 m²)",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 1006336284"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (18,316 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1910,
+        "triangles": 1246,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 92252
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-008-20582062",
+      "name": "滨江大型城市综合体 #08 (18,278㎡)",
+      "nameEn": "Binjiang Mega Complex #08 (18,278 m²)",
+      "category": "civic",
+      "file": "landmarks/hz-mega-binjiang-008-20582062.glb",
+      "lon": 120.178109,
+      "lat": 30.197159,
+      "baseAltM": 9.77,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "20582062"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 18,278㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (18,278 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江大型城市综合体 #08 (18,278㎡)",
+        "officialNameEn": "Binjiang Mega Complex #08 (18,278 m²)",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 20582062"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (18,278 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1910,
+        "triangles": 1246,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 94012
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-009-1120923139",
+      "name": "杭州第十一机动车检测站",
+      "nameEn": "Binjiang 杭州第十一机动车检测站",
+      "category": "industrial",
+      "file": "landmarks/hz-mega-binjiang-009-1120923139.glb",
+      "lon": 120.172959,
+      "lat": 30.186479,
+      "baseAltM": 9.84,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "1120923139"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 18,177㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (18,177 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "杭州第十一机动车检测站",
+        "officialNameEn": "Binjiang 杭州第十一机动车检测站",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 1120923139"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (18,177 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 462,
+        "triangles": 318,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 34724
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-010-1370046076",
+      "name": "保利时光里",
+      "nameEn": "Binjiang 保利时光里",
+      "category": "commercial",
+      "file": "landmarks/hz-mega-binjiang-010-1370046076.glb",
+      "lon": 120.193524,
+      "lat": 30.184716,
+      "baseAltM": 11.54,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "1370046076"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 18,138㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (18,138 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "保利时光里",
+        "officialNameEn": "Binjiang 保利时光里",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 1370046076"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (18,138 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 2977,
+        "triangles": 1802,
+        "primitives": 9,
+        "textures": 28,
+        "bytes": 131540
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-011-441775176",
+      "name": "慧而特(中国)餐饮设备有限公司",
+      "nameEn": "Binjiang 慧而特(中国)餐饮设备有限公司",
+      "category": "industrial",
+      "file": "landmarks/hz-mega-binjiang-011-441775176.glb",
+      "lon": 120.175801,
+      "lat": 30.182747,
+      "baseAltM": 10.11,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "441775176"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 17,809㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (17,809 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "慧而特(中国)餐饮设备有限公司",
+        "officialNameEn": "Binjiang 慧而特(中国)餐饮设备有限公司",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 441775176"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (17,809 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 462,
+        "triangles": 318,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 34744
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-012-1057868969",
+      "name": "滨江大型城市综合体 #12 (17,055㎡)",
+      "nameEn": "Binjiang Mega Complex #12 (17,055 m²)",
+      "category": "civic",
+      "file": "landmarks/hz-mega-binjiang-012-1057868969.glb",
+      "lon": 120.180684,
+      "lat": 30.191433,
+      "baseAltM": 9.19,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "1057868969"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 17,055㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (17,055 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江大型城市综合体 #12 (17,055㎡)",
+        "officialNameEn": "Binjiang Mega Complex #12 (17,055 m²)",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 1057868969"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (17,055 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1910,
+        "triangles": 1246,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 93996
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-013-1566496339",
+      "name": "滨江大型城市综合体 #13 (16,433㎡)",
+      "nameEn": "Binjiang Mega Complex #13 (16,433 m²)",
+      "category": "commercial",
+      "file": "landmarks/hz-mega-binjiang-013-1566496339.glb",
+      "lon": 120.130005,
+      "lat": 30.171033,
+      "baseAltM": 8.57,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "1566496339"
+      ],
+      "heightM": 36.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 16,433㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (16,433 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江大型城市综合体 #13 (16,433㎡)",
+        "officialNameEn": "Binjiang Mega Complex #13 (16,433 m²)",
+        "architecturalHeightM": 36.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 1566496339"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (16,433 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 3137,
+        "triangles": 1882,
+        "primitives": 9,
+        "textures": 28,
+        "bytes": 137612
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-014-302764062",
+      "name": "滨江大型城市综合体 #14 (16,407㎡)",
+      "nameEn": "Binjiang Mega Complex #14 (16,407 m²)",
+      "category": "civic",
+      "file": "landmarks/hz-mega-binjiang-014-302764062.glb",
+      "lon": 120.21431,
+      "lat": 30.182955,
+      "baseAltM": 8.99,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "302764062"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 16,407㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (16,407 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江大型城市综合体 #14 (16,407㎡)",
+        "officialNameEn": "Binjiang Mega Complex #14 (16,407 m²)",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 302764062"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (16,407 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1830,
+        "triangles": 1206,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 90952
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-015-1034395927",
+      "name": "滨江大型城市综合体 #15 (15,017㎡)",
+      "nameEn": "Binjiang Mega Complex #15 (15,017 m²)",
+      "category": "civic",
+      "file": "landmarks/hz-mega-binjiang-015-1034395927.glb",
+      "lon": 120.228885,
+      "lat": 30.22752,
+      "baseAltM": 11.62,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "1034395927"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 15,017㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (15,017 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江大型城市综合体 #15 (15,017㎡)",
+        "officialNameEn": "Binjiang Mega Complex #15 (15,017 m²)",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 1034395927"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (15,017 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1870,
+        "triangles": 1226,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 90708
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-016-626581762",
+      "name": "滨江大型城市综合体 #16 (14,845㎡)",
+      "nameEn": "Binjiang Mega Complex #16 (14,845 m²)",
+      "category": "civic",
+      "file": "landmarks/hz-mega-binjiang-016-626581762.glb",
+      "lon": 120.171703,
+      "lat": 30.184664,
+      "baseAltM": 10.77,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "626581762"
+      ],
+      "heightM": 20.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 14,845㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (14,845 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江大型城市综合体 #16 (14,845㎡)",
+        "officialNameEn": "Binjiang Mega Complex #16 (14,845 m²)",
+        "architecturalHeightM": 20.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 626581762"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (14,845 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1910,
+        "triangles": 1246,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 94004
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-017-9874418",
+      "name": "网球中心总决赛大厅",
+      "nameEn": "Tennis Centre Finals Hall",
+      "category": "stadium",
+      "file": "landmarks/hz-mega-binjiang-017-9874418.glb",
+      "lon": 120.228989,
+      "lat": 30.229821,
+      "baseAltM": 10.23,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "9874418"
+      ],
+      "heightM": 28.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 14,279㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (14,279 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "网球中心总决赛大厅",
+        "officialNameEn": "Tennis Centre Finals Hall",
+        "architecturalHeightM": 28.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 9874418"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (14,279 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1158,
+        "triangles": 1204,
+        "primitives": 8,
+        "textures": 23,
+        "bytes": 64112
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-018-626581806",
+      "name": "滨江大型城市综合体 #18 (14,121㎡)",
+      "nameEn": "Binjiang Mega Complex #18 (14,121 m²)",
+      "category": "civic",
+      "file": "landmarks/hz-mega-binjiang-018-626581806.glb",
+      "lon": 120.169849,
+      "lat": 30.193208,
+      "baseAltM": 9.27,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "626581806"
+      ],
+      "heightM": 20.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 14,121㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (14,121 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江大型城市综合体 #18 (14,121㎡)",
+        "officialNameEn": "Binjiang Mega Complex #18 (14,121 m²)",
+        "architecturalHeightM": 20.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 626581806"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (14,121 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1910,
+        "triangles": 1246,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 94024
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-019-429904046",
+      "name": "滨江大型城市综合体 #19 (13,765㎡)",
+      "nameEn": "Binjiang Mega Complex #19 (13,765 m²)",
+      "category": "civic",
+      "file": "landmarks/hz-mega-binjiang-019-429904046.glb",
+      "lon": 120.138513,
+      "lat": 30.182487,
+      "baseAltM": 13.38,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "429904046"
+      ],
+      "heightM": 20.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 13,765㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (13,765 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江大型城市综合体 #19 (13,765㎡)",
+        "officialNameEn": "Binjiang Mega Complex #19 (13,765 m²)",
+        "architecturalHeightM": 20.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 429904046"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (13,765 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1870,
+        "triangles": 1226,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 90740
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-020-626581812",
+      "name": "滨江大型城市综合体 #20 (13,657㎡)",
+      "nameEn": "Binjiang Mega Complex #20 (13,657 m²)",
+      "category": "civic",
+      "file": "landmarks/hz-mega-binjiang-020-626581812.glb",
+      "lon": 120.164248,
+      "lat": 30.196196,
+      "baseAltM": 7.12,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "626581812"
+      ],
+      "heightM": 20.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 13,657㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (13,657 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江大型城市综合体 #20 (13,657㎡)",
+        "officialNameEn": "Binjiang Mega Complex #20 (13,657 m²)",
+        "architecturalHeightM": 20.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 626581812"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (13,657 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1750,
+        "triangles": 1166,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 87932
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-021-1006336285",
+      "name": "浙江百腾",
+      "nameEn": "Binjiang 浙江百腾",
+      "category": "civic",
+      "file": "landmarks/hz-mega-binjiang-021-1006336285.glb",
+      "lon": 120.216244,
+      "lat": 30.182652,
+      "baseAltM": 8.84,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "1006336285",
+        "653407332"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 13,643㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (13,643 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "浙江百腾",
+        "officialNameEn": "Binjiang 浙江百腾",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 1006336285, 653407332"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (13,643 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 3540,
+        "triangles": 2352,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 157740
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-022-589377309",
+      "name": "滨江大型城市综合体 #22 (13,569㎡)",
+      "nameEn": "Binjiang Mega Complex #22 (13,569 m²)",
+      "category": "civic",
+      "file": "landmarks/hz-mega-binjiang-022-589377309.glb",
+      "lon": 120.157371,
+      "lat": 30.154517,
+      "baseAltM": 9.13,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "589377309"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 13,569㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (13,569 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江大型城市综合体 #22 (13,569㎡)",
+        "officialNameEn": "Binjiang Mega Complex #22 (13,569 m²)",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 589377309"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (13,569 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1910,
+        "triangles": 1246,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 94000
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-023-342431202",
+      "name": "滨江大型城市综合体 #23 (13,363㎡)",
+      "nameEn": "Binjiang Mega Complex #23 (13,363 m²)",
+      "category": "industrial",
+      "file": "landmarks/hz-mega-binjiang-023-342431202.glb",
+      "lon": 120.204008,
+      "lat": 30.187158,
+      "baseAltM": 9.0,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "342431202"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 13,363㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (13,363 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江大型城市综合体 #23 (13,363㎡)",
+        "officialNameEn": "Binjiang Mega Complex #23 (13,363 m²)",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 342431202"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (13,363 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 502,
+        "triangles": 338,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 36260
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-024-589667758",
+      "name": "滨江大型城市综合体 #24 (13,262㎡)",
+      "nameEn": "Binjiang Mega Complex #24 (13,262 m²)",
+      "category": "industrial",
+      "file": "landmarks/hz-mega-binjiang-024-589667758.glb",
+      "lon": 120.201507,
+      "lat": 30.190909,
+      "baseAltM": 9.05,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "589667758"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 13,262㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (13,262 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江大型城市综合体 #24 (13,262㎡)",
+        "officialNameEn": "Binjiang Mega Complex #24 (13,262 m²)",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 589667758"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (13,262 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 422,
+        "triangles": 298,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 33216
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-025-338154567",
+      "name": "滨江大型城市综合体 #25 (12,964㎡)",
+      "nameEn": "Binjiang Mega Complex #25 (12,964 m²)",
+      "category": "industrial",
+      "file": "landmarks/hz-mega-binjiang-025-338154567.glb",
+      "lon": 120.189527,
+      "lat": 30.191803,
+      "baseAltM": 10.21,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "338154567"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 12,964㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (12,964 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江大型城市综合体 #25 (12,964㎡)",
+        "officialNameEn": "Binjiang Mega Complex #25 (12,964 m²)",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 338154567"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (12,964 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 502,
+        "triangles": 338,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 36264
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-026-429904045",
+      "name": "滨江大型城市综合体 #26 (12,858㎡)",
+      "nameEn": "Binjiang Mega Complex #26 (12,858 m²)",
+      "category": "civic",
+      "file": "landmarks/hz-mega-binjiang-026-429904045.glb",
+      "lon": 120.136678,
+      "lat": 30.18196,
+      "baseAltM": 12.64,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "429904045"
+      ],
+      "heightM": 20.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 12,858㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (12,858 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江大型城市综合体 #26 (12,858㎡)",
+        "officialNameEn": "Binjiang Mega Complex #26 (12,858 m²)",
+        "architecturalHeightM": 20.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 429904045"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (12,858 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1910,
+        "triangles": 1246,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 93992
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-027-533720350",
+      "name": "彩钢瓦钢材",
+      "nameEn": "Binjiang 彩钢瓦钢材",
+      "category": "civic",
+      "file": "landmarks/hz-mega-binjiang-027-533720350.glb",
+      "lon": 120.167647,
+      "lat": 30.178242,
+      "baseAltM": 8.42,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "533720350",
+        "533720351"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 11,533㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (11,533 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "彩钢瓦钢材",
+        "officialNameEn": "Binjiang 彩钢瓦钢材",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 533720350, 533720351"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (11,533 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 3420,
+        "triangles": 2292,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 153172
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-028-1120244683",
+      "name": "白马湖摄影基地",
+      "nameEn": "Binjiang 白马湖摄影基地",
+      "category": "civic",
+      "file": "landmarks/hz-mega-binjiang-028-1120244683.glb",
+      "lon": 120.193203,
+      "lat": 30.164155,
+      "baseAltM": 11.49,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "1120244683"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 11,261㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (11,261 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "白马湖摄影基地",
+        "officialNameEn": "Binjiang 白马湖摄影基地",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 1120244683"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (11,261 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1910,
+        "triangles": 1246,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 93996
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-029-1468678384",
+      "name": "滨江大型城市综合体 #29 (11,121㎡)",
+      "nameEn": "Binjiang Mega Complex #29 (11,121 m²)",
+      "category": "commercial",
+      "file": "landmarks/hz-mega-binjiang-029-1468678384.glb",
+      "lon": 120.147821,
+      "lat": 30.187671,
+      "baseAltM": 12.28,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "1468678384"
+      ],
+      "heightM": 36.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 11,121㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (11,121 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "滨江大型城市综合体 #29 (11,121㎡)",
+        "officialNameEn": "Binjiang Mega Complex #29 (11,121 m²)",
+        "architecturalHeightM": 36.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 1468678384"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (11,121 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 3177,
+        "triangles": 1902,
+        "primitives": 9,
+        "textures": 28,
+        "bytes": 139120
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-030-1119515729",
+      "name": "浦沿街道办事处",
+      "nameEn": "Binjiang 浦沿街道办事处",
+      "category": "civic",
+      "file": "landmarks/hz-mega-binjiang-030-1119515729.glb",
+      "lon": 120.157051,
+      "lat": 30.167221,
+      "baseAltM": 12.27,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "1119515729"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 10,892㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (10,892 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "浦沿街道办事处",
+        "officialNameEn": "Binjiang 浦沿街道办事处",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 1119515729"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (10,892 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1870,
+        "triangles": 1226,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 92468
+      }
+    },
+    {
+      "id": "hz-mega-binjiang-031-1119515743",
+      "name": "杭州市滨江区行政复议局",
+      "nameEn": "Binjiang 杭州市滨江区行政复议局",
+      "category": "civic",
+      "file": "landmarks/hz-mega-binjiang-031-1119515743.glb",
+      "lon": 120.163517,
+      "lat": 30.162975,
+      "baseAltM": 15.71,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "1119515743"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 9,390㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (9,390 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "杭州市滨江区行政复议局",
+        "officialNameEn": "Binjiang 杭州市滨江区行政复议局",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 1119515743"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (9,390 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1790,
+        "triangles": 1186,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 87672
       }
     }
   ]

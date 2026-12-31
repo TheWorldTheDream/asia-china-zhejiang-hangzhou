@@ -49,7 +49,7 @@
   "modelArtifact": {
     "file": "landmarks/shangcheng-civic-service-center.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/shangcheng-civic-service-center.glb",
-    "sha256": "a5bed3fb4b9e4586349cb3652ed72a418aeb430c9e11b52439c1b25bc3b7cde6",
+    "sha256": "c89eea87e31eccfaff71bc7e5fa8ca911ecd60052ec2f7d8fa08bc376d6f543f",
     "bytes": 187396,
     "vertices": 4332,
     "triangles": 2836,
@@ -72,8 +72,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:39:05Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

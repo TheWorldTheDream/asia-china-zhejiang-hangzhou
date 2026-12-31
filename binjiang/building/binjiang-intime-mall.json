@@ -50,9 +50,9 @@
   "modelArtifact": {
     "file": "landmarks/binjiang-intime-mall.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/binjiang/landmarks/binjiang-intime-mall.glb",
-    "sha256": "792fb5dc4568a57a5fd3a04ca44b238cf54c846e559aea50d8ce2f2c72615a81",
-    "bytes": 228880,
-    "vertices": 6150,
+    "sha256": "359089ef19ee494f17a90fa7d47db1013def03a3da114e5f7da1c3e90fff3ad7",
+    "bytes": 228512,
+    "vertices": 6134,
     "triangles": 4142,
     "primitives": 14,
     "materialSlots": [
@@ -77,8 +77,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:38:59Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

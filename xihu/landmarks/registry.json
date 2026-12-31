@@ -22,13 +22,13 @@
       "descriptionEn": "71.7m 5-tier Song-dynasty octagonal bronze flying-eave pagoda atop Sunset Hill with glazed archaeological ruin museum podium, golden 9-ring Buddhist spire & warm evening floodlights.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 17226,
         "triangles": 15975,
         "primitives": 11,
         "textures": 18,
-        "bytes": 757256
+        "bytes": 757252
       },
       "audit": {
         "officialName": "雷峰塔“雷峰夕照”",
@@ -77,13 +77,13 @@
       "descriptionEn": "Slender 45.3m 7-tier octagonal brick-and-stone needle pagoda rising from sculpted Baoshi Hill porphyry boulders with cliffside Laifeng Pavilion & iron stay-chain finial.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 11012,
         "triangles": 10044,
         "primitives": 10,
         "textures": 14,
-        "bytes": 485536
+        "bytes": 485568
       },
       "audit": {
         "officialName": "保俶塔“宝石流霞”",
@@ -130,7 +130,7 @@
       "descriptionEn": "Single-span arched white-granite Broken Bridge at exact 4.15m West Lake water level, carved lotus balusters, willow-lined Bai Causeway & double-eave Kangxi Imperial Stele Pavilion.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 12359,
         "triangles": 13444,
@@ -191,7 +191,7 @@
       "descriptionEn": "Xiaoyingzhou circular island embankment ring, 9-turn zigzag wooden bridge, triangular & flying-eave water pavilions, and 3 iconic hollow gourd-shaped stone lanterns glowing on West Lake.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 14417,
         "triangles": 16819,
@@ -244,7 +244,7 @@
       "descriptionEn": "140m willow-lined granite Su Causeway promenade, classic semicircular stone arch bridge with clear boat passage, and waterside flying-eave Imperial Stele Pavilion.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 11684,
         "triangles": 13052,
@@ -300,7 +300,7 @@
       "descriptionEn": "Over-water granite platform & zigzag stone pier jutting into West Lake from Hubin Promenade, crowned by a double-eave hexagonal Song-dynasty flying-eave pavilion with hanging lanterns.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 9068,
         "triangles": 9954,
@@ -357,13 +357,13 @@
       "descriptionEn": "33.6m triple-eave palace Mahavira Hall in Lingyin Valley with front Heavenly Kings Hall, twin Northern-Song octagonal stone sutra pillars, bronze tripod censer & ancient camphor courtyard.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 17770,
         "triangles": 14658,
         "primitives": 10,
         "textures": 17,
-        "bytes": 757668
+        "bytes": 757672
       },
       "audit": {
         "officialName": "灵隐寺大雄宝殿礼佛院落",
@@ -412,7 +412,7 @@
       "descriptionEn": "Twin iconic 90m inclined terracotta-red A-frame concrete suspension towers with radial steel stay cables suspending a saddle-shaped white PTFE tensile canopy over a 51k bowl & FIFA pitch.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 18148,
         "triangles": 13764,
@@ -467,7 +467,7 @@
       "descriptionEn": "NBBJ-style continuous zigzag Z/A-shaped cantilevered charcoal-and-clear glass ribbon headquarters floating on V-columns over landscaped green valleys, reflecting creeks & boardwalks.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 18567,
         "triangles": 10575,
@@ -523,13 +523,13 @@
       "descriptionEn": "Grand 54m red-brick & pale limestone academic tower at ZJU Zijingang with a 10-column giant classical portico, flanking library wings, ceremonial stairs & reflecting mirror plaza.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 13459,
         "triangles": 9602,
         "primitives": 15,
         "textures": 29,
-        "bytes": 566296
+        "bytes": 566312
       },
       "audit": {
         "officialName": "浙江大学紫金港校区主图书馆与求是大讲堂行政中轴",
@@ -581,13 +581,13 @@
       "descriptionEn": "1950s heritage Chinese-revival red-brick & grey-clay-tile flying-eave main academic hall at ZJU Yuquan facing the emerald central campus lawn, giant camphor allees & historic stone gate.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 11384,
         "triangles": 9162,
         "primitives": 11,
         "textures": 21,
-        "bytes": 489100
+        "bytes": 489116
       },
       "audit": {
         "officialName": "浙江大学玉泉校区历史主楼与大草坪",
@@ -634,7 +634,7 @@
       "descriptionEn": "Wang Shu Pritzker-Prize 'Wa Shan' architectural ensemble with undulating catenary dark clay-tile pitched roofs, recycled brick-and-tile masonry, bamboo screens & external 3D zigzag ramps.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 16659,
         "triangles": 10729,
@@ -690,13 +690,13 @@
       "descriptionEn": "Xixi Wetland Jiangnan water-village compound with stepped horse-head whitewashed gables, waterside wooden opera stage pavilion, stone arch creek bridge, sculling boats & wetland willows.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 15655,
         "triangles": 14590,
         "primitives": 9,
         "textures": 18,
-        "bytes": 688684
+        "bytes": 688700
       },
       "audit": {
         "officialName": "西溪国家湿地公园周家村高庄水乡古建群",
@@ -743,7 +743,7 @@
       "descriptionEn": "Four major provincial museums and libraries united around a sunken reflecting cultural plaza under sweeping long horizontal Jiangnan stone-and-timber hovering eaves & glass skywalks.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 20288,
         "triangles": 13416,
@@ -798,7 +798,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Yue Fei Temple & Loyal Martyrs Shrine (way/817297031, 125m×55m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 8850,
         "triangles": 6596,
@@ -827,7 +827,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Jingci Temple & Evening Bell at Nanping Hill (way/229726947, 40m×31m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 7170,
         "triangles": 5756,
@@ -856,13 +856,13 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Autumn Moon over Calm Lake Pavilion (Gushan) (way/1466923702, 15m×20m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 2914,
         "triangles": 2536,
         "primitives": 11,
         "textures": 20,
-        "bytes": 138500
+        "bytes": 138504
       }
     },
     {
@@ -885,7 +885,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Viewing Fish at Flower Pond (Jiang's Villa) (way/675828160, 40m×33m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 5778,
         "triangles": 4696,
@@ -914,13 +914,13 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Zhejiang Provincial Museum Gushan & Wenlan Pavilion (way/548331877, 25m×13m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 4146,
         "triangles": 3516,
         "primitives": 11,
         "textures": 20,
-        "bytes": 189708
+        "bytes": 189712
       }
     },
     {
@@ -943,13 +943,13 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Xiling Seal Art Society Sizhao Pavilion (way/1131951375, 14m×14m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 6002,
         "triangles": 5564,
         "primitives": 9,
         "textures": 16,
-        "bytes": 270936
+        "bytes": 270932
       }
     },
     {
@@ -972,13 +972,13 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Mid-Lake Pavilion (Huxinting Island) (way/30086285, 15m×14m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 2834,
         "triangles": 2496,
         "primitives": 11,
         "textures": 20,
-        "bytes": 135472
+        "bytes": 135476
       }
     },
     {
@@ -1001,13 +1001,13 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Liuhe Pagoda (Six Harmonies Pagoda, 59.9m) (way/159184108, 32m×32m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 6824,
         "triangles": 6564,
         "primitives": 11,
         "textures": 16,
-        "bytes": 311052
+        "bytes": 311056
       }
     },
     {
@@ -1030,13 +1030,13 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Lingshun Temple atop North Peak (way/676045761, 22m×18m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 4066,
         "triangles": 3476,
         "primitives": 10,
         "textures": 16,
-        "bytes": 184832
+        "bytes": 184836
       }
     },
     {
@@ -1059,13 +1059,13 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Baopu Taoist Temple on Geling Ridge (way/817478207, 15m×14m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 4066,
         "triangles": 3476,
         "primitives": 10,
         "textures": 16,
-        "bytes": 184820
+        "bytes": 184824
       }
     },
     {
@@ -1088,7 +1088,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of 1954 Constitution History Museum (Beishan St) (way/706913235, 20m×14m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 4066,
         "triangles": 3476,
@@ -1117,7 +1117,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Xinxin Hotel Republican Heritage Complex (way/706922787, 26m×15m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 4146,
         "triangles": 3516,
@@ -1146,7 +1146,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Qiantang River Bridge Memorial Museum (way/1107104189, 81m×25m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 4130,
         "triangles": 3438,
@@ -1175,7 +1175,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Zhejiang Art Museum (Nanshan Road) (way/420546406, 123m×86m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 5346,
         "triangles": 4046,
@@ -1204,7 +1204,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of China Wetland Museum (Xixi) (way/445674471, 195m×107m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 6451,
         "triangles": 4854,
@@ -1233,7 +1233,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Zhejiang Provincial Library (Shuguang Rd) (way/30411430, 162m×102m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 6162,
         "triangles": 4454,
@@ -1262,7 +1262,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Zhejiang Great Hall of the People (way/292982168, 137m×76m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 5827,
         "triangles": 4542,
@@ -1291,7 +1291,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Zhejiang Song & Dance Theatre (way/30527140, 103m×42m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 4594,
         "triangles": 3670,
@@ -1320,7 +1320,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Huanglong Sports Center Indoor Arena (way/259812657, 146m×107m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 6130,
         "triangles": 4438,
@@ -1349,7 +1349,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Huanglong Aquatics & Diving Center (way/559368595, 130m×90m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 5698,
         "triangles": 4222,
@@ -1378,7 +1378,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Euro-America Center (EAC) Twin Towers (way/559366338, 125m×35m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 9312,
         "triangles": 5590,
@@ -1407,7 +1407,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of World Trade Center Zhejiang Complex (way/28756030, 223m×72m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 10752,
         "triangles": 6310,
@@ -1436,7 +1436,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of The Dragon Hotel Hangzhou (way/302727047, 27m×25m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 5814,
         "triangles": 3724,
@@ -1465,13 +1465,13 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Longfor Hangzhou Xixi Paradise Walk (way/680671285, 277m×128m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 4868,
         "triangles": 3474,
         "primitives": 13,
         "textures": 25,
-        "bytes": 215200
+        "bytes": 215204
       }
     },
     {
@@ -1494,7 +1494,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Chengxi Gudun Impression City Mall (way/285455030, 131m×94m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 4468,
         "triangles": 3274,
@@ -1523,13 +1523,13 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Xicheng Plaza Shopping Mall (way/1395889318, 113m×101m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 4388,
         "triangles": 3234,
         "primitives": 12,
         "textures": 22,
-        "bytes": 195376
+        "bytes": 195380
       }
     },
     {
@@ -1552,13 +1552,13 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Zhejiang Hospital Lingyin Campus (way/583612082, 90m×35m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 3772,
         "triangles": 2556,
         "primitives": 10,
         "textures": 18,
-        "bytes": 164856
+        "bytes": 164860
       }
     },
     {
@@ -1581,7 +1581,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Tongde Hospital of Zhejiang Province (way/847973742, 87m×14m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 4865,
         "triangles": 3170,
@@ -1610,7 +1610,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Zhongshan Hospital of Zhejiang Province (way/847973779, 42m×42m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 3292,
         "triangles": 2316,
@@ -1639,7 +1639,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Wensan Road Digital Plaza (way/672628481, 65m×30m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 8641,
         "triangles": 5053,
@@ -1668,7 +1668,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Hangzhou Eastern Software Park HQ (way/30161097, 109m×26m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 9081,
         "triangles": 5273,
@@ -1697,13 +1697,13 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Hangzhou Paradise Software Park HQ (way/224699716, 87m×47m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 8321,
         "triangles": 4893,
         "primitives": 11,
         "textures": 14,
-        "bytes": 338548
+        "bytes": 338552
       }
     },
     {
@@ -1726,13 +1726,13 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Zhejiang University School of Medicine (way/237810389, 227m×168m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 4732,
         "triangles": 3036,
         "primitives": 10,
         "textures": 18,
-        "bytes": 201304
+        "bytes": 201308
       }
     },
     {
@@ -1755,7 +1755,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of ZJU Museum of Art and Archaeology (way/322644189, 151m×84m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 6019,
         "triangles": 4638,
@@ -1784,7 +1784,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of ZJU Yuquan Campus Main Library (way/255607738, 118m×57m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 5106,
         "triangles": 3926,
@@ -1813,7 +1813,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of ZJU Xixi Campus Main Academic Hall (way/29724427, 76m×59m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 5105,
         "triangles": 3290,
@@ -1842,7 +1842,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Sheraton Grand Hangzhou Wetland Park Resort (way/9373578, 240m×138m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 8801,
         "triangles": 5133,
@@ -1871,7 +1871,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Four Seasons Hotel Hangzhou at West Lake (way/976000575, 425m×214m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 9170,
         "triangles": 6756,
@@ -1900,7 +1900,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Shangri-La Hotel Hangzhou (way/817297029, 259m×92m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 8721,
         "triangles": 5093,
@@ -1929,7 +1929,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Huagang HNA Resort Hangzhou (way/975710337, 92m×68m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 9170,
         "triangles": 6756,
@@ -1958,7 +1958,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Xixi Valley Internet Finance Tower (way/29104940, 56m×19m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 6854,
         "triangles": 4244,
@@ -1987,7 +1987,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Yunzhou International Center (way/674577858, 162m×144m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 9872,
         "triangles": 5870,
@@ -2016,7 +2016,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Lianhua Business Center Complex (way/285453382, 170m×99m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 9632,
         "triangles": 5750,
@@ -2045,7 +2045,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Huanglong International Center Tower (way/856367759, 134m×83m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 10192,
         "triangles": 6030,
@@ -2074,7 +2074,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Huaxing Times Plaza (Wensan Rd) (way/24861269, 103m×75m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 9472,
         "triangles": 5670,
@@ -2103,7 +2103,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Huanglong Vanke Center K-Lab (way/559362883, 127m×110m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 10121,
         "triangles": 5793,
@@ -2132,7 +2132,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Baihua Contemporary Arts Center (way/559755370, 138m×94m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 5698,
         "triangles": 4222,
@@ -2161,7 +2161,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Xihu District Indoor Gymnasium (way/1388136810, 102m×80m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 4914,
         "triangles": 3830,
@@ -2190,7 +2190,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Huanglong Century Plaza (way/526837443, 82m×65m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 8500,
         "triangles": 4860,
@@ -2219,7 +2219,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of ZJU Science Park Zijin Plaza Tower (way/537503117, 128m×82m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 5985,
         "triangles": 3730,
@@ -2248,7 +2248,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Huanglong Times Square Twin Towers (way/285459381, 161m×67m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 9792,
         "triangles": 5830,
@@ -2277,7 +2277,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Zheshang Wealth Center HQ (way/686135987, 98m×66m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 9632,
         "triangles": 5750,
@@ -2306,7 +2306,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Xihu International Sci-Tech Building (way/29104934, 74m×72m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 8321,
         "triangles": 4893,
@@ -2335,7 +2335,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of EGO Digital Plaza Flagship (way/672628480, 117m×42m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 8721,
         "triangles": 5093,
@@ -2364,13 +2364,13 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Guangyinghui Commercial Atrium (way/285453025, 66m×63m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 3508,
         "triangles": 2794,
         "primitives": 12,
         "textures": 22,
-        "bytes": 161960
+        "bytes": 161964
       }
     },
     {
@@ -2393,7 +2393,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Lanhai Times International Tower (way/1408955825, 82m×69m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 8934,
         "triangles": 5284,
@@ -2422,7 +2422,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Huaxing Development Tower (way/29370922, 125m×33m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 8352,
         "triangles": 5110,
@@ -2451,7 +2451,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Zhejiang Radio & Television Media Center (way/344310058, 68m×31m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 6980,
         "triangles": 4100,
@@ -2480,7 +2480,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Mylike Commercial Tower (way/1471621623, 67m×51m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 7814,
         "triangles": 4724,
@@ -2509,7 +2509,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Changdi Torch Innovation Tower (way/158183614, 103m×45m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 8192,
         "triangles": 5030,
@@ -2538,7 +2538,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of Zhejiang Maritime Safety Administration HQ (way/1413025882, 154m×121m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 6290,
         "triangles": 4518,
@@ -2567,7 +2567,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of ZJU Zijingang Agriculture & Medical Library (way/448480118, 95m×85m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 4882,
         "triangles": 3814,
@@ -2596,7 +2596,7 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of ZJU Yongqian Student Cultural Center (way/28728155, 101m×71m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 4332,
         "triangles": 2836,
@@ -2625,13 +2625,541 @@
       "descriptionEn": "Real-OSM-calibrated LoD3 model of International Center on Small Hydropower (way/1136633504, 67m×39m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 4465,
         "triangles": 2970,
         "primitives": 11,
         "textures": 21,
         "bytes": 193552
+      }
+    },
+    {
+      "id": "hz-mega-xihu-001-57179",
+      "name": "西湖大型城市综合体 #01 (30,556㎡)",
+      "nameEn": "Xihu Mega Complex #01 (30,556 m²)",
+      "category": "commercial",
+      "file": "landmarks/hz-mega-xihu-001-57179.glb",
+      "lon": 120.129159,
+      "lat": 30.2666,
+      "baseAltM": 13.89,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "57179"
+      ],
+      "heightM": 36.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 30,556㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (30,556 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "西湖大型城市综合体 #01 (30,556㎡)",
+        "officialNameEn": "Xihu Mega Complex #01 (30,556 m²)",
+        "architecturalHeightM": 36.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 57179"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (30,556 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 3297,
+        "triangles": 1962,
+        "primitives": 9,
+        "textures": 28,
+        "bytes": 143696
+      }
+    },
+    {
+      "id": "hz-mega-xihu-002-1395445934",
+      "name": "西湖大型城市综合体 #02 (25,969㎡)",
+      "nameEn": "Xihu Mega Complex #02 (25,969 m²)",
+      "category": "stadium",
+      "file": "landmarks/hz-mega-xihu-002-1395445934.glb",
+      "lon": 120.06619,
+      "lat": 30.285416,
+      "baseAltM": 9.31,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "1395445934"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 25,969㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (25,969 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "西湖大型城市综合体 #02 (25,969㎡)",
+        "officialNameEn": "Xihu Mega Complex #02 (25,969 m²)",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 1395445934"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (25,969 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1158,
+        "triangles": 1204,
+        "primitives": 8,
+        "textures": 23,
+        "bytes": 64116
+      }
+    },
+    {
+      "id": "hz-mega-xihu-003-1187987030",
+      "name": "浙江金湖机电有限公司",
+      "nameEn": "Xihu 浙江金湖机电有限公司",
+      "category": "industrial",
+      "file": "landmarks/hz-mega-xihu-003-1187987030.glb",
+      "lon": 120.085122,
+      "lat": 30.290688,
+      "baseAltM": 9.58,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "1187987030"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 24,653㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (24,653 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "浙江金湖机电有限公司",
+        "officialNameEn": "Xihu 浙江金湖机电有限公司",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 1187987030"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (24,653 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 502,
+        "triangles": 338,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 36272
+      }
+    },
+    {
+      "id": "hz-mega-xihu-004-674577859",
+      "name": "浙江浙能燃料集团有限公司",
+      "nameEn": "Xihu 浙江浙能燃料集团有限公司",
+      "category": "industrial",
+      "file": "landmarks/hz-mega-xihu-004-674577859.glb",
+      "lon": 120.09281,
+      "lat": 30.27029,
+      "baseAltM": 10.17,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "674577859"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 19,571㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (19,571 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "浙江浙能燃料集团有限公司",
+        "officialNameEn": "Xihu 浙江浙能燃料集团有限公司",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 674577859"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (19,571 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 502,
+        "triangles": 338,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 36240
+      }
+    },
+    {
+      "id": "hz-mega-xihu-005-13114675",
+      "name": "8号楼",
+      "nameEn": "Xihu 8号楼",
+      "category": "civic",
+      "file": "landmarks/hz-mega-xihu-005-13114675.glb",
+      "lon": 120.128844,
+      "lat": 30.23695,
+      "baseAltM": 9.83,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "13114675"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 14,247㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (14,247 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "8号楼",
+        "officialNameEn": "Xihu 8号楼",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 13114675"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (14,247 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1910,
+        "triangles": 1246,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 92224
+      }
+    },
+    {
+      "id": "hz-mega-xihu-006-29104516",
+      "name": "西湖大型城市综合体 #06 (13,460㎡)",
+      "nameEn": "Xihu Mega Complex #06 (13,460 m²)",
+      "category": "civic",
+      "file": "landmarks/hz-mega-xihu-006-29104516.glb",
+      "lon": 120.116517,
+      "lat": 30.279997,
+      "baseAltM": 12.35,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "29104516"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 13,460㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (13,460 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "西湖大型城市综合体 #06 (13,460㎡)",
+        "officialNameEn": "Xihu Mega Complex #06 (13,460 m²)",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 29104516"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (13,460 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1790,
+        "triangles": 1186,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 89420
+      }
+    },
+    {
+      "id": "hz-mega-xihu-007-1413025893",
+      "name": "杭州市电信工程有限公司",
+      "nameEn": "Xihu 杭州市电信工程有限公司",
+      "category": "civic",
+      "file": "landmarks/hz-mega-xihu-007-1413025893.glb",
+      "lon": 120.122079,
+      "lat": 30.276036,
+      "baseAltM": 10.0,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "1413025893"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 9,798㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (9,798 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "杭州市电信工程有限公司",
+        "officialNameEn": "Xihu 杭州市电信工程有限公司",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 1413025893"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (9,798 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1710,
+        "triangles": 1146,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 84612
+      }
+    },
+    {
+      "id": "hz-mega-xihu-008-1175565204",
+      "name": "西湖大型城市综合体 #08 (9,382㎡)",
+      "nameEn": "Xihu Mega Complex #08 (9,382 m²)",
+      "category": "commercial",
+      "file": "landmarks/hz-mega-xihu-008-1175565204.glb",
+      "lon": 120.063839,
+      "lat": 30.290211,
+      "baseAltM": 6.65,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "1175565204"
+      ],
+      "heightM": 36.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 9,382㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (9,382 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "西湖大型城市综合体 #08 (9,382㎡)",
+        "officialNameEn": "Xihu Mega Complex #08 (9,382 m²)",
+        "architecturalHeightM": 36.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 1175565204"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (9,382 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 2857,
+        "triangles": 1742,
+        "primitives": 9,
+        "textures": 28,
+        "bytes": 126948
+      }
+    },
+    {
+      "id": "hz-mega-xihu-009-232500959",
+      "name": "东6东7教学楼",
+      "nameEn": "Xihu 东6东7教学楼",
+      "category": "civic",
+      "file": "landmarks/hz-mega-xihu-009-232500959.glb",
+      "lon": 120.086351,
+      "lat": 30.303191,
+      "baseAltM": 4.93,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "232500959"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 9,008㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (9,008 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "东6东7教学楼",
+        "officialNameEn": "Xihu 东6东7教学楼",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 232500959"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (9,008 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1870,
+        "triangles": 1226,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 90688
+      }
+    },
+    {
+      "id": "hz-mega-xihu-010-161393066",
+      "name": "东4教学楼",
+      "nameEn": "Xihu 东4教学楼",
+      "category": "civic",
+      "file": "landmarks/hz-mega-xihu-010-161393066.glb",
+      "lon": 120.084197,
+      "lat": 30.301544,
+      "baseAltM": 6.56,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "161393066"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 8,820㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (8,820 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "东4教学楼",
+        "officialNameEn": "Xihu 东4教学楼",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 161393066"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (8,820 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1790,
+        "triangles": 1186,
+        "primitives": 11,
+        "textures": 35,
+        "bytes": 89412
+      }
+    },
+    {
+      "id": "hz-mega-xihu-011-255623998",
+      "name": "周厚复楼（化学实验中心）",
+      "nameEn": "Chemistry Experimental Center",
+      "category": "civic",
+      "file": "landmarks/hz-mega-xihu-011-255623998.glb",
+      "lon": 120.078586,
+      "lat": 30.301361,
+      "baseAltM": 5.79,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 10.0,
+      "replacesOsmIds": [
+        "255623998"
+      ],
+      "heightM": 22.0,
+      "description": "杭州大截面积单体建筑专项精修：单基底面积 8,649㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "descriptionEn": "Refined mega-footprint landmark (8,649 m² base area).",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "audit": {
+        "officialName": "周厚复楼（化学实验中心）",
+        "officialNameEn": "Chemistry Experimental Center",
+        "architecturalHeightM": 22.0,
+        "keyFeaturesVerified": [
+          "大截面单体实测轮廓精修: 255623998"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap (8,649 m²)"
+        ]
+      },
+      "stats": {
+        "vertices": 1630,
+        "triangles": 1106,
+        "primitives": 10,
+        "textures": 31,
+        "bytes": 81580
       }
     }
   ]

@@ -49,7 +49,7 @@
   "modelArtifact": {
     "file": "landmarks/zhongtian-guokai-tower.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/zhongtian-guokai-tower.glb",
-    "sha256": "901b811fc64eb2972e1444f6667af3e460dcc5557bc0456d3338fd963f93c3a1",
+    "sha256": "31016ef804a91219d7d1e5fa0628e47167c06a3a1c3213e86b186683cdea71be",
     "bytes": 319780,
     "vertices": 7646,
     "triangles": 4730,
@@ -75,8 +75,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:39:05Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }

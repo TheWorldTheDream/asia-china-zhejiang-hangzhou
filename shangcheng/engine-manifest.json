@@ -5495,6 +5495,2411 @@
           1.0
         ]
       }
+    },
+    {
+      "id": "hz-tall-shangcheng-001-627090473",
+      "name": "上城天际线高层建筑群 #01 (220m · 2栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #01 (220m · 2 Towers)",
+      "file": "landmarks/hz-tall-shangcheng-001-627090473.glb",
+      "wgs84": {
+        "lon": 120.200961,
+        "lat": 30.243061,
+        "baseAltM": 9.72
+      },
+      "threejs": {
+        "positionM": [
+          -869.849,
+          9.72,
+          1988.661
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          869.849,
+          9.72,
+          1988.661
+        ],
+        "worldEnuPositionM": [
+          -869.849,
+          9.72,
+          -1988.661
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -198866.07,
+          -86984.89,
+          972.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-002-293000743",
+      "name": "泛海国际中心等超高层建筑群 (2塔)",
+      "nameEn": "Shangcheng 泛海国际中心 (2 Towers)",
+      "file": "landmarks/hz-tall-shangcheng-002-293000743.glb",
+      "wgs84": {
+        "lon": 120.206797,
+        "lat": 30.243845,
+        "baseAltM": 11.12
+      },
+      "threejs": {
+        "positionM": [
+          -308.234,
+          11.12,
+          1901.749
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          308.234,
+          11.12,
+          1901.749
+        ],
+        "worldEnuPositionM": [
+          -308.234,
+          11.12,
+          -1901.749
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -190174.9,
+          -30823.39,
+          1112.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-003-293132114",
+      "name": "迪凯国际中心等超高层建筑群 (2塔)",
+      "nameEn": "Shangcheng 迪凯国际中心 (2 Towers)",
+      "file": "landmarks/hz-tall-shangcheng-003-293132114.glb",
+      "wgs84": {
+        "lon": 120.211882,
+        "lat": 30.249605,
+        "baseAltM": 12.33
+      },
+      "threejs": {
+        "positionM": [
+          181.11,
+          12.33,
+          1263.214
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -181.11,
+          12.33,
+          1263.214
+        ],
+        "worldEnuPositionM": [
+          181.11,
+          12.33,
+          -1263.214
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -126321.36,
+          18111.03,
+          1233.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-004-627124372",
+      "name": "泛海国际中心",
+      "nameEn": "Shangcheng 泛海国际中心 (200m)",
+      "file": "landmarks/hz-tall-shangcheng-004-627124372.glb",
+      "wgs84": {
+        "lon": 120.206886,
+        "lat": 30.243013,
+        "baseAltM": 12.5
+      },
+      "threejs": {
+        "positionM": [
+          -299.669,
+          12.5,
+          1993.982
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          299.669,
+          12.5,
+          1993.982
+        ],
+        "worldEnuPositionM": [
+          -299.669,
+          12.5,
+          -1993.982
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -199398.18,
+          -29966.91,
+          1250.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-005-293132502",
+      "name": "上城天际线高层建筑群 #05 (160m · 1栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #05 (160m · 1 Towers)",
+      "file": "landmarks/hz-tall-shangcheng-005-293132502.glb",
+      "wgs84": {
+        "lon": 120.220203,
+        "lat": 30.257896,
+        "baseAltM": 14.36
+      },
+      "threejs": {
+        "positionM": [
+          981.864,
+          14.36,
+          344.1
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -981.864,
+          14.36,
+          344.1
+        ],
+        "worldEnuPositionM": [
+          981.864,
+          14.36,
+          -344.1
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -34409.96,
+          98186.39,
+          1436.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-006-612729809",
+      "name": "东方润园会所等超高层建筑群 (5塔)",
+      "nameEn": "Shangcheng 东方润园会所 (5 Towers)",
+      "file": "landmarks/hz-tall-shangcheng-006-612729809.glb",
+      "wgs84": {
+        "lon": 120.218259,
+        "lat": 30.254834,
+        "baseAltM": 16.09
+      },
+      "threejs": {
+        "positionM": [
+          794.787,
+          16.09,
+          683.543
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -794.787,
+          16.09,
+          683.543
+        ],
+        "worldEnuPositionM": [
+          794.787,
+          16.09,
+          -683.543
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -68354.32,
+          79478.73,
+          1609.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-007-627093792",
+      "name": "上城天际线高层建筑群 #07 (160m · 1栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #07 (160m · 1 Towers)",
+      "file": "landmarks/hz-tall-shangcheng-007-627093792.glb",
+      "wgs84": {
+        "lon": 120.202441,
+        "lat": 30.244727,
+        "baseAltM": 11.17
+      },
+      "threejs": {
+        "positionM": [
+          -727.424,
+          11.17,
+          1803.973
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          727.424,
+          11.17,
+          1803.973
+        ],
+        "worldEnuPositionM": [
+          -727.424,
+          11.17,
+          -1803.973
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -180397.32,
+          -72742.42,
+          1117.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-008-895437247",
+      "name": "上城天际线高层建筑群 #08 (160m · 1栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #08 (160m · 1 Towers)",
+      "file": "landmarks/hz-tall-shangcheng-008-895437247.glb",
+      "wgs84": {
+        "lon": 120.219392,
+        "lat": 30.257021,
+        "baseAltM": 15.68
+      },
+      "threejs": {
+        "positionM": [
+          903.819,
+          15.68,
+          441.099
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -903.819,
+          15.68,
+          441.099
+        ],
+        "worldEnuPositionM": [
+          903.819,
+          15.68,
+          -441.099
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -44109.93,
+          90381.91,
+          1568.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-009-605335716",
+      "name": "东杭大厦",
+      "nameEn": "Shangcheng 东杭大厦 (137m)",
+      "file": "landmarks/hz-tall-shangcheng-009-605335716.glb",
+      "wgs84": {
+        "lon": 120.205289,
+        "lat": 30.240372,
+        "baseAltM": 8.93
+      },
+      "threejs": {
+        "positionM": [
+          -453.353,
+          8.93,
+          2286.755
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          453.353,
+          8.93,
+          2286.755
+        ],
+        "worldEnuPositionM": [
+          -453.353,
+          8.93,
+          -2286.755
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -228675.47,
+          -45335.3,
+          893.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-010-293132504",
+      "name": "上城天际线高层建筑群 #10 (120m · 2栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #10 (120m · 2 Towers)",
+      "file": "landmarks/hz-tall-shangcheng-010-293132504.glb",
+      "wgs84": {
+        "lon": 120.218021,
+        "lat": 30.258216,
+        "baseAltM": 14.65
+      },
+      "threejs": {
+        "positionM": [
+          771.884,
+          14.65,
+          308.625
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -771.884,
+          14.65,
+          308.625
+        ],
+        "worldEnuPositionM": [
+          771.884,
+          14.65,
+          -308.625
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -30862.54,
+          77188.38,
+          1465.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-011-293132497",
+      "name": "上城天际线高层建筑群 #11 (220m · 2栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #11 (220m · 2 Towers)",
+      "file": "landmarks/hz-tall-shangcheng-011-293132497.glb",
+      "wgs84": {
+        "lon": 120.218804,
+        "lat": 30.25601,
+        "baseAltM": 16.16
+      },
+      "threejs": {
+        "positionM": [
+          847.234,
+          16.16,
+          553.176
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -847.234,
+          16.16,
+          553.176
+        ],
+        "worldEnuPositionM": [
+          847.234,
+          16.16,
+          -553.176
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -55317.56,
+          84723.42,
+          1616.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-012-627148993",
+      "name": "上城天际线高层建筑群 #12 (220m · 9栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #12 (220m · 9 Towers)",
+      "file": "landmarks/hz-tall-shangcheng-012-627148993.glb",
+      "wgs84": {
+        "lon": 120.209397,
+        "lat": 30.264151,
+        "baseAltM": 12.49
+      },
+      "threejs": {
+        "positionM": [
+          -58.028,
+          12.49,
+          -349.31
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          58.028,
+          12.49,
+          -349.31
+        ],
+        "worldEnuPositionM": [
+          -58.028,
+          12.49,
+          349.31
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          34930.99,
+          -5802.84,
+          1249.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-013-627149015",
+      "name": "上城天际线高层建筑群 #13 (220m · 5栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #13 (220m · 5 Towers)",
+      "file": "landmarks/hz-tall-shangcheng-013-627149015.glb",
+      "wgs84": {
+        "lon": 120.205637,
+        "lat": 30.26099,
+        "baseAltM": 15.46
+      },
+      "threejs": {
+        "positionM": [
+          -419.864,
+          15.46,
+          1.109
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          419.864,
+          15.46,
+          1.109
+        ],
+        "worldEnuPositionM": [
+          -419.864,
+          15.46,
+          -1.109
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -110.86,
+          -41986.4,
+          1546.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-014-627149020",
+      "name": "上城天际线高层建筑群 #14 (220m · 1栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #14 (220m · 1 Towers)",
+      "file": "landmarks/hz-tall-shangcheng-014-627149020.glb",
+      "wgs84": {
+        "lon": 120.206583,
+        "lat": 30.260162,
+        "baseAltM": 13.72
+      },
+      "threejs": {
+        "positionM": [
+          -328.828,
+          13.72,
+          92.898
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          328.828,
+          13.72,
+          92.898
+        ],
+        "worldEnuPositionM": [
+          -328.828,
+          13.72,
+          -92.898
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -9289.8,
+          -32882.77,
+          1372.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-015-627149021",
+      "name": "上城天际线高层建筑群 #15 (220m · 1栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #15 (220m · 1 Towers)",
+      "file": "landmarks/hz-tall-shangcheng-015-627149021.glb",
+      "wgs84": {
+        "lon": 120.209605,
+        "lat": 30.260132,
+        "baseAltM": 13.03
+      },
+      "threejs": {
+        "positionM": [
+          -38.012,
+          13.03,
+          96.224
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          38.012,
+          13.03,
+          96.224
+        ],
+        "worldEnuPositionM": [
+          -38.012,
+          13.03,
+          -96.224
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -9622.37,
+          -3801.2,
+          1303.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-016-627104714",
+      "name": "上城天际线高层建筑群 #16 (180m · 5栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #16 (180m · 5 Towers)",
+      "file": "landmarks/hz-tall-shangcheng-016-627104714.glb",
+      "wgs84": {
+        "lon": 120.195867,
+        "lat": 30.246131,
+        "baseAltM": 16.38
+      },
+      "threejs": {
+        "positionM": [
+          -1360.059,
+          16.38,
+          1648.33
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1360.059,
+          16.38,
+          1648.33
+        ],
+        "worldEnuPositionM": [
+          -1360.059,
+          16.38,
+          -1648.33
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -164833.02,
+          -136005.91,
+          1638.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-017-517711594",
+      "name": "上城天际线高层建筑群 #17 (140m · 2栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #17 (140m · 2 Towers)",
+      "file": "landmarks/hz-tall-shangcheng-017-517711594.glb",
+      "wgs84": {
+        "lon": 120.166534,
+        "lat": 30.212421,
+        "baseAltM": 14.55
+      },
+      "threejs": {
+        "positionM": [
+          -4182.858,
+          14.55,
+          5385.314
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          4182.858,
+          14.55,
+          5385.314
+        ],
+        "worldEnuPositionM": [
+          -4182.858,
+          14.55,
+          -5385.314
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -538531.41,
+          -418285.78,
+          1455.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-018-521052973",
+      "name": "上城天际线高层建筑群 #18 (120m · 7栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #18 (120m · 7 Towers)",
+      "file": "landmarks/hz-tall-shangcheng-018-521052973.glb",
+      "wgs84": {
+        "lon": 120.161691,
+        "lat": 30.213393,
+        "baseAltM": 14.3
+      },
+      "threejs": {
+        "positionM": [
+          -4648.914,
+          14.3,
+          5277.561
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          4648.914,
+          14.3,
+          5277.561
+        ],
+        "worldEnuPositionM": [
+          -4648.914,
+          14.3,
+          -5277.561
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -527756.12,
+          -464891.36,
+          1430.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-019-555039730",
+      "name": "上城天际线高层建筑群 #19 (120m · 5栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #19 (120m · 5 Towers)",
+      "file": "landmarks/hz-tall-shangcheng-019-555039730.glb",
+      "wgs84": {
+        "lon": 120.200605,
+        "lat": 30.247973,
+        "baseAltM": 14.68
+      },
+      "threejs": {
+        "positionM": [
+          -904.108,
+          14.68,
+          1444.132
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          904.108,
+          14.68,
+          1444.132
+        ],
+        "worldEnuPositionM": [
+          -904.108,
+          14.68,
+          -1444.132
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -144413.2,
+          -90410.78,
+          1468.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-tall-shangcheng-020-555039785",
+      "name": "上城天际线高层建筑群 #20 (120m · 1栋)",
+      "nameEn": "Shangcheng Skyline High-Rise Cluster #20 (120m · 1 Towers)",
+      "file": "landmarks/hz-tall-shangcheng-020-555039785.glb",
+      "wgs84": {
+        "lon": 120.199035,
+        "lat": 30.248606,
+        "baseAltM": 12.92
+      },
+      "threejs": {
+        "positionM": [
+          -1055.193,
+          12.92,
+          1373.96
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1055.193,
+          12.92,
+          1373.96
+        ],
+        "worldEnuPositionM": [
+          -1055.193,
+          12.92,
+          -1373.96
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -137395.96,
+          -105519.34,
+          1292.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-001-611775872",
+      "name": "上城大型城市综合体 #01 (20,704㎡)",
+      "nameEn": "Shangcheng Mega Complex #01 (20,704 m²)",
+      "file": "landmarks/hz-mega-shangcheng-001-611775872.glb",
+      "wgs84": {
+        "lon": 120.254171,
+        "lat": 30.290269,
+        "baseAltM": 15.58
+      },
+      "threejs": {
+        "positionM": [
+          4250.702,
+          15.58,
+          -3244.669
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -4250.702,
+          15.58,
+          -3244.669
+        ],
+        "worldEnuPositionM": [
+          4250.702,
+          15.58,
+          3244.669
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          324466.86,
+          425070.2,
+          1558.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-002-1469988920",
+      "name": "上城大型城市综合体 #02 (17,269㎡)",
+      "nameEn": "Shangcheng Mega Complex #02 (17,269 m²)",
+      "file": "landmarks/hz-mega-shangcheng-002-1469988920.glb",
+      "wgs84": {
+        "lon": 120.212921,
+        "lat": 30.292978,
+        "baseAltM": 10.91
+      },
+      "threejs": {
+        "positionM": [
+          281.096,
+          10.91,
+          -3544.98
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -281.096,
+          10.91,
+          -3544.98
+        ],
+        "worldEnuPositionM": [
+          281.096,
+          10.91,
+          3544.98
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          354497.98,
+          28109.62,
+          1091.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-003-533803783",
+      "name": "上城大型城市综合体 #03 (16,992㎡)",
+      "nameEn": "Shangcheng Mega Complex #03 (16,992 m²)",
+      "file": "landmarks/hz-mega-shangcheng-003-533803783.glb",
+      "wgs84": {
+        "lon": 120.207196,
+        "lat": 30.289931,
+        "baseAltM": 15.57
+      },
+      "threejs": {
+        "positionM": [
+          -269.837,
+          15.57,
+          -3207.199
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          269.837,
+          15.57,
+          -3207.199
+        ],
+        "worldEnuPositionM": [
+          -269.837,
+          15.57,
+          3207.199
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          320719.9,
+          -26983.7,
+          1557.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-004-611645479",
+      "name": "上城大型城市综合体 #04 (16,725㎡)",
+      "nameEn": "Shangcheng Mega Complex #04 (16,725 m²)",
+      "file": "landmarks/hz-mega-shangcheng-004-611645479.glb",
+      "wgs84": {
+        "lon": 120.248745,
+        "lat": 30.309874,
+        "baseAltM": 10.54
+      },
+      "threejs": {
+        "positionM": [
+          3728.542,
+          10.54,
+          -5418.017
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -3728.542,
+          10.54,
+          -5418.017
+        ],
+        "worldEnuPositionM": [
+          3728.542,
+          10.54,
+          5418.017
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          541801.68,
+          372854.24,
+          1054.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-005-1497302780",
+      "name": "杭州七堡花园城",
+      "nameEn": "Shangcheng 杭州七堡花园城",
+      "file": "landmarks/hz-mega-shangcheng-005-1497302780.glb",
+      "wgs84": {
+        "lon": 120.238059,
+        "lat": 30.302414,
+        "baseAltM": 11.68
+      },
+      "threejs": {
+        "positionM": [
+          2700.198,
+          11.68,
+          -4591.025
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2700.198,
+          11.68,
+          -4591.025
+        ],
+        "worldEnuPositionM": [
+          2700.198,
+          11.68,
+          4591.025
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          459102.49,
+          270019.8,
+          1168.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-006-1498154486",
+      "name": "上城大型城市综合体 #06 (12,368㎡)",
+      "nameEn": "Shangcheng Mega Complex #06 (12,368 m²)",
+      "file": "landmarks/hz-mega-shangcheng-006-1498154486.glb",
+      "wgs84": {
+        "lon": 120.182666,
+        "lat": 30.237484,
+        "baseAltM": 12.17
+      },
+      "threejs": {
+        "positionM": [
+          -2630.429,
+          12.17,
+          2606.909
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          2630.429,
+          12.17,
+          2606.909
+        ],
+        "worldEnuPositionM": [
+          -2630.429,
+          12.17,
+          -2606.909
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -260690.93,
+          -263042.92,
+          1217.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-007-1468629792",
+      "name": "上城大型城市综合体 #07 (12,201㎡)",
+      "nameEn": "Shangcheng Mega Complex #07 (12,201 m²)",
+      "file": "landmarks/hz-mega-shangcheng-007-1468629792.glb",
+      "wgs84": {
+        "lon": 120.221908,
+        "lat": 30.295987,
+        "baseAltM": 11.46
+      },
+      "threejs": {
+        "positionM": [
+          1145.941,
+          11.46,
+          -3878.548
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1145.941,
+          11.46,
+          -3878.548
+        ],
+        "worldEnuPositionM": [
+          1145.941,
+          11.46,
+          3878.548
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          387854.8,
+          114594.1,
+          1146.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-008-613063889",
+      "name": "杭州四季青面料市场",
+      "nameEn": "Shangcheng 杭州四季青面料市场",
+      "file": "landmarks/hz-mega-shangcheng-008-613063889.glb",
+      "wgs84": {
+        "lon": 120.197545,
+        "lat": 30.256102,
+        "baseAltM": 18.84
+      },
+      "threejs": {
+        "positionM": [
+          -1198.58,
+          18.84,
+          542.977
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1198.58,
+          18.84,
+          542.977
+        ],
+        "worldEnuPositionM": [
+          -1198.58,
+          18.84,
+          -542.977
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -54297.68,
+          -119858.04,
+          1884.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-009-292998657",
+      "name": "杭州电视台／杭州广播电台",
+      "nameEn": "Shangcheng 杭州电视台／杭州广播电台",
+      "file": "landmarks/hz-mega-shangcheng-009-292998657.glb",
+      "wgs84": {
+        "lon": 120.195633,
+        "lat": 30.230098,
+        "baseAltM": 12.2
+      },
+      "threejs": {
+        "positionM": [
+          -1382.578,
+          12.2,
+          3425.698
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1382.578,
+          12.2,
+          3425.698
+        ],
+        "worldEnuPositionM": [
+          -1382.578,
+          12.2,
+          -3425.698
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -342569.78,
+          -138257.76,
+          1220.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-010-888309132",
+      "name": "杭州大勇招待所",
+      "nameEn": "Shangcheng 杭州大勇招待所",
+      "file": "landmarks/hz-mega-shangcheng-010-888309132.glb",
+      "wgs84": {
+        "lon": 120.191391,
+        "lat": 30.287204,
+        "baseAltM": 13.94
+      },
+      "threejs": {
+        "positionM": [
+          -1790.797,
+          13.94,
+          -2904.892
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1790.797,
+          13.94,
+          -2904.892
+        ],
+        "worldEnuPositionM": [
+          -1790.797,
+          13.94,
+          2904.892
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          290489.24,
+          -179079.74,
+          1394.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-011-29993233",
+      "name": "龙翔服饰城",
+      "nameEn": "Longxiang",
+      "file": "landmarks/hz-mega-shangcheng-011-29993233.glb",
+      "wgs84": {
+        "lon": 120.159993,
+        "lat": 30.258671,
+        "baseAltM": 20.75
+      },
+      "threejs": {
+        "positionM": [
+          -4812.317,
+          20.75,
+          258.186
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          4812.317,
+          20.75,
+          258.186
+        ],
+        "worldEnuPositionM": [
+          -4812.317,
+          20.75,
+          -258.186
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -25818.56,
+          -481231.7,
+          2075.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-012-529830175",
+      "name": "杭州市公安局指挥大楼",
+      "nameEn": "Shangcheng 杭州市公安局指挥大楼",
+      "file": "landmarks/hz-mega-shangcheng-012-529830175.glb",
+      "wgs84": {
+        "lon": 120.193888,
+        "lat": 30.231732,
+        "baseAltM": 8.34
+      },
+      "threejs": {
+        "positionM": [
+          -1550.504,
+          8.34,
+          3244.558
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1550.504,
+          8.34,
+          3244.558
+        ],
+        "worldEnuPositionM": [
+          -1550.504,
+          8.34,
+          -3244.558
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -324455.78,
+          -155050.4,
+          834.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-013-611757907",
+      "name": "欧亚达家居",
+      "nameEn": "Shangcheng 欧亚达家居",
+      "file": "landmarks/hz-mega-shangcheng-013-611757907.glb",
+      "wgs84": {
+        "lon": 120.197665,
+        "lat": 30.262074,
+        "baseAltM": 13.14
+      },
+      "threejs": {
+        "positionM": [
+          -1187.032,
+          13.14,
+          -119.06
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1187.032,
+          13.14,
+          -119.06
+        ],
+        "worldEnuPositionM": [
+          -1187.032,
+          13.14,
+          119.06
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          11906.02,
+          -118703.24,
+          1314.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-014-546775127",
+      "name": "杭州近江食品市场",
+      "nameEn": "Shangcheng 杭州近江食品市场",
+      "file": "landmarks/hz-mega-shangcheng-014-546775127.glb",
+      "wgs84": {
+        "lon": 120.191855,
+        "lat": 30.24388,
+        "baseAltM": 15.32
+      },
+      "threejs": {
+        "positionM": [
+          -1746.145,
+          15.32,
+          1897.869
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1746.145,
+          15.32,
+          1897.869
+        ],
+        "worldEnuPositionM": [
+          -1746.145,
+          15.32,
+          -1897.869
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -189786.9,
+          -174614.54,
+          1532.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-015-611272083",
+      "name": "1号楼",
+      "nameEn": "Shangcheng 1号楼",
+      "file": "landmarks/hz-mega-shangcheng-015-611272083.glb",
+      "wgs84": {
+        "lon": 120.194571,
+        "lat": 30.308692,
+        "baseAltM": 10.85
+      },
+      "threejs": {
+        "positionM": [
+          -1484.777,
+          10.85,
+          -5286.984
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1484.777,
+          10.85,
+          -5286.984
+        ],
+        "worldEnuPositionM": [
+          -1484.777,
+          10.85,
+          5286.984
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          528698.41,
+          -148477.69,
+          1085.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-016-8467511",
+      "name": "杭州地铁七堡OCC/七堡车辆段DCC",
+      "nameEn": "Shangcheng 杭州地铁七堡OCC/七堡车辆段DCC",
+      "file": "landmarks/hz-mega-shangcheng-016-8467511.glb",
+      "wgs84": {
+        "lon": 120.239685,
+        "lat": 30.306322,
+        "baseAltM": 10.31
+      },
+      "threejs": {
+        "positionM": [
+          2856.673,
+          10.31,
+          -5024.253
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2856.673,
+          10.31,
+          -5024.253
+        ],
+        "worldEnuPositionM": [
+          2856.673,
+          10.31,
+          5024.253
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          502425.34,
+          285667.27,
+          1031.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hz-mega-shangcheng-017-516172072",
+      "name": "乐购",
+      "nameEn": "Shangcheng 乐购",
+      "file": "landmarks/hz-mega-shangcheng-017-516172072.glb",
+      "wgs84": {
+        "lon": 120.202584,
+        "lat": 30.262069,
+        "baseAltM": 10.37
+      },
+      "threejs": {
+        "positionM": [
+          -713.663,
+          10.37,
+          -118.506
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          713.663,
+          10.37,
+          -118.506
+        ],
+        "worldEnuPositionM": [
+          -713.663,
+          10.37,
+          118.506
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          11850.6,
+          -71366.29,
+          1037.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
     }
   ]
 }

@@ -48,8 +48,8 @@
   "modelArtifact": {
     "file": "landmarks/baochu-pagoda.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xihu/landmarks/baochu-pagoda.glb",
-    "sha256": "70101ba19bee6c7b68b7541f0ca9b66f0227f997ef4ef7ac1e46395ea62fee03",
-    "bytes": 485536,
+    "sha256": "09c5d174435f901d35eece7d475157552cbce9a0a2f738538670d879ae19a969",
+    "bytes": 485568,
     "vertices": 11012,
     "triangles": 10044,
     "primitives": 10,
@@ -71,8 +71,8 @@
     "author": "TheWorld Contributors",
     "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
-    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:39:11Z"
+    "verifiedAt": "2026-12-31T15:14:39Z"
   }
 }
