@@ -1,0 +1,4056 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "asia/china/zhejiang/hangzhou/shangcheng",
+  "landmarks": [
+    {
+      "id": "hangzhou-citizen-center",
+      "name": "杭州市民中心“天圆地方”",
+      "nameEn": "Hangzhou Citizen Center (Heaven Round, Earth Square)",
+      "category": "civic",
+      "file": "landmarks/hangzhou-citizen-center.glb",
+      "lon": 120.205312,
+      "lat": 30.24891,
+      "baseAltM": 12.05,
+      "yawDeg": 53.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 118.0,
+      "replacesOsmIds": [
+        "4762996",
+        "582480145",
+        "582480146",
+        "336830565",
+        "336830558",
+        "336830564",
+        "336830559",
+        "336828917",
+        "336830561",
+        "336830562",
+        "336828929",
+        "967031451"
+      ],
+      "heightM": 112.0,
+      "description": "钱江新城核心中轴：6 座 106m 弧形放射状玻璃高层塔楼围合“天圆”、高空 360° 悬挑环形连廊桥、四角“地方”洞石政务辅楼与中央礼仪镜面水池。",
+      "descriptionEn": "Qianjiang CBD central axis: 6 radial curved 106m glass towers connected by a 360° suspended sky-ring bridge, flanked by 4 square stone/glass civic halls & mirror pool.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "杭州市民中心（天圆地方）",
+        "officialNameEn": "Hangzhou Citizen Center",
+        "architect": "深圳市建筑设计研究总院（孟建民院士团队）",
+        "structuralHeightM": 106.0,
+        "architecturalHeightM": 112.0,
+        "floors": 26,
+        "structuralSystem": "六座向心微倾弧形钢筋混凝土核心筒塔楼 + 顶部高空环形钢桁架连廊桥 + 外围四座方形框架政务裙楼",
+        "keyFeaturesVerified": [
+          "6 座 26 层弧形蓝灰 Low-E 玻璃幕墙主楼呈放射圆环排布，顶部由 360° 悬挑高空环形玻璃连廊贯通",
+          "四角对称布置 4 座暖白洞石与真 3D 内凹幕墙方形辅楼，精准诠释中华“天圆地方”礼制空间",
+          "中央圆形镜面水池与中心礼仪圆厅居中坐镇钱江新城核心轴线，支持钱江新城主题灯光秀联动"
+        ],
+        "nightLighting": {
+          "signature": "六塔环状联动媒体立面竖向光带 + 顶部高空圆环天际冷青/暖金双色光环 + 四角辅楼洗墙灯",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市民中心主楼群实测轮廓 (way/4762996, way/336830558-336830565)",
+          "《杭州市民中心超限高层连体环形钢结构设计与钱江新城核心区规划》"
+        ]
+      },
+      "stats": {
+        "vertices": 31843,
+        "triangles": 24096,
+        "primitives": 16,
+        "textures": 38,
+        "bytes": 1331424
+      }
+    },
+    {
+      "id": "hangzhou-golden-globe",
+      "name": "杭州国际会议中心“大金球”",
+      "nameEn": "Hangzhou International Conference Center (The Golden Globe)",
+      "category": "expo",
+      "file": "landmarks/hangzhou-golden-globe.glb",
+      "lon": 120.209128,
+      "lat": 30.244855,
+      "baseAltM": 10.14,
+      "yawDeg": 52.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 96.0,
+      "replacesOsmIds": [
+        "626838544",
+        "626838542",
+        "626838543",
+        "626838541"
+      ],
+      "heightM": 104.0,
+      "description": "钱江新城“日月同辉”之太阳：85m 直径金色多面体球形洲际酒店、三维香槟金经纬菱形网壳肋架、顶部圆形采光天窗与两层弧形金色会议裙房。",
+      "descriptionEn": "Sun of Qianjiang CBD: 85m-diameter golden faceted spherical hotel with 3D champagne-bronze meridian ribs, top atrium oculus & arc-shaped conference podium.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "杭州国际会议中心（杭州洲际酒店 · 大金球）",
+        "officialNameEn": "Hangzhou International Conference Center & InterContinental Hangzhou",
+        "architect": "Carlos Ott (卡洛斯·奥特) + 同济大学建筑设计研究院",
+        "structuralHeightM": 101.0,
+        "architecturalHeightM": 104.0,
+        "floors": 19,
+        "structuralSystem": "下部两层弧形钢筋混凝土/钢骨会议裙房 + 上部 85m 直径钢结构球形空间网壳与金色 Low-E 幕墙",
+        "keyFeaturesVerified": [
+          "85m 直径正球体金色反光玻璃幕墙配全三维经纬向香槟金金属结构肋条与顶部采光天窗",
+          "底部 17.5m 高半圆弧形香槟金柱廊会议裙房及新月形镜面景观水池",
+          "与东北侧杭州大剧院“银色弯月”在实测 OSM 轴线上精准呼应构成“日月同辉”"
+        ],
+        "nightLighting": {
+          "signature": "85m 球体经纬向太阳金流光灯带 + 顶部天窗内透金光 + 弧形裙房金色柱廊洗墙暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "Carlos Ott Architects — Hangzhou International Conference Center Design Archive",
+          "OpenStreetMap 杭州市国际会议中心实测基底 (way/626838544)"
+        ]
+      },
+      "stats": {
+        "vertices": 22657,
+        "triangles": 21064,
+        "primitives": 12,
+        "textures": 23,
+        "bytes": 994052
+      }
+    },
+    {
+      "id": "hangzhou-grand-theatre",
+      "name": "杭州大剧院“银色弯月”",
+      "nameEn": "Hangzhou Grand Theatre (Silver Crescent Moon)",
+      "category": "civic",
+      "file": "landmarks/hangzhou-grand-theatre.glb",
+      "lon": 120.210811,
+      "lat": 30.246691,
+      "baseAltM": 9.91,
+      "yawDeg": 142.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 94.0,
+      "replacesOsmIds": [
+        "626838819",
+        "626838818",
+        "626838817"
+      ],
+      "heightM": 48.0,
+      "description": "钱江新城“日月同辉”之明月：双曲钛金属银色弯月大悬挑屋盖（双角高昂至 47m）、斜置透明玻璃圆锥歌剧厅与半圆形文化广场下沉镜面水池舞台。",
+      "descriptionEn": "Moon of Qianjiang CBD: sweeping titanium double-curved crescent shell roof overhanging an inclined clear-glass cone opera hall & semicircular sunken reflecting pool.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "杭州大剧院（银色弯月）",
+        "officialNameEn": "Hangzhou Grand Theatre",
+        "architect": "Carlos Ott (卡洛斯·奥特)",
+        "structuralHeightM": 46.5,
+        "architecturalHeightM": 48.0,
+        "floors": 5,
+        "structuralSystem": "大跨度双曲马鞍弯月形钛板空间钢桁架悬挑屋盖 + 斜置圆锥面点支式全透明玻璃幕墙大厅",
+        "keyFeaturesVerified": [
+          "双曲抛物面钛银弯月形屋盖两端尖角向上飞扬至 47m，具备完整底面金属吊顶与结构肋梁",
+          "屋盖怀抱前倾圆锥形三维斜交钢肋透明玻璃歌剧/音乐大厅，内部可见木质剧场池座",
+          "前广场设半圆形镜面水池与中央圆形露天水上舞台，朝向西南与“大金球”隔广场对望"
+        ],
+        "nightLighting": {
+          "signature": "银色弯月檐口冷白/冰蓝轮廓光带 + 玻璃圆锥大厅璀璨暖金内透 + 水池倒影",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "Carlos Ott Architects — Hangzhou Grand Theatre Monograph",
+          "OpenStreetMap 杭州大剧院实测基底 (way/626838819)"
+        ]
+      },
+      "stats": {
+        "vertices": 18049,
+        "triangles": 13806,
+        "primitives": 15,
+        "textures": 27,
+        "bytes": 762872
+      }
+    },
+    {
+      "id": "raffles-city-twins",
+      "name": "杭州来福士中心双子扭转摩天塔",
+      "nameEn": "Raffles City Hangzhou Helical Twin Towers (250m)",
+      "category": "tower",
+      "file": "landmarks/raffles-city-twins.glb",
+      "lon": 120.208497,
+      "lat": 30.251073,
+      "baseAltM": 10.44,
+      "yawDeg": 54.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 96.0,
+      "replacesOsmIds": [
+        "513264350"
+      ],
+      "heightM": 250.0,
+      "description": "UNStudio 钱江潮流体建筑杰作：250m/244m 双子连续 58° 螺旋扭转银蓝玻璃摩天塔、三维螺旋铝板遮阳鳍片与 8 字波浪丝带中庭商业裙房。",
+      "descriptionEn": "UNStudio fluid icon: 250m & 244m helically twisting silver-blue glass twin skyscrapers with 3D spiraling aluminum fins rising from a figure-8 wave atrium mall.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "杭州来福士中心（双子流体扭转塔）",
+        "officialNameEn": "Raffles City Hangzhou",
+        "architect": "UNStudio (Ben van Berkel) + 中国联合工程有限公司",
+        "structuralHeightM": 246.0,
+        "architecturalHeightM": 250.0,
+        "floors": 60,
+        "structuralSystem": "钢筋混凝土核心筒 + 外框逐层旋转渐变斜柱筒体 + 6 层流线型丝带中庭钢结构裙房",
+        "keyFeaturesVerified": [
+          "双子塔沿 250m 高度连续平滑扭转 58° 并伴随收腰展冠形变，绝非生硬方盒堆叠",
+          "立面配备 14 道连续三维螺旋阳极氧化银铝遮阳鳍片与斜切雕塑感发光塔冠",
+          "底部 32m 高 8 字形流体丝带商业裙房，顶部镶嵌大型椭球玻璃采光天窗"
+        ],
+        "nightLighting": {
+          "signature": "双塔螺旋上升青蓝动态流光鳍片灯带 + 斜切塔冠天际光环 + 波浪裙房水平流光丝带",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "UNStudio — Raffles City Hangzhou Parametric Facade & Structural Twist Study",
+          "CTBUH Skyscraper Center — Raffles City Hangzhou Tower 1 & 2 (250m)"
+        ]
+      },
+      "stats": {
+        "vertices": 35798,
+        "triangles": 22004,
+        "primitives": 12,
+        "textures": 27,
+        "bytes": 1426700
+      }
+    },
+    {
+      "id": "city-balcony-qiantang",
+      "name": "钱江新城“城市阳台”跨堤观景平台",
+      "nameEn": "Qianjiang New City Riverfront City Balcony",
+      "category": "hub",
+      "file": "landmarks/city-balcony-qiantang.glb",
+      "lon": 120.212091,
+      "lat": 30.244219,
+      "baseAltM": 6.1,
+      "yawDeg": 52.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 125.0,
+      "replacesOsmIds": [
+        "8718551",
+        "626891122"
+      ],
+      "heightM": 24.0,
+      "description": "横跨钱塘江大堤 320m 滨江礼仪平台：双翼向外悬挑 82m 的跨江观潮阳台、水中 V 型钢构桥墩、全透玻璃茶室艺术展亭与中轴露天剧场大台阶。",
+      "descriptionEn": "320m seawall promenade with twin 82m cantilevered V-wing riverfront viewing decks over Qiantang River, glass art pavilions, stepped amphitheater & LED edge ribbons.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "钱江新城城市阳台（一主二副跨江观景平台）",
+        "officialNameEn": "Hangzhou Qianjiang New City Urban Balcony",
+        "architect": "杭州市城建设计研究院 + 现代滨水景观桥梁建筑体系",
+        "structuralHeightM": 18.0,
+        "architecturalHeightM": 24.0,
+        "floors": 2,
+        "structuralSystem": "跨钱塘江防洪大堤钢箱梁悬挑甲板 + 水中流线型混凝土桩基与 V 型斜撑钢柱 + 双曲鸥翼张拉顶棚玻璃展亭",
+        "keyFeaturesVerified": [
+          "精准对齐钱塘江西北岸大堤线，主副观景翼向东南钱塘江水面悬挑达 82m",
+          "甲板上方设通透弧形玻璃观潮茶室与双曲白色鸥翼遮阳棚，内陆侧设宽阔露天观演大台阶",
+          "沿悬挑船首甲板边缘布置连续青蓝/暖金双色滨江灯光秀轮廓灯带"
+        ],
+        "nightLighting": {
+          "signature": "跨江悬挑甲板流线型冰蓝/暖金轮廓灯带 + 玻璃观潮亭柔和内透 + 滨江步道高杆灯",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 钱江新城城市阳台实测轮廓 (way/8718551) 与钱塘江岸线"
+        ]
+      },
+      "stats": {
+        "vertices": 14877,
+        "triangles": 11970,
+        "primitives": 12,
+        "textures": 23,
+        "bytes": 635984
+      }
+    },
+    {
+      "id": "hangzhou-east-station",
+      "name": "铁路杭州东站特大高铁枢纽",
+      "nameEn": "Hangzhou East High-Speed Railway Hub",
+      "category": "hub",
+      "file": "landmarks/hangzhou-east-station.glb",
+      "lon": 120.207798,
+      "lat": 30.293109,
+      "baseAltM": 13.57,
+      "yawDeg": 36.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 245.0,
+      "replacesOsmIds": [
+        "533803773",
+        "972414029",
+        "533803777",
+        "533803775"
+      ],
+      "heightM": 49.0,
+      "description": "亚洲特大型高铁枢纽“钱江潮涌”：328m 宽银白双曲波浪空间钢桁架巨型屋盖、12 座椭圆形采光天窗、三维树状分叉 V 型钢柱与南北高架送客落客匝道桥。",
+      "descriptionEn": "328m-wide sweeping silver-white hyperbolic wave truss roof ('Qiantang Tide') with 12 elliptical skylight oculi, 3D bifurcated V-piers & elevated departure viaduct ramps.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "铁路杭州东站综合交通枢纽",
+        "officialNameEn": "Hangzhou East Railway Station",
+        "architect": "中铁第四勘察设计院 (铁四院) + CSADI 中南建筑设计院",
+        "structuralHeightM": 47.6,
+        "architecturalHeightM": 49.0,
+        "floors": 5,
+        "structuralSystem": "大跨度双曲波浪形双向立体钢桁架屋盖 + 树状分叉钢管混凝土 V 型斜柱 + 桥建合一高架候车层与落客高架桥",
+        "keyFeaturesVerified": [
+          "328m×214m 银白色双曲波浪钢屋盖塑造“钱江大潮”奔涌意象，屋顶阵列 12 座椭圆形玻璃采光天窗",
+          "四周外挑大屋檐由三维树状分叉 V 型钢结构巨柱支撑，底层贯通多股高铁站台轨道",
+          "南北两侧完整构建 13.8m 标高送客高架落客平台及东西双向弧形上下桥匝道"
+        ],
+        "nightLighting": {
+          "signature": "双曲巨型屋盖檐口连续流光灯带 + 12 座椭圆采光天窗与通透候车大厅内透 + 高架匝道路灯链",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 铁路杭州东站主站房与雨棚实测轮廓 (way/533803773, way/533803775, way/533803777)",
+          "中南建筑设计院 / 铁四院《杭州东站站房大跨度空间钢结构与桥建合一设计》"
+        ]
+      },
+      "stats": {
+        "vertices": 16516,
+        "triangles": 13570,
+        "primitives": 10,
+        "textures": 24,
+        "bytes": 706020
+      }
+    },
+    {
+      "id": "chenghuang-pavilion",
+      "name": "吴山城隍阁",
+      "nameEn": "Wushan Chenghuang Pavilion (City God Pavilion)",
+      "category": "heritage",
+      "file": "landmarks/chenghuang-pavilion.glb",
+      "lon": 120.159932,
+      "lat": 30.238885,
+      "baseAltM": 66.31,
+      "yawDeg": 67.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 48.0,
+      "replacesOsmIds": [
+        "399030896",
+        "546396253"
+      ],
+      "heightM": 41.6,
+      "description": "屹立吴山之巅（海拔 66m 实测山地基底）：41.6m 七层仿宋元十字歇山重檐飞阁、四面翼然悬挑抱厦观景廊、高翘凤凰翼角、石砌崇台与漫楼暖金宫灯。",
+      "descriptionEn": "Atop Wushan Hill (66m DEM ridge): 41.6m 7-story Song/Yuan imperial multi-gabled cruciform flying-eave pavilion with 4 cantilevered viewing verandas, stone terrace & golden lanterns.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "杭州吴山城隍阁（江湖汇观亭历史景区核心楼阁）",
+        "officialNameEn": "Chenghuang Pavilion on Wushan Hill",
+        "architect": "清华大学建筑学院古建筑研究所（郭黛姮教授主持宋元楼阁形制设计）",
+        "structuralHeightM": 39.5,
+        "architecturalHeightM": 41.6,
+        "floors": 7,
+        "structuralSystem": "钢筋混凝土核心筒外包传统宋元木构斗拱与十字歇山重檐飞翼屋面 + 山顶多级花岗岩石砌崇台",
+        "keyFeaturesVerified": [
+          "精准锚定吴山山脊实测高程 (baseAltM ≈ 66.3m) 并设 -7.5m 深山地石砌基座，彻底杜绝山坡悬空",
+          "41.6m 七层融合宋元重檐十字歇山顶与四面悬挑抱厦，屋角如大鹏展翅高高起翘（“凌空翼然”）",
+          "朱红廊柱、雕花木栏、鎏金葫芦宝顶及数十盏翼角悬垂暖黄宫灯，兼收西湖与钱塘江“江湖汇观”视野"
+        ],
+        "nightLighting": {
+          "signature": "七层重檐飞翼金光洗瓦 + 四面翼角悬垂红金宫灯 + 花格木窗柔和暖光内透",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 吴山城隍阁实测轮廓 (way/399030896) 与 Copernicus 30m 吴山山脊地形",
+          "郭黛姮《杭州吴山城隍阁——南宋名城文化意象与宋元楼阁创作》"
+        ]
+      },
+      "stats": {
+        "vertices": 22518,
+        "triangles": 21822,
+        "primitives": 11,
+        "textures": 22,
+        "bytes": 997572
+      }
+    },
+    {
+      "id": "pengbu-new-bridge",
+      "name": "彭埠大桥（新钱江二桥“钱江彩虹”双层跨江钢桁梁桥）",
+      "nameEn": "New Pengbu Bridge (Qianjiang Rainbow Double-Deck Steel Arch-Truss Bridge)",
+      "category": "bridge",
+      "file": "landmarks/pengbu-new-bridge.glb",
+      "lon": 120.2384,
+      "lat": 30.2708,
+      "baseAltM": 4.15,
+      "yawDeg": 56.2,
+      "scale": 1.0,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [],
+      "heightM": 56.0,
+      "description": "公轨合建双层跨江通途：上层双向八车道快速路（标高 24.0m 无缝衔接过江车流）、下层机场快线轨交与慢行观景廊、6 跨连续“钱江潮”波浪形刚性悬索钢桁拱与彩虹夜灯。",
+      "descriptionEn": "Double-deck expressway + Airport Express metro continuous 6-arch 'Qianjiang Tide Wave' steel truss bridge spanning Qiantang River with rainbow/gold night lighting.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "杭州新彭埠大桥（新建钱江二桥 · 空港高架路与地铁19号线公轨合建桥）",
+        "officialNameEn": "New Pengbu Bridge (Qianjiang Second Bridge)",
+        "architect": "中铁大桥勘测设计院集团有限公司",
+        "structuralHeightM": 54.0,
+        "architecturalHeightM": 56.0,
+        "floors": 2,
+        "structuralSystem": "多跨连续刚性悬索加劲波浪形双层华伦式钢桁梁桥 + 水中流线型分水承台与双柱门式桥墩",
+        "keyFeaturesVerified": [
+          "上层高架八车道沥青桥面精确设定于海拔 24.0m，与跨江动态车流轨迹 100% 贴合贯通两岸",
+          "下层设地铁快线轨交箱梁与全透防风玻璃观江慢行廊道，主梁采用 72 节三维华伦式斜腹杆钢桁架",
+          "主河道上方耸立 6 跨连续起伏的“钱江潮”波浪形双肋钢桁拱及竖向吊杆，夜间呈现“钱江彩虹”流光"
+        ],
+        "nightLighting": {
+          "signature": "6 跨波浪钢拱肋暖金与青蓝交替“钱江彩虹”流光灯带 + 下层慢行廊冰蓝轮廓光 + 上层连续路灯链",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "中铁大桥院《杭州沪杭甬高速杭州市区段改建工程彭埠大桥“踏浪飞渡”公轨合建钢桁梁设计》"
+        ]
+      },
+      "stats": {
+        "vertices": 32853,
+        "triangles": 17724,
+        "primitives": 8,
+        "textures": 16,
+        "bytes": 1275032
+      }
+    },
+    {
+      "id": "hangzhou-mixc-complex",
+      "name": "杭州华润万象城与悦府超高层综合体",
+      "nameEn": "Hangzhou MixC Flagship Mall & Yuefu Supertall Complex",
+      "category": "commercial",
+      "file": "landmarks/hangzhou-mixc-complex.glb",
+      "lon": 120.210922,
+      "lat": 30.25455,
+      "baseAltM": 9.94,
+      "yawDeg": 54.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 128.0,
+      "replacesOsmIds": [
+        "340388734",
+        "612335393",
+        "612335395",
+        "612335401",
+        "612335399"
+      ],
+      "heightM": 222.0,
+      "description": "钱江新城旗舰商业地标：多面体水晶玻璃转角圆厅与大型冰场天窗万象城购物中心裙房，配 222m 主塔与 186m 华润悦府超高层双塔群。",
+      "descriptionEn": "Qianjiang CBD flagship commercial complex: luxury shopping podium with faceted crystal rotunda & ice-rink skylight dome, topped by 222m & 186m supertall towers.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "杭州华润万象城一期及悦府超高层城市综合体",
+        "officialNameEn": "The MixC Hangzhou & Parklane Residences",
+        "architect": "CallisonRTKL + 华东建筑设计研究院",
+        "structuralHeightM": 214.0,
+        "architecturalHeightM": 222.0,
+        "floors": 52,
+        "structuralSystem": "大跨度钢混商业中庭裙房（含椭球形采光穹顶与多面体玻璃圆厅）+ 双座钢筋混凝土核心筒超高层塔楼",
+        "keyFeaturesVerified": [
+          "168m×112m 五层洞石与香槟金商业旗舰裙房，东南转角设 18 面折线水晶玻璃入口圆厅与下沉水景广场",
+          "裙房顶部设真冰场大型椭球玻璃采光天窗，北侧崛起 222m 晶钻塔冠办公主塔与 186m 门式塔冠超高层副塔"
+        ],
+        "nightLighting": {
+          "signature": "水晶入口圆厅香槟金光环 + 222m/186m 双塔避难层腰线与冠部天际灯带 + 街面橱窗暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州万象城与悦府超高层群实测轮廓 (way/340388734, way/612335393, way/612335395)"
+        ]
+      },
+      "stats": {
+        "vertices": 17330,
+        "triangles": 11204,
+        "primitives": 14,
+        "textures": 34,
+        "bytes": 709444
+      }
+    },
+    {
+      "id": "ffc-fortune-twins",
+      "name": "浙江财富金融中心 FFC 双子超塔",
+      "nameEn": "Zhejiang Fortune Financial Center (FFC 258m & 188m Twin Towers)",
+      "category": "tower",
+      "file": "landmarks/ffc-fortune-twins.glb",
+      "lon": 120.2058,
+      "lat": 30.244415,
+      "baseAltM": 11.85,
+      "yawDeg": 52.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 76.0,
+      "replacesOsmIds": [
+        "626835682",
+        "626835683"
+      ],
+      "heightM": 258.0,
+      "description": "约翰·波特曼经典天际线力作：258m（55 层）与 188m（37 层）梭形风帆曲面玻璃双子超塔、相向微倾对景构图与标志性单斜面发光削顶塔冠。",
+      "descriptionEn": "John Portman-designed 258m & 188m curved lenticular ('sail-plan') glass twin skyscrapers withchampagne-gold ribs & iconic diagonal single-slope illuminated crowns.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "浙江财富金融中心（FFC 东西双塔）",
+        "officialNameEn": "Zhejiang Fortune Financial Center (FFC)",
+        "architect": "John Portman & Associates (约翰·波特曼建筑设计事务所)",
+        "structuralHeightM": 258.0,
+        "architecturalHeightM": 258.0,
+        "floors": 55,
+        "structuralSystem": "梭形平面钢筋混凝土核心筒-外框筒结构 + 弧形单元式 Low-E 玻璃幕墙 + 顶部大倾角单斜面钢结构发光塔冠",
+        "keyFeaturesVerified": [
+          "西塔高 258m、东塔高 188m，两塔均采用流线型梭形（风帆双尖角）弧面平面并呈八字微旋对景排布",
+          "顶部还原波特曼标志性的大倾角单斜面削顶采光玻璃塔冠与尖角竖向金色脊线 LED 灯带"
+        ],
+        "nightLighting": {
+          "signature": "双塔梭形尖角 258m 贯通金色激光脊线 + 斜切削顶塔冠璀璨天际光环",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "John Portman & Associates — Zhejiang Fortune Financial Center Monograph",
+          "OpenStreetMap 财富金融中心实测高度 258m/188m 基底 (way/626835682, way/626835683)"
+        ]
+      },
+      "stats": {
+        "vertices": 26580,
+        "triangles": 16926,
+        "primitives": 13,
+        "textures": 30,
+        "bytes": 1072412
+      }
+    },
+    {
+      "id": "hubin-in77-pavilion",
+      "name": "西湖湖滨银泰 in77 旗舰街区与悬挑全玻璃艺术馆",
+      "nameEn": "West Lake Hubin Yintai in77 Courtyard Blocks & Cantilevered Glass Pavilion",
+      "category": "commercial",
+      "file": "landmarks/hubin-in77-pavilion.glb",
+      "lon": 120.15954,
+      "lat": 30.253508,
+      "baseAltM": 16.78,
+      "yawDeg": 2.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 74.0,
+      "replacesOsmIds": [
+        "260711007",
+        "547678662"
+      ],
+      "heightM": 24.0,
+      "description": "西湖东岸古今交融封面：15m 高无柱全透明玻璃肋支撑超薄悬挑银白顶盖旗舰艺术展馆，与三组江南粉墙黛瓦坡顶商业院落及空中玻璃连廊有机共生。",
+      "descriptionEn": "West Lake East Shore icon: 15m column-free structural clear-glass flagship pavilion with razor-thin cantilevered roof + pitched Jiangnan grey-tile courtyard blocks & glass skybridges.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "杭州湖滨银泰 in77 滨湖商业街区与全玻璃悬挑旗舰馆",
+        "officialNameEn": "Hangzhou Hubin Yintai in77 Lakeside Flagship District",
+        "architect": "Foster + Partners (旗舰玻璃馆参考形制) + 江南石库门历史街区更新团队",
+        "structuralHeightM": 21.0,
+        "architecturalHeightM": 24.0,
+        "floors": 4,
+        "structuralSystem": "15m 高全玻璃肋承重结构 + 大悬挑超薄碳纤维/银铝平顶盖 + 江南青砖粉墙小青瓦坡屋顶院落商业群",
+        "keyFeaturesVerified": [
+          "西侧临湖步行街耸立 44m×24m×14.8m 全透明结构玻璃肋无柱旗舰馆，内置悬浮夹层与发光天棚，顶覆大悬挑薄翼屋盖",
+          "东侧围合三组江南传统小青瓦飞檐坡顶与真 3D 内凹橱窗商业院落，楼宇间以二层全玻空中连廊串联"
+        ],
+        "nightLighting": {
+          "signature": "全玻璃悬挑馆整面发光天棚暖白内透 + 江南坡顶院落飞檐宫灯与街景橱窗暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 湖滨银泰 in77 C3区与 E区实测轮廓 (way/260711007, way/547678662)"
+        ]
+      },
+      "stats": {
+        "vertices": 11554,
+        "triangles": 9434,
+        "primitives": 15,
+        "textures": 33,
+        "bytes": 504072
+      }
+    },
+    {
+      "id": "southern-song-drum-tower",
+      "name": "南宋御街鼓楼城门与清河坊牌坊古街",
+      "nameEn": "Southern Song Imperial Street Drum Tower Gate & Qinghefang Paifang",
+      "category": "heritage",
+      "file": "landmarks/southern-song-drum-tower.glb",
+      "lon": 120.166731,
+      "lat": 30.240341,
+      "baseAltM": 18.71,
+      "yawDeg": 12.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 54.0,
+      "replacesOsmIds": [
+        "450603874",
+        "450603875"
+      ],
+      "heightM": 29.5,
+      "description": "南宋皇城根御街南起点：贯通可步行的半圆石券瓮城城门洞与雉堞垛口石台、重檐歇山顶木构钟鼓城楼（内置报时大鼓与悬垂红金宫灯）及清河坊四柱三间雕花牌坊。",
+      "descriptionEn": "Southern Song Imperial Street south gate: battered ashlar stone fortress wall with hollow walkable vaulted archway, double-eave wooden Drum Watchtower, red lanterns & Qinghefang Paifang.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "杭州鼓楼（朝天门）与清河坊南宋御街历史街区入口",
+        "officialNameEn": "Hangzhou Drum Tower (Chaotian Gate) & Qinghefang Imperial Street",
+        "architect": "南宋临安城朝天门城楼传统营造形制复原",
+        "structuralHeightM": 28.0,
+        "architecturalHeightM": 29.5,
+        "floors": 3,
+        "structuralSystem": "11.2m 高条石砌筑贯通半圆拱券城台（含城垛与登城马道台阶）+ 二层重檐歇山顶传统木构城楼 + 四柱三间三楼冲天式牌坊",
+        "keyFeaturesVerified": [
+          "底部 46m×20m 城墙中央开辟 9.2m 宽真实镂空贯通半圆石拱券城门洞，青石板御道穿门而过",
+          "城台四周设完整雉堞垛口与双侧登城石阶，台上耸立重檐歇山顶朱柱木构鼓楼、报时大鼓与飞檐宫灯",
+          "北侧御街广场配套四柱三间三楼飞檐雕花牌坊及两侧粉墙黛瓦传统老字号街铺"
+        ],
+        "nightLighting": {
+          "signature": "城门石券金色洗拱灯 + 重檐城楼与清河坊牌坊翼角红金宫灯 + 古街木窗暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州鼓楼与望仙阁实测基底 (way/450603874, way/450603875)"
+        ]
+      },
+      "stats": {
+        "vertices": 12596,
+        "triangles": 10768,
+        "primitives": 13,
+        "textures": 26,
+        "bytes": 550164
+      }
+    },
+    {
+      "id": "hangzhou-lvfa-center",
+      "name": "杭州绿发中心",
+      "nameEn": "Hangzhou Lvfa Center Supertall (280m)",
+      "category": "tower",
+      "file": "landmarks/hangzhou-lvfa-center.glb",
+      "lon": 120.209055,
+      "lat": 30.252695,
+      "baseAltM": 5.95,
+      "yawDeg": -35.3,
+      "scale": 1.0,
+      "cutoutRadiusM": 28.4,
+      "replacesOsmIds": [
+        "921144015"
+      ],
+      "heightM": 280.0,
+      "description": "基于 OSM 实测基底 (52m×34m, 高 280m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+      "descriptionEn": "OSM-calibrated (52m×34m, 280m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "杭州绿发中心",
+        "officialNameEn": "Hangzhou Lvfa Center Supertall (280m)",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 268.8,
+        "architecturalHeightM": 280.0,
+        "floors": 70,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (52m×34m, 高 280m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/921144015, 坐标 120.20906E, 30.25269N, 主轴朝向 -35.3°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/921144015 (120.209055, 30.252695)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 10766,
+        "triangles": 6290,
+        "primitives": 13,
+        "textures": 28,
+        "bytes": 438280
+      }
+    },
+    {
+      "id": "udc-times-plaza",
+      "name": "UDC时代大厦",
+      "nameEn": "UDC Times Twin Towers (220m)",
+      "category": "tower",
+      "file": "landmarks/udc-times-plaza.glb",
+      "lon": 120.211449,
+      "lat": 30.248597,
+      "baseAltM": 11.33,
+      "yawDeg": -35.9,
+      "scale": 1.0,
+      "cutoutRadiusM": 61.7,
+      "replacesOsmIds": [
+        "600800342"
+      ],
+      "heightM": 220.0,
+      "description": "基于 OSM 实测基底 (124m×50m, 高 220m) 构建高空双层玻璃连廊双子总部塔楼、商业裙房与屋顶停机坪。",
+      "descriptionEn": "OSM-calibrated (124m×50m, 220m) twin high-rise towers linked by an elevated glazed skybridge & retail podium.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "UDC时代大厦",
+        "officialNameEn": "UDC Times Twin Towers (220m)",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 211.2,
+        "architecturalHeightM": 220.0,
+        "floors": 55,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (124m×50m, 高 220m) 构建高空双层玻璃连廊双子总部塔楼、商业裙房与屋顶停机坪。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/600800342, 坐标 120.21145E, 30.24860N, 主轴朝向 -35.9°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/600800342 (120.211449, 30.248597)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 12832,
+        "triangles": 7350,
+        "primitives": 14,
+        "textures": 31,
+        "bytes": 518688
+      }
+    },
+    {
+      "id": "songdu-tower",
+      "name": "宋都大厦",
+      "nameEn": "Songdu Headquarters Tower (240m)",
+      "category": "tower",
+      "file": "landmarks/songdu-tower.glb",
+      "lon": 120.215145,
+      "lat": 30.257457,
+      "baseAltM": 14.77,
+      "yawDeg": 54.4,
+      "scale": 1.0,
+      "cutoutRadiusM": 26.1,
+      "replacesOsmIds": [
+        "627144553"
+      ],
+      "heightM": 240.0,
+      "description": "基于 OSM 实测基底 (53m×20m, 高 240m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+      "descriptionEn": "OSM-calibrated (53m×20m, 240m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "宋都大厦",
+        "officialNameEn": "Songdu Headquarters Tower (240m)",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 230.4,
+        "architecturalHeightM": 240.0,
+        "floors": 60,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (53m×20m, 高 240m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/627144553, 坐标 120.21515E, 30.25746N, 主轴朝向 54.4°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/627144553 (120.215145, 30.257457)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 9814,
+        "triangles": 5724,
+        "primitives": 14,
+        "textures": 31,
+        "bytes": 402628
+      }
+    },
+    {
+      "id": "hongcheng-intl-tower",
+      "name": "宏程国际大厦",
+      "nameEn": "Hongcheng International Tower (200m)",
+      "category": "tower",
+      "file": "landmarks/hongcheng-intl-tower.glb",
+      "lon": 120.212464,
+      "lat": 30.249118,
+      "baseAltM": 12.26,
+      "yawDeg": 53.8,
+      "scale": 1.0,
+      "cutoutRadiusM": 42.9,
+      "replacesOsmIds": [
+        "600800339"
+      ],
+      "heightM": 200.0,
+      "description": "基于 OSM 实测基底 (82m×44m, 高 200m) 构建高空双层玻璃连廊双子总部塔楼、商业裙房与屋顶停机坪。",
+      "descriptionEn": "OSM-calibrated (82m×44m, 200m) twin high-rise towers linked by an elevated glazed skybridge & retail podium.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "宏程国际大厦",
+        "officialNameEn": "Hongcheng International Tower (200m)",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 192.0,
+        "architecturalHeightM": 200.0,
+        "floors": 50,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (82m×44m, 高 200m) 构建高空双层玻璃连廊双子总部塔楼、商业裙房与屋顶停机坪。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/600800339, 坐标 120.21246E, 30.24912N, 主轴朝向 53.8°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/600800339 (120.212464, 30.249118)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 11872,
+        "triangles": 6870,
+        "primitives": 13,
+        "textures": 28,
+        "bytes": 480684
+      }
+    },
+    {
+      "id": "zhejiang-guomao-hq",
+      "name": "浙江国贸商业金融总部大楼",
+      "nameEn": "Zhejiang International Trade & Finance HQ (220m)",
+      "category": "tower",
+      "file": "landmarks/zhejiang-guomao-hq.glb",
+      "lon": 120.204791,
+      "lat": 30.243192,
+      "baseAltM": 12.0,
+      "yawDeg": -39.5,
+      "scale": 1.0,
+      "cutoutRadiusM": 30.4,
+      "replacesOsmIds": [
+        "626844330"
+      ],
+      "heightM": 220.0,
+      "description": "基于 OSM 实测基底 (48m×45m, 高 220m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+      "descriptionEn": "OSM-calibrated (48m×45m, 220m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "浙江国贸商业金融总部大楼",
+        "officialNameEn": "Zhejiang International Trade & Finance HQ (220m)",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 211.2,
+        "architecturalHeightM": 220.0,
+        "floors": 55,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (48m×45m, 高 220m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/626844330, 坐标 120.20479E, 30.24319N, 主轴朝向 -39.5°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/626844330 (120.204791, 30.243192)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 9540,
+        "triangles": 5380,
+        "primitives": 13,
+        "textures": 31,
+        "bytes": 388756
+      }
+    },
+    {
+      "id": "qianjiang-intl-times",
+      "name": "钱江国际时代广场",
+      "nameEn": "Qianjiang International Times Square (220m)",
+      "category": "tower",
+      "file": "landmarks/qianjiang-intl-times.glb",
+      "lon": 120.202068,
+      "lat": 30.242772,
+      "baseAltM": 10.73,
+      "yawDeg": -0.4,
+      "scale": 1.0,
+      "cutoutRadiusM": 28.7,
+      "replacesOsmIds": [
+        "627090472"
+      ],
+      "heightM": 220.0,
+      "description": "基于 OSM 实测基底 (45m×43m, 高 220m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+      "descriptionEn": "OSM-calibrated (45m×43m, 220m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "钱江国际时代广场",
+        "officialNameEn": "Qianjiang International Times Square (220m)",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 211.2,
+        "architecturalHeightM": 220.0,
+        "floors": 55,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (45m×43m, 高 220m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/627090472, 坐标 120.20207E, 30.24277N, 主轴朝向 -0.4°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/627090472 (120.202068, 30.242772)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 9654,
+        "triangles": 5644,
+        "primitives": 12,
+        "textures": 28,
+        "bytes": 394092
+      }
+    },
+    {
+      "id": "oceanwide-intl-center",
+      "name": "泛海国际中心",
+      "nameEn": "Oceanwide International Center (200m)",
+      "category": "tower",
+      "file": "landmarks/oceanwide-intl-center.glb",
+      "lon": 120.20764,
+      "lat": 30.242626,
+      "baseAltM": 12.17,
+      "yawDeg": -37.7,
+      "scale": 1.0,
+      "cutoutRadiusM": 23.7,
+      "replacesOsmIds": [
+        "627124373"
+      ],
+      "heightM": 200.0,
+      "description": "基于 OSM 实测基底 (38m×35m, 高 200m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+      "descriptionEn": "OSM-calibrated (38m×35m, 200m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "泛海国际中心",
+        "officialNameEn": "Oceanwide International Center (200m)",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 192.0,
+        "architecturalHeightM": 200.0,
+        "floors": 50,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (38m×35m, 高 200m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/627124373, 坐标 120.20764E, 30.24263N, 主轴朝向 -37.7°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/627124373 (120.207640, 30.242626)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 8846,
+        "triangles": 5330,
+        "primitives": 14,
+        "textures": 31,
+        "bytes": 366916
+      }
+    },
+    {
+      "id": "huacheng-intl-tower",
+      "name": "华成国际发展大厦",
+      "nameEn": "Huacheng International Development Tower (180m)",
+      "category": "tower",
+      "file": "landmarks/huacheng-intl-tower.glb",
+      "lon": 120.20322,
+      "lat": 30.244165,
+      "baseAltM": 12.0,
+      "yawDeg": -38.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 22.5,
+      "replacesOsmIds": [
+        "627093793"
+      ],
+      "heightM": 180.0,
+      "description": "基于 OSM 实测基底 (36m×33m, 高 180m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+      "descriptionEn": "OSM-calibrated (36m×33m, 180m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "华成国际发展大厦",
+        "officialNameEn": "Huacheng International Development Tower (180m)",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 172.8,
+        "architecturalHeightM": 180.0,
+        "floors": 45,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (36m×33m, 高 180m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/627093793, 坐标 120.20322E, 30.24416N, 主轴朝向 -38.0°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/627093793 (120.203220, 30.244165)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 7860,
+        "triangles": 4540,
+        "primitives": 12,
+        "textures": 28,
+        "bytes": 323388
+      }
+    },
+    {
+      "id": "oriental-runyuan-tower",
+      "name": "东方润园",
+      "nameEn": "Oriental Runyuan Riverfront High-Rise (220m)",
+      "category": "tower",
+      "file": "landmarks/oriental-runyuan-tower.glb",
+      "lon": 120.217482,
+      "lat": 30.255224,
+      "baseAltM": 14.42,
+      "yawDeg": 27.1,
+      "scale": 1.0,
+      "cutoutRadiusM": 44.2,
+      "replacesOsmIds": [
+        "293132499"
+      ],
+      "heightM": 220.0,
+      "description": "基于 OSM 实测基底 (92m×28m, 高 220m) 构建高空双层玻璃连廊双子总部塔楼、商业裙房与屋顶停机坪。",
+      "descriptionEn": "OSM-calibrated (92m×28m, 220m) twin high-rise towers linked by an elevated glazed skybridge & retail podium.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "东方润园",
+        "officialNameEn": "Oriental Runyuan Riverfront High-Rise (220m)",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 211.2,
+        "architecturalHeightM": 220.0,
+        "floors": 55,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (92m×28m, 高 220m) 构建高空双层玻璃连廊双子总部塔楼、商业裙房与屋顶停机坪。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/293132499, 坐标 120.21748E, 30.25522N, 主轴朝向 27.1°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/293132499 (120.217482, 30.255224)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 11472,
+        "triangles": 6670,
+        "primitives": 13,
+        "textures": 28,
+        "bytes": 465524
+      }
+    },
+    {
+      "id": "liyou-business-plaza",
+      "name": "利有商务大厦",
+      "nameEn": "Liyou Commercial Plaza (120m)",
+      "category": "tower",
+      "file": "landmarks/liyou-business-plaza.glb",
+      "lon": 120.202576,
+      "lat": 30.246417,
+      "baseAltM": 12.16,
+      "yawDeg": 54.6,
+      "scale": 1.0,
+      "cutoutRadiusM": 63.3,
+      "replacesOsmIds": [
+        "627093795"
+      ],
+      "heightM": 120.0,
+      "description": "基于 OSM 实测基底 (131m×43m, 高 120m) 构建高空双层玻璃连廊双子总部塔楼、商业裙房与屋顶停机坪。",
+      "descriptionEn": "OSM-calibrated (131m×43m, 120m) twin high-rise towers linked by an elevated glazed skybridge & retail podium.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "利有商务大厦",
+        "officialNameEn": "Liyou Commercial Plaza (120m)",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 115.2,
+        "architecturalHeightM": 120.0,
+        "floors": 30,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (131m×43m, 高 120m) 构建高空双层玻璃连廊双子总部塔楼、商业裙房与屋顶停机坪。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/627093795, 坐标 120.20258E, 30.24642N, 主轴朝向 54.6°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/627093795 (120.202576, 30.246417)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 10672,
+        "triangles": 6270,
+        "primitives": 13,
+        "textures": 28,
+        "bytes": 435064
+      }
+    },
+    {
+      "id": "zunbao-gold-tower",
+      "name": "尊宝大厦金尊",
+      "nameEn": "Zunbao Mansion Gold Tower",
+      "category": "tower",
+      "file": "landmarks/zunbao-gold-tower.glb",
+      "lon": 120.203039,
+      "lat": 30.240808,
+      "baseAltM": 10.0,
+      "yawDeg": -27.7,
+      "scale": 1.0,
+      "cutoutRadiusM": 24.1,
+      "replacesOsmIds": [
+        "293000733"
+      ],
+      "heightM": 136.8,
+      "description": "基于 OSM 实测基底 (38m×36m, 高 137m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+      "descriptionEn": "OSM-calibrated (38m×36m, 137m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "尊宝大厦金尊",
+        "officialNameEn": "Zunbao Mansion Gold Tower",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 131.3,
+        "architecturalHeightM": 136.8,
+        "floors": 34,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (38m×36m, 高 137m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/293000733, 坐标 120.20304E, 30.24081N, 主轴朝向 -27.7°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/293000733 (120.203039, 30.240808)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 7220,
+        "triangles": 4220,
+        "primitives": 13,
+        "textures": 31,
+        "bytes": 300600
+      }
+    },
+    {
+      "id": "zunbao-silver-tower",
+      "name": "尊宝大厦银尊",
+      "nameEn": "Zunbao Mansion Silver Tower",
+      "category": "tower",
+      "file": "landmarks/zunbao-silver-tower.glb",
+      "lon": 120.203408,
+      "lat": 30.241659,
+      "baseAltM": 10.15,
+      "yawDeg": 57.8,
+      "scale": 1.0,
+      "cutoutRadiusM": 23.4,
+      "replacesOsmIds": [
+        "293000732"
+      ],
+      "heightM": 136.8,
+      "description": "基于 OSM 实测基底 (38m×34m, 高 137m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+      "descriptionEn": "OSM-calibrated (38m×34m, 137m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "尊宝大厦银尊",
+        "officialNameEn": "Zunbao Mansion Silver Tower",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 131.3,
+        "architecturalHeightM": 136.8,
+        "floors": 34,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (38m×34m, 高 137m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/293000732, 坐标 120.20341E, 30.24166N, 主轴朝向 57.8°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/293000732 (120.203408, 30.241659)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 7494,
+        "triangles": 4564,
+        "primitives": 12,
+        "textures": 28,
+        "bytes": 311988
+      }
+    },
+    {
+      "id": "zhongtian-guokai-tower",
+      "name": "中天国开大厦",
+      "nameEn": "Zhongtian Guokai Financial Tower",
+      "category": "tower",
+      "file": "landmarks/zhongtian-guokai-tower.glb",
+      "lon": 120.20463,
+      "lat": 30.240849,
+      "baseAltM": 9.63,
+      "yawDeg": -39.6,
+      "scale": 1.0,
+      "cutoutRadiusM": 23.9,
+      "replacesOsmIds": [
+        "605335715"
+      ],
+      "heightM": 136.8,
+      "description": "基于 OSM 实测基底 (39m×34m, 高 137m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+      "descriptionEn": "OSM-calibrated (39m×34m, 137m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "中天国开大厦",
+        "officialNameEn": "Zhongtian Guokai Financial Tower",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 131.3,
+        "architecturalHeightM": 136.8,
+        "floors": 34,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (39m×34m, 高 137m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/605335715, 坐标 120.20463E, 30.24085N, 主轴朝向 -39.6°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/605335715 (120.204630, 30.240849)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 7646,
+        "triangles": 4730,
+        "primitives": 13,
+        "textures": 28,
+        "bytes": 319780
+      }
+    },
+    {
+      "id": "gt-land-jumeirah-plaza",
+      "name": "高德置地广场",
+      "nameEn": "GT Land Plaza Hangzhou",
+      "category": "commercial",
+      "file": "landmarks/gt-land-jumeirah-plaza.glb",
+      "lon": 120.203715,
+      "lat": 30.245826,
+      "baseAltM": 10.69,
+      "yawDeg": 52.7,
+      "scale": 1.0,
+      "cutoutRadiusM": 72.0,
+      "replacesOsmIds": [
+        "627093796"
+      ],
+      "heightM": 52.0,
+      "description": "基于 OSM 实测基底 (176m×149m) 构建转角水晶圆柱玻璃中庭、椭球采光穹顶、首层全周落地橱窗与综合体塔楼。",
+      "descriptionEn": "OSM-calibrated (176m×149m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "高德置地广场",
+        "officialNameEn": "GT Land Plaza Hangzhou",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 49.9,
+        "architecturalHeightM": 52.0,
+        "floors": 13,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (176m×149m) 构建转角水晶圆柱玻璃中庭、椭球采光穹顶、首层全周落地橱窗与综合体塔楼。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/627093796, 坐标 120.20372E, 30.24583N, 主轴朝向 52.7°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/627093796 (120.203715, 30.245826)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 6550,
+        "triangles": 4342,
+        "primitives": 14,
+        "textures": 35,
+        "bytes": 282448
+      }
+    },
+    {
+      "id": "dikai-city-star",
+      "name": "迪凯·城星国际",
+      "nameEn": "Dikai City Star International",
+      "category": "tower",
+      "file": "landmarks/dikai-city-star.glb",
+      "lon": 120.202116,
+      "lat": 30.243991,
+      "baseAltM": 10.53,
+      "yawDeg": -33.1,
+      "scale": 1.0,
+      "cutoutRadiusM": 62.3,
+      "replacesOsmIds": [
+        "293000745"
+      ],
+      "heightM": 78.0,
+      "description": "基于 OSM 实测基底 (124m×55m, 高 78m) 构建高空双层玻璃连廊双子总部塔楼、商业裙房与屋顶停机坪。",
+      "descriptionEn": "OSM-calibrated (124m×55m, 78m) twin high-rise towers linked by an elevated glazed skybridge & retail podium.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "迪凯·城星国际",
+        "officialNameEn": "Dikai City Star International",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 74.9,
+        "architecturalHeightM": 78.0,
+        "floors": 20,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (124m×55m, 高 78m) 构建高空双层玻璃连廊双子总部塔楼、商业裙房与屋顶停机坪。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/293000745, 坐标 120.20212E, 30.24399N, 主轴朝向 -33.1°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/293000745 (120.202116, 30.243991)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 9632,
+        "triangles": 5750,
+        "primitives": 13,
+        "textures": 28,
+        "bytes": 395548
+      }
+    },
+    {
+      "id": "qiantang-aviation-tower",
+      "name": "钱塘航空大厦",
+      "nameEn": "Qiantang Aviation Mansion",
+      "category": "tower",
+      "file": "landmarks/qiantang-aviation-tower.glb",
+      "lon": 120.204082,
+      "lat": 30.239876,
+      "baseAltM": 8.56,
+      "yawDeg": -44.6,
+      "scale": 1.0,
+      "cutoutRadiusM": 55.7,
+      "replacesOsmIds": [
+        "611958775"
+      ],
+      "heightM": 78.0,
+      "description": "基于 OSM 实测基底 (111m×49m, 高 78m) 构建高空双层玻璃连廊双子总部塔楼、商业裙房与屋顶停机坪。",
+      "descriptionEn": "OSM-calibrated (111m×49m, 78m) twin high-rise towers linked by an elevated glazed skybridge & retail podium.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "钱塘航空大厦",
+        "officialNameEn": "Qiantang Aviation Mansion",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 74.9,
+        "architecturalHeightM": 78.0,
+        "floors": 20,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (111m×49m, 高 78m) 构建高空双层玻璃连廊双子总部塔楼、商业裙房与屋顶停机坪。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/611958775, 坐标 120.20408E, 30.23988N, 主轴朝向 -44.6°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/611958775 (120.204082, 30.239876)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 9152,
+        "triangles": 5510,
+        "primitives": 13,
+        "textures": 28,
+        "bytes": 377316
+      }
+    },
+    {
+      "id": "minsheng-financial-center",
+      "name": "民生金融中心",
+      "nameEn": "Minsheng Financial Center",
+      "category": "tower",
+      "file": "landmarks/minsheng-financial-center.glb",
+      "lon": 120.206648,
+      "lat": 30.239572,
+      "baseAltM": 11.17,
+      "yawDeg": 60.4,
+      "scale": 1.0,
+      "cutoutRadiusM": 56.4,
+      "replacesOsmIds": [
+        "626640152"
+      ],
+      "heightM": 78.0,
+      "description": "基于 OSM 实测基底 (119m×28m, 高 78m) 构建高空双层玻璃连廊双子总部塔楼、商业裙房与屋顶停机坪。",
+      "descriptionEn": "OSM-calibrated (119m×28m, 78m) twin high-rise towers linked by an elevated glazed skybridge & retail podium.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "民生金融中心",
+        "officialNameEn": "Minsheng Financial Center",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 74.9,
+        "architecturalHeightM": 78.0,
+        "floors": 20,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (119m×28m, 高 78m) 构建高空双层玻璃连廊双子总部塔楼、商业裙房与屋顶停机坪。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/626640152, 坐标 120.20665E, 30.23957N, 主轴朝向 60.4°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/626640152 (120.206648, 30.239572)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 8672,
+        "triangles": 5270,
+        "primitives": 14,
+        "textures": 31,
+        "bytes": 360640
+      }
+    },
+    {
+      "id": "world-packaging-center",
+      "name": "世包国际中心",
+      "nameEn": "World Packaging International Center",
+      "category": "tower",
+      "file": "landmarks/world-packaging-center.glb",
+      "lon": 120.202248,
+      "lat": 30.239938,
+      "baseAltM": 7.44,
+      "yawDeg": 4.5,
+      "scale": 1.0,
+      "cutoutRadiusM": 33.4,
+      "replacesOsmIds": [
+        "293000728"
+      ],
+      "heightM": 68.0,
+      "description": "基于 OSM 实测基底 (52m×51m, 高 68m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+      "descriptionEn": "OSM-calibrated (52m×51m, 68m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "世包国际中心",
+        "officialNameEn": "World Packaging International Center",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 65.3,
+        "architecturalHeightM": 68.0,
+        "floors": 17,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (52m×51m, 高 68m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/293000728, 坐标 120.20225E, 30.23994N, 主轴朝向 4.5°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/293000728 (120.202248, 30.239938)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 7334,
+        "triangles": 4484,
+        "primitives": 12,
+        "textures": 28,
+        "bytes": 305912
+      }
+    },
+    {
+      "id": "zhejiang-rcu-bank-hq",
+      "name": "浙江农商联合银行大楼",
+      "nameEn": "Zhejiang Rural Commercial United Bank HQ",
+      "category": "tower",
+      "file": "landmarks/zhejiang-rcu-bank-hq.glb",
+      "lon": 120.19689,
+      "lat": 30.252099,
+      "baseAltM": 15.7,
+      "yawDeg": 9.2,
+      "scale": 1.0,
+      "cutoutRadiusM": 36.2,
+      "replacesOsmIds": [
+        "627126181"
+      ],
+      "heightM": 120.0,
+      "description": "基于 OSM 实测基底 (62m×49m, 高 120m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+      "descriptionEn": "OSM-calibrated (62m×49m, 120m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "浙江农商联合银行大楼",
+        "officialNameEn": "Zhejiang Rural Commercial United Bank HQ",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 115.2,
+        "architecturalHeightM": 120.0,
+        "floors": 30,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (62m×49m, 高 120m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/627126181, 坐标 120.19689E, 30.25210N, 主轴朝向 9.2°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/627126181 (120.196890, 30.252099)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 8606,
+        "triangles": 5210,
+        "primitives": 14,
+        "textures": 31,
+        "bytes": 357764
+      }
+    },
+    {
+      "id": "taihe-mansion",
+      "name": "泰和大厦",
+      "nameEn": "Taihe Mansion High-Rise",
+      "category": "tower",
+      "file": "landmarks/taihe-mansion.glb",
+      "lon": 120.198069,
+      "lat": 30.251958,
+      "baseAltM": 10.86,
+      "yawDeg": 32.9,
+      "scale": 1.0,
+      "cutoutRadiusM": 40.0,
+      "replacesOsmIds": [
+        "454306932"
+      ],
+      "heightM": 120.0,
+      "description": "基于 OSM 实测基底 (84m×21m, 高 120m) 构建高空双层玻璃连廊双子总部塔楼、商业裙房与屋顶停机坪。",
+      "descriptionEn": "OSM-calibrated (84m×21m, 120m) twin high-rise towers linked by an elevated glazed skybridge & retail podium.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "泰和大厦",
+        "officialNameEn": "Taihe Mansion High-Rise",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 115.2,
+        "architecturalHeightM": 120.0,
+        "floors": 30,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (84m×21m, 高 120m) 构建高空双层玻璃连廊双子总部塔楼、商业裙房与屋顶停机坪。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/454306932, 坐标 120.19807E, 30.25196N, 主轴朝向 32.9°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/454306932 (120.198069, 30.251958)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 9472,
+        "triangles": 5670,
+        "primitives": 14,
+        "textures": 31,
+        "bytes": 391056
+      }
+    },
+    {
+      "id": "zhejiang-civil-rehab-center",
+      "name": "浙江民政康复中心",
+      "nameEn": "Zhejiang Civil Rehabilitation Medical Center",
+      "category": "civic",
+      "file": "landmarks/zhejiang-civil-rehab-center.glb",
+      "lon": 120.197071,
+      "lat": 30.244703,
+      "baseAltM": 17.65,
+      "yawDeg": 23.1,
+      "scale": 1.0,
+      "cutoutRadiusM": 53.7,
+      "replacesOsmIds": [
+        "627104700"
+      ],
+      "heightM": 76.0,
+      "description": "基于 OSM 实测轮廓 (112m×32m) 构建学院陶砖与暖白石材腰线立面、六柱古典门廊及标志性钟楼塔冠。",
+      "descriptionEn": "OSM-calibrated (112m×32m) terracotta-brick & warm stone colonnade complex with classical portico & central tower.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "浙江民政康复中心",
+        "officialNameEn": "Zhejiang Civil Rehabilitation Medical Center",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 73.0,
+        "architecturalHeightM": 76.0,
+        "floors": 19,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测轮廓 (112m×32m) 构建学院陶砖与暖白石材腰线立面、六柱古典门廊及标志性钟楼塔冠。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/627104700, 坐标 120.19707E, 30.24470N, 主轴朝向 23.1°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/627104700 (120.197071, 30.244703)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 5665,
+        "triangles": 3570,
+        "primitives": 11,
+        "textures": 27,
+        "bytes": 240452
+      }
+    },
+    {
+      "id": "hangzhou-chengzhan-station",
+      "name": "杭州站",
+      "nameEn": "Hangzhou Railway Station (Chengzhan Hub)",
+      "category": "hub",
+      "file": "landmarks/hangzhou-chengzhan-station.glb",
+      "lon": 120.177753,
+      "lat": 30.246153,
+      "baseAltM": 22.15,
+      "yawDeg": 60.9,
+      "scale": 1.0,
+      "cutoutRadiusM": 72.0,
+      "replacesOsmIds": [
+        "306361951"
+      ],
+      "heightM": 36.0,
+      "description": "基于 OSM 实测基底 (269m×196m) 构建双曲空间波浪大屋盖、倾斜 V 型钢结构柱廊与全透三维内凹玻璃幕墙大厅。",
+      "descriptionEn": "OSM-calibrated (269m×196m) double-curved spatial canopy hall with V-column colonnade & 3D recessed glass concourse.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "杭州站",
+        "officialNameEn": "Hangzhou Railway Station (Chengzhan Hub)",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 34.6,
+        "architecturalHeightM": 36.0,
+        "floors": 9,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (269m×196m) 构建双曲空间波浪大屋盖、倾斜 V 型钢结构柱廊与全透三维内凹玻璃幕墙大厅。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/306361951, 坐标 120.17775E, 30.24615N, 主轴朝向 60.9°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/306361951 (120.177753, 30.246153)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 6130,
+        "triangles": 4438,
+        "primitives": 11,
+        "textures": 24,
+        "bytes": 265088
+      }
+    },
+    {
+      "id": "east-station-east-plaza",
+      "name": "火车东站（东广场）",
+      "nameEn": "Hangzhou East Station East Concourse Plaza",
+      "category": "hub",
+      "file": "landmarks/east-station-east-plaza.glb",
+      "lon": 120.211826,
+      "lat": 30.296291,
+      "baseAltM": 10.44,
+      "yawDeg": -55.1,
+      "scale": 1.0,
+      "cutoutRadiusM": 72.0,
+      "replacesOsmIds": [
+        "1001772975"
+      ],
+      "heightM": 36.0,
+      "description": "基于 OSM 实测基底 (442m×114m) 构建双曲空间波浪大屋盖、倾斜 V 型钢结构柱廊与全透三维内凹玻璃幕墙大厅。",
+      "descriptionEn": "OSM-calibrated (442m×114m) double-curved spatial canopy hall with V-column colonnade & 3D recessed glass concourse.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "火车东站（东广场）",
+        "officialNameEn": "Hangzhou East Station East Concourse Plaza",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 34.6,
+        "architecturalHeightM": 36.0,
+        "floors": 9,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (442m×114m) 构建双曲空间波浪大屋盖、倾斜 V 型钢结构柱廊与全透三维内凹玻璃幕墙大厅。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/1001772975, 坐标 120.21183E, 30.29629N, 主轴朝向 -55.1°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/1001772975 (120.211826, 30.296291)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 6130,
+        "triangles": 4438,
+        "primitives": 11,
+        "textures": 24,
+        "bytes": 265076
+      }
+    },
+    {
+      "id": "east-station-city-air-terminal",
+      "name": "杭州萧山国际机场火车东站航站楼",
+      "nameEn": "Hangzhou East Station City Air Terminal",
+      "category": "hub",
+      "file": "landmarks/east-station-city-air-terminal.glb",
+      "lon": 120.210163,
+      "lat": 30.296593,
+      "baseAltM": 12.67,
+      "yawDeg": 34.1,
+      "scale": 1.0,
+      "cutoutRadiusM": 55.5,
+      "replacesOsmIds": [
+        "516302963"
+      ],
+      "heightM": 36.0,
+      "description": "基于 OSM 实测基底 (97m×71m) 构建双曲空间波浪大屋盖、倾斜 V 型钢结构柱廊与全透三维内凹玻璃幕墙大厅。",
+      "descriptionEn": "OSM-calibrated (97m×71m) double-curved spatial canopy hall with V-column colonnade & 3D recessed glass concourse.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "杭州萧山国际机场火车东站航站楼",
+        "officialNameEn": "Hangzhou East Station City Air Terminal",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 34.6,
+        "architecturalHeightM": 36.0,
+        "floors": 9,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (97m×71m) 构建双曲空间波浪大屋盖、倾斜 V 型钢结构柱廊与全透三维内凹玻璃幕墙大厅。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/516302963, 坐标 120.21016E, 30.29659N, 主轴朝向 34.1°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/516302963 (120.210163, 30.296593)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 4802,
+        "triangles": 3774,
+        "primitives": 11,
+        "textures": 24,
+        "bytes": 214668
+      }
+    },
+    {
+      "id": "east-hub-tourist-center",
+      "name": "旅游集散中心",
+      "nameEn": "Hangzhou East Hub Tourist Dispatch Center",
+      "category": "hub",
+      "file": "landmarks/east-hub-tourist-center.glb",
+      "lon": 120.204183,
+      "lat": 30.293626,
+      "baseAltM": 16.05,
+      "yawDeg": -53.2,
+      "scale": 1.0,
+      "cutoutRadiusM": 72.0,
+      "replacesOsmIds": [
+        "331794339"
+      ],
+      "heightM": 36.0,
+      "description": "基于 OSM 实测基底 (119m×117m) 构建双曲空间波浪大屋盖、倾斜 V 型钢结构柱廊与全透三维内凹玻璃幕墙大厅。",
+      "descriptionEn": "OSM-calibrated (119m×117m) double-curved spatial canopy hall with V-column colonnade & 3D recessed glass concourse.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "旅游集散中心",
+        "officialNameEn": "Hangzhou East Hub Tourist Dispatch Center",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 34.6,
+        "architecturalHeightM": 36.0,
+        "floors": 9,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (119m×117m) 构建双曲空间波浪大屋盖、倾斜 V 型钢结构柱廊与全透三维内凹玻璃幕墙大厅。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/331794339, 坐标 120.20418E, 30.29363N, 主轴朝向 -53.2°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/331794339 (120.204183, 30.293626)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 5586,
+        "triangles": 4166,
+        "primitives": 11,
+        "textures": 24,
+        "bytes": 244440
+      }
+    },
+    {
+      "id": "hangzhou-metro-occ2",
+      "name": "杭州地铁第二控制中心（OCC）",
+      "nameEn": "Hangzhou Metro 2nd Operations Control Center (OCC)",
+      "category": "office",
+      "file": "landmarks/hangzhou-metro-occ2.glb",
+      "lon": 120.244147,
+      "lat": 30.307017,
+      "baseAltM": 11.56,
+      "yawDeg": -3.9,
+      "scale": 1.0,
+      "cutoutRadiusM": 72.0,
+      "replacesOsmIds": [
+        "974223502"
+      ],
+      "heightM": 36.0,
+      "description": "基于 OSM 实测轮廓 (148m×96m) 构建深曜石铝板遮阳横百叶幕墙、中央下沉镜面水院与二层架空玻璃连廊。",
+      "descriptionEn": "OSM-calibrated (148m×96m) R&D courtyard HQ with anodized horizontal sun-louvers, sunken reflecting pool & aerial skybridge.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "杭州地铁第二控制中心（OCC）",
+        "officialNameEn": "Hangzhou Metro 2nd Operations Control Center (OCC)",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 34.6,
+        "architecturalHeightM": 36.0,
+        "floors": 9,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测轮廓 (148m×96m) 构建深曜石铝板遮阳横百叶幕墙、中央下沉镜面水院与二层架空玻璃连廊。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/974223502, 坐标 120.24415E, 30.30702N, 主轴朝向 -3.9°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/974223502 (120.244147, 30.307017)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 8721,
+        "triangles": 5093,
+        "primitives": 11,
+        "textures": 20,
+        "bytes": 354976
+      }
+    },
+    {
+      "id": "jianghemei-ocean-plaza",
+      "name": "江和美海洋生活广场",
+      "nameEn": "Jianghemei Ocean Park Lifestyle Plaza",
+      "category": "commercial",
+      "file": "landmarks/jianghemei-ocean-plaza.glb",
+      "lon": 120.222983,
+      "lat": 30.270957,
+      "baseAltM": 12.63,
+      "yawDeg": 46.2,
+      "scale": 1.0,
+      "cutoutRadiusM": 72.0,
+      "replacesOsmIds": [
+        "611272053"
+      ],
+      "heightM": 32.0,
+      "description": "基于 OSM 实测基底 (135m×80m) 构建转角水晶圆柱玻璃中庭、椭球采光穹顶、首层全周落地橱窗与综合体塔楼。",
+      "descriptionEn": "OSM-calibrated (135m×80m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "江和美海洋生活广场",
+        "officialNameEn": "Jianghemei Ocean Park Lifestyle Plaza",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 30.7,
+        "architecturalHeightM": 32.0,
+        "floors": 8,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (135m×80m) 构建转角水晶圆柱玻璃中庭、椭球采光穹顶、首层全周落地橱窗与综合体塔楼。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/611272053, 坐标 120.22298E, 30.27096N, 主轴朝向 46.2°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/611272053 (120.222983, 30.270957)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 4388,
+        "triangles": 3234,
+        "primitives": 13,
+        "textures": 31,
+        "bytes": 198248
+      }
+    },
+    {
+      "id": "zju-second-hospital",
+      "name": "浙江大学医学院附属第二医院",
+      "nameEn": "ZJU School of Medicine 2nd Affiliated Hospital",
+      "category": "civic",
+      "file": "landmarks/zju-second-hospital.glb",
+      "lon": 120.172622,
+      "lat": 30.253331,
+      "baseAltM": 20.02,
+      "yawDeg": -4.7,
+      "scale": 1.0,
+      "cutoutRadiusM": 72.0,
+      "replacesOsmIds": [
+        "255624664"
+      ],
+      "heightM": 38.0,
+      "description": "基于 OSM 实测轮廓 (197m×64m) 构建学院陶砖与暖白石材腰线立面、六柱古典门廊及标志性钟楼塔冠。",
+      "descriptionEn": "OSM-calibrated (197m×64m) terracotta-brick & warm stone colonnade complex with classical portico & central tower.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "浙江大学医学院附属第二医院",
+        "officialNameEn": "ZJU School of Medicine 2nd Affiliated Hospital",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 36.5,
+        "architecturalHeightM": 38.0,
+        "floors": 10,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测轮廓 (197m×64m) 构建学院陶砖与暖白石材腰线立面、六柱古典门廊及标志性钟楼塔冠。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/255624664, 坐标 120.17262E, 30.25333N, 主轴朝向 -4.7°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/255624664 (120.172622, 30.253331)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 4492,
+        "triangles": 2916,
+        "primitives": 10,
+        "textures": 24,
+        "bytes": 193444
+      }
+    },
+    {
+      "id": "zju-first-hospital-research",
+      "name": "浙江省第一医院教学科研中心",
+      "nameEn": "ZJU 1st Affiliated Hospital Teaching & Research Center",
+      "category": "civic",
+      "file": "landmarks/zju-first-hospital-research.glb",
+      "lon": 120.180609,
+      "lat": 30.258192,
+      "baseAltM": 16.14,
+      "yawDeg": -2.5,
+      "scale": 1.0,
+      "cutoutRadiusM": 59.4,
+      "replacesOsmIds": [
+        "520010142"
+      ],
+      "heightM": 38.0,
+      "description": "基于 OSM 实测轮廓 (128m×14m) 构建学院陶砖与暖白石材腰线立面、六柱古典门廊及标志性钟楼塔冠。",
+      "descriptionEn": "OSM-calibrated (128m×14m) terracotta-brick & warm stone colonnade complex with classical portico & central tower.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "浙江省第一医院教学科研中心",
+        "officialNameEn": "ZJU 1st Affiliated Hospital Teaching & Research Center",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 36.5,
+        "architecturalHeightM": 38.0,
+        "floors": 10,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测轮廓 (128m×14m) 构建学院陶砖与暖白石材腰线立面、六柱古典门廊及标志性钟楼塔冠。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/520010142, 坐标 120.18061E, 30.25819N, 主轴朝向 -2.5°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/520010142 (120.180609, 30.258192)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 5025,
+        "triangles": 3250,
+        "primitives": 11,
+        "textures": 27,
+        "bytes": 216132
+      }
+    },
+    {
+      "id": "hangzhou-first-peoples-hospital",
+      "name": "杭州市第一人民医院教学楼",
+      "nameEn": "Hangzhou First People's Hospital",
+      "category": "civic",
+      "file": "landmarks/hangzhou-first-peoples-hospital.glb",
+      "lon": 120.160917,
+      "lat": 30.25672,
+      "baseAltM": 18.36,
+      "yawDeg": 1.3,
+      "scale": 1.0,
+      "cutoutRadiusM": 41.4,
+      "replacesOsmIds": [
+        "518356729"
+      ],
+      "heightM": 38.0,
+      "description": "基于 OSM 实测轮廓 (74m×51m) 构建学院陶砖与暖白石材腰线立面、六柱古典门廊及标志性钟楼塔冠。",
+      "descriptionEn": "OSM-calibrated (74m×51m) terracotta-brick & warm stone colonnade complex with classical portico & central tower.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "杭州市第一人民医院教学楼",
+        "officialNameEn": "Hangzhou First People's Hospital",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 36.5,
+        "architecturalHeightM": 38.0,
+        "floors": 10,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测轮廓 (74m×51m) 构建学院陶砖与暖白石材腰线立面、六柱古典门廊及标志性钟楼塔冠。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/518356729, 坐标 120.16092E, 30.25672N, 主轴朝向 1.3°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/518356729 (120.160917, 30.256720)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 3772,
+        "triangles": 2556,
+        "primitives": 10,
+        "textures": 24,
+        "bytes": 166140
+      }
+    },
+    {
+      "id": "hangzhou-womens-hospital",
+      "name": "杭州市妇产科医院",
+      "nameEn": "Hangzhou Women's & Obstetrics Hospital",
+      "category": "civic",
+      "file": "landmarks/hangzhou-womens-hospital.glb",
+      "lon": 120.193009,
+      "lat": 30.230939,
+      "baseAltM": 7.19,
+      "yawDeg": -43.6,
+      "scale": 1.0,
+      "cutoutRadiusM": 70.0,
+      "replacesOsmIds": [
+        "293004543"
+      ],
+      "heightM": 38.0,
+      "description": "基于 OSM 实测轮廓 (114m×101m) 构建学院陶砖与暖白石材腰线立面、六柱古典门廊及标志性钟楼塔冠。",
+      "descriptionEn": "OSM-calibrated (114m×101m) terracotta-brick & warm stone colonnade complex with classical portico & central tower.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "杭州市妇产科医院",
+        "officialNameEn": "Hangzhou Women's & Obstetrics Hospital",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 36.5,
+        "architecturalHeightM": 38.0,
+        "floors": 10,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测轮廓 (114m×101m) 构建学院陶砖与暖白石材腰线立面、六柱古典门廊及标志性钟楼塔冠。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/293004543, 坐标 120.19301E, 30.23094N, 主轴朝向 -43.6°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/293004543 (120.193009, 30.230939)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 5585,
+        "triangles": 3530,
+        "primitives": 11,
+        "textures": 27,
+        "bytes": 237432
+      }
+    },
+    {
+      "id": "hangzhou-third-hospital",
+      "name": "杭州市第三人民医院急诊楼&住院部",
+      "nameEn": "Hangzhou Third People's Hospital Inpatient Complex",
+      "category": "civic",
+      "file": "landmarks/hangzhou-third-hospital.glb",
+      "lon": 120.172421,
+      "lat": 30.248713,
+      "baseAltM": 20.09,
+      "yawDeg": -1.7,
+      "scale": 1.0,
+      "cutoutRadiusM": 50.0,
+      "replacesOsmIds": [
+        "547363639"
+      ],
+      "heightM": 38.0,
+      "description": "基于 OSM 实测轮廓 (86m×66m) 构建学院陶砖与暖白石材腰线立面、六柱古典门廊及标志性钟楼塔冠。",
+      "descriptionEn": "OSM-calibrated (86m×66m) terracotta-brick & warm stone colonnade complex with classical portico & central tower.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "杭州市第三人民医院急诊楼&住院部",
+        "officialNameEn": "Hangzhou Third People's Hospital Inpatient Complex",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 36.5,
+        "architecturalHeightM": 38.0,
+        "floors": 10,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测轮廓 (86m×66m) 构建学院陶砖与暖白石材腰线立面、六柱古典门廊及标志性钟楼塔冠。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/547363639, 坐标 120.17242E, 30.24871N, 主轴朝向 -1.7°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/547363639 (120.172421, 30.248713)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 4172,
+        "triangles": 2756,
+        "primitives": 10,
+        "textures": 24,
+        "bytes": 181296
+      }
+    },
+    {
+      "id": "hangzhou-public-library",
+      "name": "杭州市图书馆（市民中心J座）",
+      "nameEn": "Hangzhou Public Library (Citizen Center Hall J)",
+      "category": "civic",
+      "file": "landmarks/hangzhou-public-library.glb",
+      "lon": 120.203758,
+      "lat": 30.248914,
+      "baseAltM": 13.37,
+      "yawDeg": 53.1,
+      "scale": 1.0,
+      "cutoutRadiusM": 72.0,
+      "replacesOsmIds": [
+        "336828913"
+      ],
+      "heightM": 36.0,
+      "description": "基于 OSM 实测基底 (140m×137m) 构建双曲空间波浪大屋盖、倾斜 V 型钢结构柱廊与全透三维内凹玻璃幕墙大厅。",
+      "descriptionEn": "OSM-calibrated (140m×137m) double-curved spatial canopy hall with V-column colonnade & 3D recessed glass concourse.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "杭州市图书馆（市民中心J座）",
+        "officialNameEn": "Hangzhou Public Library (Citizen Center Hall J)",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 34.6,
+        "architecturalHeightM": 36.0,
+        "floors": 9,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (140m×137m) 构建双曲空间波浪大屋盖、倾斜 V 型钢结构柱廊与全透三维内凹玻璃幕墙大厅。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/336828913, 坐标 120.20376E, 30.24891N, 主轴朝向 53.1°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/336828913 (120.203758, 30.248914)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 5938,
+        "triangles": 4342,
+        "primitives": 11,
+        "textures": 24,
+        "bytes": 257812
+      }
+    },
+    {
+      "id": "hangzhou-youth-dev-center",
+      "name": "杭州青少年发展中心（K座）",
+      "nameEn": "Hangzhou Youth Development Center (Hall K)",
+      "category": "civic",
+      "file": "landmarks/hangzhou-youth-dev-center.glb",
+      "lon": 120.205056,
+      "lat": 30.250379,
+      "baseAltM": 15.86,
+      "yawDeg": -36.4,
+      "scale": 1.0,
+      "cutoutRadiusM": 72.0,
+      "replacesOsmIds": [
+        "336828912"
+      ],
+      "heightM": 36.0,
+      "description": "基于 OSM 实测基底 (140m×135m) 构建双曲空间波浪大屋盖、倾斜 V 型钢结构柱廊与全透三维内凹玻璃幕墙大厅。",
+      "descriptionEn": "OSM-calibrated (140m×135m) double-curved spatial canopy hall with V-column colonnade & 3D recessed glass concourse.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "杭州青少年发展中心（K座）",
+        "officialNameEn": "Hangzhou Youth Development Center (Hall K)",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 34.6,
+        "architecturalHeightM": 36.0,
+        "floors": 9,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (140m×135m) 构建双曲空间波浪大屋盖、倾斜 V 型钢结构柱廊与全透三维内凹玻璃幕墙大厅。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/336828912, 坐标 120.20506E, 30.25038N, 主轴朝向 -36.4°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/336828912 (120.205056, 30.250379)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 5938,
+        "triangles": 4342,
+        "primitives": 11,
+        "textures": 24,
+        "bytes": 257816
+      }
+    },
+    {
+      "id": "hangzhou-grand-mosque",
+      "name": "杭州清真寺",
+      "nameEn": "Hangzhou Grand Mosque",
+      "category": "heritage",
+      "file": "landmarks/hangzhou-grand-mosque.glb",
+      "lon": 120.215708,
+      "lat": 30.276571,
+      "baseAltM": 16.19,
+      "yawDeg": 35.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 65.1,
+      "replacesOsmIds": [
+        "608971086"
+      ],
+      "heightM": 36.0,
+      "description": "基于 OSM 实测基底 (109m×90m) 构建双曲空间波浪大屋盖、倾斜 V 型钢结构柱廊与全透三维内凹玻璃幕墙大厅及金色穹顶。",
+      "descriptionEn": "OSM-calibrated (109m×90m) double-curved spatial canopy hall with V-column colonnade & 3D recessed glass concourse.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "杭州清真寺",
+        "officialNameEn": "Hangzhou Grand Mosque",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 34.6,
+        "architecturalHeightM": 36.0,
+        "floors": 9,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (109m×90m) 构建双曲空间波浪大屋盖、倾斜 V 型钢结构柱廊与全透三维内凹玻璃幕墙大厅及金色穹顶。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/608971086, 坐标 120.21571E, 30.27657N, 主轴朝向 35.0°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/608971086 (120.215708, 30.276571)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 5443,
+        "triangles": 4350,
+        "primitives": 12,
+        "textures": 27,
+        "bytes": 243624
+      }
+    },
+    {
+      "id": "shangcheng-sports-center",
+      "name": "上城体育中心",
+      "nameEn": "Shangcheng District Sports Center Arena",
+      "category": "civic",
+      "file": "landmarks/shangcheng-sports-center.glb",
+      "lon": 120.219654,
+      "lat": 30.259424,
+      "baseAltM": 12.5,
+      "yawDeg": -45.7,
+      "scale": 1.0,
+      "cutoutRadiusM": 72.0,
+      "replacesOsmIds": [
+        "8454009"
+      ],
+      "heightM": 36.0,
+      "description": "基于 OSM 实测基底 (215m×212m) 构建双曲空间波浪大屋盖、倾斜 V 型钢结构柱廊与全透三维内凹玻璃幕墙大厅。",
+      "descriptionEn": "OSM-calibrated (215m×212m) double-curved spatial canopy hall with V-column colonnade & 3D recessed glass concourse.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "上城体育中心",
+        "officialNameEn": "Shangcheng District Sports Center Arena",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 34.6,
+        "architecturalHeightM": 36.0,
+        "floors": 9,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (215m×212m) 构建双曲空间波浪大屋盖、倾斜 V 型钢结构柱廊与全透三维内凹玻璃幕墙大厅。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/8454009, 坐标 120.21965E, 30.25942N, 主轴朝向 -45.7°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/8454009 (120.219654, 30.259424)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 6339,
+        "triangles": 4798,
+        "primitives": 12,
+        "textures": 27,
+        "bytes": 277660
+      }
+    },
+    {
+      "id": "westlake-yintai-mall",
+      "name": "西湖银泰",
+      "nameEn": "West Lake Yintai Lifestyle Mall",
+      "category": "commercial",
+      "file": "landmarks/westlake-yintai-mall.glb",
+      "lon": 120.160789,
+      "lat": 30.246145,
+      "baseAltM": 16.95,
+      "yawDeg": -87.9,
+      "scale": 1.0,
+      "cutoutRadiusM": 72.0,
+      "replacesOsmIds": [
+        "447977380"
+      ],
+      "heightM": 32.0,
+      "description": "基于 OSM 实测基底 (211m×135m) 构建转角水晶圆柱玻璃中庭、椭球采光穹顶、首层全周落地橱窗与综合体塔楼。",
+      "descriptionEn": "OSM-calibrated (211m×135m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "西湖银泰",
+        "officialNameEn": "West Lake Yintai Lifestyle Mall",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 30.7,
+        "architecturalHeightM": 32.0,
+        "floors": 8,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (211m×135m) 构建转角水晶圆柱玻璃中庭、椭球采光穹顶、首层全周落地橱窗与综合体塔楼。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/447977380, 坐标 120.16079E, 30.24614N, 主轴朝向 -87.9°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/447977380 (120.160789, 30.246145)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 4788,
+        "triangles": 3434,
+        "primitives": 13,
+        "textures": 31,
+        "bytes": 213412
+      }
+    },
+    {
+      "id": "lixing-luxury-plaza",
+      "name": "利星名品广场",
+      "nameEn": "Lixing Luxury Shopping Plaza",
+      "category": "commercial",
+      "file": "landmarks/lixing-luxury-plaza.glb",
+      "lon": 120.164194,
+      "lat": 30.230413,
+      "baseAltM": 22.07,
+      "yawDeg": -26.9,
+      "scale": 1.0,
+      "cutoutRadiusM": 72.0,
+      "replacesOsmIds": [
+        "451701547"
+      ],
+      "heightM": 32.0,
+      "description": "基于 OSM 实测基底 (181m×174m) 构建转角水晶圆柱玻璃中庭、椭球采光穹顶、首层全周落地橱窗与综合体塔楼。",
+      "descriptionEn": "OSM-calibrated (181m×174m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "利星名品广场",
+        "officialNameEn": "Lixing Luxury Shopping Plaza",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 30.7,
+        "architecturalHeightM": 32.0,
+        "floors": 8,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (181m×174m) 构建转角水晶圆柱玻璃中庭、椭球采光穹顶、首层全周落地橱窗与综合体塔楼。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/451701547, 坐标 120.16419E, 30.23041N, 主轴朝向 -26.9°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/451701547 (120.164194, 30.230413)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 4788,
+        "triangles": 3434,
+        "primitives": 13,
+        "textures": 31,
+        "bytes": 213408
+      }
+    },
+    {
+      "id": "yongjin-plaza",
+      "name": "涌金广场",
+      "nameEn": "Yongjin Plaza West Lake",
+      "category": "commercial",
+      "file": "landmarks/yongjin-plaza.glb",
+      "lon": 120.158619,
+      "lat": 30.249124,
+      "baseAltM": 23.09,
+      "yawDeg": -0.8,
+      "scale": 1.0,
+      "cutoutRadiusM": 72.0,
+      "replacesOsmIds": [
+        "447977372"
+      ],
+      "heightM": 32.0,
+      "description": "基于 OSM 实测基底 (134m×125m) 构建转角水晶圆柱玻璃中庭、椭球采光穹顶、首层全周落地橱窗与综合体塔楼。",
+      "descriptionEn": "OSM-calibrated (134m×125m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "涌金广场",
+        "officialNameEn": "Yongjin Plaza West Lake",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 30.7,
+        "architecturalHeightM": 32.0,
+        "floors": 8,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (134m×125m) 构建转角水晶圆柱玻璃中庭、椭球采光穹顶、首层全周落地橱窗与综合体塔楼。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/447977372, 坐标 120.15862E, 30.24912N, 主轴朝向 -0.8°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/447977372 (120.158619, 30.249124)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 4628,
+        "triangles": 3354,
+        "primitives": 13,
+        "textures": 31,
+        "bytes": 207300
+      }
+    },
+    {
+      "id": "grand-hyatt-hangzhou",
+      "name": "杭州君悦酒店",
+      "nameEn": "Grand Hyatt Hangzhou Lakeside",
+      "category": "commercial",
+      "file": "landmarks/grand-hyatt-hangzhou.glb",
+      "lon": 120.156986,
+      "lat": 30.257131,
+      "baseAltM": 16.85,
+      "yawDeg": -58.5,
+      "scale": 1.0,
+      "cutoutRadiusM": 72.0,
+      "replacesOsmIds": [
+        "28538110"
+      ],
+      "heightM": 52.0,
+      "description": "基于 OSM 实测基底 (138m×82m) 构建转角水晶圆柱玻璃中庭、椭球采光穹顶、首层全周落地橱窗与综合体塔楼。",
+      "descriptionEn": "OSM-calibrated (138m×82m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "杭州君悦酒店",
+        "officialNameEn": "Grand Hyatt Hangzhou Lakeside",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 49.9,
+        "architecturalHeightM": 52.0,
+        "floors": 13,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (138m×82m) 构建转角水晶圆柱玻璃中庭、椭球采光穹顶、首层全周落地橱窗与综合体塔楼。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/28538110, 坐标 120.15699E, 30.25713N, 主轴朝向 -58.5°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/28538110 (120.156986, 30.257131)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 6230,
+        "triangles": 4182,
+        "primitives": 14,
+        "textures": 35,
+        "bytes": 270280
+      }
+    },
+    {
+      "id": "westlake-times-square",
+      "name": "西湖时代广场",
+      "nameEn": "West Lake Times Square",
+      "category": "commercial",
+      "file": "landmarks/westlake-times-square.glb",
+      "lon": 120.156747,
+      "lat": 30.259942,
+      "baseAltM": 15.99,
+      "yawDeg": -62.2,
+      "scale": 1.0,
+      "cutoutRadiusM": 72.0,
+      "replacesOsmIds": [
+        "19208053"
+      ],
+      "heightM": 32.0,
+      "description": "基于 OSM 实测基底 (134m×100m) 构建转角水晶圆柱玻璃中庭、椭球采光穹顶、首层全周落地橱窗与综合体塔楼。",
+      "descriptionEn": "OSM-calibrated (134m×100m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "西湖时代广场",
+        "officialNameEn": "West Lake Times Square",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 30.7,
+        "architecturalHeightM": 32.0,
+        "floors": 8,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (134m×100m) 构建转角水晶圆柱玻璃中庭、椭球采光穹顶、首层全周落地橱窗与综合体塔楼。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/19208053, 坐标 120.15675E, 30.25994N, 主轴朝向 -62.2°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/19208053 (120.156747, 30.259942)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 4548,
+        "triangles": 3314,
+        "primitives": 13,
+        "textures": 31,
+        "bytes": 204300
+      }
+    },
+    {
+      "id": "hubin-in77-zone-a",
+      "name": "湖滨银泰in77 A区",
+      "nameEn": "Hubin Yintai in77 Zone A Luxury Courtyard",
+      "category": "commercial",
+      "file": "landmarks/hubin-in77-zone-a.glb",
+      "lon": 120.157691,
+      "lat": 30.255821,
+      "baseAltM": 14.7,
+      "yawDeg": -88.3,
+      "scale": 1.0,
+      "cutoutRadiusM": 66.0,
+      "replacesOsmIds": [
+        "109882469"
+      ],
+      "heightM": 32.0,
+      "description": "基于 OSM 实测基底 (106m×97m) 构建转角水晶圆柱玻璃中庭、椭球采光穹顶、首层全周落地橱窗与综合体塔楼。",
+      "descriptionEn": "OSM-calibrated (106m×97m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "湖滨银泰in77 A区",
+        "officialNameEn": "Hubin Yintai in77 Zone A Luxury Courtyard",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 30.7,
+        "architecturalHeightM": 32.0,
+        "floors": 8,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (106m×97m) 构建转角水晶圆柱玻璃中庭、椭球采光穹顶、首层全周落地橱窗与综合体塔楼。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/109882469, 坐标 120.15769E, 30.25582N, 主轴朝向 -88.3°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/109882469 (120.157691, 30.255821)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 4308,
+        "triangles": 3194,
+        "primitives": 12,
+        "textures": 28,
+        "bytes": 193628
+      }
+    },
+    {
+      "id": "hangzhou-jiebai-new-century",
+      "name": "解百新世纪",
+      "nameEn": "Hangzhou Jiebai New Century Shopping Complex",
+      "category": "commercial",
+      "file": "landmarks/hangzhou-jiebai-new-century.glb",
+      "lon": 120.161086,
+      "lat": 30.252071,
+      "baseAltM": 27.13,
+      "yawDeg": -88.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 63.3,
+      "replacesOsmIds": [
+        "432726134"
+      ],
+      "heightM": 32.0,
+      "description": "基于 OSM 实测基底 (109m×84m) 构建转角水晶圆柱玻璃中庭、椭球采光穹顶、首层全周落地橱窗与综合体塔楼。",
+      "descriptionEn": "OSM-calibrated (109m×84m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "解百新世纪",
+        "officialNameEn": "Hangzhou Jiebai New Century Shopping Complex",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 30.7,
+        "architecturalHeightM": 32.0,
+        "floors": 8,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (109m×84m) 构建转角水晶圆柱玻璃中庭、椭球采光穹顶、首层全周落地橱窗与综合体塔楼。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/432726134, 坐标 120.16109E, 30.25207N, 主轴朝向 -88.0°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/432726134 (120.161086, 30.252071)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 4148,
+        "triangles": 3114,
+        "primitives": 13,
+        "textures": 31,
+        "bytes": 189104
+      }
+    },
+    {
+      "id": "hu-qing-yu-tang",
+      "name": "胡庆余堂",
+      "nameEn": "Hu Qing Yu Tang Traditional Chinese Pharmacy Museum",
+      "category": "heritage",
+      "file": "landmarks/hu-qing-yu-tang.glb",
+      "lon": 120.163973,
+      "lat": 30.242111,
+      "baseAltM": 22.43,
+      "yawDeg": 6.1,
+      "scale": 1.0,
+      "cutoutRadiusM": 50.3,
+      "replacesOsmIds": [
+        "516415152"
+      ],
+      "heightM": 18.0,
+      "description": "基于 OSM 实测轮廓 (99m×46m) 精雕江南粉墙黛瓦重檐歇山院落、雕花木构廊柱、翘角飞檐与暖黄宫灯。",
+      "descriptionEn": "OSM-calibrated (99m×46m) Jiangnan white-wall & dark clay-tile courtyard pavilion with flying eaves, timber colonnade & warm lanterns.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "胡庆余堂",
+        "officialNameEn": "Hu Qing Yu Tang Traditional Chinese Pharmacy Museum",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 17.3,
+        "architecturalHeightM": 18.0,
+        "floors": 4,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测轮廓 (99m×46m) 精雕江南粉墙黛瓦重檐歇山院落、雕花木构廊柱、翘角飞檐与暖黄宫灯。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/516415152, 坐标 120.16397E, 30.24211N, 主轴朝向 6.1°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/516415152 (120.163973, 30.242111)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 8690,
+        "triangles": 6516,
+        "primitives": 11,
+        "textures": 26,
+        "bytes": 372340
+      }
+    },
+    {
+      "id": "hangzhou-museum-wushan",
+      "name": "杭州博物馆南馆",
+      "nameEn": "Hangzhou Museum South Hall (Wushan)",
+      "category": "heritage",
+      "file": "landmarks/hangzhou-museum-wushan.glb",
+      "lon": 120.161652,
+      "lat": 30.241248,
+      "baseAltM": 31.88,
+      "yawDeg": 17.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 40.3,
+      "replacesOsmIds": [
+        "61232073"
+      ],
+      "heightM": 24.0,
+      "description": "基于 OSM 实测轮廓 (68m×56m) 精雕江南粉墙黛瓦重檐歇山院落、雕花木构廊柱、翘角飞檐与暖黄宫灯。",
+      "descriptionEn": "OSM-calibrated (68m×56m) Jiangnan white-wall & dark clay-tile courtyard pavilion with flying eaves, timber colonnade & warm lanterns.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "杭州博物馆南馆",
+        "officialNameEn": "Hangzhou Museum South Hall (Wushan)",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 23.0,
+        "architecturalHeightM": 24.0,
+        "floors": 6,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测轮廓 (68m×56m) 精雕江南粉墙黛瓦重檐歇山院落、雕花木构廊柱、翘角飞檐与暖黄宫灯。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/61232073, 坐标 120.16165E, 30.24125N, 主轴朝向 17.0°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/61232073 (120.161652, 30.241248)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 8450,
+        "triangles": 6396,
+        "primitives": 11,
+        "textures": 26,
+        "bytes": 363276
+      }
+    },
+    {
+      "id": "china-finance-tax-museum",
+      "name": "中国财税博物馆",
+      "nameEn": "China Finance and Taxation Museum",
+      "category": "heritage",
+      "file": "landmarks/china-finance-tax-museum.glb",
+      "lon": 120.158871,
+      "lat": 30.24052,
+      "baseAltM": 25.57,
+      "yawDeg": -35.8,
+      "scale": 1.0,
+      "cutoutRadiusM": 69.4,
+      "replacesOsmIds": [
+        "450602855"
+      ],
+      "heightM": 24.0,
+      "description": "基于 OSM 实测轮廓 (123m×87m) 精雕江南粉墙黛瓦重檐歇山院落、雕花木构廊柱、翘角飞檐与暖黄宫灯。",
+      "descriptionEn": "OSM-calibrated (123m×87m) Jiangnan white-wall & dark clay-tile courtyard pavilion with flying eaves, timber colonnade & warm lanterns.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "中国财税博物馆",
+        "officialNameEn": "China Finance and Taxation Museum",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 23.0,
+        "architecturalHeightM": 24.0,
+        "floors": 6,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测轮廓 (123m×87m) 精雕江南粉墙黛瓦重檐歇山院落、雕花木构廊柱、翘角飞檐与暖黄宫灯。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/450602855, 坐标 120.15887E, 30.24052N, 主轴朝向 -35.8°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/450602855 (120.158871, 30.240520)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 9090,
+        "triangles": 6716,
+        "primitives": 11,
+        "textures": 26,
+        "bytes": 387620
+      }
+    },
+    {
+      "id": "zhejiang-shengli-theatre",
+      "name": "浙江胜利剧院",
+      "nameEn": "Zhejiang Shengli Historic Theatre",
+      "category": "civic",
+      "file": "landmarks/zhejiang-shengli-theatre.glb",
+      "lon": 120.158854,
+      "lat": 30.258335,
+      "baseAltM": 19.08,
+      "yawDeg": 2.3,
+      "scale": 1.0,
+      "cutoutRadiusM": 47.0,
+      "replacesOsmIds": [
+        "542775239"
+      ],
+      "heightM": 36.0,
+      "description": "基于 OSM 实测基底 (83m×59m) 构建双曲空间波浪大屋盖、倾斜 V 型钢结构柱廊与全透三维内凹玻璃幕墙大厅。",
+      "descriptionEn": "OSM-calibrated (83m×59m) double-curved spatial canopy hall with V-column colonnade & 3D recessed glass concourse.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "浙江胜利剧院",
+        "officialNameEn": "Zhejiang Shengli Historic Theatre",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 34.6,
+        "architecturalHeightM": 36.0,
+        "floors": 9,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (83m×59m) 构建双曲空间波浪大屋盖、倾斜 V 型钢结构柱廊与全透三维内凹玻璃幕墙大厅。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/542775239, 坐标 120.15885E, 30.25833N, 主轴朝向 2.3°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/542775239 (120.158854, 30.258335)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 4450,
+        "triangles": 3598,
+        "primitives": 11,
+        "textures": 24,
+        "bytes": 201256
+      }
+    },
+    {
+      "id": "pboc-hangzhou-central-branch",
+      "name": "中国人民银行 杭州中心支行",
+      "nameEn": "People's Bank of China Hangzhou Central Branch",
+      "category": "civic",
+      "file": "landmarks/pboc-hangzhou-central-branch.glb",
+      "lon": 120.158824,
+      "lat": 30.250481,
+      "baseAltM": 14.04,
+      "yawDeg": 1.8,
+      "scale": 1.0,
+      "cutoutRadiusM": 42.8,
+      "replacesOsmIds": [
+        "292989443"
+      ],
+      "heightM": 38.0,
+      "description": "基于 OSM 实测轮廓 (67m×65m) 构建学院陶砖与暖白石材腰线立面、六柱古典门廊及标志性钟楼塔冠。",
+      "descriptionEn": "OSM-calibrated (67m×65m) terracotta-brick & warm stone colonnade complex with classical portico & central tower.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "中国人民银行 杭州中心支行",
+        "officialNameEn": "People's Bank of China Hangzhou Central Branch",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 36.5,
+        "architecturalHeightM": 38.0,
+        "floors": 10,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测轮廓 (67m×65m) 构建学院陶砖与暖白石材腰线立面、六柱古典门廊及标志性钟楼塔冠。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/292989443, 坐标 120.15882E, 30.25048N, 主轴朝向 1.8°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/292989443 (120.158824, 30.250481)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 4785,
+        "triangles": 3130,
+        "primitives": 11,
+        "textures": 27,
+        "bytes": 206996
+      }
+    },
+    {
+      "id": "zhejiang-life-insurance-tower",
+      "name": "浙江人寿大厦",
+      "nameEn": "Zhejiang Life Insurance Tower",
+      "category": "tower",
+      "file": "landmarks/zhejiang-life-insurance-tower.glb",
+      "lon": 120.168684,
+      "lat": 30.24487,
+      "baseAltM": 21.95,
+      "yawDeg": 47.2,
+      "scale": 1.0,
+      "cutoutRadiusM": 42.9,
+      "replacesOsmIds": [
+        "371862374"
+      ],
+      "heightM": 86.0,
+      "description": "基于 OSM 实测基底 (69m×62m, 高 86m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+      "descriptionEn": "OSM-calibrated (69m×62m, 86m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "浙江人寿大厦",
+        "officialNameEn": "Zhejiang Life Insurance Tower",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 82.6,
+        "architecturalHeightM": 86.0,
+        "floors": 22,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (69m×62m, 高 86m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/371862374, 坐标 120.16868E, 30.24487N, 主轴朝向 47.2°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/371862374 (120.168684, 30.244870)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 8526,
+        "triangles": 5170,
+        "primitives": 14,
+        "textures": 31,
+        "bytes": 354748
+      }
+    },
+    {
+      "id": "dingan-mingdu-tower",
+      "name": "定安名都商务大厦",
+      "nameEn": "Ding'an Mingdu Commercial Mansion",
+      "category": "tower",
+      "file": "landmarks/dingan-mingdu-tower.glb",
+      "lon": 120.162842,
+      "lat": 30.247798,
+      "baseAltM": 21.16,
+      "yawDeg": 1.8,
+      "scale": 1.0,
+      "cutoutRadiusM": 69.2,
+      "replacesOsmIds": [
+        "447977378"
+      ],
+      "heightM": 78.0,
+      "description": "基于 OSM 实测基底 (284m×40m, 高 78m) 构建高空双层玻璃连廊双子总部塔楼、商业裙房与屋顶停机坪。",
+      "descriptionEn": "OSM-calibrated (284m×40m, 78m) twin high-rise towers linked by an elevated glazed skybridge & retail podium.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "定安名都商务大厦",
+        "officialNameEn": "Ding'an Mingdu Commercial Mansion",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 74.9,
+        "architecturalHeightM": 78.0,
+        "floors": 20,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (284m×40m, 高 78m) 构建高空双层玻璃连廊双子总部塔楼、商业裙房与屋顶停机坪。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/447977378, 坐标 120.16284E, 30.24780N, 主轴朝向 1.8°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/447977378 (120.162842, 30.247798)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 9152,
+        "triangles": 5510,
+        "primitives": 14,
+        "textures": 31,
+        "bytes": 378844
+      }
+    },
+    {
+      "id": "jintai-business-tower",
+      "name": "金泰商务大厦",
+      "nameEn": "Jintai Commercial Tower",
+      "category": "tower",
+      "file": "landmarks/jintai-business-tower.glb",
+      "lon": 120.168507,
+      "lat": 30.248728,
+      "baseAltM": 18.34,
+      "yawDeg": -88.5,
+      "scale": 1.0,
+      "cutoutRadiusM": 37.1,
+      "replacesOsmIds": [
+        "345570003"
+      ],
+      "heightM": 57.6,
+      "description": "基于 OSM 实测基底 (73m×34m, 高 58m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+      "descriptionEn": "OSM-calibrated (73m×34m, 58m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "金泰商务大厦",
+        "officialNameEn": "Jintai Commercial Tower",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 55.3,
+        "architecturalHeightM": 57.6,
+        "floors": 14,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (73m×34m, 高 58m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/345570003, 坐标 120.16851E, 30.24873N, 主轴朝向 -88.5°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/345570003 (120.168507, 30.248728)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 7094,
+        "triangles": 4364,
+        "primitives": 14,
+        "textures": 31,
+        "bytes": 299280
+      }
+    },
+    {
+      "id": "wahaha-hq-mansion",
+      "name": "娃哈哈大厦",
+      "nameEn": "Wahaha Headquarters Mansion",
+      "category": "tower",
+      "file": "landmarks/wahaha-hq-mansion.glb",
+      "lon": 120.164436,
+      "lat": 30.260037,
+      "baseAltM": 28.71,
+      "yawDeg": -85.2,
+      "scale": 1.0,
+      "cutoutRadiusM": 43.7,
+      "replacesOsmIds": [
+        "29992995"
+      ],
+      "heightM": 68.0,
+      "description": "基于 OSM 实测基底 (72m×62m, 高 68m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+      "descriptionEn": "OSM-calibrated (72m×62m, 68m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "娃哈哈大厦",
+        "officialNameEn": "Wahaha Headquarters Mansion",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 65.3,
+        "architecturalHeightM": 68.0,
+        "floors": 17,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (72m×62m, 高 68m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/29992995, 坐标 120.16444E, 30.26004N, 主轴朝向 -85.2°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/29992995 (120.164436, 30.260037)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 8002,
+        "triangles": 4716,
+        "primitives": 12,
+        "textures": 28,
+        "bytes": 330036
+      }
+    },
+    {
+      "id": "hangzhou-tower-501",
+      "name": "杭州大厦501",
+      "nameEn": "Hangzhou Tower 501 Urban Plaza",
+      "category": "commercial",
+      "file": "landmarks/hangzhou-tower-501.glb",
+      "lon": 120.199174,
+      "lat": 30.262075,
+      "baseAltM": 15.44,
+      "yawDeg": -88.9,
+      "scale": 1.0,
+      "cutoutRadiusM": 72.0,
+      "replacesOsmIds": [
+        "521469980"
+      ],
+      "heightM": 52.0,
+      "description": "基于 OSM 实测基底 (154m×65m) 构建转角水晶圆柱玻璃中庭、椭球采光穹顶、首层全周落地橱窗与综合体塔楼。",
+      "descriptionEn": "OSM-calibrated (154m×65m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "杭州大厦501",
+        "officialNameEn": "Hangzhou Tower 501 Urban Plaza",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 49.9,
+        "architecturalHeightM": 52.0,
+        "floors": 13,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (154m×65m) 构建转角水晶圆柱玻璃中庭、椭球采光穹顶、首层全周落地橱窗与综合体塔楼。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/521469980, 坐标 120.19917E, 30.26207N, 主轴朝向 -88.9°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/521469980 (120.199174, 30.262075)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 6150,
+        "triangles": 4142,
+        "primitives": 14,
+        "textures": 35,
+        "bytes": 267228
+      }
+    },
+    {
+      "id": "qingchun-yintai-mall",
+      "name": "银泰百货",
+      "nameEn": "Qingchun Yintai Department Store",
+      "category": "commercial",
+      "file": "landmarks/qingchun-yintai-mall.glb",
+      "lon": 120.200607,
+      "lat": 30.262468,
+      "baseAltM": 15.6,
+      "yawDeg": 1.2,
+      "scale": 1.0,
+      "cutoutRadiusM": 65.6,
+      "replacesOsmIds": [
+        "331855225"
+      ],
+      "heightM": 32.0,
+      "description": "基于 OSM 实测基底 (115m×84m) 构建转角水晶圆柱玻璃中庭、椭球采光穹顶、首层全周落地橱窗与综合体塔楼。",
+      "descriptionEn": "OSM-calibrated (115m×84m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "银泰百货",
+        "officialNameEn": "Qingchun Yintai Department Store",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 30.7,
+        "architecturalHeightM": 32.0,
+        "floors": 8,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (115m×84m) 构建转角水晶圆柱玻璃中庭、椭球采光穹顶、首层全周落地橱窗与综合体塔楼。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/331855225, 坐标 120.20061E, 30.26247N, 主轴朝向 1.2°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/331855225 (120.200607, 30.262468)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 4228,
+        "triangles": 3154,
+        "primitives": 12,
+        "textures": 28,
+        "bytes": 190608
+      }
+    },
+    {
+      "id": "jiutian-intl-plaza",
+      "name": "九天国际",
+      "nameEn": "Jiutian International Commercial Plaza",
+      "category": "commercial",
+      "file": "landmarks/jiutian-intl-plaza.glb",
+      "lon": 120.189959,
+      "lat": 30.245176,
+      "baseAltM": 13.0,
+      "yawDeg": 59.3,
+      "scale": 1.0,
+      "cutoutRadiusM": 72.0,
+      "replacesOsmIds": [
+        "546249454"
+      ],
+      "heightM": 32.0,
+      "description": "基于 OSM 实测基底 (184m×76m) 构建转角水晶圆柱玻璃中庭、椭球采光穹顶、首层全周落地橱窗与综合体塔楼。",
+      "descriptionEn": "OSM-calibrated (184m×76m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "九天国际",
+        "officialNameEn": "Jiutian International Commercial Plaza",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 30.7,
+        "architecturalHeightM": 32.0,
+        "floors": 8,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (184m×76m) 构建转角水晶圆柱玻璃中庭、椭球采光穹顶、首层全周落地橱窗与综合体塔楼。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/546249454, 坐标 120.18996E, 30.24518N, 主轴朝向 59.3°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/546249454 (120.189959, 30.245176)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 4468,
+        "triangles": 3274,
+        "primitives": 13,
+        "textures": 31,
+        "bytes": 201252
+      }
+    },
+    {
+      "id": "haiyun-intl-mansion",
+      "name": "海运国际大厦",
+      "nameEn": "Haiyun International Maritime Mansion",
+      "category": "tower",
+      "file": "landmarks/haiyun-intl-mansion.glb",
+      "lon": 120.171919,
+      "lat": 30.216575,
+      "baseAltM": 11.78,
+      "yawDeg": 27.4,
+      "scale": 1.0,
+      "cutoutRadiusM": 72.0,
+      "replacesOsmIds": [
+        "526835891"
+      ],
+      "heightM": 68.0,
+      "description": "基于 OSM 实测基底 (118m×105m, 高 68m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+      "descriptionEn": "OSM-calibrated (118m×105m, 68m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "海运国际大厦",
+        "officialNameEn": "Haiyun International Maritime Mansion",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 65.3,
+        "architecturalHeightM": 68.0,
+        "floors": 17,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (118m×105m, 高 68m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/526835891, 坐标 120.17192E, 30.21657N, 主轴朝向 27.4°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/526835891 (120.171919, 30.216575)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 7780,
+        "triangles": 4500,
+        "primitives": 12,
+        "textures": 28,
+        "bytes": 320336
+      }
+    },
+    {
+      "id": "chouyin-bank-tower",
+      "name": "稠银大厦",
+      "nameEn": "Chouzhou Bank Mansion",
+      "category": "tower",
+      "file": "landmarks/chouyin-bank-tower.glb",
+      "lon": 120.191044,
+      "lat": 30.232574,
+      "baseAltM": 14.11,
+      "yawDeg": -43.3,
+      "scale": 1.0,
+      "cutoutRadiusM": 67.8,
+      "replacesOsmIds": [
+        "530059138"
+      ],
+      "heightM": 68.0,
+      "description": "基于 OSM 实测基底 (132m×66m, 高 68m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+      "descriptionEn": "OSM-calibrated (132m×66m, 68m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "稠银大厦",
+        "officialNameEn": "Chouzhou Bank Mansion",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 65.3,
+        "architecturalHeightM": 68.0,
+        "floors": 17,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (132m×66m, 高 68m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/530059138, 坐标 120.19104E, 30.23257N, 主轴朝向 -43.3°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/530059138 (120.191044, 30.232574)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 7894,
+        "triangles": 4764,
+        "primitives": 12,
+        "textures": 28,
+        "bytes": 327172
+      }
+    },
+    {
+      "id": "xindongfang-mansion",
+      "name": "新东方大厦",
+      "nameEn": "Xindongfang Commercial Mansion",
+      "category": "tower",
+      "file": "landmarks/xindongfang-mansion.glb",
+      "lon": 120.175324,
+      "lat": 30.248448,
+      "baseAltM": 14.09,
+      "yawDeg": -89.1,
+      "scale": 1.0,
+      "cutoutRadiusM": 70.1,
+      "replacesOsmIds": [
+        "345740327"
+      ],
+      "heightM": 68.0,
+      "description": "基于 OSM 实测基底 (121m×92m, 高 68m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+      "descriptionEn": "OSM-calibrated (121m×92m, 68m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "新东方大厦",
+        "officialNameEn": "Xindongfang Commercial Mansion",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 65.3,
+        "architecturalHeightM": 68.0,
+        "floors": 17,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底 (121m×92m, 高 68m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/345740327, 坐标 120.17532E, 30.24845N, 主轴朝向 -89.1°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/345740327 (120.175324, 30.248448)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 8002,
+        "triangles": 4716,
+        "primitives": 12,
+        "textures": 28,
+        "bytes": 330008
+      }
+    },
+    {
+      "id": "hangzhou-chengtou-hq",
+      "name": "杭州城投大厦",
+      "nameEn": "Hangzhou Urban Construction Investment HQ",
+      "category": "office",
+      "file": "landmarks/hangzhou-chengtou-hq.glb",
+      "lon": 120.189598,
+      "lat": 30.232052,
+      "baseAltM": 11.58,
+      "yawDeg": 46.7,
+      "scale": 1.0,
+      "cutoutRadiusM": 57.9,
+      "replacesOsmIds": [
+        "1499552583"
+      ],
+      "heightM": 36.0,
+      "description": "基于 OSM 实测轮廓 (105m×70m) 构建深曜石铝板遮阳横百叶幕墙、中央下沉镜面水院与二层架空玻璃连廊。",
+      "descriptionEn": "OSM-calibrated (105m×70m) R&D courtyard HQ with anodized horizontal sun-louvers, sunken reflecting pool & aerial skybridge.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "杭州城投大厦",
+        "officialNameEn": "Hangzhou Urban Construction Investment HQ",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 34.6,
+        "architecturalHeightM": 36.0,
+        "floors": 9,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测轮廓 (105m×70m) 构建深曜石铝板遮阳横百叶幕墙、中央下沉镜面水院与二层架空玻璃连廊。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/1499552583, 坐标 120.18960E, 30.23205N, 主轴朝向 46.7°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/1499552583 (120.189598, 30.232052)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 8081,
+        "triangles": 4773,
+        "primitives": 11,
+        "textures": 20,
+        "bytes": 330728
+      }
+    },
+    {
+      "id": "shangcheng-civic-service-center",
+      "name": "杭州市上城区综合服务中心",
+      "nameEn": "Shangcheng District Integrated Civic Service Center",
+      "category": "civic",
+      "file": "landmarks/shangcheng-civic-service-center.glb",
+      "lon": 120.200487,
+      "lat": 30.259213,
+      "baseAltM": 15.82,
+      "yawDeg": -1.5,
+      "scale": 1.0,
+      "cutoutRadiusM": 56.6,
+      "replacesOsmIds": [
+        "627141519"
+      ],
+      "heightM": 38.0,
+      "description": "基于 OSM 实测轮廓 (104m×66m) 构建学院陶砖与暖白石材腰线立面、六柱古典门廊及标志性钟楼塔冠。",
+      "descriptionEn": "OSM-calibrated (104m×66m) terracotta-brick & warm stone colonnade complex with classical portico & central tower.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "杭州市上城区综合服务中心",
+        "officialNameEn": "Shangcheng District Integrated Civic Service Center",
+        "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+        "structuralHeightM": 36.5,
+        "architecturalHeightM": 38.0,
+        "floors": 10,
+        "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测轮廓 (104m×66m) 构建学院陶砖与暖白石材腰线立面、六柱古典门廊及标志性钟楼塔冠。",
+          "严格锚定 OpenStreetMap 实测建筑轮廓 (way/627141519, 坐标 120.20049E, 30.25921N, 主轴朝向 -1.5°)",
+          "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 Building Footprint way/627141519 (120.200487, 30.259213)",
+          "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+        ]
+      },
+      "stats": {
+        "vertices": 4332,
+        "triangles": 2836,
+        "primitives": 10,
+        "textures": 24,
+        "bytes": 187396
+      }
+    }
+  ]
+}

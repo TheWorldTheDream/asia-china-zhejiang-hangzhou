@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330102-hangzhou-golden-globe",
+  "slug": "hangzhou-golden-globe",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/shangcheng",
+  "adcode": "330102",
+  "name": "杭州国际会议中心“大金球”",
+  "nameEn": "Hangzhou International Conference Center (The Golden Globe)",
+  "category": "expo",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.209128,
+    "lat": 30.244855,
+    "baseAltM": 10.14,
+    "yawDeg": 52.0,
+    "cutoutRadiusM": 96.0,
+    "replacesOsmIds": [
+      "626838544",
+      "626838542",
+      "626838543",
+      "626838541"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "杭州国际会议中心（杭州洲际酒店 · 大金球）",
+    "officialNameEn": "Hangzhou International Conference Center & InterContinental Hangzhou",
+    "architect": "Carlos Ott (卡洛斯·奥特) + 同济大学建筑设计研究院",
+    "structuralHeightM": 101.0,
+    "architecturalHeightM": 104.0,
+    "floors": 19,
+    "structuralSystem": "下部两层弧形钢筋混凝土/钢骨会议裙房 + 上部 85m 直径钢结构球形空间网壳与金色 Low-E 幕墙",
+    "keyFeaturesVerified": [
+      "85m 直径正球体金色反光玻璃幕墙配全三维经纬向香槟金金属结构肋条与顶部采光天窗",
+      "底部 17.5m 高半圆弧形香槟金柱廊会议裙房及新月形镜面景观水池",
+      "与东北侧杭州大剧院“银色弯月”在实测 OSM 轴线上精准呼应构成“日月同辉”"
+    ],
+    "nightLighting": {
+      "signature": "85m 球体经纬向太阳金流光灯带 + 顶部天窗内透金光 + 弧形裙房金色柱廊洗墙暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "Carlos Ott Architects — Hangzhou International Conference Center Design Archive",
+      "OpenStreetMap 杭州市国际会议中心实测基底 (way/626838544)"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/hangzhou-golden-globe.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/hangzhou-golden-globe.glb",
+    "sha256": "32bcdc34a7cde5739384a6e6062f41e151c3b9260153e6b2da961bf2f136aa20",
+    "bytes": 994052,
+    "vertices": 22657,
+    "triangles": 21064,
+    "primitives": 12,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_glass_curtain_gold",
+      "mat_glass_clear_structural",
+      "mat_metal_champagne_bronze",
+      "mat_foliage_canopy_lush",
+      "hero_structural_dark_steel",
+      "hero_carved_ebony_wood",
+      "reflecting_water_mirror_pool",
+      "mat_led_accent_secondary",
+      "palace_lantern_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}

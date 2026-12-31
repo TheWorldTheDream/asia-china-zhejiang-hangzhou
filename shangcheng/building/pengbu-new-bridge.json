@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330102-pengbu-new-bridge",
+  "slug": "pengbu-new-bridge",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/shangcheng",
+  "adcode": "330102",
+  "name": "彭埠大桥（新钱江二桥“钱江彩虹”双层跨江钢桁梁桥）",
+  "nameEn": "New Pengbu Bridge (Qianjiang Rainbow Double-Deck Steel Arch-Truss Bridge)",
+  "category": "bridge",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.2384,
+    "lat": 30.2708,
+    "baseAltM": 4.15,
+    "yawDeg": 56.2,
+    "cutoutRadiusM": 0.0,
+    "replacesOsmIds": []
+  },
+  "architecturalAudit": {
+    "officialName": "杭州新彭埠大桥（新建钱江二桥 · 空港高架路与地铁19号线公轨合建桥）",
+    "officialNameEn": "New Pengbu Bridge (Qianjiang Second Bridge)",
+    "architect": "中铁大桥勘测设计院集团有限公司",
+    "structuralHeightM": 54.0,
+    "architecturalHeightM": 56.0,
+    "floors": 2,
+    "structuralSystem": "多跨连续刚性悬索加劲波浪形双层华伦式钢桁梁桥 + 水中流线型分水承台与双柱门式桥墩",
+    "keyFeaturesVerified": [
+      "上层高架八车道沥青桥面精确设定于海拔 24.0m，与跨江动态车流轨迹 100% 贴合贯通两岸",
+      "下层设地铁快线轨交箱梁与全透防风玻璃观江慢行廊道，主梁采用 72 节三维华伦式斜腹杆钢桁架",
+      "主河道上方耸立 6 跨连续起伏的“钱江潮”波浪形双肋钢桁拱及竖向吊杆，夜间呈现“钱江彩虹”流光"
+    ],
+    "nightLighting": {
+      "signature": "6 跨波浪钢拱肋暖金与青蓝交替“钱江彩虹”流光灯带 + 下层慢行廊冰蓝轮廓光 + 上层连续路灯链",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "中铁大桥院《杭州沪杭甬高速杭州市区段改建工程彭埠大桥“踏浪飞渡”公轨合建钢桁梁设计》"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/pengbu-new-bridge.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/pengbu-new-bridge.glb",
+    "sha256": "72feeb77bb828f7262034c9412b35b2a2d173272112aeb06d86d94d5fcc0b30a",
+    "bytes": 1275032,
+    "vertices": 32853,
+    "triangles": 17724,
+    "primitives": 8,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_asphalt_road_lanes",
+      "hero_structural_dark_steel",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}

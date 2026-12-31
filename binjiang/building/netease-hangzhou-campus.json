@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330108-netease-hangzhou-campus",
+  "slug": "netease-hangzhou-campus",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/binjiang",
+  "adcode": "330108",
+  "name": "网易杭州研发中心园区",
+  "nameEn": "NetEase Hangzhou R&D Center Campus",
+  "category": "campus",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.18638,
+    "lat": 30.18755,
+    "baseAltM": 10.48,
+    "yawDeg": 2.8,
+    "cutoutRadiusM": 116,
+    "replacesOsmIds": [
+      "602633112",
+      "602633113",
+      "602633114",
+      "602633116",
+      "602633117",
+      "628632916"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "网易杭州研发中心园区",
+    "officialNameEn": "NetEase Hangzhou R&D Center Campus",
+    "architect": "都市实践 (URBANUS) / 现代工业极简研发园区形制",
+    "structuralHeightM": 39.1,
+    "architecturalHeightM": 42.0,
+    "floors": 10,
+    "structuralSystem": "黑曜石深灰阳极氧化铝竖向格栅幕墙 + 交叉大跨度华伦桁架空中天桥 + 下沉水院台阶剧场",
+    "keyFeaturesVerified": [
+      "锚定网商路 599 号 OSM 研发楼群（602633112–602633117、628632916），与北侧阿里园区相距 490m 真实毗邻",
+      "四面深灰黑曜石竖向金属遮阳肋条结合两座跨水院对角交叉钢桁架玻璃空中长廊",
+      "檐口与天桥腹板内嵌标志性网易绯红与暖金线性夜景灯带"
+    ],
+    "nightLighting": {
+      "signature": "国际滨江岸联动天际线光冠 + 幕墙立面内透与功能光带 + 街道级门廊水院暖光照明",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap WGS84 实测坐标与基底轮廓 (120.186380E, 30.187550N, OSM IDs: 602633112,602633113,602633114,602633116)",
+      "杭州市高新区（滨江）城市设计导则与钱塘江南岸夜景照明总体规划"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/netease-hangzhou-campus.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/binjiang/landmarks/netease-hangzhou-campus.glb",
+    "sha256": "52c3284058b9bdc0c34f0887f234abb8ec67edac17010c3d1c616881b41b15bc",
+    "bytes": 614476,
+    "vertices": 21035,
+    "triangles": 12913,
+    "primitives": 12,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_granite_paving_plaza",
+      "mat_glass_curtain_charcoal",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_steel_structural_dark",
+      "mat_wood_timber_traditional",
+      "foliage_camphor_canopy",
+      "reflecting_water_mirror_pool",
+      "mat_led_accent_secondary",
+      "palace_luminaire_warm",
+      "netease_crimson_led"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}

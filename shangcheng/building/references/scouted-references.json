@@ -1,0 +1,2815 @@
+{
+  "schemaVersion": "theworld.building-references/v1",
+  "regionId": "asia/china/zhejiang/hangzhou/shangcheng",
+  "scoutedAt": "2026-12-31T13:38:12Z",
+  "landmarks": [
+    {
+      "id": "hangzhou-citizen-center",
+      "name": "杭州市民中心“天圆地方”",
+      "nameEn": "Hangzhou Citizen Center (Heaven Round, Earth Square)",
+      "lon": 120.205312,
+      "lat": 30.24891,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.248910&lng=120.205312&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.248910&mlon=120.205312#map=18/30.248910/120.205312",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.205312,
+            "camLat": 30.248141,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.204428,
+            "camLat": 30.24891,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.205312,
+            "camLat": 30.249679,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.206196,
+            "camLat": 30.24891,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "hangzhou-golden-globe",
+      "name": "杭州国际会议中心“大金球”",
+      "nameEn": "Hangzhou International Conference Center (The Golden Globe)",
+      "lon": 120.209128,
+      "lat": 30.244855,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.244855&lng=120.209128&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.244855&mlon=120.209128#map=18/30.244855/120.209128",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.209128,
+            "camLat": 30.244086,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.208244,
+            "camLat": 30.244855,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.209128,
+            "camLat": 30.245624,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.210012,
+            "camLat": 30.244855,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "hangzhou-grand-theatre",
+      "name": "杭州大剧院“银色弯月”",
+      "nameEn": "Hangzhou Grand Theatre (Silver Crescent Moon)",
+      "lon": 120.210811,
+      "lat": 30.246691,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.246691&lng=120.210811&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.246691&mlon=120.210811#map=18/30.246691/120.210811",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.210811,
+            "camLat": 30.245922,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.209927,
+            "camLat": 30.246691,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.210811,
+            "camLat": 30.24746,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.211695,
+            "camLat": 30.246691,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "raffles-city-twins",
+      "name": "杭州来福士中心双子扭转摩天塔",
+      "nameEn": "Raffles City Hangzhou Helical Twin Towers (250m)",
+      "lon": 120.208497,
+      "lat": 30.251073,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.251073&lng=120.208497&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.251073&mlon=120.208497#map=18/30.251073/120.208497",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.208497,
+            "camLat": 30.250304,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.207613,
+            "camLat": 30.251073,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.208497,
+            "camLat": 30.251842,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.209381,
+            "camLat": 30.251073,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "city-balcony-qiantang",
+      "name": "钱江新城“城市阳台”跨堤观景平台",
+      "nameEn": "Qianjiang New City Riverfront City Balcony",
+      "lon": 120.212091,
+      "lat": 30.244219,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.244219&lng=120.212091&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.244219&mlon=120.212091#map=18/30.244219/120.212091",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.212091,
+            "camLat": 30.24345,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.211207,
+            "camLat": 30.244219,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.212091,
+            "camLat": 30.244988,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.212975,
+            "camLat": 30.244219,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "hangzhou-east-station",
+      "name": "铁路杭州东站特大高铁枢纽",
+      "nameEn": "Hangzhou East High-Speed Railway Hub",
+      "lon": 120.207798,
+      "lat": 30.293109,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.293109&lng=120.207798&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.293109&mlon=120.207798#map=18/30.293109/120.207798",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.207798,
+            "camLat": 30.29234,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.206914,
+            "camLat": 30.293109,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.207798,
+            "camLat": 30.293878,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.208682,
+            "camLat": 30.293109,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "chenghuang-pavilion",
+      "name": "吴山城隍阁",
+      "nameEn": "Wushan Chenghuang Pavilion (City God Pavilion)",
+      "lon": 120.159932,
+      "lat": 30.238885,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.238885&lng=120.159932&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.238885&mlon=120.159932#map=18/30.238885/120.159932",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.159932,
+            "camLat": 30.238116,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.159048,
+            "camLat": 30.238885,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.159932,
+            "camLat": 30.239654,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.160816,
+            "camLat": 30.238885,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "pengbu-new-bridge",
+      "name": "彭埠大桥（新钱江二桥“钱江彩虹”双层跨江钢桁梁桥）",
+      "nameEn": "New Pengbu Bridge (Qianjiang Rainbow Double-Deck Steel Arch-Truss Bridge)",
+      "lon": 120.2395,
+      "lat": 30.261,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.261000&lng=120.239500&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.261000&mlon=120.239500#map=18/30.261000/120.239500",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.2395,
+            "camLat": 30.260231,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.238616,
+            "camLat": 30.261,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.2395,
+            "camLat": 30.261769,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.240384,
+            "camLat": 30.261,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "hangzhou-mixc-complex",
+      "name": "杭州华润万象城与悦府超高层综合体",
+      "nameEn": "Hangzhou MixC Flagship Mall & Yuefu Supertall Complex",
+      "lon": 120.210922,
+      "lat": 30.25455,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.254550&lng=120.210922&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.254550&mlon=120.210922#map=18/30.254550/120.210922",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.210922,
+            "camLat": 30.253781,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.210038,
+            "camLat": 30.25455,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.210922,
+            "camLat": 30.255319,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.211806,
+            "camLat": 30.25455,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "ffc-fortune-twins",
+      "name": "浙江财富金融中心 FFC 双子超塔",
+      "nameEn": "Zhejiang Fortune Financial Center (FFC 258m & 188m Twin Towers)",
+      "lon": 120.2058,
+      "lat": 30.244415,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.244415&lng=120.205800&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.244415&mlon=120.205800#map=18/30.244415/120.205800",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.2058,
+            "camLat": 30.243646,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.204916,
+            "camLat": 30.244415,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.2058,
+            "camLat": 30.245184,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.206684,
+            "camLat": 30.244415,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "hubin-in77-pavilion",
+      "name": "西湖湖滨银泰 in77 旗舰街区与悬挑全玻璃艺术馆",
+      "nameEn": "West Lake Hubin Yintai in77 Courtyard Blocks & Cantilevered Glass Pavilion",
+      "lon": 120.15954,
+      "lat": 30.253508,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.253508&lng=120.159540&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.253508&mlon=120.159540#map=18/30.253508/120.159540",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.15954,
+            "camLat": 30.252739,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.158656,
+            "camLat": 30.253508,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.15954,
+            "camLat": 30.254277,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.160424,
+            "camLat": 30.253508,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "southern-song-drum-tower",
+      "name": "南宋御街鼓楼城门与清河坊牌坊古街",
+      "nameEn": "Southern Song Imperial Street Drum Tower Gate & Qinghefang Paifang",
+      "lon": 120.166731,
+      "lat": 30.240341,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.240341&lng=120.166731&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.240341&mlon=120.166731#map=18/30.240341/120.166731",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.166731,
+            "camLat": 30.239572,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.165847,
+            "camLat": 30.240341,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.166731,
+            "camLat": 30.24111,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.167615,
+            "camLat": 30.240341,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "hangzhou-lvfa-center",
+      "name": "杭州绿发中心",
+      "nameEn": "Hangzhou Lvfa Center Supertall (280m)",
+      "lon": 120.209055,
+      "lat": 30.252695,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.252695&lng=120.209055&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.252695&mlon=120.209055#map=18/30.252695/120.209055",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.209055,
+            "camLat": 30.251926,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.208171,
+            "camLat": 30.252695,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.209055,
+            "camLat": 30.253464,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.209939,
+            "camLat": 30.252695,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "udc-times-plaza",
+      "name": "UDC时代大厦",
+      "nameEn": "UDC Times Twin Towers (220m)",
+      "lon": 120.211449,
+      "lat": 30.248597,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.248597&lng=120.211449&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.248597&mlon=120.211449#map=18/30.248597/120.211449",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.211449,
+            "camLat": 30.247828,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.210565,
+            "camLat": 30.248597,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.211449,
+            "camLat": 30.249366,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.212333,
+            "camLat": 30.248597,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "songdu-tower",
+      "name": "宋都大厦",
+      "nameEn": "Songdu Headquarters Tower (240m)",
+      "lon": 120.215145,
+      "lat": 30.257457,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.257457&lng=120.215145&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.257457&mlon=120.215145#map=18/30.257457/120.215145",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.215145,
+            "camLat": 30.256688,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.214261,
+            "camLat": 30.257457,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.215145,
+            "camLat": 30.258226,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.216029,
+            "camLat": 30.257457,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "hongcheng-intl-tower",
+      "name": "宏程国际大厦",
+      "nameEn": "Hongcheng International Tower (200m)",
+      "lon": 120.212464,
+      "lat": 30.249118,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.249118&lng=120.212464&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.249118&mlon=120.212464#map=18/30.249118/120.212464",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.212464,
+            "camLat": 30.248349,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.21158,
+            "camLat": 30.249118,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.212464,
+            "camLat": 30.249887,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.213348,
+            "camLat": 30.249118,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "zhejiang-guomao-hq",
+      "name": "浙江国贸商业金融总部大楼",
+      "nameEn": "Zhejiang International Trade & Finance HQ (220m)",
+      "lon": 120.204791,
+      "lat": 30.243192,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.243192&lng=120.204791&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.243192&mlon=120.204791#map=18/30.243192/120.204791",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.204791,
+            "camLat": 30.242423,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.203907,
+            "camLat": 30.243192,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.204791,
+            "camLat": 30.243961,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.205675,
+            "camLat": 30.243192,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "qianjiang-intl-times",
+      "name": "钱江国际时代广场",
+      "nameEn": "Qianjiang International Times Square (220m)",
+      "lon": 120.202068,
+      "lat": 30.242772,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.242772&lng=120.202068&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.242772&mlon=120.202068#map=18/30.242772/120.202068",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.202068,
+            "camLat": 30.242003,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.201184,
+            "camLat": 30.242772,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.202068,
+            "camLat": 30.243541,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.202952,
+            "camLat": 30.242772,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "oceanwide-intl-center",
+      "name": "泛海国际中心",
+      "nameEn": "Oceanwide International Center (200m)",
+      "lon": 120.20764,
+      "lat": 30.242626,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.242626&lng=120.207640&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.242626&mlon=120.207640#map=18/30.242626/120.207640",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.20764,
+            "camLat": 30.241857,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.206756,
+            "camLat": 30.242626,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.20764,
+            "camLat": 30.243395,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.208524,
+            "camLat": 30.242626,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "huacheng-intl-tower",
+      "name": "华成国际发展大厦",
+      "nameEn": "Huacheng International Development Tower (180m)",
+      "lon": 120.20322,
+      "lat": 30.244165,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.244165&lng=120.203220&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.244165&mlon=120.203220#map=18/30.244165/120.203220",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.20322,
+            "camLat": 30.243396,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.202336,
+            "camLat": 30.244165,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.20322,
+            "camLat": 30.244934,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.204104,
+            "camLat": 30.244165,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "oriental-runyuan-tower",
+      "name": "东方润园",
+      "nameEn": "Oriental Runyuan Riverfront High-Rise (220m)",
+      "lon": 120.217482,
+      "lat": 30.255224,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.255224&lng=120.217482&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.255224&mlon=120.217482#map=18/30.255224/120.217482",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.217482,
+            "camLat": 30.254455,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.216598,
+            "camLat": 30.255224,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.217482,
+            "camLat": 30.255993,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.218366,
+            "camLat": 30.255224,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "liyou-business-plaza",
+      "name": "利有商务大厦",
+      "nameEn": "Liyou Commercial Plaza (120m)",
+      "lon": 120.202576,
+      "lat": 30.246417,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.246417&lng=120.202576&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.246417&mlon=120.202576#map=18/30.246417/120.202576",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.202576,
+            "camLat": 30.245648,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.201692,
+            "camLat": 30.246417,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.202576,
+            "camLat": 30.247186,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.20346,
+            "camLat": 30.246417,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "zunbao-gold-tower",
+      "name": "尊宝大厦金尊",
+      "nameEn": "Zunbao Mansion Gold Tower",
+      "lon": 120.203039,
+      "lat": 30.240808,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.240808&lng=120.203039&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.240808&mlon=120.203039#map=18/30.240808/120.203039",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.203039,
+            "camLat": 30.240039,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.202155,
+            "camLat": 30.240808,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.203039,
+            "camLat": 30.241577,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.203923,
+            "camLat": 30.240808,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "zunbao-silver-tower",
+      "name": "尊宝大厦银尊",
+      "nameEn": "Zunbao Mansion Silver Tower",
+      "lon": 120.203408,
+      "lat": 30.241659,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.241659&lng=120.203408&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.241659&mlon=120.203408#map=18/30.241659/120.203408",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.203408,
+            "camLat": 30.24089,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.202524,
+            "camLat": 30.241659,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.203408,
+            "camLat": 30.242428,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.204292,
+            "camLat": 30.241659,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "zhongtian-guokai-tower",
+      "name": "中天国开大厦",
+      "nameEn": "Zhongtian Guokai Financial Tower",
+      "lon": 120.20463,
+      "lat": 30.240849,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.240849&lng=120.204630&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.240849&mlon=120.204630#map=18/30.240849/120.204630",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.20463,
+            "camLat": 30.24008,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.203746,
+            "camLat": 30.240849,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.20463,
+            "camLat": 30.241618,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.205514,
+            "camLat": 30.240849,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "gt-land-jumeirah-plaza",
+      "name": "高德置地广场",
+      "nameEn": "GT Land Plaza Hangzhou",
+      "lon": 120.203715,
+      "lat": 30.245826,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.245826&lng=120.203715&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.245826&mlon=120.203715#map=18/30.245826/120.203715",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.203715,
+            "camLat": 30.245057,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.202831,
+            "camLat": 30.245826,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.203715,
+            "camLat": 30.246595,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.204599,
+            "camLat": 30.245826,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "dikai-city-star",
+      "name": "迪凯·城星国际",
+      "nameEn": "Dikai City Star International",
+      "lon": 120.202116,
+      "lat": 30.243991,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.243991&lng=120.202116&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.243991&mlon=120.202116#map=18/30.243991/120.202116",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.202116,
+            "camLat": 30.243222,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.201232,
+            "camLat": 30.243991,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.202116,
+            "camLat": 30.24476,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.203,
+            "camLat": 30.243991,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "qiantang-aviation-tower",
+      "name": "钱塘航空大厦",
+      "nameEn": "Qiantang Aviation Mansion",
+      "lon": 120.204082,
+      "lat": 30.239876,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.239876&lng=120.204082&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.239876&mlon=120.204082#map=18/30.239876/120.204082",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.204082,
+            "camLat": 30.239107,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.203198,
+            "camLat": 30.239876,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.204082,
+            "camLat": 30.240645,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.204966,
+            "camLat": 30.239876,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "minsheng-financial-center",
+      "name": "民生金融中心",
+      "nameEn": "Minsheng Financial Center",
+      "lon": 120.206648,
+      "lat": 30.239572,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.239572&lng=120.206648&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.239572&mlon=120.206648#map=18/30.239572/120.206648",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.206648,
+            "camLat": 30.238803,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.205764,
+            "camLat": 30.239572,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.206648,
+            "camLat": 30.240341,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.207532,
+            "camLat": 30.239572,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "world-packaging-center",
+      "name": "世包国际中心",
+      "nameEn": "World Packaging International Center",
+      "lon": 120.202248,
+      "lat": 30.239938,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.239938&lng=120.202248&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.239938&mlon=120.202248#map=18/30.239938/120.202248",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.202248,
+            "camLat": 30.239169,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.201364,
+            "camLat": 30.239938,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.202248,
+            "camLat": 30.240707,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.203132,
+            "camLat": 30.239938,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "zhejiang-rcu-bank-hq",
+      "name": "浙江农商联合银行大楼",
+      "nameEn": "Zhejiang Rural Commercial United Bank HQ",
+      "lon": 120.19689,
+      "lat": 30.252099,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.252099&lng=120.196890&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.252099&mlon=120.196890#map=18/30.252099/120.196890",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.19689,
+            "camLat": 30.25133,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.196006,
+            "camLat": 30.252099,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.19689,
+            "camLat": 30.252868,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.197774,
+            "camLat": 30.252099,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "taihe-mansion",
+      "name": "泰和大厦",
+      "nameEn": "Taihe Mansion High-Rise",
+      "lon": 120.198069,
+      "lat": 30.251958,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.251958&lng=120.198069&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.251958&mlon=120.198069#map=18/30.251958/120.198069",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.198069,
+            "camLat": 30.251189,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.197185,
+            "camLat": 30.251958,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.198069,
+            "camLat": 30.252727,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.198953,
+            "camLat": 30.251958,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "zhejiang-civil-rehab-center",
+      "name": "浙江民政康复中心",
+      "nameEn": "Zhejiang Civil Rehabilitation Medical Center",
+      "lon": 120.197071,
+      "lat": 30.244703,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.244703&lng=120.197071&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.244703&mlon=120.197071#map=18/30.244703/120.197071",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.197071,
+            "camLat": 30.243934,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.196187,
+            "camLat": 30.244703,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.197071,
+            "camLat": 30.245472,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.197955,
+            "camLat": 30.244703,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "hangzhou-chengzhan-station",
+      "name": "杭州站",
+      "nameEn": "Hangzhou Railway Station (Chengzhan Hub)",
+      "lon": 120.177753,
+      "lat": 30.246153,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.246153&lng=120.177753&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.246153&mlon=120.177753#map=18/30.246153/120.177753",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.177753,
+            "camLat": 30.245384,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.176869,
+            "camLat": 30.246153,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.177753,
+            "camLat": 30.246922,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.178637,
+            "camLat": 30.246153,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "east-station-east-plaza",
+      "name": "火车东站（东广场）",
+      "nameEn": "Hangzhou East Station East Concourse Plaza",
+      "lon": 120.211826,
+      "lat": 30.296291,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.296291&lng=120.211826&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.296291&mlon=120.211826#map=18/30.296291/120.211826",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.211826,
+            "camLat": 30.295522,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.210942,
+            "camLat": 30.296291,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.211826,
+            "camLat": 30.29706,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.21271,
+            "camLat": 30.296291,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "east-station-city-air-terminal",
+      "name": "杭州萧山国际机场火车东站航站楼",
+      "nameEn": "Hangzhou East Station City Air Terminal",
+      "lon": 120.210163,
+      "lat": 30.296593,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.296593&lng=120.210163&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.296593&mlon=120.210163#map=18/30.296593/120.210163",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.210163,
+            "camLat": 30.295824,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.209279,
+            "camLat": 30.296593,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.210163,
+            "camLat": 30.297362,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.211047,
+            "camLat": 30.296593,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "east-hub-tourist-center",
+      "name": "旅游集散中心",
+      "nameEn": "Hangzhou East Hub Tourist Dispatch Center",
+      "lon": 120.204183,
+      "lat": 30.293626,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.293626&lng=120.204183&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.293626&mlon=120.204183#map=18/30.293626/120.204183",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.204183,
+            "camLat": 30.292857,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.203299,
+            "camLat": 30.293626,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.204183,
+            "camLat": 30.294395,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.205067,
+            "camLat": 30.293626,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "hangzhou-metro-occ2",
+      "name": "杭州地铁第二控制中心（OCC）",
+      "nameEn": "Hangzhou Metro 2nd Operations Control Center (OCC)",
+      "lon": 120.244147,
+      "lat": 30.307017,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.307017&lng=120.244147&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.307017&mlon=120.244147#map=18/30.307017/120.244147",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.244147,
+            "camLat": 30.306248,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.243263,
+            "camLat": 30.307017,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.244147,
+            "camLat": 30.307786,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.245031,
+            "camLat": 30.307017,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "jianghemei-ocean-plaza",
+      "name": "江和美海洋生活广场",
+      "nameEn": "Jianghemei Ocean Park Lifestyle Plaza",
+      "lon": 120.222983,
+      "lat": 30.270957,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.270957&lng=120.222983&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.270957&mlon=120.222983#map=18/30.270957/120.222983",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.222983,
+            "camLat": 30.270188,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.222099,
+            "camLat": 30.270957,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.222983,
+            "camLat": 30.271726,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.223867,
+            "camLat": 30.270957,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "zju-second-hospital",
+      "name": "浙江大学医学院附属第二医院",
+      "nameEn": "ZJU School of Medicine 2nd Affiliated Hospital",
+      "lon": 120.172622,
+      "lat": 30.253331,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.253331&lng=120.172622&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.253331&mlon=120.172622#map=18/30.253331/120.172622",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.172622,
+            "camLat": 30.252562,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.171738,
+            "camLat": 30.253331,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.172622,
+            "camLat": 30.2541,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.173506,
+            "camLat": 30.253331,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "zju-first-hospital-research",
+      "name": "浙江省第一医院教学科研中心",
+      "nameEn": "ZJU 1st Affiliated Hospital Teaching & Research Center",
+      "lon": 120.180609,
+      "lat": 30.258192,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.258192&lng=120.180609&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.258192&mlon=120.180609#map=18/30.258192/120.180609",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.180609,
+            "camLat": 30.257423,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.179725,
+            "camLat": 30.258192,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.180609,
+            "camLat": 30.258961,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.181493,
+            "camLat": 30.258192,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "hangzhou-first-peoples-hospital",
+      "name": "杭州市第一人民医院教学楼",
+      "nameEn": "Hangzhou First People's Hospital",
+      "lon": 120.160917,
+      "lat": 30.25672,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.256720&lng=120.160917&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.256720&mlon=120.160917#map=18/30.256720/120.160917",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.160917,
+            "camLat": 30.255951,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.160033,
+            "camLat": 30.25672,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.160917,
+            "camLat": 30.257489,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.161801,
+            "camLat": 30.25672,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "hangzhou-womens-hospital",
+      "name": "杭州市妇产科医院",
+      "nameEn": "Hangzhou Women's & Obstetrics Hospital",
+      "lon": 120.193009,
+      "lat": 30.230939,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.230939&lng=120.193009&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.230939&mlon=120.193009#map=18/30.230939/120.193009",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.193009,
+            "camLat": 30.23017,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.192125,
+            "camLat": 30.230939,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.193009,
+            "camLat": 30.231708,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.193893,
+            "camLat": 30.230939,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "hangzhou-third-hospital",
+      "name": "杭州市第三人民医院急诊楼&住院部",
+      "nameEn": "Hangzhou Third People's Hospital Inpatient Complex",
+      "lon": 120.172421,
+      "lat": 30.248713,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.248713&lng=120.172421&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.248713&mlon=120.172421#map=18/30.248713/120.172421",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.172421,
+            "camLat": 30.247944,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.171537,
+            "camLat": 30.248713,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.172421,
+            "camLat": 30.249482,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.173305,
+            "camLat": 30.248713,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "hangzhou-public-library",
+      "name": "杭州市图书馆（市民中心J座）",
+      "nameEn": "Hangzhou Public Library (Citizen Center Hall J)",
+      "lon": 120.203758,
+      "lat": 30.248914,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.248914&lng=120.203758&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.248914&mlon=120.203758#map=18/30.248914/120.203758",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.203758,
+            "camLat": 30.248145,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.202874,
+            "camLat": 30.248914,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.203758,
+            "camLat": 30.249683,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.204642,
+            "camLat": 30.248914,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "hangzhou-youth-dev-center",
+      "name": "杭州青少年发展中心（K座）",
+      "nameEn": "Hangzhou Youth Development Center (Hall K)",
+      "lon": 120.205056,
+      "lat": 30.250379,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.250379&lng=120.205056&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.250379&mlon=120.205056#map=18/30.250379/120.205056",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.205056,
+            "camLat": 30.24961,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.204172,
+            "camLat": 30.250379,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.205056,
+            "camLat": 30.251148,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.20594,
+            "camLat": 30.250379,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "hangzhou-grand-mosque",
+      "name": "杭州清真寺",
+      "nameEn": "Hangzhou Grand Mosque",
+      "lon": 120.215708,
+      "lat": 30.276571,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.276571&lng=120.215708&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.276571&mlon=120.215708#map=18/30.276571/120.215708",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.215708,
+            "camLat": 30.275802,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.214824,
+            "camLat": 30.276571,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.215708,
+            "camLat": 30.27734,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.216592,
+            "camLat": 30.276571,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "shangcheng-sports-center",
+      "name": "上城体育中心",
+      "nameEn": "Shangcheng District Sports Center Arena",
+      "lon": 120.219654,
+      "lat": 30.259424,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.259424&lng=120.219654&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.259424&mlon=120.219654#map=18/30.259424/120.219654",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.219654,
+            "camLat": 30.258655,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.21877,
+            "camLat": 30.259424,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.219654,
+            "camLat": 30.260193,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.220538,
+            "camLat": 30.259424,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "westlake-yintai-mall",
+      "name": "西湖银泰",
+      "nameEn": "West Lake Yintai Lifestyle Mall",
+      "lon": 120.160789,
+      "lat": 30.246145,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.246145&lng=120.160789&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.246145&mlon=120.160789#map=18/30.246145/120.160789",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.160789,
+            "camLat": 30.245376,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.159905,
+            "camLat": 30.246145,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.160789,
+            "camLat": 30.246914,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.161673,
+            "camLat": 30.246145,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "lixing-luxury-plaza",
+      "name": "利星名品广场",
+      "nameEn": "Lixing Luxury Shopping Plaza",
+      "lon": 120.164194,
+      "lat": 30.230413,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.230413&lng=120.164194&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.230413&mlon=120.164194#map=18/30.230413/120.164194",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.164194,
+            "camLat": 30.229644,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.16331,
+            "camLat": 30.230413,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.164194,
+            "camLat": 30.231182,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.165078,
+            "camLat": 30.230413,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "yongjin-plaza",
+      "name": "涌金广场",
+      "nameEn": "Yongjin Plaza West Lake",
+      "lon": 120.158619,
+      "lat": 30.249124,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.249124&lng=120.158619&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.249124&mlon=120.158619#map=18/30.249124/120.158619",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.158619,
+            "camLat": 30.248355,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.157735,
+            "camLat": 30.249124,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.158619,
+            "camLat": 30.249893,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.159503,
+            "camLat": 30.249124,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "grand-hyatt-hangzhou",
+      "name": "杭州君悦酒店",
+      "nameEn": "Grand Hyatt Hangzhou Lakeside",
+      "lon": 120.156986,
+      "lat": 30.257131,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.257131&lng=120.156986&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.257131&mlon=120.156986#map=18/30.257131/120.156986",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.156986,
+            "camLat": 30.256362,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.156102,
+            "camLat": 30.257131,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.156986,
+            "camLat": 30.2579,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.15787,
+            "camLat": 30.257131,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "westlake-times-square",
+      "name": "西湖时代广场",
+      "nameEn": "West Lake Times Square",
+      "lon": 120.156747,
+      "lat": 30.259942,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.259942&lng=120.156747&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.259942&mlon=120.156747#map=18/30.259942/120.156747",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.156747,
+            "camLat": 30.259173,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.155863,
+            "camLat": 30.259942,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.156747,
+            "camLat": 30.260711,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.157631,
+            "camLat": 30.259942,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "hubin-in77-zone-a",
+      "name": "湖滨银泰in77 A区",
+      "nameEn": "Hubin Yintai in77 Zone A Luxury Courtyard",
+      "lon": 120.157691,
+      "lat": 30.255821,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.255821&lng=120.157691&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.255821&mlon=120.157691#map=18/30.255821/120.157691",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.157691,
+            "camLat": 30.255052,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.156807,
+            "camLat": 30.255821,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.157691,
+            "camLat": 30.25659,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.158575,
+            "camLat": 30.255821,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "hangzhou-jiebai-new-century",
+      "name": "解百新世纪",
+      "nameEn": "Hangzhou Jiebai New Century Shopping Complex",
+      "lon": 120.161086,
+      "lat": 30.252071,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.252071&lng=120.161086&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.252071&mlon=120.161086#map=18/30.252071/120.161086",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.161086,
+            "camLat": 30.251302,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.160202,
+            "camLat": 30.252071,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.161086,
+            "camLat": 30.25284,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.16197,
+            "camLat": 30.252071,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "hu-qing-yu-tang",
+      "name": "胡庆余堂",
+      "nameEn": "Hu Qing Yu Tang Traditional Chinese Pharmacy Museum",
+      "lon": 120.163973,
+      "lat": 30.242111,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.242111&lng=120.163973&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.242111&mlon=120.163973#map=18/30.242111/120.163973",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.163973,
+            "camLat": 30.241342,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.163089,
+            "camLat": 30.242111,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.163973,
+            "camLat": 30.24288,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.164857,
+            "camLat": 30.242111,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "hangzhou-museum-wushan",
+      "name": "杭州博物馆南馆",
+      "nameEn": "Hangzhou Museum South Hall (Wushan)",
+      "lon": 120.161652,
+      "lat": 30.241248,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.241248&lng=120.161652&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.241248&mlon=120.161652#map=18/30.241248/120.161652",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.161652,
+            "camLat": 30.240479,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.160768,
+            "camLat": 30.241248,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.161652,
+            "camLat": 30.242017,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.162536,
+            "camLat": 30.241248,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "china-finance-tax-museum",
+      "name": "中国财税博物馆",
+      "nameEn": "China Finance and Taxation Museum",
+      "lon": 120.158871,
+      "lat": 30.24052,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.240520&lng=120.158871&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.240520&mlon=120.158871#map=18/30.240520/120.158871",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.158871,
+            "camLat": 30.239751,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.157987,
+            "camLat": 30.24052,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.158871,
+            "camLat": 30.241289,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.159755,
+            "camLat": 30.24052,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "zhejiang-shengli-theatre",
+      "name": "浙江胜利剧院",
+      "nameEn": "Zhejiang Shengli Historic Theatre",
+      "lon": 120.158854,
+      "lat": 30.258335,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.258335&lng=120.158854&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.258335&mlon=120.158854#map=18/30.258335/120.158854",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.158854,
+            "camLat": 30.257566,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.15797,
+            "camLat": 30.258335,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.158854,
+            "camLat": 30.259104,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.159738,
+            "camLat": 30.258335,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "pboc-hangzhou-central-branch",
+      "name": "中国人民银行 杭州中心支行",
+      "nameEn": "People's Bank of China Hangzhou Central Branch",
+      "lon": 120.158824,
+      "lat": 30.250481,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.250481&lng=120.158824&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.250481&mlon=120.158824#map=18/30.250481/120.158824",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.158824,
+            "camLat": 30.249712,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.15794,
+            "camLat": 30.250481,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.158824,
+            "camLat": 30.25125,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.159708,
+            "camLat": 30.250481,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "zhejiang-life-insurance-tower",
+      "name": "浙江人寿大厦",
+      "nameEn": "Zhejiang Life Insurance Tower",
+      "lon": 120.168684,
+      "lat": 30.24487,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.244870&lng=120.168684&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.244870&mlon=120.168684#map=18/30.244870/120.168684",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.168684,
+            "camLat": 30.244101,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.1678,
+            "camLat": 30.24487,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.168684,
+            "camLat": 30.245639,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.169568,
+            "camLat": 30.24487,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "dingan-mingdu-tower",
+      "name": "定安名都商务大厦",
+      "nameEn": "Ding'an Mingdu Commercial Mansion",
+      "lon": 120.162842,
+      "lat": 30.247798,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.247798&lng=120.162842&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.247798&mlon=120.162842#map=18/30.247798/120.162842",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.162842,
+            "camLat": 30.247029,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.161958,
+            "camLat": 30.247798,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.162842,
+            "camLat": 30.248567,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.163726,
+            "camLat": 30.247798,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "jintai-business-tower",
+      "name": "金泰商务大厦",
+      "nameEn": "Jintai Commercial Tower",
+      "lon": 120.168507,
+      "lat": 30.248728,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.248728&lng=120.168507&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.248728&mlon=120.168507#map=18/30.248728/120.168507",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.168507,
+            "camLat": 30.247959,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.167623,
+            "camLat": 30.248728,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.168507,
+            "camLat": 30.249497,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.169391,
+            "camLat": 30.248728,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "wahaha-hq-mansion",
+      "name": "娃哈哈大厦",
+      "nameEn": "Wahaha Headquarters Mansion",
+      "lon": 120.164436,
+      "lat": 30.260037,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.260037&lng=120.164436&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.260037&mlon=120.164436#map=18/30.260037/120.164436",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.164436,
+            "camLat": 30.259268,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.163552,
+            "camLat": 30.260037,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.164436,
+            "camLat": 30.260806,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.16532,
+            "camLat": 30.260037,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "hangzhou-tower-501",
+      "name": "杭州大厦501",
+      "nameEn": "Hangzhou Tower 501 Urban Plaza",
+      "lon": 120.199174,
+      "lat": 30.262075,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.262075&lng=120.199174&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.262075&mlon=120.199174#map=18/30.262075/120.199174",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.199174,
+            "camLat": 30.261306,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.19829,
+            "camLat": 30.262075,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.199174,
+            "camLat": 30.262844,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.200058,
+            "camLat": 30.262075,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "qingchun-yintai-mall",
+      "name": "银泰百货",
+      "nameEn": "Qingchun Yintai Department Store",
+      "lon": 120.200607,
+      "lat": 30.262468,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.262468&lng=120.200607&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.262468&mlon=120.200607#map=18/30.262468/120.200607",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.200607,
+            "camLat": 30.261699,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.199723,
+            "camLat": 30.262468,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.200607,
+            "camLat": 30.263237,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.201491,
+            "camLat": 30.262468,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "jiutian-intl-plaza",
+      "name": "九天国际",
+      "nameEn": "Jiutian International Commercial Plaza",
+      "lon": 120.189959,
+      "lat": 30.245176,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.245176&lng=120.189959&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.245176&mlon=120.189959#map=18/30.245176/120.189959",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.189959,
+            "camLat": 30.244407,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.189075,
+            "camLat": 30.245176,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.189959,
+            "camLat": 30.245945,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.190843,
+            "camLat": 30.245176,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "haiyun-intl-mansion",
+      "name": "海运国际大厦",
+      "nameEn": "Haiyun International Maritime Mansion",
+      "lon": 120.171919,
+      "lat": 30.216575,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.216575&lng=120.171919&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.216575&mlon=120.171919#map=18/30.216575/120.171919",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.171919,
+            "camLat": 30.215806,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.171035,
+            "camLat": 30.216575,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.171919,
+            "camLat": 30.217344,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.172803,
+            "camLat": 30.216575,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "chouyin-bank-tower",
+      "name": "稠银大厦",
+      "nameEn": "Chouzhou Bank Mansion",
+      "lon": 120.191044,
+      "lat": 30.232574,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.232574&lng=120.191044&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.232574&mlon=120.191044#map=18/30.232574/120.191044",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.191044,
+            "camLat": 30.231805,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.19016,
+            "camLat": 30.232574,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.191044,
+            "camLat": 30.233343,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.191928,
+            "camLat": 30.232574,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "xindongfang-mansion",
+      "name": "新东方大厦",
+      "nameEn": "Xindongfang Commercial Mansion",
+      "lon": 120.175324,
+      "lat": 30.248448,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.248448&lng=120.175324&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.248448&mlon=120.175324#map=18/30.248448/120.175324",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.175324,
+            "camLat": 30.247679,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.17444,
+            "camLat": 30.248448,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.175324,
+            "camLat": 30.249217,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.176208,
+            "camLat": 30.248448,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "hangzhou-chengtou-hq",
+      "name": "杭州城投大厦",
+      "nameEn": "Hangzhou Urban Construction Investment HQ",
+      "lon": 120.189598,
+      "lat": 30.232052,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.232052&lng=120.189598&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.232052&mlon=120.189598#map=18/30.232052/120.189598",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.189598,
+            "camLat": 30.231283,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.188714,
+            "camLat": 30.232052,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.189598,
+            "camLat": 30.232821,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.190482,
+            "camLat": 30.232052,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "shangcheng-civic-service-center",
+      "name": "杭州市上城区综合服务中心",
+      "nameEn": "Shangcheng District Integrated Civic Service Center",
+      "lon": 120.200487,
+      "lat": 30.259213,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=30.259213&lng=120.200487&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=30.259213&mlon=120.200487#map=18/30.259213/120.200487",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 120.200487,
+            "camLat": 30.258444,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 120.199603,
+            "camLat": 30.259213,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 120.200487,
+            "camLat": 30.259982,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 120.201371,
+            "camLat": 30.259213,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    }
+  ]
+}

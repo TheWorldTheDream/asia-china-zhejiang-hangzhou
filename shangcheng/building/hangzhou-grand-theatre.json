@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330102-hangzhou-grand-theatre",
+  "slug": "hangzhou-grand-theatre",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/shangcheng",
+  "adcode": "330102",
+  "name": "杭州大剧院“银色弯月”",
+  "nameEn": "Hangzhou Grand Theatre (Silver Crescent Moon)",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.210811,
+    "lat": 30.246691,
+    "baseAltM": 9.91,
+    "yawDeg": 142.0,
+    "cutoutRadiusM": 94.0,
+    "replacesOsmIds": [
+      "626838819",
+      "626838818",
+      "626838817"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "杭州大剧院（银色弯月）",
+    "officialNameEn": "Hangzhou Grand Theatre",
+    "architect": "Carlos Ott (卡洛斯·奥特)",
+    "structuralHeightM": 46.5,
+    "architecturalHeightM": 48.0,
+    "floors": 5,
+    "structuralSystem": "大跨度双曲马鞍弯月形钛板空间钢桁架悬挑屋盖 + 斜置圆锥面点支式全透明玻璃幕墙大厅",
+    "keyFeaturesVerified": [
+      "双曲抛物面钛银弯月形屋盖两端尖角向上飞扬至 47m，具备完整底面金属吊顶与结构肋梁",
+      "屋盖怀抱前倾圆锥形三维斜交钢肋透明玻璃歌剧/音乐大厅，内部可见木质剧场池座",
+      "前广场设半圆形镜面水池与中央圆形露天水上舞台，朝向西南与“大金球”隔广场对望"
+    ],
+    "nightLighting": {
+      "signature": "银色弯月檐口冷白/冰蓝轮廓光带 + 玻璃圆锥大厅璀璨暖金内透 + 水池倒影",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "Carlos Ott Architects — Hangzhou Grand Theatre Monograph",
+      "OpenStreetMap 杭州大剧院实测基底 (way/626838819)"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/hangzhou-grand-theatre.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/hangzhou-grand-theatre.glb",
+    "sha256": "d010a774a97463d0942856aabf4853a47755e14948df068552cb600680d0de19",
+    "bytes": 762872,
+    "vertices": 18049,
+    "triangles": 13806,
+    "primitives": 15,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_glass_curtain_teal",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_shell_ptfe_perforated",
+      "mat_foliage_canopy_lush",
+      "hero_structural_dark_steel",
+      "hero_vermilion_timber",
+      "hero_carved_ebony_wood",
+      "reflecting_water_mirror_pool",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary",
+      "palace_lantern_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}

@@ -2,11 +2,11 @@
   "schemaVersion": "theworld.building-index/v1",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "杭州市萧山区（核心城区 · 钱江世纪城 · 湘湖）",
-  "nameEn": "Xiaoshan District, Hangzhou (Core · Qianjiang Century City · Xianghu)",
-  "updatedAt": "2026-12-31T12:51:16Z",
+  "name": "杭州市萧山区（钱江世纪城 · 奥体博览城 · 湘湖）",
+  "nameEn": "Xiaoshan District, Hangzhou (Qianjiang Century City · Olympic Center · Xianghu)",
+  "updatedAt": "2026-12-31T14:17:54Z",
   "summary": {
-    "heroLandmarksCount": 7,
+    "heroLandmarksCount": 25,
     "batchBuildingsCount": 2096
   },
   "landmarks": [
@@ -30,7 +30,7 @@
       ],
       "recordFile": "building/olympic-big-lotus.json",
       "glbFile": "landmarks/olympic-big-lotus.glb",
-      "license": "CC-BY-4.0"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330109-hangzhou-gate",
@@ -52,7 +52,7 @@
       ],
       "recordFile": "building/hangzhou-gate.json",
       "glbFile": "landmarks/hangzhou-gate.glb",
-      "license": "CC-BY-4.0"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330109-hangzhou-intl-expo",
@@ -74,7 +74,7 @@
       ],
       "recordFile": "building/hangzhou-intl-expo.json",
       "glbFile": "landmarks/hangzhou-intl-expo.glb",
-      "license": "CC-BY-4.0"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330109-olympic-small-lotus",
@@ -96,7 +96,7 @@
       ],
       "recordFile": "building/olympic-small-lotus.json",
       "glbFile": "landmarks/olympic-small-lotus.glb",
-      "license": "CC-BY-4.0"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330109-qiantang-bridge",
@@ -118,7 +118,7 @@
       ],
       "recordFile": "building/qiantang-bridge.json",
       "glbFile": "landmarks/qiantang-bridge.glb",
-      "license": "CC-BY-4.0"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330109-xiaoshan-civic-center",
@@ -140,7 +140,7 @@
       ],
       "recordFile": "building/xiaoshan-civic-center.json",
       "glbFile": "landmarks/xiaoshan-civic-center.glb",
-      "license": "CC-BY-4.0"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330109-xianghu-water-gate",
@@ -162,7 +162,403 @@
       ],
       "recordFile": "building/xianghu-water-gate.json",
       "glbFile": "landmarks/xianghu-water-gate.glb",
-      "license": "CC-BY-4.0"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330109-olympic-butterfly-arena",
+      "slug": "olympic-butterfly-arena",
+      "tier": "LoD3-Hero",
+      "name": "杭州奥体中心体育馆游泳馆“化蝶”双馆",
+      "nameEn": "Hangzhou Olympic Gymnasium & Aquatics Center (Butterfly)",
+      "lon": 120.22775,
+      "lat": 30.23555,
+      "heightM": 45.0,
+      "triangles": 23014,
+      "bytes": 1245640,
+      "sha256": "5f457a895bc63b239531aeac023ded7705967062382bdfd651d08ffbefb23cbc",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/olympic-butterfly-arena.json",
+      "glbFile": "landmarks/olympic-butterfly-arena.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330109-china-water-museum",
+      "slug": "china-water-museum",
+      "tier": "LoD3-Hero",
+      "name": "中国水利博物馆“塔馆合一”水晶宝塔",
+      "nameEn": "China Water Museum (13-Tier Crystal Glass Pagoda)",
+      "lon": 120.308,
+      "lat": 30.2345,
+      "heightM": 128.9,
+      "triangles": 13968,
+      "bytes": 839532,
+      "sha256": "b672bd615ee904d6fe70f61818718eef0f861b774e8d933f3dd7e95212438a9c",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/china-water-museum.json",
+      "glbFile": "landmarks/china-water-museum.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330109-kuahuqiao-canoe-museum",
+      "slug": "kuahuqiao-canoe-museum",
+      "tier": "LoD3-Hero",
+      "name": "湘湖跨湖桥遗址博物馆（中华第一舟）",
+      "nameEn": "Kuahuqiao Site Museum (8,000-Year Dugout Canoe)",
+      "lon": 120.21725,
+      "lat": 30.14445,
+      "heightM": 24.0,
+      "triangles": 15626,
+      "bytes": 820752,
+      "sha256": "a761a0f0161db43ec5ef138dfe66c01b804641d43970d413e9b23729da8b9903",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/kuahuqiao-canoe-museum.json",
+      "glbFile": "landmarks/kuahuqiao-canoe-museum.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330109-hangzhou-south-station",
+      "slug": "hangzhou-south-station",
+      "tier": "LoD3-Hero",
+      "name": "铁路杭州南站特大高铁枢纽",
+      "nameEn": "Hangzhou South High-Speed Railway Station",
+      "lon": 120.28936,
+      "lat": 30.17468,
+      "heightM": 42.0,
+      "triangles": 14272,
+      "bytes": 706840,
+      "sha256": "721f87940b413c67fc215baac12791c8d52f14d5bbe3064018fa8ac1a8627154",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hangzhou-south-station.json",
+      "glbFile": "landmarks/hangzhou-south-station.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330109-new-century-grand-hotel",
+      "slug": "new-century-grand-hotel",
+      "tier": "LoD3-Hero",
+      "name": "杭州开元名都大酒店 (218m)",
+      "nameEn": "New Century Grand Hotel Hangzhou (218m)",
+      "lon": 120.26085,
+      "lat": 30.18115,
+      "heightM": 218.0,
+      "triangles": 9210,
+      "bytes": 567792,
+      "sha256": "a8f743bb8f05ede16c00a82409c1c81505af8bf31951fc1059d5fecce4d068fe",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/new-century-grand-hotel.json",
+      "glbFile": "landmarks/new-century-grand-hotel.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330109-hangzhou-paradise-wheel",
+      "slug": "hangzhou-paradise-wheel",
+      "tier": "LoD3-Hero",
+      "name": "湘湖杭州乐园摩天轮与休博园广场",
+      "nameEn": "Hangzhou Paradise 88m Ferris Wheel & Xiubo Plaza",
+      "lon": 120.24055,
+      "lat": 30.16165,
+      "heightM": 88.0,
+      "triangles": 17468,
+      "bytes": 1067128,
+      "sha256": "77b1c096975badeb5822176e745636826ceec42ea72fbac3089dd09d0d7ccbb4",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hangzhou-paradise-wheel.json",
+      "glbFile": "landmarks/hangzhou-paradise-wheel.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330109-wangchao-center",
+      "slug": "wangchao-center",
+      "tier": "LoD3-Hero",
+      "name": "望朝中心 (280m)",
+      "nameEn": "Wangchao Center Supertall (280m)",
+      "lon": 120.248782,
+      "lat": 30.239683,
+      "heightM": 280.0,
+      "triangles": 6484,
+      "bytes": 456616,
+      "sha256": "301eecd72fccb399d1929401a4b236aa59afabc4c38bbb37d74f1de67518ce63",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/wangchao-center.json",
+      "glbFile": "landmarks/wangchao-center.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330109-boya-times-center",
+      "slug": "boya-times-center",
+      "tier": "LoD3-Hero",
+      "name": "博亚时代中心 (222m)",
+      "nameEn": "Boya Times Center (222m)",
+      "lon": 120.24942,
+      "lat": 30.237789,
+      "heightM": 222.0,
+      "triangles": 5300,
+      "bytes": 381388,
+      "sha256": "43d560757ca4e969b4c7500f11ffa25c074849d22c4a763baf56e86f19183fdc",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/boya-times-center.json",
+      "glbFile": "landmarks/boya-times-center.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330109-nuode-wealth-center",
+      "slug": "nuode-wealth-center",
+      "tier": "LoD3-Hero",
+      "name": "诺德财富中心双子塔 (210m)",
+      "nameEn": "Nuode Wealth Center Twin Towers (210m)",
+      "lon": 120.25045,
+      "lat": 30.23632,
+      "heightM": 210.0,
+      "triangles": 6750,
+      "bytes": 470292,
+      "sha256": "b6805102acce73006f19f23dc824c5686a3c07f2ada1d3f1f4bfcddc0d395e05",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/nuode-wealth-center.json",
+      "glbFile": "landmarks/nuode-wealth-center.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330109-bodi-center",
+      "slug": "bodi-center",
+      "tier": "LoD3-Hero",
+      "name": "博地中心 (180m)",
+      "nameEn": "Bodi Center Tower (180m)",
+      "lon": 120.247856,
+      "lat": 30.237384,
+      "heightM": 180.0,
+      "triangles": 5370,
+      "bytes": 367084,
+      "sha256": "081e23db6e56ed6cc0304e882d3b3d037fcf5a90a108f18d918bcfc12a7efa5a",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/bodi-center.json",
+      "glbFile": "landmarks/bodi-center.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330109-aoti-cr-twin-towers",
+      "slug": "aoti-cr-twin-towers",
+      "tier": "LoD3-Hero",
+      "name": "奥体·华润双塔 (202m)",
+      "nameEn": "Olympic CR Land Twin Towers (202m)",
+      "lon": 120.23164,
+      "lat": 30.23455,
+      "heightM": 202.0,
+      "triangles": 7110,
+      "bytes": 497636,
+      "sha256": "54698a13a1a65049894aef90faccd7304bfdec1f97bd8ae0d94e399c1aea404c",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/aoti-cr-twin-towers.json",
+      "glbFile": "landmarks/aoti-cr-twin-towers.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330109-juri-asian-games-tower",
+      "slug": "juri-asian-games-tower",
+      "tier": "LoD3-Hero",
+      "name": "炬日大厦 · 亚运村门户塔 (180m)",
+      "nameEn": "Juri Tower · Asian Games South Gateway (180m)",
+      "lon": 120.233546,
+      "lat": 30.239724,
+      "heightM": 180.0,
+      "triangles": 4780,
+      "bytes": 340352,
+      "sha256": "01867cf51ca04eacbb24105df94a249f3cb418e4fa932bfb0aae42f7873ccf4c",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/juri-asian-games-tower.json",
+      "glbFile": "landmarks/juri-asian-games-tower.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330109-aoti-impression-city",
+      "slug": "aoti-impression-city",
+      "tier": "LoD3-Hero",
+      "name": "杭州奥体印象城",
+      "nameEn": "Hangzhou Olympic Impression City Mall",
+      "lon": 120.248278,
+      "lat": 30.225996,
+      "heightM": 38.0,
+      "triangles": 3474,
+      "bytes": 215180,
+      "sha256": "61634d775686c161556a3e192ce41dfd39b9246c307ffe6f00d101705707adc5",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/aoti-impression-city.json",
+      "glbFile": "landmarks/aoti-impression-city.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330109-wenyuan-academy-hall",
+      "slug": "wenyuan-academy-hall",
+      "tier": "LoD3-Hero",
+      "name": "学军中学附属文渊中学钟楼礼堂",
+      "nameEn": "Xuejun Wenyuan Academy Clocktower Hall",
+      "lon": 120.236303,
+      "lat": 30.221479,
+      "heightM": 58.0,
+      "triangles": 3690,
+      "bytes": 248260,
+      "sha256": "9ecd7053332b2c2f9e9e32cde9a6f22a21fe58ad285b79101dbdf337bfae9330",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/wenyuan-academy-hall.json",
+      "glbFile": "landmarks/wenyuan-academy-hall.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330109-infoport-bay-hq",
+      "slug": "infoport-bay-hq",
+      "tier": "LoD3-Hero",
+      "name": "湾区数字公园 · 萧山信息港总部群",
+      "nameEn": "Bay Area Digital Park · Xiaoshan InfoPort HQ",
+      "lon": 120.24325,
+      "lat": 30.20575,
+      "heightM": 54.0,
+      "triangles": 5613,
+      "bytes": 393256,
+      "sha256": "77e65db1b40c6150886662443e764099421d7a90378588301df4ff1edb66d067",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/infoport-bay-hq.json",
+      "glbFile": "landmarks/infoport-bay-hq.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330109-hangzhou-mixc-one",
+      "slug": "hangzhou-mixc-one",
+      "tier": "LoD3-Hero",
+      "name": "杭州萧山万象汇",
+      "nameEn": "Hangzhou Xiaoshan MixC One Complex",
+      "lon": 120.264267,
+      "lat": 30.184389,
+      "heightM": 56.0,
+      "triangles": 4262,
+      "bytes": 273536,
+      "sha256": "a06a857b1e5365447059d114214f7bcde4747642ac2f24d8e13aed82983a2ada",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hangzhou-mixc-one.json",
+      "glbFile": "landmarks/hangzhou-mixc-one.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330109-xiaoshan-grand-theatre",
+      "slug": "xiaoshan-grand-theatre",
+      "tier": "LoD3-Hero",
+      "name": "萧山大剧院与文化中心艺术馆群",
+      "nameEn": "Xiaoshan Grand Theatre & Cultural Center",
+      "lon": 120.26355,
+      "lat": 30.18675,
+      "heightM": 38.0,
+      "triangles": 4366,
+      "bytes": 243564,
+      "sha256": "c042b22ce0a0453448ceff97f9c1d3a3d1b3869d24afd98e2bff5f3405f42058",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/xiaoshan-grand-theatre.json",
+      "glbFile": "landmarks/xiaoshan-grand-theatre.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330109-xianghu-yuewang-pavilions",
+      "slug": "xianghu-yuewang-pavilions",
+      "tier": "LoD3-Hero",
+      "name": "南宋官窑艺术馆 · 湘湖宋韵飞檐阁群",
+      "nameEn": "Southern Song Imperial Kiln Museum & Xianghu Pavilions",
+      "lon": 120.245323,
+      "lat": 30.143511,
+      "heightM": 26.0,
+      "triangles": 6516,
+      "bytes": 371144,
+      "sha256": "b5ea720f1867cac56dcabe505646a54297b9a3740562e5bffe6ea434c2961fcd",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/xianghu-yuewang-pavilions.json",
+      "glbFile": "landmarks/xianghu-yuewang-pavilions.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
     }
   ],
   "batches": [

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330108-baimahu-intl-expo-center",
+  "slug": "baimahu-intl-expo-center",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/binjiang",
+  "adcode": "330108",
+  "name": "白马湖国际会展中心（中国国际动漫节主会场）",
+  "nameEn": "Baimahu International Convention & Exhibition Center",
+  "category": "expo",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.197592,
+    "lat": 30.163718,
+    "baseAltM": 9.22,
+    "yawDeg": 14.8,
+    "cutoutRadiusM": 70,
+    "replacesOsmIds": [
+      "338995638",
+      "338995637"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "白马湖国际会展中心（中国国际动漫节主会场）",
+    "officialNameEn": "Baimahu International Convention & Exhibition Center",
+    "architect": "杭州高新区（滨江）大跨度公共场馆实测基底考证形制",
+    "structuralHeightM": 33.8,
+    "architecturalHeightM": 36.0,
+    "floors": 9,
+    "structuralSystem": "大跨度双曲面空间钢网壳波浪悬挑屋盖 + 倾斜 V 型钢柱廊 + 通透玻璃大厅",
+    "keyFeaturesVerified": [
+      "严格锚定 OpenStreetMap 实测建筑基底 (120.197592E, 30.163718N, OSM ID: 338995638,338995637, 朝向 14.8°)",
+      "中国国际动漫节永久主会场：大跨度起伏白色流线会展大屋面、V 型外露钢柱廊与无柱玻璃展览大厅。",
+      "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/338995638)",
+      "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/baimahu-intl-expo-center.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/binjiang/landmarks/baimahu-intl-expo-center.glb",
+    "sha256": "07977d355d6fcf309e23011c81b811eaadee2ce49de148a59c4626e8ddb36a3a",
+    "bytes": 225024,
+    "vertices": 6082,
+    "triangles": 4414,
+    "primitives": 11,
+    "materialSlots": [
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_granite_paving_plaza",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_steel_structural_dark",
+      "mat_shell_ptfe_perforated",
+      "mat_wood_timber_traditional",
+      "foliage_camphor_canopy",
+      "mat_led_accent_primary",
+      "palace_luminaire_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}

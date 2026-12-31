@@ -4,8 +4,8 @@
   "tier": "LoD1+LoD2-Batch",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "杭州市萧山区（核心城区 · 钱江世纪城 · 湘湖） 2,096 栋开源矢量三维化建筑群",
-  "nameEn": "Xiaoshan District, Hangzhou (Core · Qianjiang Century City · Xianghu) 2,096 Open-Data 3D Buildings (LoD1 & LoD2)",
+  "name": "杭州市萧山区（钱江世纪城 · 奥体博览城 · 湘湖） 2,096 栋开源矢量三维化建筑群",
+  "nameEn": "Xiaoshan District, Hangzhou (Qianjiang Century City · Olympic Center · Xianghu) 2,096 Open-Data 3D Buildings (LoD1 & LoD2)",
   "bounds": [
     120.2,
     30.13,
@@ -14,8 +14,8 @@
   ],
   "buildingCounts": {
     "lod1Total": 2096,
-    "lod2WithLandmarkCutouts": 2057,
-    "landmarkCutoutsExcluded": 39,
+    "lod2WithLandmarkCutouts": 1992,
+    "landmarkCutoutsExcluded": 104,
     "heightInferenceBreakdown": {
       "osm": 902,
       "dsm": 21,
@@ -44,16 +44,16 @@
     },
     {
       "name": "TheWorld Contributors (LoD3 Procedural Landmarks)",
-      "license": "CC-BY-4.0",
-      "url": "https://github.com/theworld-3d/theworld",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "url": "https://github.com/TheWorldTheDream",
       "notes": "Hangzhou Gate, Olympic Big Lotus, Xiaoshan Civic Center, Qiantang Bridge, Xianghu Water Hub."
     }
   ],
   "artifacts": {
     "lod1": {
       "file": "buildings/low.glb",
-      "sha256": "14c97ff07e091f97793ced8278fb18465b871ea2c8568cccef739b425a7bc9bf",
-      "bytes": 3254544,
+      "sha256": "8f4bda914e3babd5d6ce2df27f21715141d6b31cb023d8032a8237d40eee334c",
+      "bytes": 3254520,
       "vertices": 64520,
       "triangles": 34520,
       "primitives": 1,
@@ -64,10 +64,10 @@
     },
     "lod2": {
       "file": "buildings/mid.glb",
-      "sha256": "35f83fd607ab704847315a1f7bc82cc92360017a38d9abb53217936f1ad2fae7",
-      "bytes": 10605268,
-      "vertices": 277084,
-      "triangles": 142416,
+      "sha256": "9b1b2c410602549c621e25cd4c0481044856791a454ef5a144b3d5b828c3eab4",
+      "bytes": 10139788,
+      "vertices": 264968,
+      "triangles": 135938,
       "primitives": 17,
       "materialSlots": [
         "mat_glass_curtain_sky",
@@ -91,5 +91,5 @@
       "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
     }
   },
-  "verifiedAt": "2026-12-31T12:51:16Z"
+  "verifiedAt": "2026-12-31T14:17:54Z"
 }

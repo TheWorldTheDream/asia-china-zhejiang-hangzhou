@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330102-wahaha-hq-mansion",
+  "slug": "wahaha-hq-mansion",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/shangcheng",
+  "adcode": "330102",
+  "name": "娃哈哈大厦",
+  "nameEn": "Wahaha Headquarters Mansion",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.164436,
+    "lat": 30.260037,
+    "baseAltM": 28.71,
+    "yawDeg": -85.2,
+    "cutoutRadiusM": 43.7,
+    "replacesOsmIds": [
+      "29992995"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "娃哈哈大厦",
+    "officialNameEn": "Wahaha Headquarters Mansion",
+    "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+    "structuralHeightM": 65.3,
+    "architecturalHeightM": 68.0,
+    "floors": 17,
+    "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+    "keyFeaturesVerified": [
+      "基于 OSM 实测基底 (72m×62m, 高 68m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+      "严格锚定 OpenStreetMap 实测建筑轮廓 (way/29992995, 坐标 120.16444E, 30.26004N, 主轴朝向 -85.2°)",
+      "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap WGS84 Building Footprint way/29992995 (120.164436, 30.260037)",
+      "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/wahaha-hq-mansion.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/wahaha-hq-mansion.glb",
+    "sha256": "74433f676cc55a32984b018bad69bb6d8dd21ae7d4ca292d91d5ae6f6ab0405b",
+    "bytes": 330036,
+    "vertices": 8002,
+    "triangles": 4716,
+    "primitives": 12,
+    "materialSlots": [
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
+      "mat_facade_retail_podium",
+      "mat_glass_curtain_charcoal",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_steel_structural_dark",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary",
+      "palace_luminaire_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}

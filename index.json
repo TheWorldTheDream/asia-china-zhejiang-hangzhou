@@ -4,12 +4,176 @@
   "name": "杭州市",
   "nameEn": "Hangzhou, Zhejiang, China",
   "adcode": "330100",
-  "updatedAt": "2026-12-31T12:55:25.468Z",
+  "updatedAt": "2026-12-31T14:17:35.685Z",
   "districts": [
     {
+      "id": "asia/china/zhejiang/hangzhou/binjiang",
+      "name": "杭州市滨江区（国际滨 · 互联网小镇 · 白马湖）",
+      "nameEn": "Binjiang High-Tech District, Hangzhou (Internet Valley · Baimahu · Cherry-Blossom Riverfront)",
+      "adcode": "330108",
+      "continent": "asia",
+      "country": "china",
+      "province": "zhejiang",
+      "city": "hangzhou",
+      "district": "binjiang",
+      "status": "ready",
+      "mount": "submodule",
+      "path": "asia/china/zhejiang/hangzhou/binjiang",
+      "manifest": "manifest.json",
+      "bounds": [
+        120.122,
+        30.148,
+        120.23,
+        30.232
+      ],
+      "origin": {
+        "lon": 120.176,
+        "lat": 30.19,
+        "altM": 0
+      },
+      "lods": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "stats": {
+        "buildingsCount": 4110,
+        "buildingsMidCount": 4013,
+        "landmarkCutouts": 97,
+        "landmarksCount": 48,
+        "heightSources": {
+          "osm": 747,
+          "dsm": 2,
+          "typology": 3361
+        },
+        "buildingArchetypes": {
+          "residential_balcony_tower": 2595,
+          "modern_curtain_tower": 876,
+          "jiangnan_heritage": 25,
+          "academic_campus": 298,
+          "tech_headquarters": 33,
+          "financial_gold_tower": 19,
+          "industrial_depot": 148,
+          "commercial_mall": 10,
+          "civic_arena_hub": 9
+        },
+        "maxBuildingHeightM": 231.8,
+        "elevationRangeM": [
+          0.95,
+          230.553
+        ],
+        "bytes": {
+          "terrainLow": 535136,
+          "terrainMid": 3773060,
+          "water": 953416,
+          "roads": 3285512,
+          "buildingsLow": 8167476,
+          "buildingsMid": 21001508
+        },
+        "triangles": {
+          "terrainLow": 15470,
+          "terrainMid": 110322,
+          "water": 29370,
+          "roads": 32822,
+          "buildingsLow": 88632,
+          "buildingsMid": 286376
+        }
+      },
+      "tags": [
+        "threejs",
+        "glb",
+        "terrain",
+        "lod1",
+        "lod2",
+        "lod3-landmarks"
+      ]
+    },
+    {
+      "id": "asia/china/zhejiang/hangzhou/shangcheng",
+      "name": "杭州市上城区（钱江新城 · 湖滨吴山 · 杭州东站）",
+      "nameEn": "Shangcheng District, Hangzhou (Qianjiang New City CBD · Hubin & Wushan · East Railway Hub)",
+      "adcode": "330102",
+      "continent": "asia",
+      "country": "china",
+      "province": "zhejiang",
+      "city": "hangzhou",
+      "district": "shangcheng",
+      "status": "ready",
+      "mount": "submodule",
+      "path": "asia/china/zhejiang/hangzhou/shangcheng",
+      "manifest": "manifest.json",
+      "bounds": [
+        120.156,
+        30.212,
+        120.264,
+        30.31
+      ],
+      "origin": {
+        "lon": 120.21,
+        "lat": 30.261,
+        "altM": 0
+      },
+      "lods": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "stats": {
+        "buildingsCount": 6541,
+        "buildingsMidCount": 6393,
+        "landmarkCutouts": 148,
+        "landmarksCount": 72,
+        "heightSources": {
+          "osm": 302,
+          "dsm": 84,
+          "typology": 6155
+        },
+        "buildingArchetypes": {
+          "modern_curtain_tower": 958,
+          "commercial_mall": 49,
+          "academic_campus": 495,
+          "jiangnan_heritage": 71,
+          "residential_balcony_tower": 4480,
+          "financial_gold_tower": 33,
+          "industrial_depot": 288,
+          "civic_arena_hub": 12,
+          "tech_headquarters": 7
+        },
+        "maxBuildingHeightM": 280,
+        "elevationRangeM": [
+          0.95,
+          140.525
+        ],
+        "bytes": {
+          "terrainLow": 535140,
+          "terrainMid": 3773060,
+          "water": 773996,
+          "roads": 4938512,
+          "buildingsLow": 9860164,
+          "buildingsMid": 30443344
+        },
+        "triangles": {
+          "terrainLow": 15470,
+          "terrainMid": 110322,
+          "water": 24269,
+          "roads": 49352,
+          "buildingsLow": 104290,
+          "buildingsMid": 409703
+        }
+      },
+      "tags": [
+        "threejs",
+        "glb",
+        "terrain",
+        "lod1",
+        "lod2",
+        "lod3-landmarks"
+      ]
+    },
+    {
       "id": "asia/china/zhejiang/hangzhou/xiaoshan",
-      "name": "杭州市萧山区（核心城区 · 钱江世纪城 · 湘湖）",
-      "nameEn": "Xiaoshan District, Hangzhou (Core · Qianjiang Century City · Xianghu)",
+      "name": "杭州市萧山区（钱江世纪城 · 奥体博览城 · 湘湖）",
+      "nameEn": "Xiaoshan District, Hangzhou (Qianjiang Century City · Olympic Center · Xianghu)",
       "adcode": "330109",
       "continent": "asia",
       "country": "china",
@@ -38,46 +202,45 @@
       ],
       "stats": {
         "buildingsCount": 2096,
-        "buildingsMidCount": 2057,
-        "landmarkCutouts": 39,
-        "landmarksCount": 7,
+        "buildingsMidCount": 1992,
+        "landmarkCutouts": 104,
+        "landmarksCount": 25,
         "heightSources": {
           "osm": 902,
           "dsm": 21,
           "typology": 1173
         },
         "buildingArchetypes": {
-          "industrial_depot": 142,
-          "residential_balcony_tower": 1189,
-          "commercial_office": 139,
-          "modern_curtain_tower": 338,
-          "civic_arena_hub": 11,
-          "jiangnan_heritage": 32,
-          "academic_campus": 151,
-          "financial_gold_tower": 17,
-          "tech_headquarters": 14,
-          "commercial_mall": 24
+          "industrial_depot": 138,
+          "residential_balcony_tower": 1161,
+          "modern_curtain_tower": 455,
+          "civic_arena_hub": 7,
+          "academic_campus": 150,
+          "financial_gold_tower": 20,
+          "tech_headquarters": 15,
+          "jiangnan_heritage": 29,
+          "commercial_mall": 17
         },
         "maxBuildingHeightM": 310,
         "elevationRangeM": [
-          0.2,
-          217.9
+          0.95,
+          202.64
         ],
         "bytes": {
           "terrainLow": 535140,
           "terrainMid": 3773060,
-          "water": 505936,
-          "roads": 2152860,
-          "buildingsLow": 3254544,
-          "buildingsMid": 10605268
+          "water": 697048,
+          "roads": 3652108,
+          "buildingsLow": 3254520,
+          "buildingsMid": 10139788
         },
         "triangles": {
           "terrainLow": 15470,
           "terrainMid": 110322,
-          "water": 15032,
-          "roads": 21504,
+          "water": 20662,
+          "roads": 36488,
           "buildingsLow": 34520,
-          "buildingsMid": 142416
+          "buildingsMid": 135938
         }
       },
       "tags": [
@@ -90,100 +253,28 @@
       ]
     },
     {
-      "id": "asia/china/zhejiang/hangzhou/binjiang",
-      "name": "杭州市滨江区",
-      "nameEn": "Binjiang District, Hangzhou",
-      "adcode": "330108",
-      "continent": "asia",
-      "country": "china",
-      "province": "zhejiang",
-      "city": "hangzhou",
-      "district": "binjiang",
-      "status": "open-bounty",
-      "mount": "submodule",
-      "path": "asia/china/zhejiang/hangzhou/binjiang",
-      "manifest": "manifest.json",
-      "bounds": [
-        120.12,
-        30.15,
-        120.23,
-        30.23
-      ],
-      "origin": {
-        "lon": 120.185,
-        "lat": 30.195,
-        "altM": 0
-      },
-      "lods": [
-        "low",
-        "mid",
-        "high"
-      ],
-      "tags": [
-        "bounty",
-        "internet-valley",
-        "qiantang-south"
-      ]
-    },
-    {
-      "id": "asia/china/zhejiang/hangzhou/shangcheng",
-      "name": "杭州市上城区（钱江新城）",
-      "nameEn": "Shangcheng District, Hangzhou (Qianjiang CBD)",
-      "adcode": "330102",
-      "continent": "asia",
-      "country": "china",
-      "province": "zhejiang",
-      "city": "hangzhou",
-      "district": "shangcheng",
-      "status": "open-bounty",
-      "mount": "submodule",
-      "path": "asia/china/zhejiang/hangzhou/shangcheng",
-      "manifest": "manifest.json",
-      "bounds": [
-        120.15,
-        30.21,
-        120.26,
-        30.31
-      ],
-      "origin": {
-        "lon": 120.212,
-        "lat": 30.252,
-        "altM": 0
-      },
-      "lods": [
-        "low",
-        "mid",
-        "high"
-      ],
-      "tags": [
-        "bounty",
-        "qianjiang-cbd",
-        "civic-center"
-      ]
-    },
-    {
       "id": "asia/china/zhejiang/hangzhou/xihu",
-      "name": "杭州市西湖区",
-      "nameEn": "Xihu District, Hangzhou",
+      "name": "杭州市西湖区（西湖十景 · 灵隐群山 · 浙大黄龙 · 西溪）",
+      "nameEn": "Xihu District, Hangzhou (West Lake World Heritage · Lingyin Hills · ZJU & Huanglong · Xixi)",
       "adcode": "330106",
       "continent": "asia",
       "country": "china",
       "province": "zhejiang",
       "city": "hangzhou",
       "district": "xihu",
-      "status": "open-bounty",
+      "status": "ready",
       "mount": "submodule",
       "path": "asia/china/zhejiang/hangzhou/xihu",
       "manifest": "manifest.json",
       "bounds": [
-        120.05,
-        30.16,
-        120.18,
-        30.31
+        120.062,
+        30.195,
+        120.162,
+        30.305
       ],
       "origin": {
-        "lon": 120.135,
-        "lat": 30.245,
+        "lon": 120.112,
+        "lat": 30.25,
         "altM": 0
       },
       "lods": [
@@ -191,10 +282,56 @@
         "mid",
         "high"
       ],
+      "stats": {
+        "buildingsCount": 6833,
+        "buildingsMidCount": 6621,
+        "landmarkCutouts": 212,
+        "landmarksCount": 78,
+        "heightSources": {
+          "osm": 43,
+          "dsm": 446,
+          "typology": 6344
+        },
+        "buildingArchetypes": {
+          "tech_headquarters": 26,
+          "modern_curtain_tower": 1369,
+          "residential_balcony_tower": 3041,
+          "academic_campus": 610,
+          "civic_arena_hub": 17,
+          "jiangnan_heritage": 1435,
+          "financial_gold_tower": 10,
+          "industrial_depot": 106,
+          "commercial_mall": 7
+        },
+        "maxBuildingHeightM": 78,
+        "elevationRangeM": [
+          0.95,
+          392.112
+        ],
+        "bytes": {
+          "terrainLow": 535144,
+          "terrainMid": 3773064,
+          "water": 1401412,
+          "roads": 4098712,
+          "buildingsLow": 10233064,
+          "buildingsMid": 23946876
+        },
+        "triangles": {
+          "terrainLow": 15470,
+          "terrainMid": 110322,
+          "water": 38164,
+          "roads": 40954,
+          "buildingsLow": 108158,
+          "buildingsMid": 319067
+        }
+      },
       "tags": [
-        "bounty",
-        "west-lake",
-        "leifeng-pagoda"
+        "threejs",
+        "glb",
+        "terrain",
+        "lod1",
+        "lod2",
+        "lod3-landmarks"
       ]
     }
   ]

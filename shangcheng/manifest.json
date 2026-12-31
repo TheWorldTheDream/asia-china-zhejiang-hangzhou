@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v5-ce394afadf94",
+  "id": "asia/china/zhejiang/hangzhou/shangcheng",
+  "adcode": "330102",
+  "name": "杭州市上城区（钱江新城 · 湖滨吴山 · 杭州东站）",
+  "nameEn": "Shangcheng District, Hangzhou (Qianjiang New City CBD · Hubin & Wushan · East Railway Hub)",
+  "description": "从南宋皇城根吴山城隍阁、西湖东岸湖滨银泰，延伸至钱江新城“日月同辉”（市民中心、大金球、杭州大剧院、来福士双子扭转塔）与亚洲高铁枢纽杭州东站，涵盖 ≥1% 考证级 LoD3 地标群。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "EGM2008 orthometric"
+  },
+  "origin": {
+    "lon": 120.21,
+    "lat": 30.261,
+    "altM": 0.0
+  },
+  "bounds": [
+    120.156,
+    30.212,
+    120.264,
+    30.31
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "钱江新城“日月同辉”CBD总览",
+      "lon": 120.2165,
+      "lat": 30.2415,
+      "altM": 490.0,
+      "headingDeg": 325,
+      "pitchDeg": -22
+    },
+    "walk": {
+      "name": "城市阳台 · 市民中心与大金球中轴漫步",
+      "lon": 120.2135,
+      "lat": 30.2448,
+      "altM": 6.2,
+      "headingDeg": 318,
+      "pitchDeg": 4
+    },
+    "cruise": {
+      "name": "钱江新城北岸灯光秀江轮观景",
+      "lon": 120.2168,
+      "lat": 30.2375,
+      "altM": 13.5,
+      "headingDeg": 38,
+      "pitchDeg": 3
+    },
+    "drone": {
+      "name": "市民中心圆环与来福士扭转双塔穿越",
+      "lon": 120.2095,
+      "lat": 30.2485,
+      "altM": 125.0,
+      "headingDeg": 42,
+      "pitchDeg": -10
+    },
+    "drive": {
+      "name": "之江东路 · 钱塘北岸江景大道巡航",
+      "lon": 120.212,
+      "lat": 30.2418,
+      "altM": 7.0,
+      "headingDeg": 48,
+      "pitchDeg": -4
+    }
+  },
+  "stats": {
+    "buildingsCount": 6541,
+    "buildingsMidCount": 6393,
+    "landmarkCutouts": 148,
+    "landmarksCount": 72,
+    "heightSources": {
+      "osm": 302,
+      "dsm": 84,
+      "typology": 6155
+    },
+    "buildingArchetypes": {
+      "modern_curtain_tower": 958,
+      "commercial_mall": 49,
+      "academic_campus": 495,
+      "jiangnan_heritage": 71,
+      "residential_balcony_tower": 4480,
+      "financial_gold_tower": 33,
+      "industrial_depot": 288,
+      "civic_arena_hub": 12,
+      "tech_headquarters": 7
+    },
+    "maxBuildingHeightM": 280.0,
+    "elevationRangeM": [
+      0.95,
+      140.525
+    ],
+    "bytes": {
+      "terrainLow": 535140,
+      "terrainMid": 3773060,
+      "water": 655644,
+      "roads": 4938512,
+      "buildingsLow": 9860164,
+      "buildingsMid": 30443344
+    },
+    "triangles": {
+      "terrainLow": 15470,
+      "terrainMid": 110322,
+      "water": 21041,
+      "roads": 49352,
+      "buildingsLow": 104290,
+      "buildingsMid": 409703
+    }
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
+  "attribution": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Building footprints, roads, water bodies, and waterways (WGS84)."
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (ESA / DLR / Airbus)",
+      "license": "COP-DEM-GLO-30-F (Full, Free & Open)",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65",
+      "notes": "30m elevation grid (EGM2008 orthometric height)."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200",
+      "license": "CC-BY-4.0",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "notes": "10m global landcover classification used for biome terrain shading."
+    },
+    {
+      "name": "TheWorld Contributors (LoD3 Procedural Landmarks)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "url": "https://github.com/TheWorldTheDream",
+      "notes": "Hangzhou Gate, Olympic Big Lotus, Xiaoshan Civic Center, Qiantang Bridge, Xianghu Water Hub."
+    }
+  ],
+  "claAccepted": "TheWorld-CLA-v1.0"
+}

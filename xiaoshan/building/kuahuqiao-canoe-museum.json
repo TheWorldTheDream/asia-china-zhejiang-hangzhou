@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330109-kuahuqiao-canoe-museum",
+  "slug": "kuahuqiao-canoe-museum",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
+  "adcode": "330109",
+  "name": "湘湖跨湖桥遗址博物馆（中华第一舟）",
+  "nameEn": "Kuahuqiao Site Museum (8,000-Year Dugout Canoe)",
+  "category": "museum",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.21725,
+    "lat": 30.14445,
+    "baseAltM": 4.15,
+    "yawDeg": 51.1,
+    "cutoutRadiusM": 82,
+    "replacesOsmIds": [
+      "1022141178",
+      "154508907"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "跨湖桥遗址博物馆（八千年中华第一舟主题馆）",
+    "officialNameEn": "Kuahuqiao Neolithic Site Museum",
+    "architect": "浙江省建筑设计研究院 (ZIAD)",
+    "structuralHeightM": 22.8,
+    "architecturalHeightM": 24.0,
+    "floors": 3,
+    "structuralSystem": "大跨斜向悬挑钢木复合船体桁架 + 水下沉井式原址遗址保护大厅 + 亲水木桩栈桥",
+    "keyFeaturesVerified": [
+      "建筑整体取意出土‘八千年中华第一舟’，118m 流线船体自湖岸斜向破浪悬挑入湘湖湖面",
+      "船腹外露 24 道三维弧形木质龙骨肋架，船首设临湖全景倾斜观景玻璃窗",
+      "船腹下方内嵌下沉式水下遗址原址保护玻璃厅，湖侧延伸木栈道码头与独木舟展示飞檐亭"
+    ],
+    "nightLighting": {
+      "signature": "独木舟双舷暖金灯带洗亮弧形木肋船壳 + 水下遗址厅幽蓝水面反光 + 木栈道夜航灯柱",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "palace_luminaire_warm",
+        "reflecting_water_mirror_pool"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap Ways 1022141178 & 154508907 (跨湖桥遗址博物馆湖岸实测轮廓)",
+      "浙江省建筑设计研究院《跨湖桥遗址博物馆建筑创作与水下原址保护》"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/kuahuqiao-canoe-museum.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/kuahuqiao-canoe-museum.glb",
+    "sha256": "a761a0f0161db43ec5ef138dfe66c01b804641d43970d413e9b23729da8b9903",
+    "bytes": 820752,
+    "vertices": 19245,
+    "triangles": 15626,
+    "primitives": 13,
+    "materialSlots": [
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_granite_paving_plaza",
+      "mat_facade_brick_academic",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_steel_structural_dark",
+      "mat_roof_clay_tile_jiangnan",
+      "mat_wood_timber_traditional",
+      "foliage_camphor_canopy",
+      "reflecting_water_mirror_pool",
+      "palace_luminaire_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}

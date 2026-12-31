@@ -1,0 +1,3160 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "asia/china/zhejiang/hangzhou/binjiang",
+  "name": "杭州市滨江区（国际滨 · 互联网小镇 · 白马湖）",
+  "nameEn": "Binjiang High-Tech District, Hangzhou (Internet Valley · Baimahu · Cherry-Blossom Riverfront)",
+  "wgs84Origin": {
+    "lon": 120.176,
+    "lat": 30.19,
+    "altM": 0.0
+  },
+  "bounds": [
+    120.122,
+    30.148,
+    120.23,
+    30.232
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "shimao-wisdom-gate",
+      "name": "杭州世茂智慧之门（钱塘江岸双子超塔门户）",
+      "nameEn": "Hangzhou Shimao Wisdom Gate (272m Twin River-Gateway Towers)",
+      "file": "landmarks/shimao-wisdom-gate.glb",
+      "wgs84": {
+        "lon": 120.225975,
+        "lat": 30.217435,
+        "baseAltM": 10.17
+      },
+      "threejs": {
+        "positionM": [
+          4812.693,
+          10.17,
+          -3041.324
+        ],
+        "rotationYDeg": -58.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -4812.693,
+          10.17,
+          -3041.324
+        ],
+        "worldEnuPositionM": [
+          4812.693,
+          10.17,
+          3041.324
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          58.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          304132.42,
+          481269.35,
+          1017.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          58.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "alibaba-binjiang-campus",
+      "name": "阿里巴巴滨江全球总部园区",
+      "nameEn": "Alibaba Group Binjiang Global Campus",
+      "file": "landmarks/alibaba-binjiang-campus.glb",
+      "wgs84": {
+        "lon": 120.185835,
+        "lat": 30.191972,
+        "baseAltM": 10.72
+      },
+      "threejs": {
+        "positionM": [
+          947.13,
+          10.72,
+          -218.607
+        ],
+        "rotationYDeg": 6.1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -947.13,
+          10.72,
+          -218.607
+        ],
+        "worldEnuPositionM": [
+          947.13,
+          10.72,
+          218.607
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -6.1,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          21860.73,
+          94713.04,
+          1072.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -6.1,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "netease-hangzhou-campus",
+      "name": "网易杭州研发中心园区",
+      "nameEn": "NetEase Hangzhou R&D Center Campus",
+      "file": "landmarks/netease-hangzhou-campus.glb",
+      "wgs84": {
+        "lon": 120.18638,
+        "lat": 30.18755,
+        "baseAltM": 10.48
+      },
+      "threejs": {
+        "positionM": [
+          999.615,
+          10.48,
+          271.596
+        ],
+        "rotationYDeg": 2.8,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -999.615,
+          10.48,
+          271.596
+        ],
+        "worldEnuPositionM": [
+          999.615,
+          10.48,
+          -271.596
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -2.8,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -27159.63,
+          99961.5,
+          1048.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -2.8,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "china-cartoon-museum",
+      "name": "中国动漫博物馆（白马湖“祥云”有机曲面巨构）",
+      "nameEn": "China Comic & Animation Museum (Baimahu 'Auspicious Clouds')",
+      "file": "landmarks/china-cartoon-museum.glb",
+      "wgs84": {
+        "lon": 120.201046,
+        "lat": 30.164502,
+        "baseAltM": 7.34
+      },
+      "threejs": {
+        "positionM": [
+          2411.98,
+          7.34,
+          2826.597
+        ],
+        "rotationYDeg": 72.3,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2411.98,
+          7.34,
+          2826.597
+        ],
+        "worldEnuPositionM": [
+          2411.98,
+          7.34,
+          -2826.597
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -72.3,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -282659.69,
+          241198.04,
+          734.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -72.3,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "fuxing-double-deck-bridge",
+      "name": "复兴大桥（钱江四桥双层系杆钢拱跨江大桥）",
+      "nameEn": "Fuxing Bridge (Qianjiang 4th Double-Deck Tied Steel-Arch Bridge)",
+      "file": "landmarks/fuxing-double-deck-bridge.glb",
+      "wgs84": {
+        "lon": 120.1737,
+        "lat": 30.21157,
+        "baseAltM": 4.15
+      },
+      "threejs": {
+        "positionM": [
+          -221.495,
+          4.15,
+          -2391.156
+        ],
+        "rotationYDeg": 29.4,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          221.495,
+          4.15,
+          -2391.156
+        ],
+        "worldEnuPositionM": [
+          -221.495,
+          4.15,
+          2391.156
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -29.4,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          239115.6,
+          -22149.46,
+          415.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -29.4,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hikvision-global-hq",
+      "name": "海康威视全球总部双塔与物联网科研园",
+      "nameEn": "Hikvision Global Headquarters Twin Towers & IoT Park",
+      "file": "landmarks/hikvision-global-hq.glb",
+      "wgs84": {
+        "lon": 120.21608,
+        "lat": 30.211594,
+        "baseAltM": 14.06
+      },
+      "threejs": {
+        "positionM": [
+          3859.785,
+          14.06,
+          -2393.816
+        ],
+        "rotationYDeg": -64.9,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -3859.785,
+          14.06,
+          -2393.816
+        ],
+        "worldEnuPositionM": [
+          3859.785,
+          14.06,
+          2393.816
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          64.9,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          239381.65,
+          385978.5,
+          1406.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          64.9,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "geely-holding-hq",
+      "name": "吉利控股集团全球总部大厦",
+      "nameEn": "Geely Holding Group Global Headquarters",
+      "file": "landmarks/geely-holding-hq.glb",
+      "wgs84": {
+        "lon": 120.213384,
+        "lat": 30.210621,
+        "baseAltM": 10.61
+      },
+      "threejs": {
+        "positionM": [
+          3600.155,
+          10.61,
+          -2285.954
+        ],
+        "rotationYDeg": -85.5,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -3600.155,
+          10.61,
+          -2285.954
+        ],
+        "worldEnuPositionM": [
+          3600.155,
+          10.61,
+          2285.954
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          85.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          228595.4,
+          360015.47,
+          1061.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          85.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "star-avenue-skywalk",
+      "name": "星光大道商业文化步行街与江畔双塔天幕",
+      "nameEn": "Star Avenue Commercial Promenade & Twin-Tower Galleria Skywalk",
+      "file": "landmarks/star-avenue-skywalk.glb",
+      "wgs84": {
+        "lon": 120.205953,
+        "lat": 30.20933,
+        "baseAltM": 8.25
+      },
+      "threejs": {
+        "positionM": [
+          2884.534,
+          8.25,
+          -2142.839
+        ],
+        "rotationYDeg": 32.8,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2884.534,
+          8.25,
+          -2142.839
+        ],
+        "worldEnuPositionM": [
+          2884.534,
+          8.25,
+          2142.839
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -32.8,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          214283.93,
+          288453.44,
+          825.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -32.8,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "wentao-cherry-tide-plaza",
+      "name": "闻涛路“最美樱花跑道”钱王射潮青铜纪念广场与江岸灯塔码头",
+      "nameEn": "Wentao Cherry-Blossom Track, King Qian Bronze Monument & River Lighthouse",
+      "file": "landmarks/wentao-cherry-tide-plaza.glb",
+      "wgs84": {
+        "lon": 120.20235,
+        "lat": 30.21555,
+        "baseAltM": 7.24
+      },
+      "threejs": {
+        "positionM": [
+          2537.558,
+          7.24,
+          -2832.361
+        ],
+        "rotationYDeg": -58.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2537.558,
+          7.24,
+          -2832.361
+        ],
+        "worldEnuPositionM": [
+          2537.558,
+          7.24,
+          2832.361
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          58.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          283236.14,
+          253755.82,
+          724.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          58.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "xixing-ancient-canal-street",
+      "name": "西兴古镇官河过塘行江南水街古建群",
+      "nameEn": "Xixing Ancient Town Guanhe Canal & Guotanghang Jiangnan Water Street",
+      "file": "landmarks/xixing-ancient-canal-street.glb",
+      "wgs84": {
+        "lon": 120.2264,
+        "lat": 30.19004,
+        "baseAltM": 12.69
+      },
+      "threejs": {
+        "positionM": [
+          4853.622,
+          12.69,
+          -4.434
+        ],
+        "rotationYDeg": -24.4,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -4853.622,
+          12.69,
+          -4.434
+        ],
+        "worldEnuPositionM": [
+          4853.622,
+          12.69,
+          4.434
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          24.4,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          443.42,
+          485362.18,
+          1269.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          24.4,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "dahua-jianghong-hq",
+      "name": "大华股份江虹国际总部大厦",
+      "nameEn": "Dahua Technology Jianghong HQ Tower",
+      "file": "landmarks/dahua-jianghong-hq.glb",
+      "wgs84": {
+        "lon": 120.220779,
+        "lat": 30.211814,
+        "baseAltM": 8.66
+      },
+      "threejs": {
+        "positionM": [
+          4312.308,
+          8.66,
+          -2418.205
+        ],
+        "rotationYDeg": -63.5,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -4312.308,
+          8.66,
+          -2418.205
+        ],
+        "worldEnuPositionM": [
+          4312.308,
+          8.66,
+          2418.205
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          63.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          241820.47,
+          431230.82,
+          866.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          63.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hundsun-electronics-hq",
+      "name": "恒生电子金融科技总部大厦",
+      "nameEn": "Hundsun Electronics FinTech HQ Tower",
+      "file": "landmarks/hundsun-electronics-hq.glb",
+      "wgs84": {
+        "lon": 120.161255,
+        "lat": 30.188653,
+        "baseAltM": 9.71
+      },
+      "threejs": {
+        "positionM": [
+          -1419.973,
+          9.71,
+          149.323
+        ],
+        "rotationYDeg": 13.4,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1419.973,
+          9.71,
+          149.323
+        ],
+        "worldEnuPositionM": [
+          -1419.973,
+          9.71,
+          -149.323
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -13.4,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -14932.25,
+          -141997.33,
+          971.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -13.4,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "dbappsecurity-tower",
+      "name": "安恒信息全球网络安全总部大厦",
+      "nameEn": "DBAPPSecurity Cybersecurity HQ Tower",
+      "file": "landmarks/dbappsecurity-tower.glb",
+      "wgs84": {
+        "lon": 120.223763,
+        "lat": 30.211834,
+        "baseAltM": 10.61
+      },
+      "threejs": {
+        "positionM": [
+          4599.673,
+          10.61,
+          -2420.422
+        ],
+        "rotationYDeg": -64.5,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -4599.673,
+          10.61,
+          -2420.422
+        ],
+        "worldEnuPositionM": [
+          4599.673,
+          10.61,
+          2420.422
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          64.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          242042.18,
+          459967.34,
+          1061.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          64.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "silergy-semiconductor-hq",
+      "name": "矽力杰半导体全球总部大厦",
+      "nameEn": "Silergy Semiconductor Global HQ",
+      "file": "landmarks/silergy-semiconductor-hq.glb",
+      "wgs84": {
+        "lon": 120.229103,
+        "lat": 30.212276,
+        "baseAltM": 9.23
+      },
+      "threejs": {
+        "positionM": [
+          5113.926,
+          9.23,
+          -2469.42
+        ],
+        "rotationYDeg": -0.3,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -5113.926,
+          9.23,
+          -2469.42
+        ],
+        "worldEnuPositionM": [
+          5113.926,
+          9.23,
+          2469.42
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          0.3,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          246942.0,
+          511392.62,
+          923.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          0.3,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "supor-hq-tower",
+      "name": "苏泊尔集团总部大厦",
+      "nameEn": "Supor Group Headquarters Tower",
+      "file": "landmarks/supor-hq-tower.glb",
+      "wgs84": {
+        "lon": 120.204029,
+        "lat": 30.209255,
+        "baseAltM": 10.68
+      },
+      "threejs": {
+        "positionM": [
+          2699.249,
+          10.68,
+          -2134.525
+        ],
+        "rotationYDeg": 32.4,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2699.249,
+          10.68,
+          -2134.525
+        ],
+        "worldEnuPositionM": [
+          2699.249,
+          10.68,
+          2134.525
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -32.4,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          213452.52,
+          269924.93,
+          1068.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -32.4,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "conba-pharma-tower",
+      "name": "康恩贝现代医药总部大厦",
+      "nameEn": "Conba Pharmaceutical Headquarters",
+      "file": "landmarks/conba-pharma-tower.glb",
+      "wgs84": {
+        "lon": 120.20499,
+        "lat": 30.208578,
+        "baseAltM": 9.95
+      },
+      "threejs": {
+        "positionM": [
+          2791.796,
+          9.95,
+          -2059.476
+        ],
+        "rotationYDeg": 31.9,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2791.796,
+          9.95,
+          -2059.476
+        ],
+        "worldEnuPositionM": [
+          2791.796,
+          9.95,
+          2059.476
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -31.9,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          205947.59,
+          279179.56,
+          995.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -31.9,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "arcsoft-ai-tower",
+      "name": "虹软科技视觉人工智能总部大厦",
+      "nameEn": "ArcSoft Computer Vision AI HQ",
+      "file": "landmarks/arcsoft-ai-tower.glb",
+      "wgs84": {
+        "lon": 120.201854,
+        "lat": 30.195065,
+        "baseAltM": 10.61
+      },
+      "threejs": {
+        "positionM": [
+          2489.792,
+          10.61,
+          -561.484
+        ],
+        "rotationYDeg": 2.9,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2489.792,
+          10.61,
+          -561.484
+        ],
+        "worldEnuPositionM": [
+          2489.792,
+          10.61,
+          561.484
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -2.9,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          56148.38,
+          248979.24,
+          1061.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -2.9,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "arcvideo-danghong-tower",
+      "name": "当虹科技智能视频总部大厦",
+      "nameEn": "ArcVideo Intelligent Media HQ",
+      "file": "landmarks/arcvideo-danghong-tower.glb",
+      "wgs84": {
+        "lon": 120.201137,
+        "lat": 30.196822,
+        "baseAltM": 11.67
+      },
+      "threejs": {
+        "positionM": [
+          2420.744,
+          11.67,
+          -756.257
+        ],
+        "rotationYDeg": 1.5,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2420.744,
+          11.67,
+          -756.257
+        ],
+        "worldEnuPositionM": [
+          2420.744,
+          11.67,
+          756.257
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -1.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          75625.71,
+          242074.39,
+          1167.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -1.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "unitree-robotics-center",
+      "name": "宇树科技具身智能机器人研发中心",
+      "nameEn": "Unitree Robotics Embodied AI R&D Center",
+      "file": "landmarks/unitree-robotics-center.glb",
+      "wgs84": {
+        "lon": 120.212143,
+        "lat": 30.187039,
+        "baseAltM": 7.83
+      },
+      "threejs": {
+        "positionM": [
+          3480.644,
+          7.83,
+          328.244
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -3480.644,
+          7.83,
+          328.244
+        ],
+        "worldEnuPositionM": [
+          3480.644,
+          7.83,
+          -328.244
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -32824.35,
+          348064.39,
+          783.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "dianhun-network-hq",
+      "name": "电魂网络数字文创总部大厦",
+      "nameEn": "Electronic Soul Digital Gaming HQ",
+      "file": "landmarks/dianhun-network-hq.glb",
+      "wgs84": {
+        "lon": 120.210453,
+        "lat": 30.188702,
+        "baseAltM": 8.97
+      },
+      "threejs": {
+        "positionM": [
+          3317.894,
+          8.97,
+          143.891
+        ],
+        "rotationYDeg": 1.3,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -3317.894,
+          8.97,
+          143.891
+        ],
+        "worldEnuPositionM": [
+          3317.894,
+          8.97,
+          -143.891
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -1.3,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -14389.06,
+          331789.35,
+          897.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -1.3,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "inventronics-hq",
+      "name": "英飞特电子全球研发总部园",
+      "nameEn": "Inventronics Global LED & Power HQ",
+      "file": "landmarks/inventronics-hq.glb",
+      "wgs84": {
+        "lon": 120.197075,
+        "lat": 30.18745,
+        "baseAltM": 11.56
+      },
+      "threejs": {
+        "positionM": [
+          2029.565,
+          11.56,
+          282.682
+        ],
+        "rotationYDeg": 1.6,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2029.565,
+          11.56,
+          282.682
+        ],
+        "worldEnuPositionM": [
+          2029.565,
+          11.56,
+          -282.682
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -1.6,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -28268.19,
+          202956.51,
+          1156.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -1.6,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "focused-photonics-center",
+      "name": "聚光科技中心总部大厦",
+      "nameEn": "Focused Photonics Inc. (FPI) Center",
+      "file": "landmarks/focused-photonics-center.glb",
+      "wgs84": {
+        "lon": 120.216474,
+        "lat": 30.209163,
+        "baseAltM": 10.41
+      },
+      "threejs": {
+        "positionM": [
+          3897.728,
+          10.41,
+          -2124.326
+        ],
+        "rotationYDeg": 25.5,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -3897.728,
+          10.41,
+          -2124.326
+        ],
+        "worldEnuPositionM": [
+          3897.728,
+          10.41,
+          2124.326
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -25.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          212432.64,
+          389772.8,
+          1041.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -25.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sinochem-lantian-tower",
+      "name": "中化蓝天集团总部大厦",
+      "nameEn": "Sinochem Lantian Headquarters Tower",
+      "file": "landmarks/sinochem-lantian-tower.glb",
+      "wgs84": {
+        "lon": 120.209607,
+        "lat": 30.211205,
+        "baseAltM": 13.04
+      },
+      "threejs": {
+        "positionM": [
+          3236.422,
+          13.04,
+          -2350.694
+        ],
+        "rotationYDeg": 31.1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -3236.422,
+          13.04,
+          -2350.694
+        ],
+        "worldEnuPositionM": [
+          3236.422,
+          13.04,
+          2350.694
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -31.1,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          235069.36,
+          323642.2,
+          1304.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -31.1,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "china-data-valley",
+      "name": "中国数谷 · 杭州数据要素产业园",
+      "nameEn": "China Data Valley Industrial Park",
+      "file": "landmarks/china-data-valley.glb",
+      "wgs84": {
+        "lon": 120.221991,
+        "lat": 30.214093,
+        "baseAltM": 11.13
+      },
+      "threejs": {
+        "positionM": [
+          4429.026,
+          11.13,
+          -2670.845
+        ],
+        "rotationYDeg": 32.9,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -4429.026,
+          11.13,
+          -2670.845
+        ],
+        "worldEnuPositionM": [
+          4429.026,
+          11.13,
+          2670.845
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -32.9,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          267084.47,
+          442902.62,
+          1113.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -32.9,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "chuangwei-tech-park",
+      "name": "创伟科技园摩天双子塔",
+      "nameEn": "Chuangwei Sci-Tech Park Twin Towers",
+      "file": "landmarks/chuangwei-tech-park.glb",
+      "wgs84": {
+        "lon": 120.208435,
+        "lat": 30.18179,
+        "baseAltM": 9.44
+      },
+      "threejs": {
+        "positionM": [
+          3123.556,
+          9.44,
+          910.125
+        ],
+        "rotationYDeg": 1.4,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -3123.556,
+          9.44,
+          910.125
+        ],
+        "worldEnuPositionM": [
+          3123.556,
+          9.44,
+          -910.125
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -1.4,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -91012.47,
+          312355.6,
+          944.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -1.4,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yake-center-towers",
+      "name": "亚科中心摩天科创塔群",
+      "nameEn": "Yake Center Supertall Innovation Tower",
+      "file": "landmarks/yake-center-towers.glb",
+      "wgs84": {
+        "lon": 120.140529,
+        "lat": 30.190813,
+        "baseAltM": 7.04
+      },
+      "threejs": {
+        "positionM": [
+          -3415.929,
+          7.04,
+          -90.126
+        ],
+        "rotationYDeg": 24.5,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          3415.929,
+          7.04,
+          -90.126
+        ],
+        "worldEnuPositionM": [
+          -3415.929,
+          7.04,
+          90.126
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -24.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          9012.56,
+          -341592.9,
+          704.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -24.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "haichuang-overseas-park",
+      "name": "杭州高新海外高层次人才创新园（海创园）",
+      "nameEn": "Hangzhou High-Tech Overseas Talent Park",
+      "file": "landmarks/haichuang-overseas-park.glb",
+      "wgs84": {
+        "lon": 120.135726,
+        "lat": 30.188282,
+        "baseAltM": 8.9
+      },
+      "threejs": {
+        "positionM": [
+          -3878.468,
+          8.9,
+          190.45
+        ],
+        "rotationYDeg": -71.9,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          3878.468,
+          8.9,
+          190.45
+        ],
+        "worldEnuPositionM": [
+          -3878.468,
+          8.9,
+          -190.45
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          71.9,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -19045.0,
+          -387846.76,
+          890.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          71.9,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "servyou-fintech-hq",
+      "name": "税友软件集团财税科技总部大厦",
+      "nameEn": "Servyou Software FinTech Headquarters",
+      "file": "landmarks/servyou-fintech-hq.glb",
+      "wgs84": {
+        "lon": 120.15236,
+        "lat": 30.18141,
+        "baseAltM": 9.65
+      },
+      "threejs": {
+        "positionM": [
+          -2276.58,
+          9.65,
+          952.25
+        ],
+        "rotationYDeg": 9.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          2276.58,
+          9.65,
+          952.25
+        ],
+        "worldEnuPositionM": [
+          -2276.58,
+          9.65,
+          -952.25
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -9.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -95224.99,
+          -227657.98,
+          965.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -9.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "honghua-digital-hq",
+      "name": "宏华数码科技全球总部园",
+      "nameEn": "Honghua Digital Printing Tech HQ",
+      "file": "landmarks/honghua-digital-hq.glb",
+      "wgs84": {
+        "lon": 120.160345,
+        "lat": 30.19054,
+        "baseAltM": 10.2
+      },
+      "threejs": {
+        "positionM": [
+          -1507.608,
+          10.2,
+          -59.862
+        ],
+        "rotationYDeg": -71.7,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1507.608,
+          10.2,
+          -59.862
+        ],
+        "worldEnuPositionM": [
+          -1507.608,
+          10.2,
+          59.862
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          71.7,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          5986.2,
+          -150760.81,
+          1020.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          71.7,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "zheda-tech-park-binjiang",
+      "name": "浙江大学国家大学科技园滨江分园",
+      "nameEn": "Zhejiang University Sci-Tech Park Binjiang",
+      "file": "landmarks/zheda-tech-park-binjiang.glb",
+      "wgs84": {
+        "lon": 120.174884,
+        "lat": 30.190521,
+        "baseAltM": 7.57
+      },
+      "threejs": {
+        "positionM": [
+          -107.473,
+          7.57,
+          -57.756
+        ],
+        "rotationYDeg": 13.5,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          107.473,
+          7.57,
+          -57.756
+        ],
+        "worldEnuPositionM": [
+          -107.473,
+          7.57,
+          57.756
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -13.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          5775.58,
+          -10747.31,
+          757.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -13.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "binjiang-district-gov",
+      "name": "杭州市滨江区人民政府行政中心",
+      "nameEn": "Binjiang District Government Civic Center",
+      "file": "landmarks/binjiang-district-gov.glb",
+      "wgs84": {
+        "lon": 120.207123,
+        "lat": 30.210864,
+        "baseAltM": 12.02
+      },
+      "threejs": {
+        "positionM": [
+          2997.208,
+          12.02,
+          -2312.892
+        ],
+        "rotationYDeg": 32.5,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2997.208,
+          12.02,
+          -2312.892
+        ],
+        "worldEnuPositionM": [
+          2997.208,
+          12.02,
+          2312.892
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -32.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          231289.19,
+          299720.78,
+          1202.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -32.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "binjiang-cultural-center",
+      "name": "滨江区文化中心（大剧院与图书馆综合体）",
+      "nameEn": "Binjiang Cultural Center & Grand Theatre",
+      "file": "landmarks/binjiang-cultural-center.glb",
+      "wgs84": {
+        "lon": 120.205612,
+        "lat": 30.212249,
+        "baseAltM": 11.87
+      },
+      "threejs": {
+        "positionM": [
+          2851.695,
+          11.87,
+          -2466.427
+        ],
+        "rotationYDeg": 31.7,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2851.695,
+          11.87,
+          -2466.427
+        ],
+        "worldEnuPositionM": [
+          2851.695,
+          11.87,
+          2466.427
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -31.7,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          246642.69,
+          285169.54,
+          1187.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -31.7,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "low-carbon-science-museum",
+      "name": "中国杭州低碳科技馆",
+      "nameEn": "China Hangzhou Low-Carbon Science & Tech Museum",
+      "file": "landmarks/low-carbon-science-museum.glb",
+      "wgs84": {
+        "lon": 120.197365,
+        "lat": 30.211792,
+        "baseAltM": 5.56
+      },
+      "threejs": {
+        "positionM": [
+          2057.493,
+          5.56,
+          -2415.766
+        ],
+        "rotationYDeg": 24.8,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2057.493,
+          5.56,
+          -2415.766
+        ],
+        "worldEnuPositionM": [
+          2057.493,
+          5.56,
+          2415.766
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -24.8,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          241576.59,
+          205749.27,
+          556.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -24.8,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "longfor-paradise-walk",
+      "name": "龙湖杭州滨江天街商业综合体",
+      "nameEn": "Longfor Hangzhou Binjiang Paradise Walk",
+      "file": "landmarks/longfor-paradise-walk.glb",
+      "wgs84": {
+        "lon": 120.199428,
+        "lat": 30.203249,
+        "baseAltM": 8.36
+      },
+      "threejs": {
+        "positionM": [
+          2256.164,
+          8.36,
+          -1468.726
+        ],
+        "rotationYDeg": 19.5,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2256.164,
+          8.36,
+          -1468.726
+        ],
+        "worldEnuPositionM": [
+          2256.164,
+          8.36,
+          1468.726
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -19.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          146872.63,
+          225616.37,
+          836.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -19.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "powerlong-city-binjiang",
+      "name": "杭州滨江宝龙城商业综合体",
+      "nameEn": "Powerlong City Binjiang Lifestyle Mall",
+      "file": "landmarks/powerlong-city-binjiang.glb",
+      "wgs84": {
+        "lon": 120.162532,
+        "lat": 30.189813,
+        "baseAltM": 9.18
+      },
+      "threejs": {
+        "positionM": [
+          -1296.996,
+          9.18,
+          20.73
+        ],
+        "rotationYDeg": -73.7,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1296.996,
+          9.18,
+          20.73
+        ],
+        "worldEnuPositionM": [
+          -1296.996,
+          9.18,
+          -20.73
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          73.7,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -2073.0,
+          -129699.56,
+          918.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          73.7,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "binjiang-intime-mall",
+      "name": "杭州滨江银泰百货购物中心",
+      "nameEn": "Intime Department Store Binjiang",
+      "file": "landmarks/binjiang-intime-mall.glb",
+      "wgs84": {
+        "lon": 120.217525,
+        "lat": 30.204373,
+        "baseAltM": 11.07
+      },
+      "threejs": {
+        "positionM": [
+          3998.941,
+          11.07,
+          -1593.328
+        ],
+        "rotationYDeg": 11.3,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -3998.941,
+          11.07,
+          -1593.328
+        ],
+        "worldEnuPositionM": [
+          3998.941,
+          11.07,
+          1593.328
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -11.3,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          159332.8,
+          399894.14,
+          1107.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -11.3,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "zhongnan-shopping-mall",
+      "name": "中南国际商城与乐游城商业中心",
+      "nameEn": "Zhongnan International Shopping Mall",
+      "file": "landmarks/zhongnan-shopping-mall.glb",
+      "wgs84": {
+        "lon": 120.187874,
+        "lat": 30.197247,
+        "baseAltM": 10.91
+      },
+      "threejs": {
+        "positionM": [
+          1143.49,
+          10.91,
+          -803.371
+        ],
+        "rotationYDeg": 12.3,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1143.49,
+          10.91,
+          -803.371
+        ],
+        "worldEnuPositionM": [
+          1143.49,
+          10.91,
+          803.371
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -12.3,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          80337.08,
+          114349.02,
+          1091.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -12.3,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "baimahu-intl-expo-center",
+      "name": "白马湖国际会展中心（中国国际动漫节主会场）",
+      "nameEn": "Baimahu International Convention & Exhibition Center",
+      "file": "landmarks/baimahu-intl-expo-center.glb",
+      "wgs84": {
+        "lon": 120.197592,
+        "lat": 30.163718,
+        "baseAltM": 9.22
+      },
+      "threejs": {
+        "positionM": [
+          2079.353,
+          9.22,
+          2913.508
+        ],
+        "rotationYDeg": 14.8,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2079.353,
+          9.22,
+          2913.508
+        ],
+        "worldEnuPositionM": [
+          2079.353,
+          9.22,
+          -2913.508
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -14.8,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -291350.77,
+          207935.32,
+          922.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -14.8,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "baimahu-jianguo-hotel",
+      "name": "杭州白马湖建国饭店湖畔会议度假群",
+      "nameEn": "Baimahu Jianguo Resort & Conference Hotel",
+      "file": "landmarks/baimahu-jianguo-hotel.glb",
+      "wgs84": {
+        "lon": 120.199262,
+        "lat": 30.16421,
+        "baseAltM": 9.67
+      },
+      "threejs": {
+        "positionM": [
+          2240.178,
+          9.67,
+          2858.967
+        ],
+        "rotationYDeg": 13.5,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2240.178,
+          9.67,
+          2858.967
+        ],
+        "worldEnuPositionM": [
+          2240.178,
+          9.67,
+          -2858.967
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -13.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -285896.67,
+          224017.76,
+          967.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -13.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "baimahu-zhan-ancestral-hall",
+      "name": "白马湖詹氏宗祠传统江南古建群",
+      "nameEn": "Baimahu Zhan Clan Ancestral Hall Heritage Compound",
+      "file": "landmarks/baimahu-zhan-ancestral-hall.glb",
+      "wgs84": {
+        "lon": 120.212032,
+        "lat": 30.168417,
+        "baseAltM": 10.84
+      },
+      "threejs": {
+        "positionM": [
+          3469.954,
+          10.84,
+          2392.597
+        ],
+        "rotationYDeg": -73.6,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -3469.954,
+          10.84,
+          2392.597
+        ],
+        "worldEnuPositionM": [
+          3469.954,
+          10.84,
+          -2392.597
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          73.6,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -239259.71,
+          346995.44,
+          1084.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          73.6,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "zju-binjiang-hospital",
+      "name": "浙大二院滨江院区主医疗综合大楼",
+      "nameEn": "ZJU Second Affiliated Hospital (Binjiang Campus)",
+      "file": "landmarks/zju-binjiang-hospital.glb",
+      "wgs84": {
+        "lon": 120.193888,
+        "lat": 30.203377,
+        "baseAltM": 9.59
+      },
+      "threejs": {
+        "positionM": [
+          1722.651,
+          9.59,
+          -1482.916
+        ],
+        "rotationYDeg": 26.5,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1722.651,
+          9.59,
+          -1482.916
+        ],
+        "worldEnuPositionM": [
+          1722.651,
+          9.59,
+          1482.916
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -26.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          148291.58,
+          172265.05,
+          959.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -26.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "armed-police-hospital-hz",
+      "name": "武警浙江省总队杭州医院门诊医疗大楼",
+      "nameEn": "Armed Police Zhejiang Corps Hangzhou Hospital",
+      "file": "landmarks/armed-police-hospital-hz.glb",
+      "wgs84": {
+        "lon": 120.211181,
+        "lat": 30.212219,
+        "baseAltM": 14.16
+      },
+      "threejs": {
+        "positionM": [
+          3388.001,
+          14.16,
+          -2463.101
+        ],
+        "rotationYDeg": -58.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -3388.001,
+          14.16,
+          -2463.101
+        ],
+        "worldEnuPositionM": [
+          3388.001,
+          14.16,
+          2463.101
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          58.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          246310.13,
+          338800.14,
+          1416.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          58.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "zcmu-binjiang-campus",
+      "name": "浙江中医药大学滨江高教园达夫图书馆",
+      "nameEn": "Zhejiang Chinese Medical University Dafu Library",
+      "file": "landmarks/zcmu-binjiang-campus.glb",
+      "wgs84": {
+        "lon": 120.133266,
+        "lat": 30.179953,
+        "baseAltM": 9.41
+      },
+      "threejs": {
+        "positionM": [
+          -4115.371,
+          9.41,
+          1113.767
+        ],
+        "rotationYDeg": -0.1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          4115.371,
+          9.41,
+          1113.767
+        ],
+        "worldEnuPositionM": [
+          -4115.371,
+          9.41,
+          -1113.767
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          0.1,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -111376.65,
+          -411537.05,
+          941.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          0.1,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "zime-campus-hall",
+      "name": "浙江机电职业技术大学滨江校区综合主楼",
+      "nameEn": "Zhejiang Institute of Mechanical & Electrical Eng. Main Hall",
+      "file": "landmarks/zime-campus-hall.glb",
+      "wgs84": {
+        "lon": 120.147755,
+        "lat": 30.175935,
+        "baseAltM": 8.77
+      },
+      "threejs": {
+        "positionM": [
+          -2720.051,
+          8.77,
+          1559.184
+        ],
+        "rotationYDeg": 14.1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          2720.051,
+          8.77,
+          1559.184
+        ],
+        "worldEnuPositionM": [
+          -2720.051,
+          8.77,
+          -1559.184
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -14.1,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -155918.44,
+          -272005.06,
+          877.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -14.1,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "binjiang-gymnasium",
+      "name": "杭州滨江体育馆（亚运会羽毛球比赛场馆“小白碗”）",
+      "nameEn": "Binjiang Gymnasium (Asian Games Badminton Arena)",
+      "file": "landmarks/binjiang-gymnasium.glb",
+      "wgs84": {
+        "lon": 120.199237,
+        "lat": 30.198063,
+        "baseAltM": 9.95
+      },
+      "threejs": {
+        "positionM": [
+          2237.77,
+          9.95,
+          -893.829
+        ],
+        "rotationYDeg": 85.3,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2237.77,
+          9.95,
+          -893.829
+        ],
+        "worldEnuPositionM": [
+          2237.77,
+          9.95,
+          893.829
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -85.3,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          89382.89,
+          223777.0,
+          995.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -85.3,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "jiangnan-sports-center",
+      "name": "滨江江南体育中心综合场馆",
+      "nameEn": "Binjiang Jiangnan Sports Center Arena",
+      "file": "landmarks/jiangnan-sports-center.glb",
+      "wgs84": {
+        "lon": 120.208678,
+        "lat": 30.204778,
+        "baseAltM": 10.17
+      },
+      "threejs": {
+        "positionM": [
+          3146.957,
+          10.17,
+          -1638.225
+        ],
+        "rotationYDeg": 7.5,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -3146.957,
+          10.17,
+          -1638.225
+        ],
+        "worldEnuPositionM": [
+          3146.957,
+          10.17,
+          1638.225
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -7.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          163822.45,
+          314695.74,
+          1017.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -7.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "huanyu-tianxia-river-tower",
+      "name": "中海寰宇天下钱塘江景摩天超高层",
+      "nameEn": "China Overseas Huanyu Tianxia 180m Riverfront Tower",
+      "file": "landmarks/huanyu-tianxia-river-tower.glb",
+      "wgs84": {
+        "lon": 120.211477,
+        "lat": 30.222714,
+        "baseAltM": 7.19
+      },
+      "threejs": {
+        "positionM": [
+          3416.507,
+          7.19,
+          -3626.531
+        ],
+        "rotationYDeg": -41.8,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -3416.507,
+          7.19,
+          -3626.531
+        ],
+        "worldEnuPositionM": [
+          3416.507,
+          7.19,
+          3626.531
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          41.8,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          362653.11,
+          341650.68,
+          719.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          41.8,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "zheshui-water-hq-tower",
+      "name": "浙水大厦（浙江省水利水电勘测设计院总部）",
+      "nameEn": "Zheshui Water Conservancy Design Institute HQ Tower",
+      "file": "landmarks/zheshui-water-hq-tower.glb",
+      "wgs84": {
+        "lon": 120.228178,
+        "lat": 30.209221,
+        "baseAltM": 11.58
+      },
+      "threejs": {
+        "positionM": [
+          5024.847,
+          11.58,
+          -2130.756
+        ],
+        "rotationYDeg": -2.6,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -5024.847,
+          11.58,
+          -2130.756
+        ],
+        "worldEnuPositionM": [
+          5024.847,
+          11.58,
+          2130.756
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          2.6,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          213075.61,
+          502484.68,
+          1158.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          2.6,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

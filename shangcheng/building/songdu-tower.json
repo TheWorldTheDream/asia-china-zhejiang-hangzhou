@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330102-songdu-tower",
+  "slug": "songdu-tower",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/shangcheng",
+  "adcode": "330102",
+  "name": "宋都大厦",
+  "nameEn": "Songdu Headquarters Tower (240m)",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.215145,
+    "lat": 30.257457,
+    "baseAltM": 14.77,
+    "yawDeg": 54.4,
+    "cutoutRadiusM": 26.1,
+    "replacesOsmIds": [
+      "627144553"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "宋都大厦",
+    "officialNameEn": "Songdu Headquarters Tower (240m)",
+    "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+    "structuralHeightM": 230.4,
+    "architecturalHeightM": 240.0,
+    "floors": 60,
+    "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+    "keyFeaturesVerified": [
+      "基于 OSM 实测基底 (53m×20m, 高 240m) 构建真 3D 内凹窗框单元式玻璃幕墙、避难层桁架腰线与发光雕塑塔冠。",
+      "严格锚定 OpenStreetMap 实测建筑轮廓 (way/627144553, 坐标 120.21515E, 30.25746N, 主轴朝向 54.4°)",
+      "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap WGS84 Building Footprint way/627144553 (120.215145, 30.257457)",
+      "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/songdu-tower.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/songdu-tower.glb",
+    "sha256": "07765065601b4a5574e5c384000558186a59116cec6469394a5483c84a789eb7",
+    "bytes": 402628,
+    "vertices": 9814,
+    "triangles": 5724,
+    "primitives": 14,
+    "materialSlots": [
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
+      "mat_facade_retail_podium",
+      "mat_glass_curtain_gold",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_steel_structural_dark",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary",
+      "palace_luminaire_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}

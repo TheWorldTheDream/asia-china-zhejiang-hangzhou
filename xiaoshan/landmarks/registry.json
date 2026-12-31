@@ -20,7 +20,7 @@
       "descriptionEn": "55 double-curved PTFE petals with full 3D tubular space-frame trusses, 3-tier 80k bowl, glass concourse & 24 boulevard trees.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_hangzhou_landmarks.py (v4 WebGPU-PBR)",
-      "license": "CC-BY-4.0",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
       "stats": {
         "vertices": 48773,
         "triangles": 38018,
@@ -58,7 +58,7 @@
       "descriptionEn": "SOM-verified 64-story 310m winged twin towers, vertical mullion linear LEDs, 60m×22m moon-gate arch bridge & flush-welded hyperbolic saddle catenary grid-shell.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_hangzhou_landmarks.py (v4 WebGPU-PBR)",
-      "license": "CC-BY-4.0",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
       "stats": {
         "vertices": 88109,
         "triangles": 55450,
@@ -96,7 +96,7 @@
       "descriptionEn": "3D recessed curtain-wall halls, 42 champagne-gold columns, exposed-truss wave roof & 44m geodesic glass Sky Garden sphere.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_hangzhou_landmarks.py (v4 WebGPU-PBR)",
-      "license": "CC-BY-4.0",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
       "stats": {
         "vertices": 58435,
         "triangles": 37342,
@@ -123,7 +123,7 @@
       "descriptionEn": "24 spiraled truss petals + 8 operable roof petals, 2-tier bowl, regulation court lines/net & promenade trees.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_hangzhou_landmarks.py (v4 WebGPU-PBR)",
-      "license": "CC-BY-4.0",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
       "stats": {
         "vertices": 18916,
         "triangles": 17304,
@@ -150,7 +150,7 @@
       "descriptionEn": "1,680m bank-to-bank cross-river span with 490m central shipping channel, 126m diamond pylons, 80 stay cables & 84-bay double-deck truss.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_hangzhou_landmarks.py (v4 WebGPU-PBR)",
-      "license": "CC-BY-4.0",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
       "stats": {
         "vertices": 28902,
         "triangles": 16268,
@@ -187,7 +187,7 @@
       "descriptionEn": "Full 3D 0.5m-recessed travertine window bays & mullions, 24-rib clear glass dome, 12-column portico, revolving doors & 20 plaza trees.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_hangzhou_landmarks.py (v4 WebGPU-PBR)",
-      "license": "CC-BY-4.0",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
       "stats": {
         "vertices": 69942,
         "triangles": 40552,
@@ -214,13 +214,1111 @@
       "descriptionEn": "Spanning Xianghu's Kuahuqiao narrows: hollow 5-arch vaulted stone bridge, carved balustrades, 3-tier clay-tile flying eaves & palace lanterns.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_hangzhou_landmarks.py (v4 WebGPU-PBR)",
-      "license": "CC-BY-4.0",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
       "stats": {
         "vertices": 32258,
         "triangles": 23728,
         "primitives": 9,
         "textures": 15,
         "bytes": 1328840
+      }
+    },
+    {
+      "id": "olympic-butterfly-arena",
+      "name": "杭州奥体中心体育馆游泳馆“化蝶”双馆",
+      "nameEn": "Hangzhou Olympic Gymnasium & Aquatics Center (Butterfly)",
+      "category": "stadium",
+      "file": "landmarks/olympic-butterfly-arena.glb",
+      "lon": 120.22775,
+      "lat": 30.23555,
+      "baseAltM": 6.08,
+      "yawDeg": -32.3,
+      "scale": 1.0,
+      "cutoutRadiusM": 172,
+      "replacesOsmIds": [
+        "385665186"
+      ],
+      "heightM": 45.0,
+      "description": "18,000 座体育馆与 6,000 座游泳馆连体双曲面银白菱形网壳“化蝶”双翼、中央采光天窗裂隙、二层奥运平台大台阶与亚运流光灯带。",
+      "descriptionEn": "Twin connected streamlined silver-white diagrid butterfly shell domes, central skylight fissure, 2F Olympic podium stairs & Asian Games LEDs.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 29766,
+        "triangles": 23014,
+        "primitives": 13,
+        "textures": 22,
+        "bytes": 1245640
+      },
+      "audit": {
+        "officialName": "杭州奥体中心体育馆、游泳馆（“化蝶”双馆）",
+        "officialNameEn": "Hangzhou Olympic Sports Center Gymnasium & Aquatic Center",
+        "architect": "北京市建筑设计研究院 (BIAD) + 华建集团",
+        "structuralHeightM": 42.5,
+        "architecturalHeightM": 45.0,
+        "floors": 5,
+        "capacitySeats": 24000,
+        "structuralSystem": "双馆连体大跨度双曲面空间钢网壳结构 + 银白阳极氧化铝菱形肌理屋面 + 二层架空奥运大平台",
+        "keyFeaturesVerified": [
+          "体育馆与游泳馆呈比翼双飞‘化蝶’流线型双曲网壳造型，中部鞍形连桥自然过渡",
+          "屋面外覆真 3D 菱形交叉金属肋龙骨与中央纵向弧形结构清玻采光天窗带",
+          "6m 高二层奥运观景平台配四座礼仪大台阶、底部全通透玻璃环廊与环场香樟树阵"
+        ],
+        "nightLighting": {
+          "signature": "化蝶双翼边缘与中央天窗裂隙亚运青蓝/暖金双色流光轮廓灯带 + 玻璃环廊内透",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ],
+          "emissiveMaterials": [
+            "mat_led_accent_primary",
+            "mat_led_accent_secondary",
+            "palace_luminaire_warm"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap Way 385665186 (杭州奥体体育馆游泳馆实测坐标与朝向)",
+          "杭州第 19 届亚运会场馆建筑档案 — 奥体中心体育馆游泳馆双馆合一工程"
+        ]
+      }
+    },
+    {
+      "id": "china-water-museum",
+      "name": "中国水利博物馆“塔馆合一”水晶宝塔",
+      "nameEn": "China Water Museum (13-Tier Crystal Glass Pagoda)",
+      "category": "museum",
+      "file": "landmarks/china-water-museum.glb",
+      "lon": 120.308,
+      "lat": 30.2345,
+      "baseAltM": 8.03,
+      "yawDeg": -3.4,
+      "scale": 1.0,
+      "cutoutRadiusM": 92,
+      "replacesOsmIds": [
+        "486375229"
+      ],
+      "heightM": 128.9,
+      "description": "94m 方形镜面护城水池与四向石桥之上漂浮巨石展馆基座，托举 13 层四角金属飞檐水晶玻璃宝塔与 128.9m 鎏金刹顶。",
+      "descriptionEn": "Floating stone exhibition hall over a 94m square reflecting water moat, crowned by a 13-tier crystal glass pagoda with upturned metallic eaves & 128.9m golden finial.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 20391,
+        "triangles": 13968,
+        "primitives": 15,
+        "textures": 25,
+        "bytes": 839532
+      },
+      "audit": {
+        "officialName": "中国水利博物馆（水博园核心塔馆合一建筑）",
+        "officialNameEn": "China Water Museum Crystal Pagoda",
+        "architect": "程泰宁院士主持（筑境设计 CCTN）",
+        "structuralHeightM": 108.4,
+        "architecturalHeightM": 128.9,
+        "floors": 15,
+        "structuralSystem": "方形水中漂浮巨石钢混展厅基座 + 十三层钢框架全玻幕墙四角飞檐宝塔 + 鎏金相轮塔刹",
+        "keyFeaturesVerified": [
+          "践行‘塔馆合一、漂浮巨石’设计理念：四周 94m×94m 方形镜面水池环绕，四向设石桥通达",
+          "上部矗立完整 13 层方形退台水晶玻璃宝塔，每层均设四角起翘金属玻璃飞檐与翼角宫灯",
+          "宝塔顶部托举鎏金七重相轮宝刹直达 128.9m 制高点，夜间塔芯晶莹透亮"
+        ],
+        "nightLighting": {
+          "signature": "十三层水晶玻璃塔芯暖金内透 + 层间飞檐青蓝/金黄交替轮廓光带 + 128.9m 黄金宝刹辉光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ],
+          "emissiveMaterials": [
+            "palace_luminaire_warm",
+            "mat_led_accent_primary",
+            "mat_led_accent_secondary"
+          ]
+        },
+        "referenceSources": [
+          "程泰宁院士建筑作品集《中国水利博物馆：现代水晶宝塔与传统塔馆形制》",
+          "萧山东部水博文化带地标考证档案"
+        ]
+      }
+    },
+    {
+      "id": "kuahuqiao-canoe-museum",
+      "name": "湘湖跨湖桥遗址博物馆（中华第一舟）",
+      "nameEn": "Kuahuqiao Site Museum (8,000-Year Dugout Canoe)",
+      "category": "museum",
+      "file": "landmarks/kuahuqiao-canoe-museum.glb",
+      "lon": 120.21725,
+      "lat": 30.14445,
+      "baseAltM": 4.15,
+      "yawDeg": 51.1,
+      "scale": 1.0,
+      "cutoutRadiusM": 82,
+      "replacesOsmIds": [
+        "1022141178",
+        "154508907"
+      ],
+      "heightM": 24.0,
+      "description": "118m 倾斜破浪巨型独木舟船体悬挑伸入湘湖水面、24 道外露弧形木肋龙骨、水下遗址玻璃保护厅与亲水木栈道古舟亭。",
+      "descriptionEn": "118m inclined dugout-canoe vessel hull cantilevering over Xianghu Lake with 24 curved timber ribs, sunken archaeological court & plank pier.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 19245,
+        "triangles": 15626,
+        "primitives": 13,
+        "textures": 24,
+        "bytes": 820752
+      },
+      "audit": {
+        "officialName": "跨湖桥遗址博物馆（八千年中华第一舟主题馆）",
+        "officialNameEn": "Kuahuqiao Neolithic Site Museum",
+        "architect": "浙江省建筑设计研究院 (ZIAD)",
+        "structuralHeightM": 22.8,
+        "architecturalHeightM": 24.0,
+        "floors": 3,
+        "structuralSystem": "大跨斜向悬挑钢木复合船体桁架 + 水下沉井式原址遗址保护大厅 + 亲水木桩栈桥",
+        "keyFeaturesVerified": [
+          "建筑整体取意出土‘八千年中华第一舟’，118m 流线船体自湖岸斜向破浪悬挑入湘湖湖面",
+          "船腹外露 24 道三维弧形木质龙骨肋架，船首设临湖全景倾斜观景玻璃窗",
+          "船腹下方内嵌下沉式水下遗址原址保护玻璃厅，湖侧延伸木栈道码头与独木舟展示飞檐亭"
+        ],
+        "nightLighting": {
+          "signature": "独木舟双舷暖金灯带洗亮弧形木肋船壳 + 水下遗址厅幽蓝水面反光 + 木栈道夜航灯柱",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ],
+          "emissiveMaterials": [
+            "palace_luminaire_warm",
+            "reflecting_water_mirror_pool"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap Ways 1022141178 & 154508907 (跨湖桥遗址博物馆湖岸实测轮廓)",
+          "浙江省建筑设计研究院《跨湖桥遗址博物馆建筑创作与水下原址保护》"
+        ]
+      }
+    },
+    {
+      "id": "hangzhou-south-station",
+      "name": "铁路杭州南站特大高铁枢纽",
+      "nameEn": "Hangzhou South High-Speed Railway Station",
+      "category": "hub",
+      "file": "landmarks/hangzhou-south-station.glb",
+      "lon": 120.28936,
+      "lat": 30.17468,
+      "baseAltM": 9.66,
+      "yawDeg": 8.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 168,
+      "replacesOsmIds": [
+        "544319841",
+        "606762973",
+        "606762969"
+      ],
+      "heightM": 42.0,
+      "description": "216m 五拱白色透光云浪大屋盖、4 道纵向菱形采光天窗、V 型树状钢柱廊、江南窗花玻璃幕墙及东西双向高架落客匝道桥。",
+      "descriptionEn": "216m 5-wave white cloud canopy roof, 4 diamond skylight ribbons, V-shaped steel tree-columns & east/west elevated departure viaduct ramps.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 16262,
+        "triangles": 14272,
+        "primitives": 12,
+        "textures": 18,
+        "bytes": 706840
+      },
+      "audit": {
+        "officialName": "铁路杭州南站综合交通枢纽（钱塘江南岸核心高铁站）",
+        "officialNameEn": "Hangzhou South Railway Station Hub",
+        "architect": "铁四院 (CRSDI) + 中南建筑设计院",
+        "structuralHeightM": 39.6,
+        "architecturalHeightM": 42.0,
+        "floors": 5,
+        "structuralSystem": "7 台 21 线线上高架候车钢结构 + 五波拱大跨白色金属与膜材云浪屋盖 + 东西双侧高架落客匝道桥",
+        "keyFeaturesVerified": [
+          "屋顶采用舒展起伏的五波拱白色云浪大跨悬挑屋面，嵌 4 条纵向通长结构玻璃采光天窗",
+          "东西立面由成排倾斜 V 型分叉树状钢柱托举大挑檐，幕墙融入江南传统几何窗花细部",
+          "东西广场均建有 10.6m 标高独立高架送客平台与双向斜坡引桥匝道、独柱墩盖梁及防撞护栏"
+        ],
+        "nightLighting": {
+          "signature": "五拱云浪檐口暖金洗墙光带 + 屋顶四条采光天窗青蓝冷光脉动 + 东西高架匝道连续路灯链",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ],
+          "emissiveMaterials": [
+            "mat_led_accent_primary",
+            "mat_led_accent_secondary",
+            "palace_luminaire_warm"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap Ways 544319841 & 606762973 (铁路杭州南站站房与东西广场实测基底)",
+          "铁道第四勘察设计院《杭州南站站房改扩建现代江南建筑设计》"
+        ]
+      }
+    },
+    {
+      "id": "new-century-grand-hotel",
+      "name": "杭州开元名都大酒店 (218m)",
+      "nameEn": "New Century Grand Hotel Hangzhou (218m)",
+      "category": "tower",
+      "file": "landmarks/new-century-grand-hotel.glb",
+      "lon": 120.26085,
+      "lat": 30.18115,
+      "baseAltM": 7.93,
+      "yawDeg": -2.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 74,
+      "replacesOsmIds": [
+        "1010851625",
+        "1010851626",
+        "1010851627",
+        "1010851629",
+        "1010851630"
+      ],
+      "heightM": 218.0,
+      "description": "市心中路 47 层 218m 萧山老城第一高楼：三段退台蓝玻竖肋主塔、斜切晶冠停机坪、偏置双环亮化钢桅杆塔尖与圆形宴会厅裙房。",
+      "descriptionEn": "47-story 218m Shixin Rd landmark tower: 3-tier stepped glass shaft with vertical fins, sloped lantern crown, off-center illuminated mast spire & ballroom rotunda.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 13570,
+        "triangles": 9210,
+        "primitives": 17,
+        "textures": 33,
+        "bytes": 567792
+      },
+      "audit": {
+        "officialName": "杭州开元名都大酒店（萧山老城区天际线制高点）",
+        "officialNameEn": "New Century Grand Hotel Hangzhou",
+        "architect": "开元旅业集团与华东现代超高层酒店设计团队",
+        "structuralHeightM": 193.5,
+        "architecturalHeightM": 218.0,
+        "floors": 47,
+        "structuralSystem": "钢筋混凝土核心筒-外框三段阶梯退台主塔 + 圆形玻璃穹顶国际宴会厅裙房 + 屋顶偏置钢桁架通讯景观桅杆",
+        "keyFeaturesVerified": [
+          "坐落市心中路 818 号人民广场南侧，三段阶梯收分超高层玻璃塔身配通高银色铝合金竖向肋条",
+          "底部四层五星级酒店石材裙房东翼结合圆柱形金色玻璃大宴会厅及门前环形落客雨棚喷泉",
+          "顶部设八角晶冠、直升机停机坪与标志性偏置式钢格构发光双环桅杆天线直达 218m"
+        ],
+        "nightLighting": {
+          "signature": "四棱通高天际线冰蓝垂直光带 + 三道避难层水平光环 + 218m 偏置桅杆双金环与航标灯",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ],
+          "emissiveMaterials": [
+            "mat_led_accent_primary",
+            "mat_led_accent_secondary",
+            "palace_luminaire_warm"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 市心中路 818 号实测街区基底 (Ways 1010851625-1010851630)",
+          "CTBUH Skyscraper Center — New Century Grand Hotel Hangzhou (218m, 47F)"
+        ]
+      }
+    },
+    {
+      "id": "hangzhou-paradise-wheel",
+      "name": "湘湖杭州乐园摩天轮与休博园广场",
+      "nameEn": "Hangzhou Paradise 88m Ferris Wheel & Xiubo Plaza",
+      "category": "culture",
+      "file": "landmarks/hangzhou-paradise-wheel.glb",
+      "lon": 120.24055,
+      "lat": 30.16165,
+      "baseAltM": 6.67,
+      "yawDeg": 22.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 84,
+      "replacesOsmIds": [
+        "936539808",
+        "936539813",
+        "936614237",
+        "936614280",
+        "936614282"
+      ],
+      "heightM": 88.0,
+      "description": "88m 真三维双 A 字钢构斜腿、双层空间桁架轮圈、48 根辐射拉索、24 座重力悬垂全景玻璃太空舱、三重霓虹夜光环与休博园张拉膜亭。",
+      "descriptionEn": "88m true 3D A-frame steel legs, double space-truss rim, 48 radial spokes, 24 suspended glass passenger capsules, triple neon night rings & Xiubo tensile plaza.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 26186,
+        "triangles": 17468,
+        "primitives": 15,
+        "textures": 25,
+        "bytes": 1067128
+      },
+      "audit": {
+        "officialName": "杭州乐园巨型观景摩天轮与湘湖休博园主题广场",
+        "officialNameEn": "Hangzhou Paradise Observation Wheel & World Leisure Expo Plaza",
+        "architect": "宋城演艺杭州乐园与世界休闲博览园主题景观工程",
+        "structuralHeightM": 87.6,
+        "architecturalHeightM": 88.0,
+        "floors": 3,
+        "structuralSystem": "四腿对称 A 字型大管径斜撑钢塔架 + 双层空间交叉桁架钢轮缘 + 辐射张拉索辐条 + 24 座重力铰接全景玻璃轿厢",
+        "keyFeaturesVerified": [
+          "锚定于湘湖休博园杭州乐园实测平坦园区核心广场，彻底避开周边山脊地形高差",
+          "49.2m 高主轴由四根重型 A 字钢斜腿稳固支撑，双层桁架轮缘外挂 24 座独立三维透明观景太空舱",
+          "底部设圆形镜面喷泉水池、二层双楼梯登舱站台及两座白色张拉膜锥顶嘉年华检票亭"
+        ],
+        "nightLighting": {
+          "signature": "摩天轮双面三重同心青蓝/鎏金霓虹光环 + 24 道辐射流星灯条 + 24 座太空舱暖光内透",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ],
+          "emissiveMaterials": [
+            "mat_led_accent_primary",
+            "mat_led_accent_secondary",
+            "palace_luminaire_warm"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州乐园主题游乐区实测设施群 (Ways 936539808-936614282)",
+          "杭州世界休闲博览园与杭州乐园规划景观档案"
+        ]
+      }
+    },
+    {
+      "id": "wangchao-center",
+      "name": "望朝中心 (280m)",
+      "nameEn": "Wangchao Center Supertall (280m)",
+      "category": "tower",
+      "file": "landmarks/wangchao-center.glb",
+      "lon": 120.248782,
+      "lat": 30.239683,
+      "baseAltM": 6.44,
+      "yawDeg": 61.3,
+      "scale": 1.0,
+      "cutoutRadiusM": 46,
+      "replacesOsmIds": [
+        "962239468"
+      ],
+      "heightM": 280.0,
+      "description": "钱江世纪城核心 280m 超高层摩天地标，真 3D 内凹天青玻璃幕墙、双避难层光带与八角晶钻发光塔冠。",
+      "descriptionEn": "280m Qianjiang Century City supertall skyscraper with 3D recessed sky-blue curtain walls, refuge bands & crystalline lantern crown.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 11334,
+        "triangles": 6484,
+        "primitives": 12,
+        "textures": 22,
+        "bytes": 456616
+      },
+      "audit": {
+        "officialName": "杭州望朝中心（钱江世纪城 280m 超高层商务地标）",
+        "officialNameEn": "Hangzhou Wangchao Center (280m)",
+        "architect": "SOM / 现代超高层商务综合体规范形制",
+        "structuralHeightM": 268.0,
+        "architecturalHeightM": 280.0,
+        "floors": 59,
+        "structuralSystem": "巨型框架-钢筋混凝土核心筒退台塔身 + 顶部多面晶钻玻璃塔冠与阻尼器机房",
+        "keyFeaturesVerified": [
+          "严格匹配 OSM Way 962239468 实测 280m 高度、48.5m×47.0m 基底尺度与 61.3° 街区偏角",
+          "立面采用真 3D 0.44m 内凹天青色反射玻璃幕墙、银白铝竖梃与中段机械避难层环带",
+          "顶部收分为八角晶钻斜切采光塔冠并配天际线航标尖塔与街道级花岗岩门廊大台阶"
+        ],
+        "nightLighting": {
+          "signature": "晶钻塔冠天际线光环 + 四角竖向冰蓝轮廓光带 + 商业裙房暖色洗墙灯",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ],
+          "emissiveMaterials": [
+            "mat_led_accent_primary",
+            "palace_luminaire_warm"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap Way 962239468 (望朝中心 height=280m 实测建筑轮廓)"
+        ]
+      }
+    },
+    {
+      "id": "boya-times-center",
+      "name": "博亚时代中心 (222m)",
+      "nameEn": "Boya Times Center (222m)",
+      "category": "tower",
+      "file": "landmarks/boya-times-center.glb",
+      "lon": 120.24942,
+      "lat": 30.237789,
+      "baseAltM": 6.26,
+      "yawDeg": -30.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 44,
+      "replacesOsmIds": [
+        "1011581689"
+      ],
+      "heightM": 222.0,
+      "description": "钱江世纪城 50 层 222m 香槟金金融总部主塔，配三维内凹幕墙窗框、退台避难层与镂空门户天际塔冠。",
+      "descriptionEn": "50-story 222m champagne-gold financial HQ tower in Century City with 3D recessed mullions & sculpted sky-portal crown.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 9380,
+        "triangles": 5300,
+        "primitives": 13,
+        "textures": 25,
+        "bytes": 381388
+      },
+      "audit": {
+        "officialName": "博亚时代中心（钱江世纪城 50 层 222m 总部大厦）",
+        "officialNameEn": "Boya Times Center Tower",
+        "architect": "钱江世纪城核心区金融超高层形制",
+        "structuralHeightM": 211.0,
+        "architecturalHeightM": 222.0,
+        "floors": 50,
+        "structuralSystem": "钢筋混凝土核心筒-外框钢骨柱体系 + 香槟金单元式幕墙 + 顶部镂空门式构架塔冠",
+        "keyFeaturesVerified": [
+          "基于 OSM Way 1011581689 实测 222m 高度与 -30.0° 钱塘江岸线网格朝向精雕",
+          "香槟金金属窗框与暖金反射幕墙形成世纪城金融街区暖调天际线对比",
+          "顶部设 11m 高镂空门式天际线构架与金黄夜景光带，首层配石材商业裙房及礼仪雨棚"
+        ],
+        "nightLighting": {
+          "signature": "门式镂空塔冠金色光框 + 竖向香槟金棱线灯带 + 裙房入口暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ],
+          "emissiveMaterials": [
+            "mat_led_accent_secondary",
+            "palace_luminaire_warm"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap Way 1011581689 (博亚时代中心 height=222m, levels=50)"
+        ]
+      }
+    },
+    {
+      "id": "nuode-wealth-center",
+      "name": "诺德财富中心双子塔 (210m)",
+      "nameEn": "Nuode Wealth Center Twin Towers (210m)",
+      "category": "tower",
+      "file": "landmarks/nuode-wealth-center.glb",
+      "lon": 120.25045,
+      "lat": 30.23632,
+      "baseAltM": 6.47,
+      "yawDeg": -35.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 58,
+      "replacesOsmIds": [
+        "581869889",
+        "581869890"
+      ],
+      "heightM": 210.0,
+      "description": "210m 与 150m 高低错落翠青玻璃幕墙金融双子塔，中段高空玻璃连廊贯通、主塔屋顶设停机坪与航标尖塔。",
+      "descriptionEn": "210m & 150m staggered teal-glass financial twin towers linked by an elevated glazed skybridge, rooftop helipad & spire.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 11632,
+        "triangles": 6750,
+        "primitives": 13,
+        "textures": 22,
+        "bytes": 470292
+      },
+      "audit": {
+        "officialName": "中铁诺德财富中心双子塔",
+        "officialNameEn": "CRCC Nuode Wealth Center Twin Towers",
+        "architect": "钱江世纪城金融核心区双塔综合体",
+        "structuralHeightM": 201.5,
+        "architecturalHeightM": 210.0,
+        "floors": 46,
+        "structuralSystem": "双塔对称钢筋混凝土核心筒 + 共享两层商业石材裙房 + 高空钢桁架观景连廊",
+        "keyFeaturesVerified": [
+          "整合 OSM Ways 581869889 (210m) 与 581869890 (150m) 双子塔实测基底与主次塔高差比例",
+          "翠青色低辐射三维内凹玻璃幕墙搭配银灰铝竖梃，中上部架设双层通透玻璃空中连廊",
+          "主塔屋顶配置实体空调冷却机组、圆形直升机停机坪发光环与 8.5m 避雷尖塔"
+        ],
+        "nightLighting": {
+          "signature": "双塔冠及空中连廊下缘青蓝流光灯带 + 屋顶停机坪金色警示环",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ],
+          "emissiveMaterials": [
+            "mat_led_accent_primary",
+            "mat_led_accent_secondary",
+            "palace_luminaire_warm"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap Ways 581869889 & 581869890 (诺德财富中心双塔实测数据)"
+        ]
+      }
+    },
+    {
+      "id": "bodi-center",
+      "name": "博地中心 (180m)",
+      "nameEn": "Bodi Center Tower (180m)",
+      "category": "tower",
+      "file": "landmarks/bodi-center.glb",
+      "lon": 120.247856,
+      "lat": 30.237384,
+      "baseAltM": 5.99,
+      "yawDeg": 59.7,
+      "scale": 1.0,
+      "cutoutRadiusM": 42,
+      "replacesOsmIds": [
+        "604681798"
+      ],
+      "heightM": 180.0,
+      "description": "市心北路与盈丰路交汇处 180m 博地中心主塔（丽筠酒店及甲级写字楼），阶梯退台翠青幕墙配屋顶停机坪与塔尖。",
+      "descriptionEn": "180m Bodi Center office & Radisson hotel tower at Yingfeng Rd with stepped teal curtain walls, helipad & spire.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 8926,
+        "triangles": 5370,
+        "primitives": 13,
+        "textures": 22,
+        "bytes": 367084
+      },
+      "audit": {
+        "officialName": "杭州博地中心（钱江世纪城超高层甲级写字楼与酒店综合体）",
+        "officialNameEn": "Hangzhou Bodi Center (180m)",
+        "architect": "Woods Bagot 伍兹贝格建筑设计咨询",
+        "structuralHeightM": 168.0,
+        "architecturalHeightM": 180.0,
+        "floors": 41,
+        "structuralSystem": "核心筒-钢骨混凝土框架结构 + 单元式翠青玻璃三维竖肋幕墙 + 屋顶停机坪与通讯尖塔",
+        "keyFeaturesVerified": [
+          "严格锚定 OSM Way 604681798 实测坐标 (120.24786E, 30.23738N)、180m 标高与 59.7° 朝向",
+          "全四面真 3D 0.44m 窗龛深凹阴影与竖向铝合金装饰翼板，彻底杜绝平面贴图感",
+          "底层花岗岩广场配行道香樟树、双侧台阶及通透商业大堂雨棚"
+        ],
+        "nightLighting": {
+          "signature": "四角垂直青蓝光带 + 避难层腰线灯环 + 屋顶停机坪及航标灯球",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ],
+          "emissiveMaterials": [
+            "mat_led_accent_primary",
+            "mat_led_accent_secondary",
+            "palace_luminaire_warm"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap Way 604681798 (博地中心 height=180m)",
+          "伍兹贝格 Woods Bagot 杭州博地中心综合体项目档案"
+        ]
+      }
+    },
+    {
+      "id": "aoti-cr-twin-towers",
+      "name": "奥体·华润双塔 (202m)",
+      "nameEn": "Olympic CR Land Twin Towers (202m)",
+      "category": "tower",
+      "file": "landmarks/aoti-cr-twin-towers.glb",
+      "lon": 120.23164,
+      "lat": 30.23455,
+      "baseAltM": 6.85,
+      "yawDeg": 55.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 66,
+      "replacesOsmIds": [
+        "920617149",
+        "920617148"
+      ],
+      "heightM": 202.0,
+      "description": "毗邻国博中心与化蝶双馆的 202m/167m 奥体华润双子塔，冰蓝玻璃幕墙配高空观景连廊与双层商业裙房。",
+      "descriptionEn": "202m/167m Olympic CR Land twin skyscrapers beside Int'l Expo Center with sky-blue curtain walls & elevated skybridge.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 12352,
+        "triangles": 7110,
+        "primitives": 13,
+        "textures": 22,
+        "bytes": 497636
+      },
+      "audit": {
+        "officialName": "奥体·华润双塔（博奥路亚运核心区门户双子塔）",
+        "officialNameEn": "Olympic Center CR Land Twin Towers",
+        "architect": "奥体博览城核心区超高层TOD门户形制",
+        "structuralHeightM": 193.5,
+        "architecturalHeightM": 202.0,
+        "floors": 45,
+        "structuralSystem": "202m 主塔与 167m 副塔双核心筒体系 + 博览中心地铁上盖商业裙房 + 高空钢构连桥",
+        "keyFeaturesVerified": [
+          "精准合并 OSM Ways 920617149 (202m) 与 920617148 (167m) 双塔基底及 55° 沿江大道轴线",
+          "天青蓝玻璃幕墙与银白铝框同周边的杭州之门、国博中心及化蝶双馆共同构成奥体核心天际线",
+          "高空玻璃连廊横跨双塔中部，屋顶完整刻画第五立面冷却塔风机与直升机坪"
+        ],
+        "nightLighting": {
+          "signature": "奥体天际线冰蓝双塔冠光环 + 空中连廊流光灯带 + 商业裙房暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ],
+          "emissiveMaterials": [
+            "mat_led_accent_primary",
+            "mat_led_accent_secondary",
+            "palace_luminaire_warm"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap Ways 920617149 & 920617148 (奥体·华润双塔 202m / 167m)"
+        ]
+      }
+    },
+    {
+      "id": "juri-asian-games-tower",
+      "name": "炬日大厦 · 亚运村门户塔 (180m)",
+      "nameEn": "Juri Tower · Asian Games South Gateway (180m)",
+      "category": "tower",
+      "file": "landmarks/juri-asian-games-tower.glb",
+      "lon": 120.233546,
+      "lat": 30.239724,
+      "baseAltM": 6.55,
+      "yawDeg": -35.8,
+      "scale": 1.0,
+      "cutoutRadiusM": 44,
+      "replacesOsmIds": [
+        "605026694",
+        "581734219"
+      ],
+      "heightM": 180.0,
+      "description": "钱江世纪城北翼毗邻亚运村门户的 180m 深灰炭晶玻璃超高层写字楼，配冷峻深钢立面肋条与门户天际线光冠。",
+      "descriptionEn": "180m charcoal-glass skyscraper at the south gateway of Hangzhou Asian Games Village with dark steel fins & portal LED crown.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 8340,
+        "triangles": 4780,
+        "primitives": 12,
+        "textures": 22,
+        "bytes": 340352
+      },
+      "audit": {
+        "officialName": "炬日大厦（钱江世纪城北翼亚运门户超高层）",
+        "officialNameEn": "Juri Commercial Tower (180m)",
+        "architect": "钱江世纪城沿江商务带现代超高层写字楼",
+        "structuralHeightM": 169.0,
+        "architecturalHeightM": 180.0,
+        "floors": 40,
+        "structuralSystem": "钢筋混凝土核心筒 + 深炭灰低反射单元幕墙 + 顶部镂空门式钢构塔冠",
+        "keyFeaturesVerified": [
+          "锚定 OSM Way 605026694 实测 180m 高度与 -35.8° 钱塘江南岸江景朝向（严格位于 30.240N 边界内）",
+          "采用深灰炭晶幕墙（mat_glass_curtain_charcoal）与深色结构钢竖梃，丰富世纪城玻璃材质层次",
+          "完整配备首层花岗岩基座大台阶、门厅挑檐雨棚及顶部发光门式构架"
+        ],
+        "nightLighting": {
+          "signature": "深炭灰幕墙与高对比度青蓝门式塔冠光带 + 竖向棱角轮廓灯",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ],
+          "emissiveMaterials": [
+            "mat_led_accent_primary",
+            "palace_luminaire_warm"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap Way 605026694 (炬日大厦 height=180m)"
+        ]
+      }
+    },
+    {
+      "id": "aoti-impression-city",
+      "name": "杭州奥体印象城",
+      "nameEn": "Hangzhou Olympic Impression City Mall",
+      "category": "commercial",
+      "file": "landmarks/aoti-impression-city.glb",
+      "lon": 120.248278,
+      "lat": 30.225996,
+      "baseAltM": 5.89,
+      "yawDeg": 14.6,
+      "scale": 1.0,
+      "cutoutRadiusM": 108,
+      "replacesOsmIds": [
+        "992184074"
+      ],
+      "heightM": 38.0,
+      "description": "飞虹路钱江世纪城旗舰商业综合体：转角圆柱形通高水晶中庭、屋顶椭圆采光穹顶与真 3D 内凹暖金商业橱窗。",
+      "descriptionEn": "Qianjiang Century City flagship lifestyle mall featuring a cylindrical crystal corner rotunda, elliptical roof skylight & 3D recessed storefronts.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 4868,
+        "triangles": 3474,
+        "primitives": 13,
+        "textures": 25,
+        "bytes": 215180
+      },
+      "audit": {
+        "officialName": "杭州奥体印象城（印力集团钱江世纪城旗舰商业中心）",
+        "officialNameEn": "Hangzhou Olympic Impression City",
+        "architect": "PHA 湃昂国际建筑设计顾问",
+        "structuralHeightM": 35.0,
+        "architecturalHeightM": 38.0,
+        "floors": 6,
+        "structuralSystem": "大跨度多层商业钢混框架 + 转角全玻圆柱中庭 + 屋顶天空花园与椭圆形采光穹顶",
+        "keyFeaturesVerified": [
+          "对应 OSM Way 992184074 (奥体印象城) 飞虹路与金鸡路交汇处实测巨型商业体量与 14.6° 朝向",
+          "主街转角塑造通高透明圆柱形玻璃中庭入口与金色发光顶部环梁，屋顶设大尺度椭圆采光顶",
+          "全四周街道层具备真 3D 内凹商业橱窗、香槟金窗框、广场台阶与行道樟树"
+        ],
+        "nightLighting": {
+          "signature": "转角水晶圆柱中庭暖金光环 + 全四周商业橱窗繁华内透 + 广场庭院灯",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ],
+          "emissiveMaterials": [
+            "mat_facade_retail_podium",
+            "mat_led_accent_secondary",
+            "palace_luminaire_warm"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap Way 992184074 (奥体印象城 retail footprint)"
+        ]
+      }
+    },
+    {
+      "id": "wenyuan-academy-hall",
+      "name": "学军中学附属文渊中学钟楼礼堂",
+      "nameEn": "Xuejun Wenyuan Academy Clocktower Hall",
+      "category": "academic",
+      "file": "landmarks/wenyuan-academy-hall.glb",
+      "lon": 120.236303,
+      "lat": 30.221479,
+      "baseAltM": 5.91,
+      "yawDeg": 2.8,
+      "scale": 1.0,
+      "cutoutRadiusM": 82,
+      "replacesOsmIds": [
+        "604675383"
+      ],
+      "heightM": 58.0,
+      "description": "钱江世纪城名校地标：学院派红砖与洞石古典六柱门廊主教学礼堂，中央耸立 58m 四面发光钟盘尖顶钟楼。",
+      "descriptionEn": "Collegiate terracotta-brick & travertine main hall with 6-column classical portico and 58m illuminated 4-dial clocktower.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 5905,
+        "triangles": 3690,
+        "primitives": 11,
+        "textures": 21,
+        "bytes": 248260
+      },
+      "audit": {
+        "officialName": "杭州学军中学附属文渊中学主礼堂与钟楼",
+        "officialNameEn": "Hangzhou Xuejun High School Wenyuan Campus Main Hall",
+        "architect": "学院派新古典主义红砖石材校园建筑群",
+        "structuralHeightM": 52.0,
+        "architecturalHeightM": 58.0,
+        "floors": 8,
+        "structuralSystem": "多层对称学院红砖翼楼 + 6 柱古典洞石门廊 + 中央四坡尖顶石材钟塔",
+        "keyFeaturesVerified": [
+          "锚定 OSM Way 604675383 (学军中学附属文渊中学) 实测校园中心坐标与正南北 2.8° 轴线",
+          "采用学院派赤陶红砖（mat_facade_brick_academic）配米黄洞石窗框及正面六根通高古典圆柱门廊",
+          "中央耸立四面暖光圆钟盘石砌钟塔与暗陶瓦四坡攒尖顶，凸显世纪城人文教育地标辨识度"
+        ],
+        "nightLighting": {
+          "signature": "58m 钟塔四面暖金发光钟盘 + 六柱古典门廊洗墙光 + 礼堂内透",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ],
+          "emissiveMaterials": [
+            "palace_luminaire_warm"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap Way 604675383 (学军中学附属文渊中学 building=school)"
+        ]
+      }
+    },
+    {
+      "id": "infoport-bay-hq",
+      "name": "湾区数字公园 · 萧山信息港总部群",
+      "nameEn": "Bay Area Digital Park · Xiaoshan InfoPort HQ",
+      "category": "office",
+      "file": "landmarks/infoport-bay-hq.glb",
+      "lon": 120.24325,
+      "lat": 30.20575,
+      "baseAltM": 7.44,
+      "yawDeg": 4.5,
+      "scale": 1.0,
+      "cutoutRadiusM": 92,
+      "replacesOsmIds": [
+        "564564910",
+        "564564912",
+        "564850928",
+        "564850929"
+      ],
+      "heightM": 54.0,
+      "description": "萧山信息港小镇国家级数字经济研发总部院落：横向银铝遮阳百叶双翼、中央下沉镜面水院孤植樟树与高空玻璃连桥。",
+      "descriptionEn": "Xiaoshan InfoPort digital economy R&D courtyard HQ with horizontal silver louver fins, central sunken mirror pool & aerial glass skywalk.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 9761,
+        "triangles": 5613,
+        "primitives": 11,
+        "textures": 14,
+        "bytes": 393256
+      },
+      "audit": {
+        "officialName": "杭州湾信息港小镇（湾区数字公园研发总部院落）",
+        "officialNameEn": "Hangzhou Bay InfoPort Town R&D Headquarters",
+        "architect": "现代硅谷式围合庭院数字科技研发园区",
+        "structuralHeightM": 52.5,
+        "architecturalHeightM": 54.0,
+        "floors": 12,
+        "structuralSystem": "南北双研发翼楼 + 西侧通高中庭连体楼 + 东侧高空大跨钢构玻璃天桥合院体系",
+        "keyFeaturesVerified": [
+          "整合 OSM Ways 564564910/564564912/564850928/564850929 (信息港 A/B/D/E 幢) 核心研发组团",
+          "深灰科技幕墙外挑多层连续银色水平遮阳铝百叶翼板，东侧架设悬空透明玻璃研发连廊",
+          "内院设中央镜面水池与树岛景观，呼应萧山人工智能与数字经济科创高地风貌"
+        ],
+        "nightLighting": {
+          "signature": "屋顶水平青蓝科技流光灯带 + 悬空玻璃天桥内透 + 中央水院倒影暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ],
+          "emissiveMaterials": [
+            "mat_led_accent_primary",
+            "palace_luminaire_warm",
+            "reflecting_water_mirror_pool"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap Ways 564564910-564850929 (杭州湾信息港小镇核心组团)"
+        ]
+      }
+    },
+    {
+      "id": "hangzhou-mixc-one",
+      "name": "杭州萧山万象汇",
+      "nameEn": "Hangzhou Xiaoshan MixC One Complex",
+      "category": "commercial",
+      "file": "landmarks/hangzhou-mixc-one.glb",
+      "lon": 120.264267,
+      "lat": 30.184389,
+      "baseAltM": 6.32,
+      "yawDeg": -5.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 98,
+      "replacesOsmIds": [
+        "1002484843"
+      ],
+      "heightM": 56.0,
+      "description": "萧山人民广场东翼旗舰商业综合体：多层内凹石材与玻璃商业MALL裙房、转角水晶圆厅采光顶及上部商务办公塔楼。",
+      "descriptionEn": "Xiaoshan CBD flagship MixC One retail & office complex with 3D recessed mall facades, corner glass rotunda & integrated office tower.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 6390,
+        "triangles": 4262,
+        "primitives": 13,
+        "textures": 26,
+        "bytes": 273536
+      },
+      "audit": {
+        "officialName": "华润杭州萧山万象汇综合体",
+        "officialNameEn": "CR Land Hangzhou Xiaoshan MixC One",
+        "architect": "CallisonRTKL 商业综合体设计",
+        "structuralHeightM": 54.0,
+        "architecturalHeightM": 56.0,
+        "floors": 12,
+        "structuralSystem": "大跨度商业购物中心裙房 + 转角全玻采光圆厅 + 退台式甲级商务办公塔楼",
+        "keyFeaturesVerified": [
+          "锚定 OSM Way 1002484843 (杭州万象汇) 金城路与市心中路CBD实测长向商业基底与 -5.0° 朝向",
+          "四层大型购物中心裙房配转角圆柱玻璃中庭与中央椭圆形采光穹顶，上部叠合商务办公塔楼",
+          "首层街道连续三维内凹商业发光橱窗与花岗岩大台阶完善市心中路中轴步行体验"
+        ],
+        "nightLighting": {
+          "signature": "万象汇转角圆厅金色光环 + 首层商业橱窗暖色光带 + 办公塔冠轮廓光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ],
+          "emissiveMaterials": [
+            "mat_facade_retail_podium",
+            "mat_led_accent_secondary",
+            "palace_luminaire_warm"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap Way 1002484843 (杭州万象汇 Hangzhou Mixc One)"
+        ]
+      }
+    },
+    {
+      "id": "xiaoshan-grand-theatre",
+      "name": "萧山大剧院与文化中心艺术馆群",
+      "nameEn": "Xiaoshan Grand Theatre & Cultural Center",
+      "category": "culture",
+      "file": "landmarks/xiaoshan-grand-theatre.glb",
+      "lon": 120.26355,
+      "lat": 30.18675,
+      "baseAltM": 11.38,
+      "yawDeg": -2.9,
+      "scale": 1.0,
+      "cutoutRadiusM": 76,
+      "replacesOsmIds": [
+        "1002484854",
+        "1002484856"
+      ],
+      "heightM": 38.0,
+      "description": "人民广场东侧萧山剧院与文化中心：三波拱飘逸白色钛金曲面大屋盖、香槟金剧场主穹顶、倾斜 V 型钢柱廊与通透玻璃门厅。",
+      "descriptionEn": "Xiaoshan Grand Theatre & Cultural Center featuring a 3-arch sweeping white wave canopy, champagne-gold stage dome & V-shaped steel colonnade.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 5475,
+        "triangles": 4366,
+        "primitives": 12,
+        "textures": 21,
+        "bytes": 243564
+      },
+      "audit": {
+        "officialName": "杭州市萧山剧院与萧山文化中心（图书馆/文化馆艺术综合体）",
+        "officialNameEn": "Xiaoshan Grand Theatre & Municipal Cultural Center",
+        "architect": "萧山区行政文化中轴公共文化建筑群",
+        "structuralHeightM": 35.5,
+        "architecturalHeightM": 38.0,
+        "floors": 5,
+        "structuralSystem": "大跨度三波拱曲面空间钢结构飘带屋盖 + 剧场主舞台金属穹顶 + 外倾 V 型钢支撑柱廊",
+        "keyFeaturesVerified": [
+          "整合 OSM Ways 1002484854 (萧山文化中心) 与 1002484856 (萧山剧院)，与西侧行政中心隔中轴呼应",
+          "飘逸三拱正弦曲面白色大屋盖下方设置双面实体金属吊顶内衬与成排 V 型斜撑钢柱，平视绝不穿帮",
+          "中央隆起香槟金剧场穹顶，四周环绕三维内凹玻璃艺术展厅与礼仪大台阶"
+        ],
+        "nightLighting": {
+          "signature": "三拱波浪挑檐青蓝灯带 + 剧场玻璃门厅通透暖光 + 文化广场路灯",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ],
+          "emissiveMaterials": [
+            "mat_led_accent_primary",
+            "palace_luminaire_warm"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap Ways 1002484854 & 1002484856 (杭州市萧山文化中心 / 萧山剧院)"
+        ]
+      }
+    },
+    {
+      "id": "xianghu-yuewang-pavilions",
+      "name": "南宋官窑艺术馆 · 湘湖宋韵飞檐阁群",
+      "nameEn": "Southern Song Imperial Kiln Museum & Xianghu Pavilions",
+      "category": "heritage",
+      "file": "landmarks/xianghu-yuewang-pavilions.glb",
+      "lon": 120.245323,
+      "lat": 30.143511,
+      "baseAltM": 7.1,
+      "yawDeg": -7.5,
+      "scale": 1.0,
+      "cutoutRadiusM": 64,
+      "replacesOsmIds": [
+        "1110789830"
+      ],
+      "heightM": 26.0,
+      "description": "湘湖南岸宋韵文化院落：二重檐歇山青瓦飞檐翘角主阁、东西对称白墙黛瓦配殿、雕花木构回廊、鎏金吻兽与悬垂暖黄宫灯。",
+      "descriptionEn": "Xianghu Song-dynasty courtyard museum featuring a double-eave flying-roof main pavilion, white-wall side halls, timber verandas & warm palace lanterns.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 8690,
+        "triangles": 6516,
+        "primitives": 11,
+        "textures": 20,
+        "bytes": 371144
+      },
+      "audit": {
+        "officialName": "湘湖南宋官窑艺术馆与越王城山麓宋韵文化阁群",
+        "officialNameEn": "Xianghu Southern Song Imperial Kiln Art Museum & Heritage Compound",
+        "architect": "江南宋韵白墙黛瓦重檐歇山传统院落形制",
+        "structuralHeightM": 24.5,
+        "architecturalHeightM": 26.0,
+        "floors": 2,
+        "structuralSystem": "传统江南举折凹曲重檐歇山青瓦木构屋顶 + 白墙木格窗主阁 + 东西对称厢房合院",
+        "keyFeaturesVerified": [
+          "锚定 OSM Way 1110789830 (南宋官窑艺术馆) 湘湖东南麓实测院落坐标与地形基座",
+          "主楼采用宋代举折曲线二重檐小青瓦屋面、四隅起翘暗木戗脊、正脊鎏金吻兽与木构外廊柱",
+          "东西两侧对称布置白墙黛瓦江南配殿，全部翼角下悬挂暖黄发光宫灯，与湘湖山水浑然一体"
+        ],
+        "nightLighting": {
+          "signature": "重檐翼角悬垂宫灯暖金光晕 + 木格花窗柔和内透 + 院落石阶庭院灯",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ],
+          "emissiveMaterials": [
+            "palace_luminaire_warm"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap Way 1110789830 (湘湖南宋官窑艺术馆实测坐标)",
+          "湘湖国家旅游度假区宋韵文化建筑营造规范"
+        ]
       }
     }
   ]

@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v5-ae5adf9ad339",
+  "id": "asia/china/zhejiang/hangzhou/binjiang",
+  "adcode": "330108",
+  "name": "杭州市滨江区（国际滨 · 互联网小镇 · 白马湖）",
+  "nameEn": "Binjiang High-Tech District, Hangzhou (Internet Valley · Baimahu · Cherry-Blossom Riverfront)",
+  "description": "钱塘江南岸高新科技硅谷与闻涛路樱花江岸，汇聚阿里巴巴、网易、海康威视、吉利控股、中国动漫博物馆、复兴大桥及白马湖生态创意城等 ≥1% 高密度 LoD3 地标群。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "EGM2008 orthometric"
+  },
+  "origin": {
+    "lon": 120.176,
+    "lat": 30.19,
+    "altM": 0.0
+  },
+  "bounds": [
+    120.122,
+    30.148,
+    120.23,
+    30.232
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "国际滨江岸科创天际线总览",
+      "lon": 120.2015,
+      "lat": 30.2145,
+      "altM": 480.0,
+      "headingDeg": 195,
+      "pitchDeg": -22
+    },
+    "walk": {
+      "name": "闻涛路樱花跑道与星光大道漫步",
+      "lon": 120.2065,
+      "lat": 30.2092,
+      "altM": 6.2,
+      "headingDeg": 165,
+      "pitchDeg": 4
+    },
+    "cruise": {
+      "name": "复兴大桥至奥体江轮观景巡航",
+      "lon": 120.182,
+      "lat": 30.2138,
+      "altM": 13.5,
+      "headingDeg": 62,
+      "pitchDeg": 3
+    },
+    "drone": {
+      "name": "互联网科创谷与动漫博物馆低空穿越",
+      "lon": 120.196,
+      "lat": 30.202,
+      "altM": 110.0,
+      "headingDeg": 135,
+      "pitchDeg": -10
+    },
+    "drive": {
+      "name": "江南大道 · 高新科创走廊超跑巡航",
+      "lon": 120.189,
+      "lat": 30.1975,
+      "altM": 7.0,
+      "headingDeg": 75,
+      "pitchDeg": -4
+    }
+  },
+  "stats": {
+    "buildingsCount": 4110,
+    "buildingsMidCount": 4013,
+    "landmarkCutouts": 97,
+    "landmarksCount": 48,
+    "heightSources": {
+      "osm": 747,
+      "dsm": 2,
+      "typology": 3361
+    },
+    "buildingArchetypes": {
+      "residential_balcony_tower": 2595,
+      "modern_curtain_tower": 876,
+      "jiangnan_heritage": 25,
+      "academic_campus": 298,
+      "tech_headquarters": 33,
+      "financial_gold_tower": 19,
+      "industrial_depot": 148,
+      "commercial_mall": 10,
+      "civic_arena_hub": 9
+    },
+    "maxBuildingHeightM": 231.8,
+    "elevationRangeM": [
+      0.95,
+      230.553
+    ],
+    "bytes": {
+      "terrainLow": 535136,
+      "terrainMid": 3773060,
+      "water": 887336,
+      "roads": 3285512,
+      "buildingsLow": 8167476,
+      "buildingsMid": 21001508
+    },
+    "triangles": {
+      "terrainLow": 15470,
+      "terrainMid": 110322,
+      "water": 27522,
+      "roads": 32822,
+      "buildingsLow": 88632,
+      "buildingsMid": 286376
+    }
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
+  "attribution": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Building footprints, roads, water bodies, and waterways (WGS84)."
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (ESA / DLR / Airbus)",
+      "license": "COP-DEM-GLO-30-F (Full, Free & Open)",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65",
+      "notes": "30m elevation grid (EGM2008 orthometric height)."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200",
+      "license": "CC-BY-4.0",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "notes": "10m global landcover classification used for biome terrain shading."
+    },
+    {
+      "name": "TheWorld Contributors (LoD3 Procedural Landmarks)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "url": "https://github.com/TheWorldTheDream",
+      "notes": "Hangzhou Gate, Olympic Big Lotus, Xiaoshan Civic Center, Qiantang Bridge, Xianghu Water Hub."
+    }
+  ],
+  "claAccepted": "TheWorld-CLA-v1.0"
+}

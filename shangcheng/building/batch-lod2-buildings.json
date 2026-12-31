@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "theworld.building-batch-provenance/v1",
+  "batchId": "cn-330102-osm-dsm-urban-buildings",
+  "tier": "LoD1+LoD2-Batch",
+  "regionId": "asia/china/zhejiang/hangzhou/shangcheng",
+  "adcode": "330102",
+  "name": "杭州市上城区（钱江新城 · 湖滨吴山 · 杭州东站） 6,541 栋开源矢量三维化建筑群",
+  "nameEn": "Shangcheng District, Hangzhou (Qianjiang New City CBD · Hubin & Wushan · East Railway Hub) 6,541 Open-Data 3D Buildings (LoD1 & LoD2)",
+  "bounds": [
+    120.156,
+    30.212,
+    120.264,
+    30.31
+  ],
+  "buildingCounts": {
+    "lod1Total": 6541,
+    "lod2WithLandmarkCutouts": 6393,
+    "landmarkCutoutsExcluded": 148,
+    "heightInferenceBreakdown": {
+      "osm": 302,
+      "dsm": 84,
+      "typology": 6155
+    },
+    "maxInferredHeightM": 280.0
+  },
+  "sourceLineage": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Building footprints, roads, water bodies, and waterways (WGS84)."
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (ESA / DLR / Airbus)",
+      "license": "COP-DEM-GLO-30-F (Full, Free & Open)",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65",
+      "notes": "30m elevation grid (EGM2008 orthometric height)."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200",
+      "license": "CC-BY-4.0",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "notes": "10m global landcover classification used for biome terrain shading."
+    },
+    {
+      "name": "TheWorld Contributors (LoD3 Procedural Landmarks)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "url": "https://github.com/TheWorldTheDream",
+      "notes": "Hangzhou Gate, Olympic Big Lotus, Xiaoshan Civic Center, Qiantang Bridge, Xianghu Water Hub."
+    }
+  ],
+  "artifacts": {
+    "lod1": {
+      "file": "buildings/low.glb",
+      "sha256": "d543efa9f9bd91db683eb360b3f632cdf94760bec3f6b809ee92bcce9be0070d",
+      "bytes": 9860164,
+      "vertices": 195620,
+      "triangles": 104290,
+      "primitives": 1,
+      "materialSlots": [
+        "buildings_lod1_massing"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    },
+    "lod2": {
+      "file": "buildings/mid.glb",
+      "sha256": "c4ab442f7f6b6811e337ab6b3cad6432f4428077da77a258c96cdeeb5aeb10c1",
+      "bytes": 30443344,
+      "vertices": 796793,
+      "triangles": 409703,
+      "primitives": 17,
+      "materialSlots": [
+        "mat_glass_curtain_sky",
+        "mat_glass_curtain_teal",
+        "mat_glass_curtain_gold",
+        "mat_glass_curtain_charcoal",
+        "mat_facade_office_stone",
+        "mat_facade_residential_balcony",
+        "mat_facade_residential_modern",
+        "mat_facade_residential_warm",
+        "mat_facade_brick_academic",
+        "mat_facade_industrial_metal",
+        "mat_facade_jiangnan_whitewall",
+        "mat_facade_retail_podium",
+        "mat_concrete_architectural",
+        "mat_roof_clay_tile_jiangnan",
+        "mat_shell_ptfe_perforated",
+        "mat_metal_anodized_silver",
+        "mat_led_accent_secondary"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    }
+  },
+  "verifiedAt": "2026-12-31T14:17:54Z"
+}

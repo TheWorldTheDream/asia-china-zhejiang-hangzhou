@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330108-china-data-valley",
+  "slug": "china-data-valley",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/binjiang",
+  "adcode": "330108",
+  "name": "中国数谷 · 杭州数据要素产业园",
+  "nameEn": "China Data Valley Industrial Park",
+  "category": "campus",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.221991,
+    "lat": 30.214093,
+    "baseAltM": 11.13,
+    "yawDeg": 32.9,
+    "cutoutRadiusM": 60,
+    "replacesOsmIds": [
+      "1492241318"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "中国数谷 · 杭州数据要素产业园",
+    "officialNameEn": "China Data Valley Industrial Park",
+    "architect": "杭州高新区（滨江）高新科创院落实测基底考证形制",
+    "structuralHeightM": 48.9,
+    "architecturalHeightM": 52.0,
+    "floors": 13,
+    "structuralSystem": "多翼围合高新研发院落 + 外挑水平铝合金遮阳百叶 + 中央镜面水院连廊",
+    "keyFeaturesVerified": [
+      "严格锚定 OpenStreetMap 实测建筑基底 (120.221991E, 30.214093N, OSM ID: 1492241318, 朝向 32.9°)",
+      "国家级数据要素改革核心载体‘中国数谷’：多翼玻璃幕墙数字产业院落、镜面水池与空中数据连廊。",
+      "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/1492241318)",
+      "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/china-data-valley.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/binjiang/landmarks/china-data-valley.glb",
+    "sha256": "acf73bdd6cd4fd9324670115ad922d885100c9bc8c73d54133934b8cb4f955e4",
+    "bytes": 347176,
+    "vertices": 9761,
+    "triangles": 5613,
+    "primitives": 11,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_granite_paving_plaza",
+      "mat_glass_curtain_sky",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_steel_structural_dark",
+      "mat_wood_timber_traditional",
+      "foliage_camphor_canopy",
+      "reflecting_water_mirror_pool",
+      "mat_led_accent_primary",
+      "palace_luminaire_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}

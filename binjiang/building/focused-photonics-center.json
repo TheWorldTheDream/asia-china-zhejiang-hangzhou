@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330108-focused-photonics-center",
+  "slug": "focused-photonics-center",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/binjiang",
+  "adcode": "330108",
+  "name": "聚光科技中心总部大厦",
+  "nameEn": "Focused Photonics Inc. (FPI) Center",
+  "category": "tech",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.216474,
+    "lat": 30.209163,
+    "baseAltM": 10.41,
+    "yawDeg": 25.5,
+    "cutoutRadiusM": 28,
+    "replacesOsmIds": [
+      "541904555"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "聚光科技中心总部大厦",
+    "officialNameEn": "Focused Photonics Inc. (FPI) Center",
+    "architect": "杭州高新区（滨江）高层摩天总部实测基底考证形制",
+    "structuralHeightM": 80.8,
+    "architecturalHeightM": 86.0,
+    "floors": 21,
+    "structuralSystem": "现代高层单元式三维内凹玻璃幕墙与避难层钢构塔冠体系",
+    "keyFeaturesVerified": [
+      "严格锚定 OpenStreetMap 实测建筑基底 (120.216474E, 30.209163N, OSM ID: 541904555, 朝向 25.5°)",
+      "高端科学仪器龙头聚光中心：86m 精密光学青蓝玻璃高塔、竖向铝合金遮阳肋与环境监测科研裙房。",
+      "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/541904555)",
+      "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/focused-photonics-center.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/binjiang/landmarks/focused-photonics-center.glb",
+    "sha256": "987f94c80ba9c97df4dd0ff8c90c69bfc836aed71d221c755c38a0f1f46a4b1f",
+    "bytes": 247400,
+    "vertices": 6854,
+    "triangles": 4244,
+    "primitives": 12,
+    "materialSlots": [
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_granite_paving_plaza",
+      "mat_facade_retail_podium",
+      "mat_glass_curtain_teal",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_steel_structural_dark",
+      "mat_wood_timber_traditional",
+      "foliage_camphor_canopy",
+      "mat_led_accent_primary",
+      "palace_luminaire_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}

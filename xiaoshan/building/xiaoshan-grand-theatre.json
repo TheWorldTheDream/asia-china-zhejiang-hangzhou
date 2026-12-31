@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330109-xiaoshan-grand-theatre",
+  "slug": "xiaoshan-grand-theatre",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
+  "adcode": "330109",
+  "name": "萧山大剧院与文化中心艺术馆群",
+  "nameEn": "Xiaoshan Grand Theatre & Cultural Center",
+  "category": "culture",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.26355,
+    "lat": 30.18675,
+    "baseAltM": 11.38,
+    "yawDeg": -2.9,
+    "cutoutRadiusM": 76,
+    "replacesOsmIds": [
+      "1002484854",
+      "1002484856"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "杭州市萧山剧院与萧山文化中心（图书馆/文化馆艺术综合体）",
+    "officialNameEn": "Xiaoshan Grand Theatre & Municipal Cultural Center",
+    "architect": "萧山区行政文化中轴公共文化建筑群",
+    "structuralHeightM": 35.5,
+    "architecturalHeightM": 38.0,
+    "floors": 5,
+    "structuralSystem": "大跨度三波拱曲面空间钢结构飘带屋盖 + 剧场主舞台金属穹顶 + 外倾 V 型钢支撑柱廊",
+    "keyFeaturesVerified": [
+      "整合 OSM Ways 1002484854 (萧山文化中心) 与 1002484856 (萧山剧院)，与西侧行政中心隔中轴呼应",
+      "飘逸三拱正弦曲面白色大屋盖下方设置双面实体金属吊顶内衬与成排 V 型斜撑钢柱，平视绝不穿帮",
+      "中央隆起香槟金剧场穹顶，四周环绕三维内凹玻璃艺术展厅与礼仪大台阶"
+    ],
+    "nightLighting": {
+      "signature": "三拱波浪挑檐青蓝灯带 + 剧场玻璃门厅通透暖光 + 文化广场路灯",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_led_accent_primary",
+        "palace_luminaire_warm"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap Ways 1002484854 & 1002484856 (杭州市萧山文化中心 / 萧山剧院)"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/xiaoshan-grand-theatre.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/xiaoshan-grand-theatre.glb",
+    "sha256": "c042b22ce0a0453448ceff97f9c1d3a3d1b3869d24afd98e2bff5f3405f42058",
+    "bytes": 243564,
+    "vertices": 5475,
+    "triangles": 4366,
+    "primitives": 12,
+    "materialSlots": [
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_granite_paving_plaza",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_steel_structural_dark",
+      "mat_shell_ptfe_perforated",
+      "mat_wood_timber_traditional",
+      "foliage_camphor_canopy",
+      "mat_led_accent_primary",
+      "palace_luminaire_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}

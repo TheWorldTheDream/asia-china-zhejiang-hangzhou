@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330106-four-seasons-west-lake",
+  "slug": "four-seasons-west-lake",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/xihu",
+  "adcode": "330106",
+  "name": "杭州西子湖四季酒店江南园林群",
+  "nameEn": "Four Seasons Hotel Hangzhou at West Lake",
+  "category": "heritage",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.123647,
+    "lat": 30.253616,
+    "baseAltM": 12.03,
+    "yawDeg": 21.1,
+    "cutoutRadiusM": 65.0,
+    "replacesOsmIds": [
+      "976000575"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "杭州西子湖四季酒店江南园林群",
+    "officialNameEn": "Four Seasons Hotel Hangzhou at West Lake",
+    "architect": "现代城市地标与公共建筑考证形制",
+    "structuralHeightM": 18.0,
+    "architecturalHeightM": 18.0,
+    "floors": 4,
+    "structuralSystem": "三维内凹窗框幕墙 + 实体竖向格栅/飞檐构件 + 街道级台阶门廊体系",
+    "keyFeaturesVerified": [
+      "基于 OpenStreetMap 实测轮廓 (way/976000575, 425m×214m, 朝向 21.1°) 精雕 杭州西子湖四季酒店江南园林群 三维内凹立面、屋顶构件与街道门廊景观。",
+      "绑定全局共享 4 通道 PBR 材质库并具备昼夜四模式动态夜景灯效"
+    ],
+    "nightLighting": {
+      "signature": "建筑天际线冠部轮廓灯 + 幕墙内透光感 + 首层门廊暖光照明",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap WGS84 实测建筑轮廓与坐标 (120.12365E, 30.25362N)"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/four-seasons-west-lake.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/xihu/landmarks/four-seasons-west-lake.glb",
+    "sha256": "28573b9ee290e9988961037fc17de1477e62cd88697a6cf4099a4c6617599275",
+    "bytes": 389384,
+    "vertices": 9170,
+    "triangles": 6756,
+    "primitives": 11,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_granite_paving_plaza",
+      "mat_facade_jiangnan_whitewall",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_steel_structural_dark",
+      "mat_roof_clay_tile_jiangnan",
+      "mat_wood_timber_traditional",
+      "foliage_camphor_canopy",
+      "palace_luminaire_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}

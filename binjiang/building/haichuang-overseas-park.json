@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330108-haichuang-overseas-park",
+  "slug": "haichuang-overseas-park",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/binjiang",
+  "adcode": "330108",
+  "name": "杭州高新海外高层次人才创新园（海创园）",
+  "nameEn": "Hangzhou High-Tech Overseas Talent Park",
+  "category": "campus",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.135726,
+    "lat": 30.188282,
+    "baseAltM": 8.9,
+    "yawDeg": -71.9,
+    "cutoutRadiusM": 64,
+    "replacesOsmIds": [
+      "60066218"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "杭州高新海外高层次人才创新园（海创园）",
+    "officialNameEn": "Hangzhou High-Tech Overseas Talent Park",
+    "architect": "杭州高新区（滨江）高新科创院落实测基底考证形制",
+    "structuralHeightM": 39.5,
+    "architecturalHeightM": 42.0,
+    "floors": 10,
+    "structuralSystem": "多翼围合高新研发院落 + 外挑水平铝合金遮阳百叶 + 中央镜面水院连廊",
+    "keyFeaturesVerified": [
+      "严格锚定 OpenStreetMap 实测建筑基底 (120.135726E, 30.188282N, OSM ID: 60066218, 朝向 -71.9°)",
+      "六和路海归科创硅谷海创园：院落式青灰玻璃研发楼群、横向遮阳百叶、中央生态水院与人才交流连廊。",
+      "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/60066218)",
+      "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/haichuang-overseas-park.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/binjiang/landmarks/haichuang-overseas-park.glb",
+    "sha256": "7d6b9d807f6ef4c98b0c125bb5efb94ed80b37650a5af91511bf920e8b76f716",
+    "bytes": 320604,
+    "vertices": 9001,
+    "triangles": 5233,
+    "primitives": 11,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_granite_paving_plaza",
+      "mat_glass_curtain_teal",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_steel_structural_dark",
+      "mat_wood_timber_traditional",
+      "foliage_camphor_canopy",
+      "reflecting_water_mirror_pool",
+      "mat_led_accent_primary",
+      "palace_luminaire_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}

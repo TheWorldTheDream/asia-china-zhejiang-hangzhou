@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330108-powerlong-city-binjiang",
+  "slug": "powerlong-city-binjiang",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/binjiang",
+  "adcode": "330108",
+  "name": "杭州滨江宝龙城商业综合体",
+  "nameEn": "Powerlong City Binjiang Lifestyle Mall",
+  "category": "mall",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.162532,
+    "lat": 30.189813,
+    "baseAltM": 9.18,
+    "yawDeg": -73.7,
+    "cutoutRadiusM": 70,
+    "replacesOsmIds": [
+      "539975335"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "杭州滨江宝龙城商业综合体",
+    "officialNameEn": "Powerlong City Binjiang Lifestyle Mall",
+    "architect": "杭州高新区（滨江）商业综合体实测基底考证形制",
+    "structuralHeightM": 58.3,
+    "architecturalHeightM": 62.0,
+    "floors": 15,
+    "structuralSystem": "全周界首层精品橱窗商业裙房 + 转角全玻采光圆厅 + 屋顶椭球采光穹顶综合体",
+    "keyFeaturesVerified": [
+      "严格锚定 OpenStreetMap 实测建筑基底 (120.162532E, 30.189813N, OSM ID: 539975335, 朝向 -73.7°)",
+      "火炬大道与江南大道商业核心滨江宝龙城：巨型流线商业裙房、全透转角中庭圆厅、屋顶花园穹顶与商务塔楼。",
+      "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/539975335)",
+      "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/powerlong-city-binjiang.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/binjiang/landmarks/powerlong-city-binjiang.glb",
+    "sha256": "f7152225056f01f95c4c2d34ff29197f18f39d25e754c3035aed0009cc980003",
+    "bytes": 246912,
+    "vertices": 6710,
+    "triangles": 4422,
+    "primitives": 13,
+    "materialSlots": [
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_granite_paving_plaza",
+      "mat_facade_retail_podium",
+      "mat_glass_curtain_sky",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_steel_structural_dark",
+      "mat_shell_ptfe_perforated",
+      "mat_wood_timber_traditional",
+      "foliage_camphor_canopy",
+      "mat_led_accent_secondary",
+      "palace_luminaire_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}

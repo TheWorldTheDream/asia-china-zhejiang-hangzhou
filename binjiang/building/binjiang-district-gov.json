@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330108-binjiang-district-gov",
+  "slug": "binjiang-district-gov",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/binjiang",
+  "adcode": "330108",
+  "name": "杭州市滨江区人民政府行政中心",
+  "nameEn": "Binjiang District Government Civic Center",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.207123,
+    "lat": 30.210864,
+    "baseAltM": 12.02,
+    "yawDeg": 32.5,
+    "cutoutRadiusM": 54,
+    "replacesOsmIds": [
+      "338998247"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "杭州市滨江区人民政府行政中心",
+    "officialNameEn": "Binjiang District Government Civic Center",
+    "architect": "杭州高新区（滨江）科教医疗门廊建筑实测基底考证形制",
+    "structuralHeightM": 52.6,
+    "architecturalHeightM": 56.0,
+    "floors": 14,
+    "structuralSystem": "学院派陶土红砖与浅色洞石横带立面 + 古典六柱礼仪门廊 + 中央标志塔楼",
+    "keyFeaturesVerified": [
+      "严格锚定 OpenStreetMap 实测建筑基底 (120.207123E, 30.210864N, OSM ID: 338998247, 朝向 32.5°)",
+      "江南大道政务中轴核心：庄重对称的花岗岩古典柱廊主楼、三维内凹洞石窗龛、中央钟楼冠顶与礼仪广场。",
+      "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/338998247)",
+      "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/binjiang-district-gov.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/binjiang/landmarks/binjiang-district-gov.glb",
+    "sha256": "d1452cd484f84c15b180cc20a6ff86d0c100bd50b12c596602e52a0bee44a0fc",
+    "bytes": 200844,
+    "vertices": 5505,
+    "triangles": 3490,
+    "primitives": 11,
+    "materialSlots": [
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_granite_paving_plaza",
+      "mat_facade_brick_academic",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_steel_structural_dark",
+      "mat_roof_clay_tile_jiangnan",
+      "mat_wood_timber_traditional",
+      "foliage_camphor_canopy",
+      "palace_luminaire_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}

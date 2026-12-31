@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330106-leifeng-pagoda",
+  "slug": "leifeng-pagoda",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/xihu",
+  "adcode": "330106",
+  "name": "雷峰塔“雷峰夕照”",
+  "nameEn": "Leifeng Pagoda on Sunset Hill (71.7m)",
+  "category": "pagoda",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.14498,
+    "lat": 30.233876,
+    "baseAltM": 40.13,
+    "yawDeg": 0.0,
+    "cutoutRadiusM": 52.0,
+    "replacesOsmIds": [
+      "229726934"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "雷峰塔“雷峰夕照”",
+    "officialNameEn": "Leifeng Pagoda on Sunset Hill (71.7m)",
+    "architect": "清华大学建筑学院郭黛姮团队（宋代营造法式铜塔与遗址保护罩原型考证）",
+    "structuralHeightM": 67.4,
+    "architecturalHeightM": 71.7,
+    "floors": 17,
+    "structuralSystem": "夕照山巅 71.7m 五层八面宋式铜瓦飞檐宝塔，底部设玻璃与花岗岩遗址保护罩大厅（内置千年残塔砖芯）、汉白玉须弥座、鎏金九重相轮天宫塔刹与暮色暖金泛光。",
+    "keyFeaturesVerified": [
+      "夕照山巅 71.7m 五层八面宋式铜瓦飞檐宝塔，底部设玻璃与花岗岩遗址保护罩大厅（内置千年残塔砖芯）、汉白玉须弥座、鎏金九重相轮天宫塔刹与暮色暖金泛光。",
+      "WGS84 实测地理锚定 (120.144980E, 30.233876N, baseAltM=40.13m) 与四模式夜景泛光材质体系"
+    ],
+    "nightLighting": {
+      "signature": "古建飞檐暖金宫灯与洗墙泛光 / 现代场馆与总部天际轮廓 LED 及内透幕墙",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap & Copernicus DEM Verified Coordinates (120.144980E, 30.233876N)",
+      "清华大学建筑学院郭黛姮团队（宋代营造法式铜塔与遗址保护罩原型考证）"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/leifeng-pagoda.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/xihu/landmarks/leifeng-pagoda.glb",
+    "sha256": "f12b6504f94357c346a6ccf85643894673ed59a19db0891ecb3df44def0595bb",
+    "bytes": 757256,
+    "vertices": 17226,
+    "triangles": 15975,
+    "primitives": 11,
+    "materialSlots": [
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_granite_paving_plaza",
+      "mat_facade_brick_academic",
+      "mat_glass_clear_structural",
+      "mat_metal_champagne_bronze",
+      "mat_steel_structural_dark",
+      "mat_wood_timber_traditional",
+      "foliage_camphor_canopy",
+      "mat_led_accent_secondary",
+      "palace_luminaire_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}

@@ -1,0 +1,2638 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "asia/china/zhejiang/hangzhou/xihu",
+  "landmarks": [
+    {
+      "id": "leifeng-pagoda",
+      "name": "雷峰塔“雷峰夕照”",
+      "nameEn": "Leifeng Pagoda on Sunset Hill (71.7m)",
+      "category": "pagoda",
+      "file": "landmarks/leifeng-pagoda.glb",
+      "lon": 120.14498,
+      "lat": 30.233876,
+      "baseAltM": 40.13,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 52.0,
+      "replacesOsmIds": [
+        "229726934"
+      ],
+      "heightM": 71.7,
+      "description": "夕照山巅 71.7m 五层八面宋式铜瓦飞檐宝塔，底部设玻璃与花岗岩遗址保护罩大厅（内置千年残塔砖芯）、汉白玉须弥座、鎏金九重相轮天宫塔刹与暮色暖金泛光。",
+      "descriptionEn": "71.7m 5-tier Song-dynasty octagonal bronze flying-eave pagoda atop Sunset Hill with glazed archaeological ruin museum podium, golden 9-ring Buddhist spire & warm evening floodlights.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 17226,
+        "triangles": 15975,
+        "primitives": 11,
+        "textures": 18,
+        "bytes": 757256
+      },
+      "audit": {
+        "officialName": "雷峰塔“雷峰夕照”",
+        "officialNameEn": "Leifeng Pagoda on Sunset Hill (71.7m)",
+        "architect": "清华大学建筑学院郭黛姮团队（宋代营造法式铜塔与遗址保护罩原型考证）",
+        "structuralHeightM": 67.4,
+        "architecturalHeightM": 71.7,
+        "floors": 17,
+        "structuralSystem": "夕照山巅 71.7m 五层八面宋式铜瓦飞檐宝塔，底部设玻璃与花岗岩遗址保护罩大厅（内置千年残塔砖芯）、汉白玉须弥座、鎏金九重相轮天宫塔刹与暮色暖金泛光。",
+        "keyFeaturesVerified": [
+          "夕照山巅 71.7m 五层八面宋式铜瓦飞檐宝塔，底部设玻璃与花岗岩遗址保护罩大厅（内置千年残塔砖芯）、汉白玉须弥座、鎏金九重相轮天宫塔刹与暮色暖金泛光。",
+          "WGS84 实测地理锚定 (120.144980E, 30.233876N, baseAltM=40.13m) 与四模式夜景泛光材质体系"
+        ],
+        "nightLighting": {
+          "signature": "古建飞檐暖金宫灯与洗墙泛光 / 现代场馆与总部天际轮廓 LED 及内透幕墙",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap & Copernicus DEM Verified Coordinates (120.144980E, 30.233876N)",
+          "清华大学建筑学院郭黛姮团队（宋代营造法式铜塔与遗址保护罩原型考证）"
+        ]
+      }
+    },
+    {
+      "id": "baochu-pagoda",
+      "name": "保俶塔“宝石流霞”",
+      "nameEn": "Baochu Pagoda on Precious Stone Hill (45.3m)",
+      "category": "pagoda",
+      "file": "landmarks/baochu-pagoda.glb",
+      "lon": 120.143381,
+      "lat": 30.263341,
+      "baseAltM": 59.33,
+      "yawDeg": 8.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 34.0,
+      "replacesOsmIds": [
+        "817478210"
+      ],
+      "heightM": 45.3,
+      "description": "宝石山蛤蟆峰流霞奇石之巅 45.3m 七层八面砖石实心细塔（“保俶如美人”），含流纹岩天然叠石山崖、来凤亭、叠涩挑檐与八根浪风索铸铁相轮塔刹。",
+      "descriptionEn": "Slender 45.3m 7-tier octagonal brick-and-stone needle pagoda rising from sculpted Baoshi Hill porphyry boulders with cliffside Laifeng Pavilion & iron stay-chain finial.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 11012,
+        "triangles": 10044,
+        "primitives": 10,
+        "textures": 14,
+        "bytes": 485536
+      },
+      "audit": {
+        "officialName": "保俶塔“宝石流霞”",
+        "officialNameEn": "Baochu Pagoda on Precious Stone Hill (45.3m)",
+        "architect": "吴越国始建 · 明代砖石实心八面细塔形制考证",
+        "structuralHeightM": 42.6,
+        "architecturalHeightM": 45.3,
+        "floors": 11,
+        "structuralSystem": "宝石山蛤蟆峰流霞奇石之巅 45.3m 七层八面砖石实心细塔（“保俶如美人”），含流纹岩天然叠石山崖、来凤亭、叠涩挑檐与八根浪风索铸铁相轮塔刹。",
+        "keyFeaturesVerified": [
+          "宝石山蛤蟆峰流霞奇石之巅 45.3m 七层八面砖石实心细塔（“保俶如美人”），含流纹岩天然叠石山崖、来凤亭、叠涩挑檐与八根浪风索铸铁相轮塔刹。",
+          "WGS84 实测地理锚定 (120.143381E, 30.263341N, baseAltM=59.33m) 与四模式夜景泛光材质体系"
+        ],
+        "nightLighting": {
+          "signature": "古建飞檐暖金宫灯与洗墙泛光 / 现代场馆与总部天际轮廓 LED 及内透幕墙",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap & Copernicus DEM Verified Coordinates (120.143381E, 30.263341N)",
+          "吴越国始建 · 明代砖石实心八面细塔形制考证"
+        ]
+      }
+    },
+    {
+      "id": "broken-bridge-baidi",
+      "name": "断桥残雪与白堤御碑亭",
+      "nameEn": "Broken Bridge & Bai Causeway Imperial Stele Pavilion",
+      "category": "heritage",
+      "file": "landmarks/broken-bridge-baidi.glb",
+      "lon": 120.14585,
+      "lat": 30.25935,
+      "baseAltM": 4.15,
+      "yawDeg": 38.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 64.0,
+      "replacesOsmIds": [],
+      "heightM": 11.5,
+      "description": "西湖平面镜面水位（4.15m）精准锚定：单孔净跨汉白玉石拱断桥、36 根莲花望柱石栏、间株垂柳白堤驳岸、重檐歇山康熙“断桥残雪”御碑亭与湖面画舫。",
+      "descriptionEn": "Single-span arched white-granite Broken Bridge at exact 4.15m West Lake water level, carved lotus balusters, willow-lined Bai Causeway & double-eave Kangxi Imperial Stele Pavilion.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 12359,
+        "triangles": 13444,
+        "primitives": 8,
+        "textures": 10,
+        "bytes": 566736
+      },
+      "audit": {
+        "officialName": "断桥残雪与白堤御碑亭",
+        "officialNameEn": "Broken Bridge & Bai Causeway Imperial Stele Pavilion",
+        "architect": "西湖世界文化景观遗产白堤断桥传统石拱与重檐碑亭形制",
+        "structuralHeightM": 10.8,
+        "architecturalHeightM": 11.5,
+        "floors": 3,
+        "structuralSystem": "西湖平面镜面水位（4.15m）精准锚定：单孔净跨汉白玉石拱断桥、36 根莲花望柱石栏、间株垂柳白堤驳岸、重檐歇山康熙“断桥残雪”御碑亭与湖面画舫。",
+        "keyFeaturesVerified": [
+          "西湖平面镜面水位（4.15m）精准锚定：单孔净跨汉白玉石拱断桥、36 根莲花望柱石栏、间株垂柳白堤驳岸、重檐歇山康熙“断桥残雪”御碑亭与湖面画舫。",
+          "WGS84 实测地理锚定 (120.145850E, 30.259350N, baseAltM=4.15m) 与四模式夜景泛光材质体系"
+        ],
+        "nightLighting": {
+          "signature": "古建飞檐暖金宫灯与洗墙泛光 / 现代场馆与总部天际轮廓 LED 及内透幕墙",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap & Copernicus DEM Verified Coordinates (120.145850E, 30.259350N)",
+          "西湖世界文化景观遗产白堤断桥传统石拱与重檐碑亭形制"
+        ]
+      }
+    },
+    {
+      "id": "three-pools-mirroring-moon",
+      "name": "三潭印月（小瀛洲水院与三座石塔）",
+      "nameEn": "Three Pools Mirroring the Moon (Xiaoyingzhou Island & 3 Stone Pagodas)",
+      "category": "heritage",
+      "file": "landmarks/three-pools-mirroring-moon.glb",
+      "lon": 120.14015,
+      "lat": 30.24035,
+      "baseAltM": 4.15,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 96.0,
+      "replacesOsmIds": [
+        "975360500",
+        "975360501",
+        "975360502",
+        "331627807",
+        "433054259",
+        "433054260",
+        "1576462572"
+      ],
+      "heightM": 14.0,
+      "description": "小瀛洲“湖中有岛、岛中有湖”田字形环形花木堤岸、九曲平桥、开网三角亭、我心相印御碑亭，以及南侧湖面等边三角形鼎立的三座五孔圆窗烛光葫芦形镂空石塔。",
+      "descriptionEn": "Xiaoyingzhou circular island embankment ring, 9-turn zigzag wooden bridge, triangular & flying-eave water pavilions, and 3 iconic hollow gourd-shaped stone lanterns glowing on West Lake.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 14417,
+        "triangles": 16819,
+        "primitives": 9,
+        "textures": 18,
+        "bytes": 675816
+      },
+      "audit": {
+        "officialName": "三潭印月（小瀛洲水院与三座石塔）",
+        "officialNameEn": "Three Pools Mirroring the Moon (Xiaoyingzhou Island & 3 Stone Pagodas)",
+        "architect": "明万历小瀛洲水院与苏东坡三潭石塔（人民币一元背图案原型）考证",
+        "structuralHeightM": 13.2,
+        "architecturalHeightM": 14.0,
+        "floors": 3,
+        "structuralSystem": "小瀛洲“湖中有岛、岛中有湖”田字形环形花木堤岸、九曲平桥、开网三角亭、我心相印御碑亭，以及南侧湖面等边三角形鼎立的三座五孔圆窗烛光葫芦形镂空石塔。",
+        "keyFeaturesVerified": [
+          "小瀛洲“湖中有岛、岛中有湖”田字形环形花木堤岸、九曲平桥、开网三角亭、我心相印御碑亭，以及南侧湖面等边三角形鼎立的三座五孔圆窗烛光葫芦形镂空石塔。",
+          "WGS84 实测地理锚定 (120.140150E, 30.240350N, baseAltM=4.15m) 与四模式夜景泛光材质体系"
+        ],
+        "nightLighting": {
+          "signature": "古建飞檐暖金宫灯与洗墙泛光 / 现代场馆与总部天际轮廓 LED 及内透幕墙",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap & Copernicus DEM Verified Coordinates (120.140150E, 30.240350N)",
+          "明万历小瀛洲水院与苏东坡三潭石塔（人民币一元背图案原型）考证"
+        ]
+      }
+    },
+    {
+      "id": "su-causeway-chunxiao",
+      "name": "苏堤春晓跨虹压堤石拱桥与御碑亭",
+      "nameEn": "Spring Dawn on Su Causeway Arch Bridge & Stele Pavilion",
+      "category": "heritage",
+      "file": "landmarks/su-causeway-chunxiao.glb",
+      "lon": 120.133984,
+      "lat": 30.244202,
+      "baseAltM": 4.15,
+      "yawDeg": -16.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 68.0,
+      "replacesOsmIds": [],
+      "heightM": 12.0,
+      "description": "140m 桃柳夹岸花岗岩苏堤长堤、通航半圆单孔石拱桥（压堤/映波桥制式）、临水石台四角攒尖飞檐“苏堤春晓”御碑亭与木构游船码头。",
+      "descriptionEn": "140m willow-lined granite Su Causeway promenade, classic semicircular stone arch bridge with clear boat passage, and waterside flying-eave Imperial Stele Pavilion.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 11684,
+        "triangles": 13052,
+        "primitives": 8,
+        "textures": 10,
+        "bytes": 540388
+      },
+      "audit": {
+        "officialName": "苏堤春晓跨虹压堤石拱桥与御碑亭",
+        "officialNameEn": "Spring Dawn on Su Causeway Arch Bridge & Stele Pavilion",
+        "architect": "北宋元祐苏东坡疏浚西湖筑堤六桥与清代御碑亭形制",
+        "structuralHeightM": 11.3,
+        "architecturalHeightM": 12.0,
+        "floors": 3,
+        "structuralSystem": "140m 桃柳夹岸花岗岩苏堤长堤、通航半圆单孔石拱桥（压堤/映波桥制式）、临水石台四角攒尖飞檐“苏堤春晓”御碑亭与木构游船码头。",
+        "keyFeaturesVerified": [
+          "140m 桃柳夹岸花岗岩苏堤长堤、通航半圆单孔石拱桥（压堤/映波桥制式）、临水石台四角攒尖飞檐“苏堤春晓”御碑亭与木构游船码头。",
+          "WGS84 实测地理锚定 (120.133984E, 30.244202N, baseAltM=4.15m) 与四模式夜景泛光材质体系"
+        ],
+        "nightLighting": {
+          "signature": "古建飞檐暖金宫灯与洗墙泛光 / 现代场馆与总部天际轮廓 LED 及内透幕墙",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap & Copernicus DEM Verified Coordinates (120.133984E, 30.244202N)",
+          "北宋元祐苏东坡疏浚西湖筑堤六桥与清代御碑亭形制"
+        ]
+      }
+    },
+    {
+      "id": "jixian-water-pavilion",
+      "name": "西湖集贤亭",
+      "nameEn": "Jixian Over-Water Pavilion at Hubin West Lake",
+      "category": "heritage",
+      "file": "landmarks/jixian-water-pavilion.glb",
+      "lon": 120.15502,
+      "lat": 30.251336,
+      "baseAltM": 4.15,
+      "yawDeg": 12.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 38.0,
+      "replacesOsmIds": [
+        "979195293",
+        "979195294"
+      ],
+      "heightM": 14.5,
+      "description": "湖滨一公园伸入西湖镜面的折线石栈与水中六角石筑平台，其上矗立宋韵重檐六角攒尖飞檐木亭、18 根内外檐柱、美人靠坐槛与 12 盏映水暖金宫灯。",
+      "descriptionEn": "Over-water granite platform & zigzag stone pier jutting into West Lake from Hubin Promenade, crowned by a double-eave hexagonal Song-dynasty flying-eave pavilion with hanging lanterns.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 9068,
+        "triangles": 9954,
+        "primitives": 9,
+        "textures": 10,
+        "bytes": 420448
+      },
+      "audit": {
+        "officialName": "西湖集贤亭",
+        "officialNameEn": "Jixian Over-Water Pavilion at Hubin West Lake",
+        "architect": "清代亭湾骑射旧址 · 宋式重檐六角攒尖临水亭榭考证",
+        "structuralHeightM": 13.6,
+        "architecturalHeightM": 14.5,
+        "floors": 3,
+        "structuralSystem": "湖滨一公园伸入西湖镜面的折线石栈与水中六角石筑平台，其上矗立宋韵重檐六角攒尖飞檐木亭、18 根内外檐柱、美人靠坐槛与 12 盏映水暖金宫灯。",
+        "keyFeaturesVerified": [
+          "湖滨一公园伸入西湖镜面的折线石栈与水中六角石筑平台，其上矗立宋韵重檐六角攒尖飞檐木亭、18 根内外檐柱、美人靠坐槛与 12 盏映水暖金宫灯。",
+          "WGS84 实测地理锚定 (120.155020E, 30.251336N, baseAltM=4.15m) 与四模式夜景泛光材质体系"
+        ],
+        "nightLighting": {
+          "signature": "古建飞檐暖金宫灯与洗墙泛光 / 现代场馆与总部天际轮廓 LED 及内透幕墙",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap & Copernicus DEM Verified Coordinates (120.155020E, 30.251336N)",
+          "清代亭湾骑射旧址 · 宋式重檐六角攒尖临水亭榭考证"
+        ]
+      }
+    },
+    {
+      "id": "lingyin-temple-mahavira",
+      "name": "灵隐寺大雄宝殿礼佛院落",
+      "nameEn": "Lingyin Temple Mahavira Hall & Sanctuary Courtyard",
+      "category": "heritage",
+      "file": "landmarks/lingyin-temple-mahavira.glb",
+      "lon": 120.096619,
+      "lat": 30.243097,
+      "baseAltM": 69.65,
+      "yawDeg": 18.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 68.0,
+      "replacesOsmIds": [
+        "434365024",
+        "195189679",
+        "435009582"
+      ],
+      "heightM": 33.6,
+      "description": "飞来峰北麓千年古刹中轴：33.6m 单层三重檐歇山巨构大雄宝殿、三出御路汉白玉石台、前院重檐天王殿、五代北宋八角双石经幢、三足青铜宝鼎香炉与古樟禅院。",
+      "descriptionEn": "33.6m triple-eave palace Mahavira Hall in Lingyin Valley with front Heavenly Kings Hall, twin Northern-Song octagonal stone sutra pillars, bronze tripod censer & ancient camphor courtyard.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 17770,
+        "triangles": 14658,
+        "primitives": 10,
+        "textures": 17,
+        "bytes": 757668
+      },
+      "audit": {
+        "officialName": "灵隐寺大雄宝殿礼佛院落",
+        "officialNameEn": "Lingyin Temple Mahavira Hall & Sanctuary Courtyard",
+        "architect": "东晋咸和始建 · 江南禅宗五山之首三重檐殿堂礼制考证",
+        "structuralHeightM": 31.6,
+        "architecturalHeightM": 33.6,
+        "floors": 8,
+        "structuralSystem": "飞来峰北麓千年古刹中轴：33.6m 单层三重檐歇山巨构大雄宝殿、三出御路汉白玉石台、前院重檐天王殿、五代北宋八角双石经幢、三足青铜宝鼎香炉与古樟禅院。",
+        "keyFeaturesVerified": [
+          "飞来峰北麓千年古刹中轴：33.6m 单层三重檐歇山巨构大雄宝殿、三出御路汉白玉石台、前院重檐天王殿、五代北宋八角双石经幢、三足青铜宝鼎香炉与古樟禅院。",
+          "WGS84 实测地理锚定 (120.096619E, 30.243097N, baseAltM=69.65m) 与四模式夜景泛光材质体系"
+        ],
+        "nightLighting": {
+          "signature": "古建飞檐暖金宫灯与洗墙泛光 / 现代场馆与总部天际轮廓 LED 及内透幕墙",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap & Copernicus DEM Verified Coordinates (120.096619E, 30.243097N)",
+          "东晋咸和始建 · 江南禅宗五山之首三重檐殿堂礼制考证"
+        ]
+      }
+    },
+    {
+      "id": "huanglong-sports-stadium",
+      "name": "浙江省黄龙体育中心主体育场",
+      "nameEn": "Zhejiang Huanglong (Yellow Dragon) Sports Center Stadium",
+      "category": "stadium",
+      "file": "landmarks/huanglong-sports-stadium.glb",
+      "lon": 120.1289,
+      "lat": 30.268503,
+      "baseAltM": 16.03,
+      "yawDeg": 2.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 145.0,
+      "replacesOsmIds": [
+        "57180"
+      ],
+      "heightM": 90.0,
+      "description": "南北两端标志性 90m 外倾橘红双腿斜塔、36 根扇形斜拉钢索悬吊双曲马鞍形白色 PTFE 张拉膜挑篷、双层五万人看台碗、内嵌程序化绿茵足球场与八道塑胶跑道。",
+      "descriptionEn": "Twin iconic 90m inclined terracotta-red A-frame concrete suspension towers with radial steel stay cables suspending a saddle-shaped white PTFE tensile canopy over a 51k bowl & FIFA pitch.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 18148,
+        "triangles": 13764,
+        "primitives": 14,
+        "textures": 23,
+        "bytes": 768468
+      },
+      "audit": {
+        "officialName": "浙江省黄龙体育中心主体育场",
+        "officialNameEn": "Zhejiang Huanglong (Yellow Dragon) Sports Center Stadium",
+        "architect": "日本松田平田设计 + 浙江省建筑设计研究院（双斜塔悬索马鞍膜结构考证）",
+        "structuralHeightM": 84.6,
+        "architecturalHeightM": 90.0,
+        "floors": 21,
+        "structuralSystem": "南北两端标志性 90m 外倾橘红双腿斜塔、36 根扇形斜拉钢索悬吊双曲马鞍形白色 PTFE 张拉膜挑篷、双层五万人看台碗、内嵌程序化绿茵足球场与八道塑胶跑道。",
+        "keyFeaturesVerified": [
+          "南北两端标志性 90m 外倾橘红双腿斜塔、36 根扇形斜拉钢索悬吊双曲马鞍形白色 PTFE 张拉膜挑篷、双层五万人看台碗、内嵌程序化绿茵足球场与八道塑胶跑道。",
+          "WGS84 实测地理锚定 (120.128900E, 30.268503N, baseAltM=16.03m) 与四模式夜景泛光材质体系"
+        ],
+        "nightLighting": {
+          "signature": "古建飞檐暖金宫灯与洗墙泛光 / 现代场馆与总部天际轮廓 LED 及内透幕墙",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap & Copernicus DEM Verified Coordinates (120.128900E, 30.268503N)",
+          "日本松田平田设计 + 浙江省建筑设计研究院（双斜塔悬索马鞍膜结构考证）"
+        ]
+      }
+    },
+    {
+      "id": "ant-a-space-campus",
+      "name": "蚂蚁集团全球总部（A空间 / Z空间之江溪谷折线巨构）",
+      "nameEn": "Ant Group Global HQ (A-Space / Z-Space Folded Valley Megastructure)",
+      "category": "tech",
+      "file": "landmarks/ant-a-space-campus.glb",
+      "lon": 120.102907,
+      "lat": 30.269299,
+      "baseAltM": 13.28,
+      "yawDeg": 30.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 115.0,
+      "replacesOsmIds": [
+        "463216593"
+      ],
+      "heightM": 44.0,
+      "description": "NBBJ 折线连续空中连廊总部原型：曜石黑与超白清玻折线连续体在 V 型暗钢巨柱上架空跨越溪谷镜面水系与香樟林带，含 22m 悬挑全景端头、水平银色遮阳挑檐与青白科技天际灯带。",
+      "descriptionEn": "NBBJ-style continuous zigzag Z/A-shaped cantilevered charcoal-and-clear glass ribbon headquarters floating on V-columns over landscaped green valleys, reflecting creeks & boardwalks.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 18567,
+        "triangles": 10575,
+        "primitives": 11,
+        "textures": 14,
+        "bytes": 734432
+      },
+      "audit": {
+        "officialName": "蚂蚁集团全球总部（A空间 / Z空间之江溪谷折线巨构）",
+        "officialNameEn": "Ant Group Global HQ (A-Space / Z-Space Folded Valley Megastructure)",
+        "architect": "NBBJ 建筑设计事务所（西溪—之江连续折线悬挑生态园区原型）",
+        "structuralHeightM": 41.4,
+        "architecturalHeightM": 44.0,
+        "floors": 10,
+        "structuralSystem": "NBBJ 折线连续空中连廊总部原型：曜石黑与超白清玻折线连续体在 V 型暗钢巨柱上架空跨越溪谷镜面水系与香樟林带，含 22m 悬挑全景端头、水平银色遮阳挑檐与青白科技天际灯带。",
+        "keyFeaturesVerified": [
+          "NBBJ 折线连续空中连廊总部原型：曜石黑与超白清玻折线连续体在 V 型暗钢巨柱上架空跨越溪谷镜面水系与香樟林带，含 22m 悬挑全景端头、水平银色遮阳挑檐与青白科技天际灯带。",
+          "WGS84 实测地理锚定 (120.102907E, 30.269299N, baseAltM=13.28m) 与四模式夜景泛光材质体系"
+        ],
+        "nightLighting": {
+          "signature": "古建飞檐暖金宫灯与洗墙泛光 / 现代场馆与总部天际轮廓 LED 及内透幕墙",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap & Copernicus DEM Verified Coordinates (120.102907E, 30.269299N)",
+          "NBBJ 建筑设计事务所（西溪—之江连续折线悬挑生态园区原型）"
+        ]
+      }
+    },
+    {
+      "id": "zju-zijingang-main-axis",
+      "name": "浙江大学紫金港校区主图书馆与求是大讲堂行政中轴",
+      "nameEn": "Zhejiang University Zijingang Main Library & Qiushi Academic Axis",
+      "category": "academic",
+      "file": "landmarks/zju-zijingang-main-axis.glb",
+      "lon": 120.0762,
+      "lat": 30.30395,
+      "baseAltM": 5.04,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 96.0,
+      "replacesOsmIds": [
+        "529029530",
+        "703249692"
+      ],
+      "heightM": 54.0,
+      "description": "紫金港礼仪中轴：54m 求是红砖与浅米洞石阶梯主图高塔、10 根古典通高石柱门廊、东西对称藏书阅览翼楼、大台阶以及南向镜面水池与双排香樟林荫大道。",
+      "descriptionEn": "Grand 54m red-brick & pale limestone academic tower at ZJU Zijingang with a 10-column giant classical portico, flanking library wings, ceremonial stairs & reflecting mirror plaza.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 13459,
+        "triangles": 9602,
+        "primitives": 15,
+        "textures": 29,
+        "bytes": 566296
+      },
+      "audit": {
+        "officialName": "浙江大学紫金港校区主图书馆与求是大讲堂行政中轴",
+        "officialNameEn": "Zhejiang University Zijingang Main Library & Qiushi Academic Axis",
+        "architect": "浙江大学建筑设计研究院（紫金港求是红砖新古典学术中轴）",
+        "structuralHeightM": 50.8,
+        "architecturalHeightM": 54.0,
+        "floors": 13,
+        "structuralSystem": "紫金港礼仪中轴：54m 求是红砖与浅米洞石阶梯主图高塔、10 根古典通高石柱门廊、东西对称藏书阅览翼楼、大台阶以及南向镜面水池与双排香樟林荫大道。",
+        "keyFeaturesVerified": [
+          "紫金港礼仪中轴：54m 求是红砖与浅米洞石阶梯主图高塔、10 根古典通高石柱门廊、东西对称藏书阅览翼楼、大台阶以及南向镜面水池与双排香樟林荫大道。",
+          "WGS84 实测地理锚定 (120.076200E, 30.303950N, baseAltM=5.04m) 与四模式夜景泛光材质体系"
+        ],
+        "nightLighting": {
+          "signature": "古建飞檐暖金宫灯与洗墙泛光 / 现代场馆与总部天际轮廓 LED 及内透幕墙",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap & Copernicus DEM Verified Coordinates (120.076200E, 30.303950N)",
+          "浙江大学建筑设计研究院（紫金港求是红砖新古典学术中轴）"
+        ]
+      }
+    },
+    {
+      "id": "zju-yuquan-qiushi-hall",
+      "name": "浙江大学玉泉校区历史主楼与大草坪",
+      "nameEn": "Zhejiang University Yuquan Heritage Main Hall & Central Lawn",
+      "category": "academic",
+      "file": "landmarks/zju-yuquan-qiushi-hall.glb",
+      "lon": 120.120212,
+      "lat": 30.26465,
+      "baseAltM": 17.01,
+      "yawDeg": -19.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 82.0,
+      "replacesOsmIds": [
+        "28728161",
+        "28728165",
+        "28728167",
+        "529027093"
+      ],
+      "heightM": 28.0,
+      "description": "老和山麓 1950 年代民族形式历史校园地标：U 型红砖石材歇山大屋顶教学主楼、中央重檐高阁、四柱石门廊，面朝开阔翠绿玉泉大草坪、纪念基座、七十年古樟树阵与白石飞檐老校门。",
+      "descriptionEn": "1950s heritage Chinese-revival red-brick & grey-clay-tile flying-eave main academic hall at ZJU Yuquan facing the emerald central campus lawn, giant camphor allees & historic stone gate.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 11384,
+        "triangles": 9162,
+        "primitives": 11,
+        "textures": 21,
+        "bytes": 489100
+      },
+      "audit": {
+        "officialName": "浙江大学玉泉校区历史主楼与大草坪",
+        "officialNameEn": "Zhejiang University Yuquan Heritage Main Hall & Central Lawn",
+        "architect": "1950 年代江南民族形式大屋顶高校历史保护建筑群考证",
+        "structuralHeightM": 26.3,
+        "architecturalHeightM": 28.0,
+        "floors": 7,
+        "structuralSystem": "老和山麓 1950 年代民族形式历史校园地标：U 型红砖石材歇山大屋顶教学主楼、中央重檐高阁、四柱石门廊，面朝开阔翠绿玉泉大草坪、纪念基座、七十年古樟树阵与白石飞檐老校门。",
+        "keyFeaturesVerified": [
+          "老和山麓 1950 年代民族形式历史校园地标：U 型红砖石材歇山大屋顶教学主楼、中央重檐高阁、四柱石门廊，面朝开阔翠绿玉泉大草坪、纪念基座、七十年古樟树阵与白石飞檐老校门。",
+          "WGS84 实测地理锚定 (120.120212E, 30.264650N, baseAltM=17.01m) 与四模式夜景泛光材质体系"
+        ],
+        "nightLighting": {
+          "signature": "古建飞檐暖金宫灯与洗墙泛光 / 现代场馆与总部天际轮廓 LED 及内透幕墙",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap & Copernicus DEM Verified Coordinates (120.120212E, 30.264650N)",
+          "1950 年代江南民族形式大屋顶高校历史保护建筑群考证"
+        ]
+      }
+    },
+    {
+      "id": "caa-xiangshan-washan",
+      "name": "中国美术学院象山校区“瓦山”建筑群",
+      "nameEn": "China Academy of Art Xiangshan 'Wa Shan' Campus (Wang Shu)",
+      "category": "academic",
+      "file": "landmarks/caa-xiangshan-washan.glb",
+      "lon": 120.06456,
+      "lat": 30.200235,
+      "baseAltM": 54.86,
+      "yawDeg": 18.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 88.0,
+      "replacesOsmIds": [],
+      "heightM": 24.0,
+      "description": "普利兹克奖得主王澍“瓦山”代表作：双曲起伏青瓦悬链波浪大屋面、旧砖瓦爿墙与江南白墙交织体块、过街风洞、竹木竖向遮阳格栅、外挂立面折线混凝土坡道廊与荷塘水院。",
+      "descriptionEn": "Wang Shu Pritzker-Prize 'Wa Shan' architectural ensemble with undulating catenary dark clay-tile pitched roofs, recycled brick-and-tile masonry, bamboo screens & external 3D zigzag ramps.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 16659,
+        "triangles": 10729,
+        "primitives": 11,
+        "textures": 21,
+        "bytes": 676884
+      },
+      "audit": {
+        "officialName": "中国美术学院象山校区“瓦山”建筑群",
+        "officialNameEn": "China Academy of Art Xiangshan 'Wa Shan' Campus (Wang Shu)",
+        "architect": "王澍 · 业余建筑工作室（Amateur Architecture Studio — 普利兹克建筑奖代表作）",
+        "structuralHeightM": 22.6,
+        "architecturalHeightM": 24.0,
+        "floors": 6,
+        "structuralSystem": "普利兹克奖得主王澍“瓦山”代表作：双曲起伏青瓦悬链波浪大屋面、旧砖瓦爿墙与江南白墙交织体块、过街风洞、竹木竖向遮阳格栅、外挂立面折线混凝土坡道廊与荷塘水院。",
+        "keyFeaturesVerified": [
+          "普利兹克奖得主王澍“瓦山”代表作：双曲起伏青瓦悬链波浪大屋面、旧砖瓦爿墙与江南白墙交织体块、过街风洞、竹木竖向遮阳格栅、外挂立面折线混凝土坡道廊与荷塘水院。",
+          "WGS84 实测地理锚定 (120.064560E, 30.200235N, baseAltM=54.86m) 与四模式夜景泛光材质体系"
+        ],
+        "nightLighting": {
+          "signature": "古建飞檐暖金宫灯与洗墙泛光 / 现代场馆与总部天际轮廓 LED 及内透幕墙",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap & Copernicus DEM Verified Coordinates (120.064560E, 30.200235N)",
+          "王澍 · 业余建筑工作室（Amateur Architecture Studio — 普利兹克建筑奖代表作）"
+        ]
+      }
+    },
+    {
+      "id": "xixi-wetland-water-village",
+      "name": "西溪国家湿地公园周家村高庄水乡古建群",
+      "nameEn": "Xixi National Wetland Park Gaozhuang Water-Village Compound",
+      "category": "heritage",
+      "file": "landmarks/xixi-wetland-water-village.glb",
+      "lon": 120.071785,
+      "lat": 30.26442,
+      "baseAltM": 4.15,
+      "yawDeg": 12.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 76.0,
+      "replacesOsmIds": [
+        "932057599",
+        "932057585"
+      ],
+      "heightM": 16.5,
+      "description": "“西溪且留下”湿地水乡园林：白墙黛瓦三叠马头墙高庄四合水院、临水美人靠木回廊、单孔石拱跨溪小桥、伸入河港的重檐飞檐古戏台、摇橹乌篷船与芦苇垂柳水岸。",
+      "descriptionEn": "Xixi Wetland Jiangnan water-village compound with stepped horse-head whitewashed gables, waterside wooden opera stage pavilion, stone arch creek bridge, sculling boats & wetland willows.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 15655,
+        "triangles": 14590,
+        "primitives": 9,
+        "textures": 18,
+        "bytes": 688684
+      },
+      "audit": {
+        "officialName": "西溪国家湿地公园周家村高庄水乡古建群",
+        "officialNameEn": "Xixi National Wetland Park Gaozhuang Water-Village Compound",
+        "architect": "清康熙高士奇西溪山庄（高庄）与江南湿地水乡古戏台营造形制",
+        "structuralHeightM": 15.5,
+        "architecturalHeightM": 16.5,
+        "floors": 4,
+        "structuralSystem": "“西溪且留下”湿地水乡园林：白墙黛瓦三叠马头墙高庄四合水院、临水美人靠木回廊、单孔石拱跨溪小桥、伸入河港的重檐飞檐古戏台、摇橹乌篷船与芦苇垂柳水岸。",
+        "keyFeaturesVerified": [
+          "“西溪且留下”湿地水乡园林：白墙黛瓦三叠马头墙高庄四合水院、临水美人靠木回廊、单孔石拱跨溪小桥、伸入河港的重檐飞檐古戏台、摇橹乌篷船与芦苇垂柳水岸。",
+          "WGS84 实测地理锚定 (120.071785E, 30.264420N, baseAltM=4.15m) 与四模式夜景泛光材质体系"
+        ],
+        "nightLighting": {
+          "signature": "古建飞檐暖金宫灯与洗墙泛光 / 现代场馆与总部天际轮廓 LED 及内透幕墙",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap & Copernicus DEM Verified Coordinates (120.071785E, 30.264420N)",
+          "清康熙高士奇西溪山庄（高庄）与江南湿地水乡古戏台营造形制"
+        ]
+      }
+    },
+    {
+      "id": "zhijiang-cultural-four-halls",
+      "name": "之江文化中心（浙江博物馆新馆与省图新馆）",
+      "nameEn": "Zhijiang Cultural Center (Zhejiang Museum & Library New Halls)",
+      "category": "museum",
+      "file": "landmarks/zhijiang-cultural-four-halls.glb",
+      "lon": 120.110794,
+      "lat": 30.196,
+      "baseAltM": 22.38,
+      "yawDeg": 8.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 112.0,
+      "replacesOsmIds": [],
+      "heightM": 34.0,
+      "description": "浙博新馆、省图新馆、非遗馆与文学馆“四馆合一”超级文化地标：四座浅洞石与木格栅文化场馆围合下沉镜面水院，上方由长卷连续江南山水挑檐屋盖与二层空中玻璃文化环廊统领。",
+      "descriptionEn": "Four major provincial museums and libraries united around a sunken reflecting cultural plaza under sweeping long horizontal Jiangnan stone-and-timber hovering eaves & glass skywalks.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 20288,
+        "triangles": 13416,
+        "primitives": 13,
+        "textures": 24,
+        "bytes": 827532
+      },
+      "audit": {
+        "officialName": "之江文化中心（浙江博物馆新馆与省图新馆）",
+        "officialNameEn": "Zhijiang Cultural Center (Zhejiang Museum & Library New Halls)",
+        "architect": "浙江省建筑设计研究院（江南长卷飞檐“四馆合一”文化综合体考证）",
+        "structuralHeightM": 32.0,
+        "architecturalHeightM": 34.0,
+        "floors": 8,
+        "structuralSystem": "浙博新馆、省图新馆、非遗馆与文学馆“四馆合一”超级文化地标：四座浅洞石与木格栅文化场馆围合下沉镜面水院，上方由长卷连续江南山水挑檐屋盖与二层空中玻璃文化环廊统领。",
+        "keyFeaturesVerified": [
+          "浙博新馆、省图新馆、非遗馆与文学馆“四馆合一”超级文化地标：四座浅洞石与木格栅文化场馆围合下沉镜面水院，上方由长卷连续江南山水挑檐屋盖与二层空中玻璃文化环廊统领。",
+          "WGS84 实测地理锚定 (120.110794E, 30.196000N, baseAltM=22.38m) 与四模式夜景泛光材质体系"
+        ],
+        "nightLighting": {
+          "signature": "古建飞檐暖金宫灯与洗墙泛光 / 现代场馆与总部天际轮廓 LED 及内透幕墙",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap & Copernicus DEM Verified Coordinates (120.110794E, 30.196000N)",
+          "浙江省建筑设计研究院（江南长卷飞檐“四馆合一”文化综合体考证）"
+        ]
+      }
+    },
+    {
+      "id": "yuewang-temple",
+      "name": "岳王庙忠烈祠礼制院落",
+      "nameEn": "Yue Fei Temple & Loyal Martyrs Shrine",
+      "category": "heritage",
+      "file": "landmarks/yuewang-temple.glb",
+      "lon": 120.133615,
+      "lat": 30.255928,
+      "baseAltM": 38.88,
+      "yawDeg": 21.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 64.9,
+      "replacesOsmIds": [
+        "817297031"
+      ],
+      "heightM": 18.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/817297031, 125m×55m, 朝向 21.0°) 精雕 岳王庙忠烈祠礼制院落 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Yue Fei Temple & Loyal Martyrs Shrine (way/817297031, 125m×55m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 8850,
+        "triangles": 6596,
+        "primitives": 11,
+        "textures": 20,
+        "bytes": 377172
+      }
+    },
+    {
+      "id": "jingci-nanping-bell",
+      "name": "净慈寺南屏晚钟大殿",
+      "nameEn": "Jingci Temple & Evening Bell at Nanping Hill",
+      "category": "heritage",
+      "file": "landmarks/jingci-nanping-bell.glb",
+      "lon": 120.144393,
+      "lat": 30.230929,
+      "baseAltM": 24.92,
+      "yawDeg": 7.3,
+      "scale": 1.0,
+      "cutoutRadiusM": 22.0,
+      "replacesOsmIds": [
+        "229726947"
+      ],
+      "heightM": 22.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/229726947, 40m×31m, 朝向 7.3°) 精雕 净慈寺南屏晚钟大殿 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Jingci Temple & Evening Bell at Nanping Hill (way/229726947, 40m×31m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 7170,
+        "triangles": 5756,
+        "primitives": 11,
+        "textures": 20,
+        "bytes": 313384
+      }
+    },
+    {
+      "id": "pinghu-qiuyue-pavilion",
+      "name": "平湖秋月孤山明鉴楼",
+      "nameEn": "Autumn Moon over Calm Lake Pavilion (Gushan)",
+      "category": "heritage",
+      "file": "landmarks/pinghu-qiuyue-pavilion.glb",
+      "lon": 120.141264,
+      "lat": 30.254846,
+      "baseAltM": 5.57,
+      "yawDeg": -45.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 22.0,
+      "replacesOsmIds": [
+        "1466923702"
+      ],
+      "heightM": 14.5,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/1466923702, 15m×20m, 朝向 -45.0°) 精雕 平湖秋月孤山明鉴楼 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Autumn Moon over Calm Lake Pavilion (Gushan) (way/1466923702, 15m×20m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 2914,
+        "triangles": 2536,
+        "primitives": 11,
+        "textures": 20,
+        "bytes": 138500
+      }
+    },
+    {
+      "id": "huagang-jiangzhuang",
+      "name": "花港观鱼蒋庄古建院落",
+      "nameEn": "Viewing Fish at Flower Pond (Jiang's Villa)",
+      "category": "heritage",
+      "file": "landmarks/huagang-jiangzhuang.glb",
+      "lon": 120.137235,
+      "lat": 30.233521,
+      "baseAltM": 1.13,
+      "yawDeg": -156.9,
+      "scale": 1.0,
+      "cutoutRadiusM": 22.0,
+      "replacesOsmIds": [
+        "675828160"
+      ],
+      "heightM": 15.5,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/675828160, 40m×33m, 朝向 -156.9°) 精雕 花港观鱼蒋庄古建院落 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Viewing Fish at Flower Pond (Jiang's Villa) (way/675828160, 40m×33m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 5778,
+        "triangles": 4696,
+        "primitives": 11,
+        "textures": 20,
+        "bytes": 256124
+      }
+    },
+    {
+      "id": "zhejiang-museum-wenlange",
+      "name": "浙江省博物馆孤山馆（文澜阁）",
+      "nameEn": "Zhejiang Provincial Museum Gushan & Wenlan Pavilion",
+      "category": "heritage",
+      "file": "landmarks/zhejiang-museum-wenlange.glb",
+      "lon": 120.137884,
+      "lat": 30.253325,
+      "baseAltM": 19.44,
+      "yawDeg": 14.1,
+      "scale": 1.0,
+      "cutoutRadiusM": 22.0,
+      "replacesOsmIds": [
+        "548331877"
+      ],
+      "heightM": 18.5,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/548331877, 25m×13m, 朝向 14.1°) 精雕 浙江省博物馆孤山馆（文澜阁） 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Zhejiang Provincial Museum Gushan & Wenlan Pavilion (way/548331877, 25m×13m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 4146,
+        "triangles": 3516,
+        "primitives": 11,
+        "textures": 20,
+        "bytes": 189708
+      }
+    },
+    {
+      "id": "xiling-seal-society",
+      "name": "西泠印社四照阁与华严经塔",
+      "nameEn": "Xiling Seal Art Society Sizhao Pavilion",
+      "category": "pagoda",
+      "file": "landmarks/xiling-seal-society.glb",
+      "lon": 120.135466,
+      "lat": 30.253057,
+      "baseAltM": 14.0,
+      "yawDeg": 105.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 22.0,
+      "replacesOsmIds": [
+        "1131951375"
+      ],
+      "heightM": 16.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/1131951375, 14m×14m, 朝向 105.0°) 精雕 西泠印社四照阁与华严经塔 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Xiling Seal Art Society Sizhao Pavilion (way/1131951375, 14m×14m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 6002,
+        "triangles": 5564,
+        "primitives": 9,
+        "textures": 16,
+        "bytes": 270936
+      }
+    },
+    {
+      "id": "mid-lake-pavilion-huxinting",
+      "name": "西湖湖心亭岛上水榭",
+      "nameEn": "Mid-Lake Pavilion (Huxinting Island)",
+      "category": "heritage",
+      "file": "landmarks/mid-lake-pavilion-huxinting.glb",
+      "lon": 120.139663,
+      "lat": 30.248587,
+      "baseAltM": 4.15,
+      "yawDeg": 12.1,
+      "scale": 1.0,
+      "cutoutRadiusM": 22.0,
+      "replacesOsmIds": [
+        "30086285"
+      ],
+      "heightM": 13.5,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/30086285, 15m×14m, 朝向 12.1°) 精雕 西湖湖心亭岛上水榭 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Mid-Lake Pavilion (Huxinting Island) (way/30086285, 15m×14m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 2834,
+        "triangles": 2496,
+        "primitives": 11,
+        "textures": 20,
+        "bytes": 135472
+      }
+    },
+    {
+      "id": "liuhe-pagoda",
+      "name": "六和塔“六和听涛”",
+      "nameEn": "Liuhe Pagoda (Six Harmonies Pagoda, 59.9m)",
+      "category": "pagoda",
+      "file": "landmarks/liuhe-pagoda.glb",
+      "lon": 120.126606,
+      "lat": 30.198329,
+      "baseAltM": 38.55,
+      "yawDeg": 65.2,
+      "scale": 1.0,
+      "cutoutRadiusM": 22.0,
+      "replacesOsmIds": [
+        "159184108"
+      ],
+      "heightM": 59.9,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/159184108, 32m×32m, 朝向 65.2°) 精雕 六和塔“六和听涛” 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Liuhe Pagoda (Six Harmonies Pagoda, 59.9m) (way/159184108, 32m×32m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 6824,
+        "triangles": 6564,
+        "primitives": 11,
+        "textures": 16,
+        "bytes": 311052
+      }
+    },
+    {
+      "id": "lingshun-caishen-temple",
+      "name": "北高峰天下第一财神庙（灵顺寺）",
+      "nameEn": "Lingshun Temple atop North Peak",
+      "category": "heritage",
+      "file": "landmarks/lingshun-caishen-temple.glb",
+      "lon": 120.092969,
+      "lat": 30.247913,
+      "baseAltM": 290.24,
+      "yawDeg": 72.9,
+      "scale": 1.0,
+      "cutoutRadiusM": 22.0,
+      "replacesOsmIds": [
+        "676045761"
+      ],
+      "heightM": 21.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/676045761, 22m×18m, 朝向 72.9°) 精雕 北高峰天下第一财神庙（灵顺寺） 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Lingshun Temple atop North Peak (way/676045761, 22m×18m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 4066,
+        "triangles": 3476,
+        "primitives": 10,
+        "textures": 16,
+        "bytes": 184832
+      }
+    },
+    {
+      "id": "baopu-taoist-temple",
+      "name": "葛岭抱朴道院古建群",
+      "nameEn": "Baopu Taoist Temple on Geling Ridge",
+      "category": "heritage",
+      "file": "landmarks/baopu-taoist-temple.glb",
+      "lon": 120.138351,
+      "lat": 30.262153,
+      "baseAltM": 98.26,
+      "yawDeg": 146.2,
+      "scale": 1.0,
+      "cutoutRadiusM": 22.0,
+      "replacesOsmIds": [
+        "817478207"
+      ],
+      "heightM": 18.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/817478207, 15m×14m, 朝向 146.2°) 精雕 葛岭抱朴道院古建群 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Baopu Taoist Temple on Geling Ridge (way/817478207, 15m×14m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 4066,
+        "triangles": 3476,
+        "primitives": 10,
+        "textures": 16,
+        "bytes": 184820
+      }
+    },
+    {
+      "id": "constitution-history-museum",
+      "name": "五四宪法历史资料陈列馆（北山街）",
+      "nameEn": "1954 Constitution History Museum (Beishan St)",
+      "category": "heritage",
+      "file": "landmarks/constitution-history-museum.glb",
+      "lon": 120.136553,
+      "lat": 30.258401,
+      "baseAltM": 29.85,
+      "yawDeg": 27.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 22.0,
+      "replacesOsmIds": [
+        "706913235"
+      ],
+      "heightM": 16.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/706913235, 20m×14m, 朝向 27.0°) 精雕 五四宪法历史资料陈列馆（北山街） 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of 1954 Constitution History Museum (Beishan St) (way/706913235, 20m×14m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 4066,
+        "triangles": 3476,
+        "primitives": 11,
+        "textures": 20,
+        "bytes": 186680
+      }
+    },
+    {
+      "id": "beishan-xinxin-hotel",
+      "name": "北山街新新饭店民国历史建筑群",
+      "nameEn": "Xinxin Hotel Republican Heritage Complex",
+      "category": "heritage",
+      "file": "landmarks/beishan-xinxin-hotel.glb",
+      "lon": 120.139025,
+      "lat": 30.258201,
+      "baseAltM": 8.0,
+      "yawDeg": -58.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 22.0,
+      "replacesOsmIds": [
+        "706922787"
+      ],
+      "heightM": 22.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/706922787, 26m×15m, 朝向 -58.0°) 精雕 北山街新新饭店民国历史建筑群 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Xinxin Hotel Republican Heritage Complex (way/706922787, 26m×15m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 4146,
+        "triangles": 3516,
+        "primitives": 11,
+        "textures": 20,
+        "bytes": 189724
+      }
+    },
+    {
+      "id": "qiantang-bridge-memorial",
+      "name": "钱塘江大桥纪念馆",
+      "nameEn": "Qiantang River Bridge Memorial Museum",
+      "category": "civic",
+      "file": "landmarks/qiantang-bridge-memorial.glb",
+      "lon": 120.130556,
+      "lat": 30.201282,
+      "baseAltM": 26.87,
+      "yawDeg": -162.7,
+      "scale": 1.0,
+      "cutoutRadiusM": 42.0,
+      "replacesOsmIds": [
+        "1107104189"
+      ],
+      "heightM": 18.5,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/1107104189, 81m×25m, 朝向 -162.7°) 精雕 钱塘江大桥纪念馆 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Qiantang River Bridge Memorial Museum (way/1107104189, 81m×25m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 4130,
+        "triangles": 3438,
+        "primitives": 11,
+        "textures": 18,
+        "bytes": 187868
+      }
+    },
+    {
+      "id": "zhejiang-art-museum",
+      "name": "浙江美术馆（南山路万松岭馆）",
+      "nameEn": "Zhejiang Art Museum (Nanshan Road)",
+      "category": "civic",
+      "file": "landmarks/zhejiang-art-museum.glb",
+      "lon": 120.152291,
+      "lat": 30.233482,
+      "baseAltM": 17.88,
+      "yawDeg": 7.8,
+      "scale": 1.0,
+      "cutoutRadiusM": 64.1,
+      "replacesOsmIds": [
+        "420546406"
+      ],
+      "heightM": 28.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/420546406, 123m×86m, 朝向 7.8°) 精雕 浙江美术馆（南山路万松岭馆） 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Zhejiang Art Museum (Nanshan Road) (way/420546406, 123m×86m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 5346,
+        "triangles": 4046,
+        "primitives": 11,
+        "textures": 18,
+        "bytes": 234012
+      }
+    },
+    {
+      "id": "china-wetland-museum",
+      "name": "中国湿地博物馆（西溪馆）",
+      "nameEn": "China Wetland Museum (Xixi)",
+      "category": "civic",
+      "file": "landmarks/china-wetland-museum.glb",
+      "lon": 120.082587,
+      "lat": 30.266564,
+      "baseAltM": 4.08,
+      "yawDeg": -10.6,
+      "scale": 1.0,
+      "cutoutRadiusM": 65.0,
+      "replacesOsmIds": [
+        "445674471"
+      ],
+      "heightM": 32.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/445674471, 195m×107m, 朝向 -10.6°) 精雕 中国湿地博物馆（西溪馆） 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of China Wetland Museum (Xixi) (way/445674471, 195m×107m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 6451,
+        "triangles": 4854,
+        "primitives": 12,
+        "textures": 21,
+        "bytes": 280632
+      }
+    },
+    {
+      "id": "zhejiang-library-shuguang",
+      "name": "浙江图书馆曙光路馆",
+      "nameEn": "Zhejiang Provincial Library (Shuguang Rd)",
+      "category": "civic",
+      "file": "landmarks/zhejiang-library-shuguang.glb",
+      "lon": 120.132215,
+      "lat": 30.265507,
+      "baseAltM": 11.25,
+      "yawDeg": 18.6,
+      "scale": 1.0,
+      "cutoutRadiusM": 65.0,
+      "replacesOsmIds": [
+        "30411430"
+      ],
+      "heightM": 34.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/30411430, 162m×102m, 朝向 18.6°) 精雕 浙江图书馆曙光路馆 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Zhejiang Provincial Library (Shuguang Rd) (way/30411430, 162m×102m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 6162,
+        "triangles": 4454,
+        "primitives": 11,
+        "textures": 18,
+        "bytes": 265032
+      }
+    },
+    {
+      "id": "zhejiang-peoples-great-hall",
+      "name": "浙江省人民大会堂",
+      "nameEn": "Zhejiang Great Hall of the People",
+      "category": "civic",
+      "file": "landmarks/zhejiang-peoples-great-hall.glb",
+      "lon": 120.149549,
+      "lat": 30.266439,
+      "baseAltM": 11.7,
+      "yawDeg": 17.9,
+      "scale": 1.0,
+      "cutoutRadiusM": 65.0,
+      "replacesOsmIds": [
+        "292982168"
+      ],
+      "heightM": 38.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/292982168, 137m×76m, 朝向 17.9°) 精雕 浙江省人民大会堂 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Zhejiang Great Hall of the People (way/292982168, 137m×76m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 5827,
+        "triangles": 4542,
+        "primitives": 12,
+        "textures": 21,
+        "bytes": 256960
+      }
+    },
+    {
+      "id": "zhejiang-song-dance-theatre",
+      "name": "浙江歌舞剧院音乐厅",
+      "nameEn": "Zhejiang Song & Dance Theatre",
+      "category": "civic",
+      "file": "landmarks/zhejiang-song-dance-theatre.glb",
+      "lon": 120.140912,
+      "lat": 30.26857,
+      "baseAltM": 15.12,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 53.7,
+      "replacesOsmIds": [
+        "30527140"
+      ],
+      "heightM": 28.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/30527140, 103m×42m, 朝向 0.0°) 精雕 浙江歌舞剧院音乐厅 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Zhejiang Song & Dance Theatre (way/30527140, 103m×42m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 4594,
+        "triangles": 3670,
+        "primitives": 11,
+        "textures": 18,
+        "bytes": 205512
+      }
+    },
+    {
+      "id": "huanglong-indoor-arena",
+      "name": "黄龙体育中心主体育馆",
+      "nameEn": "Huanglong Sports Center Indoor Arena",
+      "category": "civic",
+      "file": "landmarks/huanglong-indoor-arena.glb",
+      "lon": 120.130442,
+      "lat": 30.270276,
+      "baseAltM": 10.23,
+      "yawDeg": -8.6,
+      "scale": 1.0,
+      "cutoutRadiusM": 65.0,
+      "replacesOsmIds": [
+        "259812657"
+      ],
+      "heightM": 36.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/259812657, 146m×107m, 朝向 -8.6°) 精雕 黄龙体育中心主体育馆 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Huanglong Sports Center Indoor Arena (way/259812657, 146m×107m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 6130,
+        "triangles": 4438,
+        "primitives": 11,
+        "textures": 18,
+        "bytes": 263796
+      }
+    },
+    {
+      "id": "huanglong-aquatics-center",
+      "name": "黄龙体育中心包玉刚游泳跳水馆",
+      "nameEn": "Huanglong Aquatics & Diving Center",
+      "category": "civic",
+      "file": "landmarks/huanglong-aquatics-center.glb",
+      "lon": 120.129635,
+      "lat": 30.271636,
+      "baseAltM": 10.32,
+      "yawDeg": -90.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 65.0,
+      "replacesOsmIds": [
+        "559368595"
+      ],
+      "heightM": 32.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/559368595, 130m×90m, 朝向 -90.0°) 精雕 黄龙体育中心包玉刚游泳跳水馆 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Huanglong Aquatics & Diving Center (way/559368595, 130m×90m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 5698,
+        "triangles": 4222,
+        "primitives": 11,
+        "textures": 18,
+        "bytes": 247432
+      }
+    },
+    {
+      "id": "euro-america-center-eac",
+      "name": "欧美中心 EAC 国际商务双塔",
+      "nameEn": "Euro-America Center (EAC) Twin Towers",
+      "category": "tower",
+      "file": "landmarks/euro-america-center-eac.glb",
+      "lon": 120.130733,
+      "lat": 30.275702,
+      "baseAltM": 14.74,
+      "yawDeg": 3.8,
+      "scale": 1.0,
+      "cutoutRadiusM": 65.0,
+      "replacesOsmIds": [
+        "559366338"
+      ],
+      "heightM": 88.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/559366338, 125m×35m, 朝向 3.8°) 精雕 欧美中心 EAC 国际商务双塔 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Euro-America Center (EAC) Twin Towers (way/559366338, 125m×35m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 9312,
+        "triangles": 5590,
+        "primitives": 14,
+        "textures": 25,
+        "bytes": 383696
+      }
+    },
+    {
+      "id": "world-trade-center-zhejiang",
+      "name": "浙江世界贸易中心与世贸国际广场",
+      "nameEn": "World Trade Center Zhejiang Complex",
+      "category": "tower",
+      "file": "landmarks/world-trade-center-zhejiang.glb",
+      "lon": 120.135842,
+      "lat": 30.268783,
+      "baseAltM": 13.92,
+      "yawDeg": 53.6,
+      "scale": 1.0,
+      "cutoutRadiusM": 65.0,
+      "replacesOsmIds": [
+        "28756030"
+      ],
+      "heightM": 96.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/28756030, 223m×72m, 朝向 53.6°) 精雕 浙江世界贸易中心与世贸国际广场 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of World Trade Center Zhejiang Complex (way/28756030, 223m×72m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 10752,
+        "triangles": 6310,
+        "primitives": 13,
+        "textures": 22,
+        "bytes": 436860
+      }
+    },
+    {
+      "id": "dragon-hotel-hangzhou",
+      "name": "杭州黄龙饭店旗舰主楼",
+      "nameEn": "The Dragon Hotel Hangzhou",
+      "category": "tower",
+      "file": "landmarks/dragon-hotel-hangzhou.glb",
+      "lon": 120.138323,
+      "lat": 30.269064,
+      "baseAltM": 12.9,
+      "yawDeg": 17.2,
+      "scale": 1.0,
+      "cutoutRadiusM": 22.0,
+      "replacesOsmIds": [
+        "302727047"
+      ],
+      "heightM": 68.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/302727047, 27m×25m, 朝向 17.2°) 精雕 杭州黄龙饭店旗舰主楼 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of The Dragon Hotel Hangzhou (way/302727047, 27m×25m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 5814,
+        "triangles": 3724,
+        "primitives": 12,
+        "textures": 22,
+        "bytes": 246928
+      }
+    },
+    {
+      "id": "longfor-xixi-paradise-walk",
+      "name": "龙湖杭州西溪天街商业综合体",
+      "nameEn": "Longfor Hangzhou Xixi Paradise Walk",
+      "category": "mall",
+      "file": "landmarks/longfor-xixi-paradise-walk.glb",
+      "lon": 120.064183,
+      "lat": 30.296087,
+      "baseAltM": 6.67,
+      "yawDeg": -38.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 65.0,
+      "replacesOsmIds": [
+        "680671285"
+      ],
+      "heightM": 42.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/680671285, 277m×128m, 朝向 -38.0°) 精雕 龙湖杭州西溪天街商业综合体 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Longfor Hangzhou Xixi Paradise Walk (way/680671285, 277m×128m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 4868,
+        "triangles": 3474,
+        "primitives": 13,
+        "textures": 25,
+        "bytes": 215200
+      }
+    },
+    {
+      "id": "chengxi-gudun-impression-city",
+      "name": "城西古墩印象城购物中心",
+      "nameEn": "Chengxi Gudun Impression City Mall",
+      "category": "mall",
+      "file": "landmarks/chengxi-gudun-impression-city.glb",
+      "lon": 120.094316,
+      "lat": 30.296163,
+      "baseAltM": 4.38,
+      "yawDeg": -10.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 65.0,
+      "replacesOsmIds": [
+        "285455030"
+      ],
+      "heightM": 36.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/285455030, 131m×94m, 朝向 -10.0°) 精雕 城西古墩印象城购物中心 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Chengxi Gudun Impression City Mall (way/285455030, 131m×94m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 4468,
+        "triangles": 3274,
+        "primitives": 12,
+        "textures": 22,
+        "bytes": 198480
+      }
+    },
+    {
+      "id": "chengxi-xicheng-plaza",
+      "name": "城西西城广场商业中心",
+      "nameEn": "Xicheng Plaza Shopping Mall",
+      "category": "mall",
+      "file": "landmarks/chengxi-xicheng-plaza.glb",
+      "lon": 120.08988,
+      "lat": 30.282753,
+      "baseAltM": 7.98,
+      "yawDeg": 4.7,
+      "scale": 1.0,
+      "cutoutRadiusM": 58.6,
+      "replacesOsmIds": [
+        "1395889318"
+      ],
+      "heightM": 34.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/1395889318, 113m×101m, 朝向 4.7°) 精雕 城西西城广场商业中心 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Xicheng Plaza Shopping Mall (way/1395889318, 113m×101m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 4388,
+        "triangles": 3234,
+        "primitives": 12,
+        "textures": 22,
+        "bytes": 195376
+      }
+    },
+    {
+      "id": "zhejiang-hospital-lingyin",
+      "name": "浙江医院灵隐院区综合医疗楼",
+      "nameEn": "Zhejiang Hospital Lingyin Campus",
+      "category": "academic",
+      "file": "landmarks/zhejiang-hospital-lingyin.glb",
+      "lon": 120.119581,
+      "lat": 30.250592,
+      "baseAltM": 19.02,
+      "yawDeg": 13.1,
+      "scale": 1.0,
+      "cutoutRadiusM": 47.0,
+      "replacesOsmIds": [
+        "583612082"
+      ],
+      "heightM": 32.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/583612082, 90m×35m, 朝向 13.1°) 精雕 浙江医院灵隐院区综合医疗楼 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Zhejiang Hospital Lingyin Campus (way/583612082, 90m×35m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 3772,
+        "triangles": 2556,
+        "primitives": 10,
+        "textures": 18,
+        "bytes": 164856
+      }
+    },
+    {
+      "id": "tongde-hospital-zhejiang",
+      "name": "浙江省立同德医院医疗综合楼",
+      "nameEn": "Tongde Hospital of Zhejiang Province",
+      "category": "academic",
+      "file": "landmarks/tongde-hospital-zhejiang.glb",
+      "lon": 120.142871,
+      "lat": 30.274767,
+      "baseAltM": 17.08,
+      "yawDeg": 5.8,
+      "scale": 1.0,
+      "cutoutRadiusM": 45.2,
+      "replacesOsmIds": [
+        "847973742"
+      ],
+      "heightM": 46.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/847973742, 87m×14m, 朝向 5.8°) 精雕 浙江省立同德医院医疗综合楼 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Tongde Hospital of Zhejiang Province (way/847973742, 87m×14m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 4865,
+        "triangles": 3170,
+        "primitives": 11,
+        "textures": 21,
+        "bytes": 208772
+      }
+    },
+    {
+      "id": "zhongshan-hospital-zhejiang",
+      "name": "浙江省中山医院莫干山路院区",
+      "nameEn": "Zhongshan Hospital of Zhejiang Province",
+      "category": "academic",
+      "file": "landmarks/zhongshan-hospital-zhejiang.glb",
+      "lon": 120.146838,
+      "lat": 30.278959,
+      "baseAltM": 16.64,
+      "yawDeg": -70.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 22.0,
+      "replacesOsmIds": [
+        "847973779"
+      ],
+      "heightM": 44.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/847973779, 42m×42m, 朝向 -70.0°) 精雕 浙江省中山医院莫干山路院区 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Zhongshan Hospital of Zhejiang Province (way/847973779, 42m×42m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 3292,
+        "triangles": 2316,
+        "primitives": 10,
+        "textures": 18,
+        "bytes": 146568
+      }
+    },
+    {
+      "id": "wensan-digital-plaza",
+      "name": "文三路数码大厦科技中心",
+      "nameEn": "Wensan Road Digital Plaza",
+      "category": "tech",
+      "file": "landmarks/wensan-digital-plaza.glb",
+      "lon": 120.12716,
+      "lat": 30.278439,
+      "baseAltM": 12.04,
+      "yawDeg": -86.2,
+      "scale": 1.0,
+      "cutoutRadiusM": 33.8,
+      "replacesOsmIds": [
+        "672628481"
+      ],
+      "heightM": 68.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/672628481, 65m×30m, 朝向 -86.2°) 精雕 文三路数码大厦科技中心 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Wensan Road Digital Plaza (way/672628481, 65m×30m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 8641,
+        "triangles": 5053,
+        "primitives": 11,
+        "textures": 14,
+        "bytes": 350720
+      }
+    },
+    {
+      "id": "eastern-software-park-hq",
+      "name": "杭州东部软件园创新大厦",
+      "nameEn": "Hangzhou Eastern Software Park HQ",
+      "category": "tech",
+      "file": "landmarks/eastern-software-park-hq.glb",
+      "lon": 120.140842,
+      "lat": 30.280768,
+      "baseAltM": 13.76,
+      "yawDeg": 3.8,
+      "scale": 1.0,
+      "cutoutRadiusM": 56.7,
+      "replacesOsmIds": [
+        "30161097"
+      ],
+      "heightM": 56.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/30161097, 109m×26m, 朝向 3.8°) 精雕 杭州东部软件园创新大厦 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Hangzhou Eastern Software Park HQ (way/30161097, 109m×26m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 9081,
+        "triangles": 5273,
+        "primitives": 11,
+        "textures": 14,
+        "bytes": 367428
+      }
+    },
+    {
+      "id": "paradise-software-park-hq",
+      "name": "杭州天堂软件园研发中心",
+      "nameEn": "Hangzhou Paradise Software Park HQ",
+      "category": "tech",
+      "file": "landmarks/paradise-software-park-hq.glb",
+      "lon": 120.111402,
+      "lat": 30.291964,
+      "baseAltM": 7.71,
+      "yawDeg": 5.2,
+      "scale": 1.0,
+      "cutoutRadiusM": 45.4,
+      "replacesOsmIds": [
+        "224699716"
+      ],
+      "heightM": 54.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/224699716, 87m×47m, 朝向 5.2°) 精雕 杭州天堂软件园研发中心 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Hangzhou Paradise Software Park HQ (way/224699716, 87m×47m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 8321,
+        "triangles": 4893,
+        "primitives": 11,
+        "textures": 14,
+        "bytes": 338548
+      }
+    },
+    {
+      "id": "zju-school-of-medicine",
+      "name": "浙江大学紫金港医学院科研中心",
+      "nameEn": "Zhejiang University School of Medicine",
+      "category": "academic",
+      "file": "landmarks/zju-school-of-medicine.glb",
+      "lon": 120.079432,
+      "lat": 30.298507,
+      "baseAltM": 5.81,
+      "yawDeg": 0.1,
+      "scale": 1.0,
+      "cutoutRadiusM": 65.0,
+      "replacesOsmIds": [
+        "237810389"
+      ],
+      "heightM": 42.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/237810389, 227m×168m, 朝向 0.1°) 精雕 浙江大学紫金港医学院科研中心 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Zhejiang University School of Medicine (way/237810389, 227m×168m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 4732,
+        "triangles": 3036,
+        "primitives": 10,
+        "textures": 18,
+        "bytes": 201304
+      }
+    },
+    {
+      "id": "zju-art-archaeology-museum",
+      "name": "浙江大学艺术与考古博物馆",
+      "nameEn": "ZJU Museum of Art and Archaeology",
+      "category": "civic",
+      "file": "landmarks/zju-art-archaeology-museum.glb",
+      "lon": 120.066642,
+      "lat": 30.30002,
+      "baseAltM": 5.27,
+      "yawDeg": 0.2,
+      "scale": 1.0,
+      "cutoutRadiusM": 65.0,
+      "replacesOsmIds": [
+        "322644189"
+      ],
+      "heightM": 28.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/322644189, 151m×84m, 朝向 0.2°) 精雕 浙江大学艺术与考古博物馆 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of ZJU Museum of Art and Archaeology (way/322644189, 151m×84m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 6019,
+        "triangles": 4638,
+        "primitives": 12,
+        "textures": 21,
+        "bytes": 264252
+      }
+    },
+    {
+      "id": "zju-yuquan-main-library",
+      "name": "浙江大学玉泉校区主图书馆",
+      "nameEn": "ZJU Yuquan Campus Main Library",
+      "category": "civic",
+      "file": "landmarks/zju-yuquan-main-library.glb",
+      "lon": 120.115654,
+      "lat": 30.265252,
+      "baseAltM": 32.06,
+      "yawDeg": 70.8,
+      "scale": 1.0,
+      "cutoutRadiusM": 61.6,
+      "replacesOsmIds": [
+        "255607738"
+      ],
+      "heightM": 36.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/255607738, 118m×57m, 朝向 70.8°) 精雕 浙江大学玉泉校区主图书馆 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of ZJU Yuquan Campus Main Library (way/255607738, 118m×57m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 5106,
+        "triangles": 3926,
+        "primitives": 11,
+        "textures": 18,
+        "bytes": 224904
+      }
+    },
+    {
+      "id": "zju-xixi-academic-tower",
+      "name": "浙江大学西溪校区教学主楼",
+      "nameEn": "ZJU Xixi Campus Main Academic Hall",
+      "category": "academic",
+      "file": "landmarks/zju-xixi-academic-tower.glb",
+      "lon": 120.137224,
+      "lat": 30.276528,
+      "baseAltM": 16.14,
+      "yawDeg": 3.9,
+      "scale": 1.0,
+      "cutoutRadiusM": 39.6,
+      "replacesOsmIds": [
+        "29724427"
+      ],
+      "heightM": 46.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/29724427, 76m×59m, 朝向 3.9°) 精雕 浙江大学西溪校区教学主楼 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of ZJU Xixi Campus Main Academic Hall (way/29724427, 76m×59m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 5105,
+        "triangles": 3290,
+        "primitives": 11,
+        "textures": 21,
+        "bytes": 217896
+      }
+    },
+    {
+      "id": "sheraton-xixi-wetland-resort",
+      "name": "杭州西溪喜来登度假大酒店",
+      "nameEn": "Sheraton Grand Hangzhou Wetland Park Resort",
+      "category": "tech",
+      "file": "landmarks/sheraton-xixi-wetland-resort.glb",
+      "lon": 120.083804,
+      "lat": 30.270102,
+      "baseAltM": 5.76,
+      "yawDeg": 3.8,
+      "scale": 1.0,
+      "cutoutRadiusM": 65.0,
+      "replacesOsmIds": [
+        "9373578"
+      ],
+      "heightM": 34.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/9373578, 240m×138m, 朝向 3.8°) 精雕 杭州西溪喜来登度假大酒店 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Sheraton Grand Hangzhou Wetland Park Resort (way/9373578, 240m×138m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 8801,
+        "triangles": 5133,
+        "primitives": 11,
+        "textures": 14,
+        "bytes": 356780
+      }
+    },
+    {
+      "id": "four-seasons-west-lake",
+      "name": "杭州西子湖四季酒店江南园林群",
+      "nameEn": "Four Seasons Hotel Hangzhou at West Lake",
+      "category": "heritage",
+      "file": "landmarks/four-seasons-west-lake.glb",
+      "lon": 120.123647,
+      "lat": 30.253616,
+      "baseAltM": 12.03,
+      "yawDeg": 21.1,
+      "scale": 1.0,
+      "cutoutRadiusM": 65.0,
+      "replacesOsmIds": [
+        "976000575"
+      ],
+      "heightM": 18.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/976000575, 425m×214m, 朝向 21.1°) 精雕 杭州西子湖四季酒店江南园林群 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Four Seasons Hotel Hangzhou at West Lake (way/976000575, 425m×214m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 9170,
+        "triangles": 6756,
+        "primitives": 11,
+        "textures": 20,
+        "bytes": 389384
+      }
+    },
+    {
+      "id": "shangri-la-hotel-hangzhou",
+      "name": "杭州香格里拉饭店湖山主楼",
+      "nameEn": "Shangri-La Hotel Hangzhou",
+      "category": "tech",
+      "file": "landmarks/shangri-la-hotel-hangzhou.glb",
+      "lon": 120.131906,
+      "lat": 30.254835,
+      "baseAltM": 25.59,
+      "yawDeg": 5.4,
+      "scale": 1.0,
+      "cutoutRadiusM": 65.0,
+      "replacesOsmIds": [
+        "817297029"
+      ],
+      "heightM": 34.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/817297029, 259m×92m, 朝向 5.4°) 精雕 杭州香格里拉饭店湖山主楼 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Shangri-La Hotel Hangzhou (way/817297029, 259m×92m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 8721,
+        "triangles": 5093,
+        "primitives": 11,
+        "textures": 14,
+        "bytes": 353772
+      }
+    },
+    {
+      "id": "huagang-hnair-resort",
+      "name": "杭州花港海航度假酒店",
+      "nameEn": "Huagang HNA Resort Hangzhou",
+      "category": "heritage",
+      "file": "landmarks/huagang-hnair-resort.glb",
+      "lon": 120.131897,
+      "lat": 30.230651,
+      "baseAltM": 13.52,
+      "yawDeg": -90.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 47.6,
+      "replacesOsmIds": [
+        "975710337"
+      ],
+      "heightM": 22.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/975710337, 92m×68m, 朝向 -90.0°) 精雕 杭州花港海航度假酒店 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Huagang HNA Resort Hangzhou (way/975710337, 92m×68m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 9170,
+        "triangles": 6756,
+        "primitives": 11,
+        "textures": 20,
+        "bytes": 389364
+      }
+    },
+    {
+      "id": "internet-finance-tower",
+      "name": "西溪谷互联网金融大厦",
+      "nameEn": "Xixi Valley Internet Finance Tower",
+      "category": "tower",
+      "file": "landmarks/internet-finance-tower.glb",
+      "lon": 120.116361,
+      "lat": 30.281634,
+      "baseAltM": 9.83,
+      "yawDeg": 0.3,
+      "scale": 1.0,
+      "cutoutRadiusM": 28.9,
+      "replacesOsmIds": [
+        "29104940"
+      ],
+      "heightM": 76.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/29104940, 56m×19m, 朝向 0.3°) 精雕 西溪谷互联网金融大厦 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Xixi Valley Internet Finance Tower (way/29104940, 56m×19m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 6854,
+        "triangles": 4244,
+        "primitives": 12,
+        "textures": 22,
+        "bytes": 286384
+      }
+    },
+    {
+      "id": "yunzhou-intl-center",
+      "name": "西溪云州国际中心双塔",
+      "nameEn": "Yunzhou International Center",
+      "category": "tower",
+      "file": "landmarks/yunzhou-intl-center.glb",
+      "lon": 120.096252,
+      "lat": 30.269637,
+      "baseAltM": 8.02,
+      "yawDeg": -76.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 65.0,
+      "replacesOsmIds": [
+        "674577858"
+      ],
+      "heightM": 72.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/674577858, 162m×144m, 朝向 -76.0°) 精雕 西溪云州国际中心双塔 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Yunzhou International Center (way/674577858, 162m×144m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 9872,
+        "triangles": 5870,
+        "primitives": 13,
+        "textures": 22,
+        "bytes": 403384
+      }
+    },
+    {
+      "id": "lianhua-business-center",
+      "name": "莲花商务中心总部综合体",
+      "nameEn": "Lianhua Business Center Complex",
+      "category": "tower",
+      "file": "landmarks/lianhua-business-center.glb",
+      "lon": 120.094426,
+      "lat": 30.271838,
+      "baseAltM": 6.71,
+      "yawDeg": 10.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 65.0,
+      "replacesOsmIds": [
+        "285453382"
+      ],
+      "heightM": 64.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/285453382, 170m×99m, 朝向 10.0°) 精雕 莲花商务中心总部综合体 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Lianhua Business Center Complex (way/285453382, 170m×99m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 9632,
+        "triangles": 5750,
+        "primitives": 13,
+        "textures": 22,
+        "bytes": 394308
+      }
+    },
+    {
+      "id": "huanglong-intl-center",
+      "name": "黄龙国际中心甲级写字楼群",
+      "nameEn": "Huanglong International Center Tower",
+      "category": "tower",
+      "file": "landmarks/huanglong-intl-center.glb",
+      "lon": 120.122695,
+      "lat": 30.27782,
+      "baseAltM": 12.19,
+      "yawDeg": 4.2,
+      "scale": 1.0,
+      "cutoutRadiusM": 65.0,
+      "replacesOsmIds": [
+        "856367759"
+      ],
+      "heightM": 78.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/856367759, 134m×83m, 朝向 4.2°) 精雕 黄龙国际中心甲级写字楼群 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Huanglong International Center Tower (way/856367759, 134m×83m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 10192,
+        "triangles": 6030,
+        "primitives": 13,
+        "textures": 22,
+        "bytes": 415560
+      }
+    },
+    {
+      "id": "huaxing-times-plaza",
+      "name": "文三路华星时代广场",
+      "nameEn": "Huaxing Times Plaza (Wensan Rd)",
+      "category": "tower",
+      "file": "landmarks/huaxing-times-plaza.glb",
+      "lon": 120.119907,
+      "lat": 30.279458,
+      "baseAltM": 11.81,
+      "yawDeg": -85.6,
+      "scale": 1.0,
+      "cutoutRadiusM": 53.7,
+      "replacesOsmIds": [
+        "24861269"
+      ],
+      "heightM": 72.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/24861269, 103m×75m, 朝向 -85.6°) 精雕 文三路华星时代广场 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Huaxing Times Plaza (Wensan Rd) (way/24861269, 103m×75m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 9472,
+        "triangles": 5670,
+        "primitives": 14,
+        "textures": 25,
+        "bytes": 389780
+      }
+    },
+    {
+      "id": "huanglong-vanke-klab",
+      "name": "黄龙万科中心 K-Lab 科创综合体",
+      "nameEn": "Huanglong Vanke Center K-Lab",
+      "category": "tech",
+      "file": "landmarks/huanglong-vanke-klab.glb",
+      "lon": 120.124053,
+      "lat": 30.278316,
+      "baseAltM": 14.01,
+      "yawDeg": -87.1,
+      "scale": 1.0,
+      "cutoutRadiusM": 65.0,
+      "replacesOsmIds": [
+        "559362883"
+      ],
+      "heightM": 58.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/559362883, 127m×110m, 朝向 -87.1°) 精雕 黄龙万科中心 K-Lab 科创综合体 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Huanglong Vanke Center K-Lab (way/559362883, 127m×110m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 10121,
+        "triangles": 5793,
+        "primitives": 11,
+        "textures": 14,
+        "bytes": 406944
+      }
+    },
+    {
+      "id": "baihua-arts-center",
+      "name": "曙光路双观·百花艺术中心",
+      "nameEn": "Baihua Contemporary Arts Center",
+      "category": "civic",
+      "file": "landmarks/baihua-arts-center.glb",
+      "lon": 120.136405,
+      "lat": 30.266988,
+      "baseAltM": 15.18,
+      "yawDeg": 19.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 65.0,
+      "replacesOsmIds": [
+        "559755370"
+      ],
+      "heightM": 30.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/559755370, 138m×94m, 朝向 19.0°) 精雕 曙光路双观·百花艺术中心 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Baihua Contemporary Arts Center (way/559755370, 138m×94m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 5698,
+        "triangles": 4222,
+        "primitives": 11,
+        "textures": 18,
+        "bytes": 247384
+      }
+    },
+    {
+      "id": "xihu-district-gymnasium",
+      "name": "西湖区体育馆",
+      "nameEn": "Xihu District Indoor Gymnasium",
+      "category": "civic",
+      "file": "landmarks/xihu-district-gymnasium.glb",
+      "lon": 120.125411,
+      "lat": 30.270856,
+      "baseAltM": 9.24,
+      "yawDeg": 63.5,
+      "scale": 1.0,
+      "cutoutRadiusM": 52.9,
+      "replacesOsmIds": [
+        "1388136810"
+      ],
+      "heightM": 28.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/1388136810, 102m×80m, 朝向 63.5°) 精雕 西湖区体育馆 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Xihu District Indoor Gymnasium (way/1388136810, 102m×80m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 4914,
+        "triangles": 3830,
+        "primitives": 11,
+        "textures": 18,
+        "bytes": 217632
+      }
+    },
+    {
+      "id": "huanglong-century-plaza",
+      "name": "黄龙世纪广场写字楼",
+      "nameEn": "Huanglong Century Plaza",
+      "category": "tower",
+      "file": "landmarks/huanglong-century-plaza.glb",
+      "lon": 120.135777,
+      "lat": 30.270191,
+      "baseAltM": 11.04,
+      "yawDeg": 8.1,
+      "scale": 1.0,
+      "cutoutRadiusM": 42.8,
+      "replacesOsmIds": [
+        "526837443"
+      ],
+      "heightM": 68.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/526837443, 82m×65m, 朝向 8.1°) 精雕 黄龙世纪广场写字楼 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Huanglong Century Plaza (way/526837443, 82m×65m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 8500,
+        "triangles": 4860,
+        "primitives": 12,
+        "textures": 22,
+        "bytes": 346372
+      }
+    },
+    {
+      "id": "zijin-plaza-tower",
+      "name": "浙大紫金大厦国家大学科技园",
+      "nameEn": "ZJU Science Park Zijin Plaza Tower",
+      "category": "academic",
+      "file": "landmarks/zijin-plaza-tower.glb",
+      "lon": 120.088478,
+      "lat": 30.293693,
+      "baseAltM": 5.77,
+      "yawDeg": -90.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 65.0,
+      "replacesOsmIds": [
+        "537503117"
+      ],
+      "heightM": 74.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/537503117, 128m×82m, 朝向 -90.0°) 精雕 浙大紫金大厦国家大学科技园 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of ZJU Science Park Zijin Plaza Tower (way/537503117, 128m×82m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 5985,
+        "triangles": 3730,
+        "primitives": 11,
+        "textures": 21,
+        "bytes": 251268
+      }
+    },
+    {
+      "id": "huanglong-times-square",
+      "name": "黄龙时代广场双塔大厦",
+      "nameEn": "Huanglong Times Square Twin Towers",
+      "category": "tower",
+      "file": "landmarks/huanglong-times-square.glb",
+      "lon": 120.120707,
+      "lat": 30.275124,
+      "baseAltM": 10.17,
+      "yawDeg": -4.8,
+      "scale": 1.0,
+      "cutoutRadiusM": 65.0,
+      "replacesOsmIds": [
+        "285459381"
+      ],
+      "heightM": 76.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/285459381, 161m×67m, 朝向 -4.8°) 精雕 黄龙时代广场双塔大厦 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Huanglong Times Square Twin Towers (way/285459381, 161m×67m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 9792,
+        "triangles": 5830,
+        "primitives": 13,
+        "textures": 22,
+        "bytes": 400368
+      }
+    },
+    {
+      "id": "zheshang-wealth-center",
+      "name": "西溪谷浙商财富中心",
+      "nameEn": "Zheshang Wealth Center HQ",
+      "category": "tower",
+      "file": "landmarks/zheshang-wealth-center.glb",
+      "lon": 120.096131,
+      "lat": 30.272121,
+      "baseAltM": 7.28,
+      "yawDeg": -88.4,
+      "scale": 1.0,
+      "cutoutRadiusM": 51.1,
+      "replacesOsmIds": [
+        "686135987"
+      ],
+      "heightM": 82.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/686135987, 98m×66m, 朝向 -88.4°) 精雕 西溪谷浙商财富中心 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Zheshang Wealth Center HQ (way/686135987, 98m×66m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 9632,
+        "triangles": 5750,
+        "primitives": 13,
+        "textures": 22,
+        "bytes": 394304
+      }
+    },
+    {
+      "id": "xihu-intl-tech-plaza",
+      "name": "西湖国际科技大厦科创园",
+      "nameEn": "Xihu International Sci-Tech Building",
+      "category": "tech",
+      "file": "landmarks/xihu-intl-tech-plaza.glb",
+      "lon": 120.116424,
+      "lat": 30.283137,
+      "baseAltM": 14.82,
+      "yawDeg": -87.3,
+      "scale": 1.0,
+      "cutoutRadiusM": 38.4,
+      "replacesOsmIds": [
+        "29104934"
+      ],
+      "heightM": 52.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/29104934, 74m×72m, 朝向 -87.3°) 精雕 西湖国际科技大厦科创园 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Xihu International Sci-Tech Building (way/29104934, 74m×72m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 8321,
+        "triangles": 4893,
+        "primitives": 11,
+        "textures": 14,
+        "bytes": 338540
+      }
+    },
+    {
+      "id": "ego-digital-plaza",
+      "name": "文三路颐高数码广场旗舰座",
+      "nameEn": "EGO Digital Plaza Flagship",
+      "category": "tech",
+      "file": "landmarks/ego-digital-plaza.glb",
+      "lon": 120.127774,
+      "lat": 30.277748,
+      "baseAltM": 10.16,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 60.6,
+      "replacesOsmIds": [
+        "672628480"
+      ],
+      "heightM": 48.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/672628480, 117m×42m, 朝向 0.0°) 精雕 文三路颐高数码广场旗舰座 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of EGO Digital Plaza Flagship (way/672628480, 117m×42m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 8721,
+        "triangles": 5093,
+        "primitives": 11,
+        "textures": 14,
+        "bytes": 353760
+      }
+    },
+    {
+      "id": "guangyinghui-commercial",
+      "name": "古荡光影汇商业中心",
+      "nameEn": "Guangyinghui Commercial Atrium",
+      "category": "mall",
+      "file": "landmarks/guangyinghui-commercial.glb",
+      "lon": 120.11205,
+      "lat": 30.272476,
+      "baseAltM": 21.53,
+      "yawDeg": 4.3,
+      "scale": 1.0,
+      "cutoutRadiusM": 34.5,
+      "replacesOsmIds": [
+        "285453025"
+      ],
+      "heightM": 36.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/285453025, 66m×63m, 朝向 4.3°) 精雕 古荡光影汇商业中心 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Guangyinghui Commercial Atrium (way/285453025, 66m×63m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 3508,
+        "triangles": 2794,
+        "primitives": 12,
+        "textures": 22,
+        "bytes": 161960
+      }
+    },
+    {
+      "id": "lanhai-times-intl-tower",
+      "name": "城西蓝海时代国际大厦",
+      "nameEn": "Lanhai Times International Tower",
+      "category": "tower",
+      "file": "landmarks/lanhai-times-intl-tower.glb",
+      "lon": 120.108719,
+      "lat": 30.282263,
+      "baseAltM": 10.92,
+      "yawDeg": 0.4,
+      "scale": 1.0,
+      "cutoutRadiusM": 42.8,
+      "replacesOsmIds": [
+        "1408955825"
+      ],
+      "heightM": 68.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/1408955825, 82m×69m, 朝向 0.4°) 精雕 城西蓝海时代国际大厦 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Lanhai Times International Tower (way/1408955825, 82m×69m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 8934,
+        "triangles": 5284,
+        "primitives": 14,
+        "textures": 25,
+        "bytes": 367936
+      }
+    },
+    {
+      "id": "huaxing-development-tower",
+      "name": "文一西路华星发展大厦",
+      "nameEn": "Huaxing Development Tower",
+      "category": "tower",
+      "file": "landmarks/huaxing-development-tower.glb",
+      "lon": 120.119542,
+      "lat": 30.285115,
+      "baseAltM": 12.52,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 64.8,
+      "replacesOsmIds": [
+        "29370922"
+      ],
+      "heightM": 64.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/29370922, 125m×33m, 朝向 0.0°) 精雕 文一西路华星发展大厦 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Huaxing Development Tower (way/29370922, 125m×33m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 8352,
+        "triangles": 5110,
+        "primitives": 14,
+        "textures": 25,
+        "bytes": 347224
+      }
+    },
+    {
+      "id": "zhejiang-radio-tv-center",
+      "name": "莫干山路浙江省广播电视中心",
+      "nameEn": "Zhejiang Radio & Television Media Center",
+      "category": "tower",
+      "file": "landmarks/zhejiang-radio-tv-center.glb",
+      "lon": 120.147832,
+      "lat": 30.277276,
+      "baseAltM": 17.03,
+      "yawDeg": 15.5,
+      "scale": 1.0,
+      "cutoutRadiusM": 35.2,
+      "replacesOsmIds": [
+        "344310058"
+      ],
+      "heightM": 74.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/344310058, 68m×31m, 朝向 15.5°) 精雕 莫干山路浙江省广播电视中心 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Zhejiang Radio & Television Media Center (way/344310058, 68m×31m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 6980,
+        "triangles": 4100,
+        "primitives": 12,
+        "textures": 22,
+        "bytes": 288676
+      }
+    },
+    {
+      "id": "mylike-commercial-tower",
+      "name": "莫干山路美莱商务大厦",
+      "nameEn": "Mylike Commercial Tower",
+      "category": "tower",
+      "file": "landmarks/mylike-commercial-tower.glb",
+      "lon": 120.144226,
+      "lat": 30.283873,
+      "baseAltM": 13.38,
+      "yawDeg": -69.5,
+      "scale": 1.0,
+      "cutoutRadiusM": 34.8,
+      "replacesOsmIds": [
+        "1471621623"
+      ],
+      "heightM": 66.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/1471621623, 67m×51m, 朝向 -69.5°) 精雕 莫干山路美莱商务大厦 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Mylike Commercial Tower (way/1471621623, 67m×51m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 7814,
+        "triangles": 4724,
+        "primitives": 12,
+        "textures": 22,
+        "bytes": 322920
+      }
+    },
+    {
+      "id": "changdi-torch-tower",
+      "name": "文三路昌地火炬大厦",
+      "nameEn": "Changdi Torch Innovation Tower",
+      "category": "tower",
+      "file": "landmarks/changdi-torch-tower.glb",
+      "lon": 120.129321,
+      "lat": 30.278979,
+      "baseAltM": 9.91,
+      "yawDeg": 5.3,
+      "scale": 1.0,
+      "cutoutRadiusM": 53.7,
+      "replacesOsmIds": [
+        "158183614"
+      ],
+      "heightM": 62.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/158183614, 103m×45m, 朝向 5.3°) 精雕 文三路昌地火炬大厦 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Changdi Torch Innovation Tower (way/158183614, 103m×45m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 8192,
+        "triangles": 5030,
+        "primitives": 13,
+        "textures": 22,
+        "bytes": 339580
+      }
+    },
+    {
+      "id": "zhejiang-maritime-hq",
+      "name": "浙江海事局综合指挥大楼",
+      "nameEn": "Zhejiang Maritime Safety Administration HQ",
+      "category": "civic",
+      "file": "landmarks/zhejiang-maritime-hq.glb",
+      "lon": 120.118827,
+      "lat": 30.277232,
+      "baseAltM": 11.13,
+      "yawDeg": 0.3,
+      "scale": 1.0,
+      "cutoutRadiusM": 65.0,
+      "replacesOsmIds": [
+        "1413025882"
+      ],
+      "heightM": 36.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/1413025882, 154m×121m, 朝向 0.3°) 精雕 浙江海事局综合指挥大楼 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of Zhejiang Maritime Safety Administration HQ (way/1413025882, 154m×121m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 6290,
+        "triangles": 4518,
+        "primitives": 11,
+        "textures": 18,
+        "bytes": 269908
+      }
+    },
+    {
+      "id": "zju-agri-med-library",
+      "name": "浙江大学紫金港农医图书馆",
+      "nameEn": "ZJU Zijingang Agriculture & Medical Library",
+      "category": "civic",
+      "file": "landmarks/zju-agri-med-library.glb",
+      "lon": 120.082682,
+      "lat": 30.298417,
+      "baseAltM": 6.14,
+      "yawDeg": -89.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 49.3,
+      "replacesOsmIds": [
+        "448480118"
+      ],
+      "heightM": 36.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/448480118, 95m×85m, 朝向 -89.0°) 精雕 浙江大学紫金港农医图书馆 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of ZJU Zijingang Agriculture & Medical Library (way/448480118, 95m×85m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 4882,
+        "triangles": 3814,
+        "primitives": 11,
+        "textures": 18,
+        "bytes": 216424
+      }
+    },
+    {
+      "id": "zju-yongqian-student-center",
+      "name": "浙江大学玉泉永谦学生活动中心",
+      "nameEn": "ZJU Yongqian Student Cultural Center",
+      "category": "academic",
+      "file": "landmarks/zju-yongqian-student-center.glb",
+      "lon": 120.11897,
+      "lat": 30.267468,
+      "baseAltM": 17.44,
+      "yawDeg": -17.1,
+      "scale": 1.0,
+      "cutoutRadiusM": 52.4,
+      "replacesOsmIds": [
+        "28728155"
+      ],
+      "heightM": 34.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/28728155, 101m×71m, 朝向 -17.1°) 精雕 浙江大学玉泉永谦学生活动中心 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of ZJU Yongqian Student Cultural Center (way/28728155, 101m×71m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 4332,
+        "triangles": 2836,
+        "primitives": 10,
+        "textures": 18,
+        "bytes": 186152
+      }
+    },
+    {
+      "id": "intl-small-hydropower-hq",
+      "name": "南山路国际小水电中心",
+      "nameEn": "International Center on Small Hydropower",
+      "category": "academic",
+      "file": "landmarks/intl-small-hydropower-hq.glb",
+      "lon": 120.150004,
+      "lat": 30.231409,
+      "baseAltM": 14.99,
+      "yawDeg": -83.8,
+      "scale": 1.0,
+      "cutoutRadiusM": 34.6,
+      "replacesOsmIds": [
+        "1136633504"
+      ],
+      "heightM": 24.0,
+      "description": "基于 OpenStreetMap 实测轮廓 (way/1136633504, 67m×39m, 朝向 -83.8°) 精雕 南山路国际小水电中心 三维内凹立面、屋顶构件与街道门廊景观。",
+      "descriptionEn": "Real-OSM-calibrated LoD3 model of International Center on Small Hydropower (way/1136633504, 67m×39m) with 3D recessed mullions, podium plaza & multi-mode night illumination.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "stats": {
+        "vertices": 4465,
+        "triangles": 2970,
+        "primitives": 11,
+        "textures": 21,
+        "bytes": 193552
+      }
+    }
+  ]
+}

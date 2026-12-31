@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330102-westlake-yintai-mall",
+  "slug": "westlake-yintai-mall",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/shangcheng",
+  "adcode": "330102",
+  "name": "西湖银泰",
+  "nameEn": "West Lake Yintai Lifestyle Mall",
+  "category": "commercial",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.160789,
+    "lat": 30.246145,
+    "baseAltM": 16.95,
+    "yawDeg": -87.9,
+    "cutoutRadiusM": 72.0,
+    "replacesOsmIds": [
+      "447977380"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "西湖银泰",
+    "officialNameEn": "West Lake Yintai Lifestyle Mall",
+    "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+    "structuralHeightM": 30.7,
+    "architecturalHeightM": 32.0,
+    "floors": 8,
+    "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+    "keyFeaturesVerified": [
+      "基于 OSM 实测基底 (211m×135m) 构建转角水晶圆柱玻璃中庭、椭球采光穹顶、首层全周落地橱窗与综合体塔楼。",
+      "严格锚定 OpenStreetMap 实测建筑轮廓 (way/447977380, 坐标 120.16079E, 30.24614N, 主轴朝向 -87.9°)",
+      "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap WGS84 Building Footprint way/447977380 (120.160789, 30.246145)",
+      "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/westlake-yintai-mall.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/westlake-yintai-mall.glb",
+    "sha256": "38250354c674aa402471c63c4dff714571b7457b6fdecba2a64d5f7b20d47788",
+    "bytes": 213412,
+    "vertices": 4788,
+    "triangles": 3434,
+    "primitives": 13,
+    "materialSlots": [
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
+      "mat_facade_retail_podium",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_steel_structural_dark",
+      "mat_shell_ptfe_perforated",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_secondary",
+      "palace_luminaire_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}

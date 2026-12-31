@@ -1,19 +1,19 @@
 {
   "schemaVersion": "theworld.building-style-overrides/v1",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
-  "generatedAt": "2026-12-31T11:16:43Z",
+  "generatedAt": "2026-12-31T13:33:07Z",
   "summary": {
     "totalOverrides": 1610,
     "byArchetype": {
-      "modern_curtain_tower": 333,
+      "modern_curtain_tower": 328,
       "civic_arena_hub": 13,
       "jiangnan_heritage": 8,
       "residential_balcony_tower": 942,
-      "academic_campus": 111,
+      "academic_campus": 115,
       "financial_gold_tower": 17,
       "industrial_depot": 149,
       "tech_headquarters": 11,
-      "commercial_mall": 26
+      "commercial_mall": 27
     }
   },
   "overrides": {
@@ -353,11 +353,11 @@
     "478809904": {
       "osmId": "478809904",
       "name": "",
-      "archetype": "modern_curtain_tower",
-      "facadeMaterial": "mat_glass_curtain_teal",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
       "roofMaterial": "mat_concrete_architectural",
-      "roofShape": "stepped_parapet",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
     },
     "478809905": {
       "osmId": "478809905",
@@ -921,11 +921,11 @@
     "581811445": {
       "osmId": "581811445",
       "name": "萧山世纪博奥幼儿园",
-      "archetype": "modern_curtain_tower",
-      "facadeMaterial": "mat_glass_curtain_teal",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
       "roofMaterial": "mat_concrete_architectural",
-      "roofShape": "stepped_parapet",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
     },
     "581814525": {
       "osmId": "581814525",
@@ -3036,11 +3036,11 @@
     "605016070": {
       "osmId": "605016070",
       "name": "",
-      "archetype": "modern_curtain_tower",
-      "facadeMaterial": "mat_glass_curtain_teal",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
       "roofMaterial": "mat_concrete_architectural",
-      "roofShape": "stepped_parapet",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
     },
     "605017672": {
       "osmId": "605017672",
@@ -9701,11 +9701,11 @@
     "1006441373": {
       "osmId": "1006441373",
       "name": "",
-      "archetype": "modern_curtain_tower",
-      "facadeMaterial": "mat_glass_curtain_teal",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
       "roofMaterial": "mat_concrete_architectural",
-      "roofShape": "stepped_parapet",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
     },
     "1008049727": {
       "osmId": "1008049727",
@@ -14011,11 +14011,12 @@
     "1509466511": {
       "osmId": "1509466511",
       "name": "金帝T-ONE MO购物中心",
-      "archetype": "modern_curtain_tower",
-      "facadeMaterial": "mat_glass_curtain_teal",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "podiumMaterial": "mat_facade_retail_podium",
       "roofMaterial": "mat_concrete_architectural",
-      "roofShape": "stepped_parapet",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "roofShape": "skylight_atrium",
+      "rationale": "Urban shopping mall -> full-perimeter retail storefront arcade + stone/glass upper levels"
     },
     "1509466512": {
       "osmId": "1509466512",

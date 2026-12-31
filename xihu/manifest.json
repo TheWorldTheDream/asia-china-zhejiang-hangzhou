@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v5-0dc893514dd4",
+  "id": "asia/china/zhejiang/hangzhou/xihu",
+  "adcode": "330106",
+  "name": "杭州市西湖区（西湖十景 · 灵隐群山 · 浙大黄龙 · 西溪）",
+  "nameEn": "Xihu District, Hangzhou (West Lake World Heritage · Lingyin Hills · ZJU & Huanglong · Xixi)",
+  "description": "世界文化景观遗产西湖全流域山水与城西科教核心，涵盖雷峰塔、保俶塔、断桥白堤、苏堤三潭印月、灵隐寺、黄龙体育中心、浙江大学紫金港与玉泉、西溪湿地及之江文化中心等 ≥1% 考证级 LoD3 地标群。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "EGM2008 orthometric"
+  },
+  "origin": {
+    "lon": 120.112,
+    "lat": 30.25,
+    "altM": 0.0
+  },
+  "bounds": [
+    120.062,
+    30.195,
+    120.162,
+    30.305
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "西湖山水城林与雷峰保俶双塔总览",
+      "lon": 120.1515,
+      "lat": 30.2335,
+      "altM": 420.0,
+      "headingDeg": 335,
+      "pitchDeg": -22
+    },
+    "walk": {
+      "name": "断桥残雪 · 白堤柳岸湖滨漫步",
+      "lon": 120.1512,
+      "lat": 30.2576,
+      "altM": 6.2,
+      "headingDeg": 235,
+      "pitchDeg": 3
+    },
+    "cruise": {
+      "name": "西湖画舫 · 三潭印月与雷峰夕照巡航",
+      "lon": 120.1425,
+      "lat": 30.2415,
+      "altM": 8.5,
+      "headingDeg": 150,
+      "pitchDeg": 3
+    },
+    "drone": {
+      "name": "雷峰塔飞檐与黄龙双斜塔悬索低空穿越",
+      "lon": 120.1488,
+      "lat": 30.2315,
+      "altM": 92.0,
+      "headingDeg": 345,
+      "pitchDeg": -10
+    },
+    "drive": {
+      "name": "北山街 · 梧桐湖岸风情巡航",
+      "lon": 120.1425,
+      "lat": 30.2592,
+      "altM": 7.0,
+      "headingDeg": 95,
+      "pitchDeg": -4
+    }
+  },
+  "stats": {
+    "buildingsCount": 6833,
+    "buildingsMidCount": 6621,
+    "landmarkCutouts": 212,
+    "landmarksCount": 78,
+    "heightSources": {
+      "osm": 43,
+      "dsm": 446,
+      "typology": 6344
+    },
+    "buildingArchetypes": {
+      "tech_headquarters": 26,
+      "modern_curtain_tower": 1369,
+      "residential_balcony_tower": 3041,
+      "academic_campus": 610,
+      "civic_arena_hub": 17,
+      "jiangnan_heritage": 1435,
+      "financial_gold_tower": 10,
+      "industrial_depot": 106,
+      "commercial_mall": 7
+    },
+    "maxBuildingHeightM": 78.0,
+    "elevationRangeM": [
+      0.95,
+      392.112
+    ],
+    "bytes": {
+      "terrainLow": 535144,
+      "terrainMid": 3773064,
+      "water": 1229748,
+      "roads": 4098712,
+      "buildingsLow": 10233064,
+      "buildingsMid": 23946876
+    },
+    "triangles": {
+      "terrainLow": 15470,
+      "terrainMid": 110322,
+      "water": 33240,
+      "roads": 40954,
+      "buildingsLow": 108158,
+      "buildingsMid": 319067
+    }
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
+  "attribution": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Building footprints, roads, water bodies, and waterways (WGS84)."
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (ESA / DLR / Airbus)",
+      "license": "COP-DEM-GLO-30-F (Full, Free & Open)",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65",
+      "notes": "30m elevation grid (EGM2008 orthometric height)."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200",
+      "license": "CC-BY-4.0",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "notes": "10m global landcover classification used for biome terrain shading."
+    },
+    {
+      "name": "TheWorld Contributors (LoD3 Procedural Landmarks)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "url": "https://github.com/TheWorldTheDream",
+      "notes": "Hangzhou Gate, Olympic Big Lotus, Xiaoshan Civic Center, Qiantang Bridge, Xianghu Water Hub."
+    }
+  ],
+  "claAccepted": "TheWorld-CLA-v1.0"
+}

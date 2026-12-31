@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330106-ant-a-space-campus",
+  "slug": "ant-a-space-campus",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/xihu",
+  "adcode": "330106",
+  "name": "蚂蚁集团全球总部（A空间 / Z空间之江溪谷折线巨构）",
+  "nameEn": "Ant Group Global HQ (A-Space / Z-Space Folded Valley Megastructure)",
+  "category": "tech",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.102907,
+    "lat": 30.269299,
+    "baseAltM": 13.28,
+    "yawDeg": 30.0,
+    "cutoutRadiusM": 115.0,
+    "replacesOsmIds": [
+      "463216593"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "蚂蚁集团全球总部（A空间 / Z空间之江溪谷折线巨构）",
+    "officialNameEn": "Ant Group Global HQ (A-Space / Z-Space Folded Valley Megastructure)",
+    "architect": "NBBJ 建筑设计事务所（西溪—之江连续折线悬挑生态园区原型）",
+    "structuralHeightM": 41.4,
+    "architecturalHeightM": 44.0,
+    "floors": 10,
+    "structuralSystem": "NBBJ 折线连续空中连廊总部原型：曜石黑与超白清玻折线连续体在 V 型暗钢巨柱上架空跨越溪谷镜面水系与香樟林带，含 22m 悬挑全景端头、水平银色遮阳挑檐与青白科技天际灯带。",
+    "keyFeaturesVerified": [
+      "NBBJ 折线连续空中连廊总部原型：曜石黑与超白清玻折线连续体在 V 型暗钢巨柱上架空跨越溪谷镜面水系与香樟林带，含 22m 悬挑全景端头、水平银色遮阳挑檐与青白科技天际灯带。",
+      "WGS84 实测地理锚定 (120.102907E, 30.269299N, baseAltM=13.28m) 与四模式夜景泛光材质体系"
+    ],
+    "nightLighting": {
+      "signature": "古建飞檐暖金宫灯与洗墙泛光 / 现代场馆与总部天际轮廓 LED 及内透幕墙",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap & Copernicus DEM Verified Coordinates (120.102907E, 30.269299N)",
+      "NBBJ 建筑设计事务所（西溪—之江连续折线悬挑生态园区原型）"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/ant-a-space-campus.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/xihu/landmarks/ant-a-space-campus.glb",
+    "sha256": "f1400a63d6f8bd8aa968a5e6d21027c2d8d88f99df66ee18299ec7de98ef08c5",
+    "bytes": 734432,
+    "vertices": 18567,
+    "triangles": 10575,
+    "primitives": 11,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_granite_paving_plaza",
+      "mat_glass_curtain_charcoal",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_steel_structural_dark",
+      "mat_wood_timber_traditional",
+      "foliage_camphor_canopy",
+      "reflecting_water_mirror_pool",
+      "mat_led_accent_primary",
+      "palace_luminaire_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330102-city-balcony-qiantang",
+  "slug": "city-balcony-qiantang",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/shangcheng",
+  "adcode": "330102",
+  "name": "钱江新城“城市阳台”跨堤观景平台",
+  "nameEn": "Qianjiang New City Riverfront City Balcony",
+  "category": "hub",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.212091,
+    "lat": 30.244219,
+    "baseAltM": 6.1,
+    "yawDeg": 52.0,
+    "cutoutRadiusM": 125.0,
+    "replacesOsmIds": [
+      "8718551",
+      "626891122"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "钱江新城城市阳台（一主二副跨江观景平台）",
+    "officialNameEn": "Hangzhou Qianjiang New City Urban Balcony",
+    "architect": "杭州市城建设计研究院 + 现代滨水景观桥梁建筑体系",
+    "structuralHeightM": 18.0,
+    "architecturalHeightM": 24.0,
+    "floors": 2,
+    "structuralSystem": "跨钱塘江防洪大堤钢箱梁悬挑甲板 + 水中流线型混凝土桩基与 V 型斜撑钢柱 + 双曲鸥翼张拉顶棚玻璃展亭",
+    "keyFeaturesVerified": [
+      "精准对齐钱塘江西北岸大堤线，主副观景翼向东南钱塘江水面悬挑达 82m",
+      "甲板上方设通透弧形玻璃观潮茶室与双曲白色鸥翼遮阳棚，内陆侧设宽阔露天观演大台阶",
+      "沿悬挑船首甲板边缘布置连续青蓝/暖金双色滨江灯光秀轮廓灯带"
+    ],
+    "nightLighting": {
+      "signature": "跨江悬挑甲板流线型冰蓝/暖金轮廓灯带 + 玻璃观潮亭柔和内透 + 滨江步道高杆灯",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap 钱江新城城市阳台实测轮廓 (way/8718551) 与钱塘江岸线"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/city-balcony-qiantang.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/city-balcony-qiantang.glb",
+    "sha256": "12a7a455ae4a72715aa62e821bcbd7cf796423482d5fa710e5f43ad9686e8e48",
+    "bytes": 635984,
+    "vertices": 14877,
+    "triangles": 11970,
+    "primitives": 12,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_shell_ptfe_perforated",
+      "mat_foliage_canopy_lush",
+      "hero_structural_dark_steel",
+      "hero_carved_ebony_wood",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary",
+      "palace_lantern_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}

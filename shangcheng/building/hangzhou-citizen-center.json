@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330102-hangzhou-citizen-center",
+  "slug": "hangzhou-citizen-center",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/shangcheng",
+  "adcode": "330102",
+  "name": "杭州市民中心“天圆地方”",
+  "nameEn": "Hangzhou Citizen Center (Heaven Round, Earth Square)",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.205312,
+    "lat": 30.24891,
+    "baseAltM": 12.05,
+    "yawDeg": 53.0,
+    "cutoutRadiusM": 118.0,
+    "replacesOsmIds": [
+      "4762996",
+      "582480145",
+      "582480146",
+      "336830565",
+      "336830558",
+      "336830564",
+      "336830559",
+      "336828917",
+      "336830561",
+      "336830562",
+      "336828929",
+      "967031451"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "杭州市民中心（天圆地方）",
+    "officialNameEn": "Hangzhou Citizen Center",
+    "architect": "深圳市建筑设计研究总院（孟建民院士团队）",
+    "structuralHeightM": 106.0,
+    "architecturalHeightM": 112.0,
+    "floors": 26,
+    "structuralSystem": "六座向心微倾弧形钢筋混凝土核心筒塔楼 + 顶部高空环形钢桁架连廊桥 + 外围四座方形框架政务裙楼",
+    "keyFeaturesVerified": [
+      "6 座 26 层弧形蓝灰 Low-E 玻璃幕墙主楼呈放射圆环排布，顶部由 360° 悬挑高空环形玻璃连廊贯通",
+      "四角对称布置 4 座暖白洞石与真 3D 内凹幕墙方形辅楼，精准诠释中华“天圆地方”礼制空间",
+      "中央圆形镜面水池与中心礼仪圆厅居中坐镇钱江新城核心轴线，支持钱江新城主题灯光秀联动"
+    ],
+    "nightLighting": {
+      "signature": "六塔环状联动媒体立面竖向光带 + 顶部高空圆环天际冷青/暖金双色光环 + 四角辅楼洗墙灯",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap 杭州市民中心主楼群实测轮廓 (way/4762996, way/336830558-336830565)",
+      "《杭州市民中心超限高层连体环形钢结构设计与钱江新城核心区规划》"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/hangzhou-citizen-center.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/hangzhou-citizen-center.glb",
+    "sha256": "e605abdac60ffc0e873595aca8c6b4b4c101deefcf43191046d1a93bd676e5b5",
+    "bytes": 1331424,
+    "vertices": 31843,
+    "triangles": 24096,
+    "primitives": 16,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_facade_retail_podium",
+      "mat_glass_curtain_sky",
+      "mat_glass_curtain_teal",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_shell_ptfe_perforated",
+      "mat_foliage_canopy_lush",
+      "hero_structural_dark_steel",
+      "hero_carved_ebony_wood",
+      "reflecting_water_mirror_pool",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}

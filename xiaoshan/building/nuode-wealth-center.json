@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330109-nuode-wealth-center",
+  "slug": "nuode-wealth-center",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
+  "adcode": "330109",
+  "name": "诺德财富中心双子塔 (210m)",
+  "nameEn": "Nuode Wealth Center Twin Towers (210m)",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.25045,
+    "lat": 30.23632,
+    "baseAltM": 6.47,
+    "yawDeg": -35.0,
+    "cutoutRadiusM": 58,
+    "replacesOsmIds": [
+      "581869889",
+      "581869890"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "中铁诺德财富中心双子塔",
+    "officialNameEn": "CRCC Nuode Wealth Center Twin Towers",
+    "architect": "钱江世纪城金融核心区双塔综合体",
+    "structuralHeightM": 201.5,
+    "architecturalHeightM": 210.0,
+    "floors": 46,
+    "structuralSystem": "双塔对称钢筋混凝土核心筒 + 共享两层商业石材裙房 + 高空钢桁架观景连廊",
+    "keyFeaturesVerified": [
+      "整合 OSM Ways 581869889 (210m) 与 581869890 (150m) 双子塔实测基底与主次塔高差比例",
+      "翠青色低辐射三维内凹玻璃幕墙搭配银灰铝竖梃，中上部架设双层通透玻璃空中连廊",
+      "主塔屋顶配置实体空调冷却机组、圆形直升机停机坪发光环与 8.5m 避雷尖塔"
+    ],
+    "nightLighting": {
+      "signature": "双塔冠及空中连廊下缘青蓝流光灯带 + 屋顶停机坪金色警示环",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_led_accent_primary",
+        "mat_led_accent_secondary",
+        "palace_luminaire_warm"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap Ways 581869889 & 581869890 (诺德财富中心双塔实测数据)"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/nuode-wealth-center.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/nuode-wealth-center.glb",
+    "sha256": "b6805102acce73006f19f23dc824c5686a3c07f2ada1d3f1f4bfcddc0d395e05",
+    "bytes": 470292,
+    "vertices": 11632,
+    "triangles": 6750,
+    "primitives": 13,
+    "materialSlots": [
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_granite_paving_plaza",
+      "mat_facade_retail_podium",
+      "mat_glass_curtain_teal",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_steel_structural_dark",
+      "mat_wood_timber_traditional",
+      "foliage_camphor_canopy",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary",
+      "palace_luminaire_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}

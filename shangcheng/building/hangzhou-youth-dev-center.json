@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330102-hangzhou-youth-dev-center",
+  "slug": "hangzhou-youth-dev-center",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/shangcheng",
+  "adcode": "330102",
+  "name": "杭州青少年发展中心（K座）",
+  "nameEn": "Hangzhou Youth Development Center (Hall K)",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.205056,
+    "lat": 30.250379,
+    "baseAltM": 15.86,
+    "yawDeg": -36.4,
+    "cutoutRadiusM": 72.0,
+    "replacesOsmIds": [
+      "336828912"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "杭州青少年发展中心（K座）",
+    "officialNameEn": "Hangzhou Youth Development Center (Hall K)",
+    "architect": "杭州市上城区城市公共建筑与实测天际线考证形制",
+    "structuralHeightM": 34.6,
+    "architecturalHeightM": 36.0,
+    "floors": 9,
+    "structuralSystem": "三维内凹 0.46m 窗框幕墙 + 实体窗梃/飞檐屋面构件 + 街道花岗岩基座大台阶与第五立面机房体系",
+    "keyFeaturesVerified": [
+      "基于 OSM 实测基底 (140m×135m) 构建双曲空间波浪大屋盖、倾斜 V 型钢结构柱廊与全透三维内凹玻璃幕墙大厅。",
+      "严格锚定 OpenStreetMap 实测建筑轮廓 (way/336828912, 坐标 120.20506E, 30.25038N, 主轴朝向 -36.4°)",
+      "绑定全局共享 `/materials/` 四通道 PBR 材质库并支持四模式动态夜景发光"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部 LED 轮廓光带 + 玻璃幕墙内透暖光 + 街道首层门廊照明",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap WGS84 Building Footprint way/336828912 (120.205056, 30.250379)",
+      "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/hangzhou-youth-dev-center.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/hangzhou-youth-dev-center.glb",
+    "sha256": "32e5bbb3d17af0e53e50f9810cb347457eb11a786bd5db868dc1966d780137cc",
+    "bytes": 257816,
+    "vertices": 5938,
+    "triangles": 4342,
+    "primitives": 11,
+    "materialSlots": [
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_steel_structural_dark",
+      "mat_shell_ptfe_perforated",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary",
+      "palace_luminaire_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}

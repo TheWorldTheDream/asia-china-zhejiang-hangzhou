@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330108-dahua-jianghong-hq",
+  "slug": "dahua-jianghong-hq",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/binjiang",
+  "adcode": "330108",
+  "name": "大华股份江虹国际总部大厦",
+  "nameEn": "Dahua Technology Jianghong HQ Tower",
+  "category": "tech",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.220779,
+    "lat": 30.211814,
+    "baseAltM": 8.66,
+    "yawDeg": -63.5,
+    "cutoutRadiusM": 30,
+    "replacesOsmIds": [
+      "627052858",
+      "541904454"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "大华股份江虹国际总部大厦",
+    "officialNameEn": "Dahua Technology Jianghong HQ Tower",
+    "architect": "杭州高新区（滨江）双子连廊总部实测基底考证形制",
+    "structuralHeightM": 86.5,
+    "architecturalHeightM": 92.0,
+    "floors": 22,
+    "structuralSystem": "双塔框架-核心筒结构 + 大跨度钢桁架空中玻璃连廊 + 商业门厅裙房",
+    "keyFeaturesVerified": [
+      "严格锚定 OpenStreetMap 实测建筑基底 (120.220779E, 30.211814N, OSM ID: 627052858, 朝向 -63.5°)",
+      "智慧安防龙头大华股份总部：双子冰蓝玻璃幕墙研发塔楼、高空玻璃连廊与首层数字展厅裙房。",
+      "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/627052858)",
+      "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/dahua-jianghong-hq.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/binjiang/landmarks/dahua-jianghong-hq.glb",
+    "sha256": "4bd4ffbc81faef81a0a7684e3e95134e668ff92e43e86cd3b248472fe299b11a",
+    "bytes": 294684,
+    "vertices": 8192,
+    "triangles": 5030,
+    "primitives": 13,
+    "materialSlots": [
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_granite_paving_plaza",
+      "mat_facade_retail_podium",
+      "mat_glass_curtain_sky",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_steel_structural_dark",
+      "mat_wood_timber_traditional",
+      "foliage_camphor_canopy",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary",
+      "palace_luminaire_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}

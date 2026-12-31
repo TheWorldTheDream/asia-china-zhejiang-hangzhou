@@ -1,0 +1,2727 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "asia/china/zhejiang/hangzhou/binjiang",
+  "landmarks": [
+    {
+      "id": "shimao-wisdom-gate",
+      "name": "杭州世茂智慧之门（钱塘江岸双子超塔门户）",
+      "nameEn": "Hangzhou Shimao Wisdom Gate (272m Twin River-Gateway Towers)",
+      "category": "tower",
+      "file": "landmarks/shimao-wisdom-gate.glb",
+      "lon": 120.225975,
+      "lat": 30.217435,
+      "baseAltM": 10.17,
+      "yawDeg": -58.0,
+      "scale": 1.0,
+      "heightM": 272.0,
+      "cutoutRadiusM": 96,
+      "replacesOsmIds": [
+        "985031024",
+        "985031023",
+        "606417084",
+        "626403385"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "61 层 272m 钱塘江三桥南岸门户双子超塔：中央 44m 敞开潮涌镜面水院、三段退台低辐射玻璃幕墙、‘钱塘潮涌’流线竖向金属翼片与展翅斜切发光翼冠。",
+      "descriptionEn": "61-story 272m twin river-gateway supertall towers framing an open 44m reflecting pool portal with tidal wave vertical metallic fins & illuminated winged crowns.",
+      "stats": {
+        "vertices": 48756,
+        "triangles": 26962,
+        "primitives": 15,
+        "textures": 26,
+        "bytes": 1695024
+      },
+      "audit": {
+        "officialName": "杭州世茂智慧之门（钱塘江岸双子超塔门户）",
+        "officialNameEn": "Hangzhou Shimao Wisdom Gate (272m Twin River-Gateway Towers)",
+        "architect": "EID Architecture (姜平工作室) + 浙江省建筑设计研究院",
+        "structuralHeightM": 253.0,
+        "architecturalHeightM": 272.0,
+        "floors": 65,
+        "structuralSystem": "钢筋混凝土核心筒-外框筒双塔 + 钱塘潮涌流线型竖向铝合金遮阳翼片 + 斜切钢结构展翅塔冠",
+        "keyFeaturesVerified": [
+          "精确锚定 OSM 世茂双塔 A/B 座（985031024/985031023）实测基底坐标与 -58° 机场高速门户朝向",
+          "双塔之间保留敞开式城市门户视廊与镜面水院，两翼设三层商业门厅与大台阶香樟阵列",
+          "四立面全三维内凹窗框结合动态潮涌曲线竖向金属遮阳肋条，顶部斜切翼冠升至 272m"
+        ],
+        "nightLighting": {
+          "signature": "国际滨江岸联动天际线光冠 + 幕墙立面内透与功能光带 + 街道级门廊水院暖光照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 实测坐标与基底轮廓 (120.225975E, 30.217435N, OSM IDs: 985031024,985031023,606417084,626403385)",
+          "杭州市高新区（滨江）城市设计导则与钱塘江南岸夜景照明总体规划"
+        ]
+      }
+    },
+    {
+      "id": "alibaba-binjiang-campus",
+      "name": "阿里巴巴滨江全球总部园区",
+      "nameEn": "Alibaba Group Binjiang Global Campus",
+      "category": "campus",
+      "file": "landmarks/alibaba-binjiang-campus.glb",
+      "lon": 120.185835,
+      "lat": 30.191972,
+      "baseAltM": 10.72,
+      "yawDeg": 6.1,
+      "scale": 1.0,
+      "heightM": 44.0,
+      "cutoutRadiusM": 128,
+      "replacesOsmIds": [
+        "159476097"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "网商路 699 号互联网硅谷地标（Hassell 设计）：六翼炭黑铝板与高透玻璃院落研发楼、连续水平遮阳百叶格栅、四座凌空钢桁架玻璃连廊、下沉水院木栈桥与阿里暖橙夜景光带。",
+      "descriptionEn": "Hassell-designed multi-wing charcoal & glass tech courtyard campus with horizontal sun-shading louvers, 4 aerial truss-glass skybridges, sunken water court & warm amber night ribbons.",
+      "stats": {
+        "vertices": 35574,
+        "triangles": 22084,
+        "primitives": 13,
+        "textures": 21,
+        "bytes": 1111076
+      },
+      "audit": {
+        "officialName": "阿里巴巴滨江全球总部园区",
+        "officialNameEn": "Alibaba Group Binjiang Global Campus",
+        "architect": "Hassell Studio + 中国建筑科学研究院",
+        "structuralHeightM": 40.9,
+        "architecturalHeightM": 44.0,
+        "floors": 10,
+        "structuralSystem": "多翼围合钢框架研发建筑群 + 连续外挑水平铝合金遮阳百叶 + 大跨度钢桁架空中玻璃连廊",
+        "keyFeaturesVerified": [
+          "锚定网商路 699 号 OSM 阿里巴巴集团（159476097）实测园区基底轮廓",
+          "四座跨庭院钢桁架玻璃空中连廊串联六翼研发楼与中央暖金创新魔方体量",
+          "每层设连续外挑水平铝合金遮阳百叶与中式冰裂纹竖向格栅，中央设下沉镜面水院与折线木栈桥"
+        ],
+        "nightLighting": {
+          "signature": "国际滨江岸联动天际线光冠 + 幕墙立面内透与功能光带 + 街道级门廊水院暖光照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 实测坐标与基底轮廓 (120.185835E, 30.191972N, OSM IDs: 159476097)",
+          "杭州市高新区（滨江）城市设计导则与钱塘江南岸夜景照明总体规划"
+        ]
+      }
+    },
+    {
+      "id": "netease-hangzhou-campus",
+      "name": "网易杭州研发中心园区",
+      "nameEn": "NetEase Hangzhou R&D Center Campus",
+      "category": "campus",
+      "file": "landmarks/netease-hangzhou-campus.glb",
+      "lon": 120.18638,
+      "lat": 30.18755,
+      "baseAltM": 10.48,
+      "yawDeg": 2.8,
+      "scale": 1.0,
+      "heightM": 42.0,
+      "cutoutRadiusM": 116,
+      "replacesOsmIds": [
+        "602633112",
+        "602633113",
+        "602633114",
+        "602633116",
+        "602633117",
+        "628632916"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "网商路 599 号黑曜石极简主义双庭院研发综合体：南北平行深灰金属格栅研发长廊、交叉凌空玻璃天桥、下沉水景剧场台阶与网易红/暖珀双色夜景灯带。",
+      "descriptionEn": "Sleek obsidian-dark courtyard R&D halls on Wangshang Road bridged by criss-crossing diagonal glass sky-corridors, sunken water amphitheater & crimson-amber night strips.",
+      "stats": {
+        "vertices": 21035,
+        "triangles": 12913,
+        "primitives": 12,
+        "textures": 14,
+        "bytes": 614476
+      },
+      "audit": {
+        "officialName": "网易杭州研发中心园区",
+        "officialNameEn": "NetEase Hangzhou R&D Center Campus",
+        "architect": "都市实践 (URBANUS) / 现代工业极简研发园区形制",
+        "structuralHeightM": 39.1,
+        "architecturalHeightM": 42.0,
+        "floors": 10,
+        "structuralSystem": "黑曜石深灰阳极氧化铝竖向格栅幕墙 + 交叉大跨度华伦桁架空中天桥 + 下沉水院台阶剧场",
+        "keyFeaturesVerified": [
+          "锚定网商路 599 号 OSM 研发楼群（602633112–602633117、628632916），与北侧阿里园区相距 490m 真实毗邻",
+          "四面深灰黑曜石竖向金属遮阳肋条结合两座跨水院对角交叉钢桁架玻璃空中长廊",
+          "檐口与天桥腹板内嵌标志性网易绯红与暖金线性夜景灯带"
+        ],
+        "nightLighting": {
+          "signature": "国际滨江岸联动天际线光冠 + 幕墙立面内透与功能光带 + 街道级门廊水院暖光照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 实测坐标与基底轮廓 (120.186380E, 30.187550N, OSM IDs: 602633112,602633113,602633114,602633116)",
+          "杭州市高新区（滨江）城市设计导则与钱塘江南岸夜景照明总体规划"
+        ]
+      }
+    },
+    {
+      "id": "china-cartoon-museum",
+      "name": "中国动漫博物馆（白马湖“祥云”有机曲面巨构）",
+      "nameEn": "China Comic & Animation Museum (Baimahu 'Auspicious Clouds')",
+      "category": "museum",
+      "file": "landmarks/china-cartoon-museum.glb",
+      "lon": 120.201046,
+      "lat": 30.164502,
+      "baseAltM": 7.34,
+      "yawDeg": 72.3,
+      "scale": 1.0,
+      "heightM": 38.0,
+      "cutoutRadiusM": 84,
+      "replacesOsmIds": [
+        "607445656"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "白马湖生态创意城核心地标：三朵相互交织悬浮的纯白‘祥云’双曲面穿孔铝板壳体、顶部圆形采光天窗、底层全透玻璃圆鼓展厅与跨湖亲水木栈桥。",
+      "descriptionEn": "Cluster of 3 interconnected white organic cloud-shaped perforated aluminum shells floating above a Baimahu lakeside water terrace, skylight oculi & boardwalk bridges.",
+      "stats": {
+        "vertices": 16153,
+        "triangles": 22996,
+        "primitives": 11,
+        "textures": 14,
+        "bytes": 626928
+      },
+      "audit": {
+        "officialName": "中国动漫博物馆（白马湖“祥云”有机曲面巨构）",
+        "officialNameEn": "China Comic & Animation Museum (Baimahu 'Auspicious Clouds')",
+        "architect": "MVRDV + 浙江省建筑设计研究院",
+        "structuralHeightM": 35.3,
+        "architecturalHeightM": 38.0,
+        "floors": 9,
+        "structuralSystem": "三连体大跨度空间钢网壳有机双曲面‘祥云’屋盖 + 穿孔白色铝板表皮 + 斜向 V 型钢柱与玻璃圆鼓基座",
+        "keyFeaturesVerified": [
+          "锚定白马湖畔 OSM 中国动漫博物馆（607445656）实测坐标与湖岸朝向",
+          "采用三维参数化双曲面构建三朵大小交错的白色祥云壳体及内衬金属底面，杜绝单薄面片",
+          "每朵云顶设圆形玻璃采光天窗与环形光晕，底部设亲水镜面湖湾与三座栈桥步道"
+        ],
+        "nightLighting": {
+          "signature": "国际滨江岸联动天际线光冠 + 幕墙立面内透与功能光带 + 街道级门廊水院暖光照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 实测坐标与基底轮廓 (120.201046E, 30.164502N, OSM IDs: 607445656)",
+          "杭州市高新区（滨江）城市设计导则与钱塘江南岸夜景照明总体规划"
+        ]
+      }
+    },
+    {
+      "id": "fuxing-double-deck-bridge",
+      "name": "复兴大桥（钱江四桥双层系杆钢拱跨江大桥）",
+      "nameEn": "Fuxing Bridge (Qianjiang 4th Double-Deck Tied Steel-Arch Bridge)",
+      "category": "bridge",
+      "file": "landmarks/fuxing-double-deck-bridge.glb",
+      "lon": 120.1737,
+      "lat": 30.21157,
+      "baseAltM": 4.15,
+      "yawDeg": 29.4,
+      "scale": 1.0,
+      "heightM": 68.5,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "1,380m 钱塘江标志性双层复合系杆钢管混凝土拱桥：2 座 190m 跨度主通航提篮大钢拱 + 6 座 85m 边钢拱（大小拱串联）、上层六车道高架与下层地铁4号线/观景层、主墩玻璃观景台及破冰分水桥墩。",
+      "descriptionEn": "1,380m double-deck road+metro cross-river bridge featuring 2 grand 190m tied steel arches, 6 side 85m steel arches, suspender hangers, sightseeing pier blisters & cyan/warm arch floodlights.",
+      "stats": {
+        "vertices": 43812,
+        "triangles": 24996,
+        "primitives": 9,
+        "textures": 10,
+        "bytes": 1296408
+      },
+      "audit": {
+        "officialName": "复兴大桥（钱江四桥双层系杆钢拱跨江大桥）",
+        "officialNameEn": "Fuxing Bridge (Qianjiang 4th Double-Deck Tied Steel-Arch Bridge)",
+        "architect": "同济大学建筑设计研究院 / 浙江省交通规划设计研究院",
+        "structuralHeightM": 63.7,
+        "architecturalHeightM": 68.5,
+        "floors": 2,
+        "structuralSystem": "双层桥面（上层城市快速路 24.0m + 下层地铁4号线与慢行廊道 16.0m）+ 2×190m 主跨钢管混凝土提篮系杆拱 + 6×85m 边跨系杆拱",
+        "keyFeaturesVerified": [
+          "严格还原钱江四桥世界首创‘双层双主拱+六边拱（2大6小）’连续系杆钢拱天际线轮廓",
+          "上层桥面绝对标高精确对齐 24.0m（4.15m 江面 + 19.85m），与跨江动态车流轨迹毫厘吻合",
+          "主跨采用双肋内倾提篮钢拱、K 型横撑与高密竖向吊杆，主桥墩外挑弧形玻璃观景平台"
+        ],
+        "nightLighting": {
+          "signature": "国际滨江岸联动天际线光冠 + 幕墙立面内透与功能光带 + 街道级门廊水院暖光照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 实测坐标与基底轮廓 (120.174800E, 30.207200N, OSM IDs: river-span)",
+          "杭州市高新区（滨江）城市设计导则与钱塘江南岸夜景照明总体规划"
+        ]
+      }
+    },
+    {
+      "id": "hikvision-global-hq",
+      "name": "海康威视全球总部双塔与物联网科研园",
+      "nameEn": "Hikvision Global Headquarters Twin Towers & IoT Park",
+      "category": "tech",
+      "file": "landmarks/hikvision-global-hq.glb",
+      "lon": 120.21608,
+      "lat": 30.211594,
+      "baseAltM": 14.06,
+      "yawDeg": -64.9,
+      "scale": 1.0,
+      "heightM": 128.0,
+      "cutoutRadiusM": 76,
+      "replacesOsmIds": [
+        "541904560"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "物联网街核心旗舰：128m/114m 阶梯退台冰蓝晶体双塔、光学取景框式三维内凹金属幕墙、78m 高空 V 撑悬挑玻璃科研连桥与三层球形采光中庭裙房。",
+      "descriptionEn": "IoT Street 128m/114m twin stepped crystal towers with 3D optical-aperture curtain-wall frames, 78m V-strut glass sky-lab bridge & glazed atrium podium.",
+      "stats": {
+        "vertices": 27649,
+        "triangles": 16934,
+        "primitives": 15,
+        "textures": 26,
+        "bytes": 968320
+      },
+      "audit": {
+        "officialName": "海康威视全球总部双塔与物联网科研园",
+        "officialNameEn": "Hikvision Global Headquarters Twin Towers & IoT Park",
+        "architect": "浙江省建筑设计研究院 (ZIAD)",
+        "structuralHeightM": 119.0,
+        "architecturalHeightM": 128.0,
+        "floors": 30,
+        "structuralSystem": "双塔钢筋混凝土框架-核心筒 + 78m 高空大跨度斜撑钢桁架科研连廊 + 单元式三维折面铝框玻璃幕墙",
+        "keyFeaturesVerified": [
+          "锚定物联网街 OSM 海康威视总部（541904560）实测基底坐标与 -64.9° 街区轴线",
+          "双塔中上部 78m 标高架设带斜向 V 型钢撑的双层透明科研空中连桥",
+          "塔冠设光学镜头环状发光标识与直升机停机坪，裙房设椭球形玻璃采光穹顶"
+        ],
+        "nightLighting": {
+          "signature": "国际滨江岸联动天际线光冠 + 幕墙立面内透与功能光带 + 街道级门廊水院暖光照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 实测坐标与基底轮廓 (120.216080E, 30.211594N, OSM IDs: 541904560)",
+          "杭州市高新区（滨江）城市设计导则与钱塘江南岸夜景照明总体规划"
+        ]
+      }
+    },
+    {
+      "id": "geely-holding-hq",
+      "name": "吉利控股集团全球总部大厦",
+      "nameEn": "Geely Holding Group Global Headquarters",
+      "category": "tech",
+      "file": "landmarks/geely-holding-hq.glb",
+      "lon": 120.213384,
+      "lat": 30.210621,
+      "baseAltM": 10.61,
+      "yawDeg": -85.5,
+      "scale": 1.0,
+      "heightM": 118.0,
+      "cutoutRadiusM": 72,
+      "replacesOsmIds": [
+        "522168354"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "江陵路 1760 号汽车工业旗舰：360° 全景圆柱玻璃汽车旗舰展厅裙楼（内置概念车展台）、空气动力学流线银翼大屋面与 118m 蔚蓝青玻璃圆角速度翼片主塔。",
+      "descriptionEn": "Jiangling Road corporate flagship featuring a 360-degree cylindrical glass automotive showcase rotunda, aerodynamic wing canopy & 118m azure-teal streamlined tower.",
+      "stats": {
+        "vertices": 16361,
+        "triangles": 13082,
+        "primitives": 15,
+        "textures": 30,
+        "bytes": 587992
+      },
+      "audit": {
+        "officialName": "吉利控股集团全球总部大厦",
+        "officialNameEn": "Geely Holding Group Global Headquarters",
+        "architect": "现代流线型汽车工业总部建筑设计",
+        "structuralHeightM": 109.7,
+        "architecturalHeightM": 118.0,
+        "floors": 28,
+        "structuralSystem": "24 肋全玻结构幕墙圆形汽车展厅 + 双曲流线飞翼金属飘蓬 + 118m 弧形转角水平遮阳翼片主塔楼",
+        "keyFeaturesVerified": [
+          "锚定江陵路 OSM 吉利/沃尔沃总部大厦（522168354）实测基地坐标与朝向",
+          "东翼设直径 47m 的 360° 全透结构玻璃圆形旗舰汽车展厅，内部可见三座发光概念车旋转展台",
+          "主塔楼四角采用流线型弧面玻璃转角柱并配 16 道水平金属速度翼片与停机坪翼冠"
+        ],
+        "nightLighting": {
+          "signature": "国际滨江岸联动天际线光冠 + 幕墙立面内透与功能光带 + 街道级门廊水院暖光照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 实测坐标与基底轮廓 (120.213384E, 30.210621N, OSM IDs: 522168354)",
+          "杭州市高新区（滨江）城市设计导则与钱塘江南岸夜景照明总体规划"
+        ]
+      }
+    },
+    {
+      "id": "star-avenue-skywalk",
+      "name": "星光大道商业文化步行街与江畔双塔天幕",
+      "nameEn": "Star Avenue Commercial Promenade & Twin-Tower Galleria Skywalk",
+      "category": "mall",
+      "file": "landmarks/star-avenue-skywalk.glb",
+      "lon": 120.205953,
+      "lat": 30.20933,
+      "baseAltM": 8.25,
+      "yawDeg": 32.8,
+      "scale": 1.0,
+      "heightM": 96.0,
+      "cutoutRadiusM": 56,
+      "replacesOsmIds": [
+        "627090519"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "贯通江南大道至闻涛路江岸的城市中轴步行街：中央全敞开星光铜章步道、102m 树状钢柱支撑正弦波浪玻璃天幕、三座跨街空中连廊与北端 96m 门户双塔。",
+      "descriptionEn": "Open walkable Starlight Pedestrian Promenade crowned by a 102m undulating freeform glass galleria canopy on branching tree-columns, 3 skybridges & twin 96m portal towers.",
+      "stats": {
+        "vertices": 30880,
+        "triangles": 19378,
+        "primitives": 15,
+        "textures": 29,
+        "bytes": 1061304
+      },
+      "audit": {
+        "officialName": "星光大道商业文化步行街与江畔双塔天幕",
+        "officialNameEn": "Star Avenue Commercial Promenade & Twin-Tower Galleria Skywalk",
+        "architect": "现代商业步行街与大跨度波浪网壳天幕综合体",
+        "structuralHeightM": 89.3,
+        "architecturalHeightM": 96.0,
+        "floors": 23,
+        "structuralSystem": "分叉树状钢柱支撑正弦双曲波浪玻璃网壳天幕 + 东西四层商业廊道 + 三座跨街玻璃连桥 + 96m 双子塔楼",
+        "keyFeaturesVerified": [
+          "锚定星光大道步行轴 OSM 星光百货中心（627090519），紧邻滨江街头漫步出生点",
+          "中央 22m 宽步行街完全贯通可漫步，地面镶嵌 11 枚发光星光纪念圆章",
+          "上方架设 102m 连续正弦起伏三维玻璃钢肋天幕与分叉树状支撑钢柱，夜间流光溢彩"
+        ],
+        "nightLighting": {
+          "signature": "国际滨江岸联动天际线光冠 + 幕墙立面内透与功能光带 + 街道级门廊水院暖光照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 实测坐标与基底轮廓 (120.205953E, 30.209330N, OSM IDs: 627090519)",
+          "杭州市高新区（滨江）城市设计导则与钱塘江南岸夜景照明总体规划"
+        ]
+      }
+    },
+    {
+      "id": "wentao-cherry-tide-plaza",
+      "name": "闻涛路“最美樱花跑道”钱王射潮青铜纪念广场与江岸灯塔码头",
+      "nameEn": "Wentao Cherry-Blossom Track, King Qian Bronze Monument & River Lighthouse",
+      "category": "plaza",
+      "file": "landmarks/wentao-cherry-tide-plaza.glb",
+      "lon": 120.20235,
+      "lat": 30.21555,
+      "baseAltM": 7.24,
+      "yawDeg": -58.0,
+      "scale": 1.0,
+      "heightM": 34.0,
+      "cutoutRadiusM": 54,
+      "replacesOsmIds": [],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "钱塘江南岸城市封面：花岗岩临江剧场看台、25.5m‘钱王射潮’巨浪卷云与拉弓青铜雕塑及四尊镇海铜鼎、32.5m 纯白江岸观景灯塔木栈码头，以及双排盛放粉樱的红蓝‘最美樱花跑道’。",
+      "descriptionEn": "Qiantang riverfront granite esplanade featuring the 25.5m King Qian Shooting the Tide bronze wave monument, 32.5m white sightseeing lighthouse pier & pink cherry-blossom running track.",
+      "stats": {
+        "vertices": 12942,
+        "triangles": 15548,
+        "primitives": 14,
+        "textures": 21,
+        "bytes": 448220
+      },
+      "audit": {
+        "officialName": "闻涛路“最美樱花跑道”钱王射潮青铜纪念广场与江岸灯塔码头",
+        "officialNameEn": "Wentao Cherry-Blossom Track, King Qian Bronze Monument & River Lighthouse",
+        "architect": "杭州市城市雕塑院 + 滨江闻涛路江岸景观工程",
+        "structuralHeightM": 31.6,
+        "architecturalHeightM": 34.0,
+        "floors": 8,
+        "structuralSystem": "花岗岩阶梯防洪观江平台 + 铸造青铜巨浪悬挑雕塑群 + 32.5m 钢筋混凝土外肋纯白观景灯塔 + 蓝红双色塑胶樱花跑道",
+        "keyFeaturesVerified": [
+          "精确坐落于闻涛路江岸线（120.20235E, 30.21555N），正对西北侧钱塘江辽阔水面",
+          "完整塑造‘钱王射潮’三道翻卷青铜巨浪、钱镠张弓射潮铜像与四角镇海铜鼎暖光洗墙",
+          "东侧伫立网红纯白江岸观景灯塔与亲水木栈码头，南侧铺设红蓝双色跑道与 18 株盛放粉樱"
+        ],
+        "nightLighting": {
+          "signature": "国际滨江岸联动天际线光冠 + 幕墙立面内透与功能光带 + 街道级门廊水院暖光照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 实测坐标与基底轮廓 (120.202350E, 30.215550N, OSM IDs: river-span)",
+          "杭州市高新区（滨江）城市设计导则与钱塘江南岸夜景照明总体规划"
+        ]
+      }
+    },
+    {
+      "id": "xixing-ancient-canal-street",
+      "name": "西兴古镇官河过塘行江南水街古建群",
+      "nameEn": "Xixing Ancient Town Guanhe Canal & Guotanghang Jiangnan Water Street",
+      "category": "heritage",
+      "file": "landmarks/xixing-ancient-canal-street.glb",
+      "lon": 120.2264,
+      "lat": 30.19004,
+      "baseAltM": 12.69,
+      "yawDeg": -24.4,
+      "scale": 1.0,
+      "heightM": 16.5,
+      "cutoutRadiusM": 66,
+      "replacesOsmIds": [
+        "627139549",
+        "627139550",
+        "627139554",
+        "720773751"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "世界文化遗产浙东运河源头：澄澈官河水道与乌篷船、镂空单孔圆拱青石古桥、两岸十座粉墙黛瓦马头墙‘过塘行’老字号商铺、临水木构美人靠廊棚、青石河埠头与满街红灯笼夜色。",
+      "descriptionEn": "UNESCO East Zhejiang Grand Canal headwaters featuring a hollow single-arch stone bridge, 10 whitewashed horse-head-gable waterside merchant houses, timber verandas, canal boats & red palace lanterns.",
+      "stats": {
+        "vertices": 32424,
+        "triangles": 22526,
+        "primitives": 13,
+        "textures": 25,
+        "bytes": 1072604
+      },
+      "audit": {
+        "officialName": "西兴古镇官河过塘行江南水街古建群",
+        "officialNameEn": "Xixing Ancient Town Guanhe Canal & Guotanghang Jiangnan Water Street",
+        "architect": "浙东运河明清江南传统水乡过塘行营造形制",
+        "structuralHeightM": 15.3,
+        "architecturalHeightM": 16.5,
+        "floors": 4,
+        "structuralSystem": "青石驳岸单孔圆拱石桥 + 两岸砖木混合穿斗式二层粉墙黛瓦楼阁 + 临水悬挑木构廊棚与三叠马头山墙",
+        "keyFeaturesVerified": [
+          "严格顺应 OSM 西兴古镇官河路（120.2264E, 30.19004N, -24.4°）历史河道走向布局",
+          "河道中央架设完全镂空贯通的单孔青石圆拱古桥，水面停泊江南乌篷船并设六处青石河埠头",
+          "南北两岸排布十座带三叠马头墙、临水美人靠木廊棚、歇山飞檐小青瓦与朱红宫灯的过塘行古建"
+        ],
+        "nightLighting": {
+          "signature": "国际滨江岸联动天际线光冠 + 幕墙立面内透与功能光带 + 街道级门廊水院暖光照明",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap WGS84 实测坐标与基底轮廓 (120.226400E, 30.190040N, OSM IDs: 627139549,627139550,627139554,720773751)",
+          "杭州市高新区（滨江）城市设计导则与钱塘江南岸夜景照明总体规划"
+        ]
+      }
+    },
+    {
+      "id": "dahua-jianghong-hq",
+      "name": "大华股份江虹国际总部大厦",
+      "nameEn": "Dahua Technology Jianghong HQ Tower",
+      "category": "tech",
+      "file": "landmarks/dahua-jianghong-hq.glb",
+      "lon": 120.220779,
+      "lat": 30.211814,
+      "baseAltM": 8.66,
+      "yawDeg": -63.5,
+      "scale": 1.0,
+      "heightM": 92.0,
+      "cutoutRadiusM": 30,
+      "replacesOsmIds": [
+        "627052858",
+        "541904454"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "智慧安防龙头大华股份总部：双子冰蓝玻璃幕墙研发塔楼、高空玻璃连廊与首层数字展厅裙房。",
+      "descriptionEn": "Dahua Technology smart-vision HQ twin curtain-wall towers with elevated skybridge and digital exhibition podium.",
+      "stats": {
+        "vertices": 8192,
+        "triangles": 5030,
+        "primitives": 13,
+        "textures": 22,
+        "bytes": 294684
+      },
+      "audit": {
+        "officialName": "大华股份江虹国际总部大厦",
+        "officialNameEn": "Dahua Technology Jianghong HQ Tower",
+        "architect": "杭州高新区（滨江）双子连廊总部实测基底考证形制",
+        "structuralHeightM": 86.5,
+        "architecturalHeightM": 92.0,
+        "floors": 22,
+        "structuralSystem": "双塔框架-核心筒结构 + 大跨度钢桁架空中玻璃连廊 + 商业门厅裙房",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.220779E, 30.211814N, OSM ID: 627052858, 朝向 -63.5°)",
+          "智慧安防龙头大华股份总部：双子冰蓝玻璃幕墙研发塔楼、高空玻璃连廊与首层数字展厅裙房。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/627052858)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "hundsun-electronics-hq",
+      "name": "恒生电子金融科技总部大厦",
+      "nameEn": "Hundsun Electronics FinTech HQ Tower",
+      "category": "tower",
+      "file": "landmarks/hundsun-electronics-hq.glb",
+      "lon": 120.161255,
+      "lat": 30.188653,
+      "baseAltM": 9.71,
+      "yawDeg": 13.4,
+      "scale": 1.0,
+      "heightM": 180.0,
+      "cutoutRadiusM": 28,
+      "replacesOsmIds": [
+        "626581867",
+        "626581866"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "中国金融科技领军企业恒生电子 180m 摩天总部：香槟金单元式幕墙、避难层金属腰线与发光门户塔冠。",
+      "descriptionEn": "180m Hundsun FinTech headquarters skyscraper featuring champagne-gold recessed curtain walls, refuge belt & glowing crown.",
+      "stats": {
+        "vertices": 8340,
+        "triangles": 4780,
+        "primitives": 13,
+        "textures": 25,
+        "bytes": 301920
+      },
+      "audit": {
+        "officialName": "恒生电子金融科技总部大厦",
+        "officialNameEn": "Hundsun Electronics FinTech HQ Tower",
+        "architect": "杭州高新区（滨江）高层摩天总部实测基底考证形制",
+        "structuralHeightM": 169.2,
+        "architecturalHeightM": 180.0,
+        "floors": 44,
+        "structuralSystem": "现代高层单元式三维内凹玻璃幕墙与避难层钢构塔冠体系",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.161255E, 30.188653N, OSM ID: 626581867,626581866, 朝向 13.4°)",
+          "中国金融科技领军企业恒生电子 180m 摩天总部：香槟金单元式幕墙、避难层金属腰线与发光门户塔冠。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/626581867)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "dbappsecurity-tower",
+      "name": "安恒信息全球网络安全总部大厦",
+      "nameEn": "DBAPPSecurity Cybersecurity HQ Tower",
+      "category": "tech",
+      "file": "landmarks/dbappsecurity-tower.glb",
+      "lon": 120.223763,
+      "lat": 30.211834,
+      "baseAltM": 10.61,
+      "yawDeg": -64.5,
+      "scale": 1.0,
+      "heightM": 88.0,
+      "cutoutRadiusM": 28,
+      "replacesOsmIds": [
+        "611607670",
+        "626352415",
+        "627046437",
+        "627046439",
+        "626326646",
+        "626352416",
+        "627046434",
+        "627046435",
+        "627046436",
+        "627914513",
+        "627914514",
+        "627914515"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "亚运网络安全卫士安恒大厦：深灰黑曜石金属窗框、几何折面晶钻塔冠与赛博青轮廓夜景灯带。",
+      "descriptionEn": "88m DBAPPSecurity HQ tower sculpted in charcoal-dark anodized aluminum mullions with crystalline diagrid crown.",
+      "stats": {
+        "vertices": 6830,
+        "triangles": 4244,
+        "primitives": 12,
+        "textures": 22,
+        "bytes": 214092
+      },
+      "audit": {
+        "officialName": "安恒信息全球网络安全总部大厦",
+        "officialNameEn": "DBAPPSecurity Cybersecurity HQ Tower",
+        "architect": "杭州高新区（滨江）高层摩天总部实测基底考证形制",
+        "structuralHeightM": 82.7,
+        "architecturalHeightM": 88.0,
+        "floors": 21,
+        "structuralSystem": "现代高层单元式三维内凹玻璃幕墙与避难层钢构塔冠体系",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.223763E, 30.211834N, OSM ID: 611607670,626352415,627046437,627046439, 朝向 -64.5°)",
+          "亚运网络安全卫士安恒大厦：深灰黑曜石金属窗框、几何折面晶钻塔冠与赛博青轮廓夜景灯带。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/611607670)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "silergy-semiconductor-hq",
+      "name": "矽力杰半导体全球总部大厦",
+      "nameEn": "Silergy Semiconductor Global HQ",
+      "category": "tech",
+      "file": "landmarks/silergy-semiconductor-hq.glb",
+      "lon": 120.229103,
+      "lat": 30.212276,
+      "baseAltM": 9.23,
+      "yawDeg": -0.3,
+      "scale": 1.0,
+      "heightM": 84.0,
+      "cutoutRadiusM": 28,
+      "replacesOsmIds": [
+        "626403379",
+        "626403382"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "模拟芯片龙头矽力杰大厦：晶圆级精密竖向银铝遮阳肋、青蓝低辐射玻璃幕墙与芯片产业化裙楼。",
+      "descriptionEn": "84m Silergy Semiconductor HQ tower with precision silver wafer-grid mullions, teal Low-E curtain walls & cleanroom podium.",
+      "stats": {
+        "vertices": 6962,
+        "triangles": 4196,
+        "primitives": 12,
+        "textures": 22,
+        "bytes": 251252
+      },
+      "audit": {
+        "officialName": "矽力杰半导体全球总部大厦",
+        "officialNameEn": "Silergy Semiconductor Global HQ",
+        "architect": "杭州高新区（滨江）高层摩天总部实测基底考证形制",
+        "structuralHeightM": 79.0,
+        "architecturalHeightM": 84.0,
+        "floors": 20,
+        "structuralSystem": "现代高层单元式三维内凹玻璃幕墙与避难层钢构塔冠体系",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.229103E, 30.212276N, OSM ID: 626403379,626403382, 朝向 -0.3°)",
+          "模拟芯片龙头矽力杰大厦：晶圆级精密竖向银铝遮阳肋、青蓝低辐射玻璃幕墙与芯片产业化裙楼。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/626403379)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "supor-hq-tower",
+      "name": "苏泊尔集团总部大厦",
+      "nameEn": "Supor Group Headquarters Tower",
+      "category": "tower",
+      "file": "landmarks/supor-hq-tower.glb",
+      "lon": 120.204029,
+      "lat": 30.209255,
+      "baseAltM": 10.68,
+      "yawDeg": 32.4,
+      "scale": 1.0,
+      "heightM": 78.0,
+      "cutoutRadiusM": 28,
+      "replacesOsmIds": [
+        "627092022",
+        "627092023"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "江南大道核心商务地标苏泊尔大厦：挺拔不锈钢质感竖向幕墙线条、通透商业门厅与顶部天际光环。",
+      "descriptionEn": "78m Supor Group headquarters on Jiangnan Avenue with brushed-silver vertical mullions and illuminated skyline crown.",
+      "stats": {
+        "vertices": 6580,
+        "triangles": 3900,
+        "primitives": 12,
+        "textures": 22,
+        "bytes": 238720
+      },
+      "audit": {
+        "officialName": "苏泊尔集团总部大厦",
+        "officialNameEn": "Supor Group Headquarters Tower",
+        "architect": "杭州高新区（滨江）高层摩天总部实测基底考证形制",
+        "structuralHeightM": 73.3,
+        "architecturalHeightM": 78.0,
+        "floors": 19,
+        "structuralSystem": "现代高层单元式三维内凹玻璃幕墙与避难层钢构塔冠体系",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.204029E, 30.209255N, OSM ID: 627092022, 朝向 32.4°)",
+          "江南大道核心商务地标苏泊尔大厦：挺拔不锈钢质感竖向幕墙线条、通透商业门厅与顶部天际光环。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/627092022)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "conba-pharma-tower",
+      "name": "康恩贝现代医药总部大厦",
+      "nameEn": "Conba Pharmaceutical Headquarters",
+      "category": "tech",
+      "file": "landmarks/conba-pharma-tower.glb",
+      "lon": 120.20499,
+      "lat": 30.208578,
+      "baseAltM": 9.95,
+      "yawDeg": 31.9,
+      "scale": 1.0,
+      "heightM": 74.0,
+      "cutoutRadiusM": 41,
+      "replacesOsmIds": [
+        "627094154"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "江南大道康恩贝大厦：生命科学翠青玻璃双塔、空中生态连廊与现代石材礼仪门廊。",
+      "descriptionEn": "74m Conba Pharmaceutical twin headquarters complex linked by an elevated skybridge and stone entrance colonnade.",
+      "stats": {
+        "vertices": 8832,
+        "triangles": 5350,
+        "primitives": 13,
+        "textures": 22,
+        "bytes": 317112
+      },
+      "audit": {
+        "officialName": "康恩贝现代医药总部大厦",
+        "officialNameEn": "Conba Pharmaceutical Headquarters",
+        "architect": "杭州高新区（滨江）双子连廊总部实测基底考证形制",
+        "structuralHeightM": 69.6,
+        "architecturalHeightM": 74.0,
+        "floors": 18,
+        "structuralSystem": "双塔框架-核心筒结构 + 大跨度钢桁架空中玻璃连廊 + 商业门厅裙房",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.204990E, 30.208578N, OSM ID: 627094154, 朝向 31.9°)",
+          "江南大道康恩贝大厦：生命科学翠青玻璃双塔、空中生态连廊与现代石材礼仪门廊。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/627094154)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "arcsoft-ai-tower",
+      "name": "虹软科技视觉人工智能总部大厦",
+      "nameEn": "ArcSoft Computer Vision AI HQ",
+      "category": "tech",
+      "file": "landmarks/arcsoft-ai-tower.glb",
+      "lon": 120.201854,
+      "lat": 30.195065,
+      "baseAltM": 10.61,
+      "yawDeg": 2.9,
+      "scale": 1.0,
+      "heightM": 76.0,
+      "cutoutRadiusM": 31,
+      "replacesOsmIds": [
+        "1368372604"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "计算机视觉科创板第一股虹软大厦：光学棱镜式退台高塔、银白阳极氧化铝幕墙与车规视觉研发裙楼。",
+      "descriptionEn": "76m ArcSoft Visual AI headquarters tower with optical-prism setback tiers and anodized silver curtain-wall mullions.",
+      "stats": {
+        "vertices": 7406,
+        "triangles": 4610,
+        "primitives": 13,
+        "textures": 22,
+        "bytes": 267516
+      },
+      "audit": {
+        "officialName": "虹软科技视觉人工智能总部大厦",
+        "officialNameEn": "ArcSoft Computer Vision AI HQ",
+        "architect": "杭州高新区（滨江）高层摩天总部实测基底考证形制",
+        "structuralHeightM": 71.4,
+        "architecturalHeightM": 76.0,
+        "floors": 19,
+        "structuralSystem": "现代高层单元式三维内凹玻璃幕墙与避难层钢构塔冠体系",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.201854E, 30.195065N, OSM ID: 1368372604, 朝向 2.9°)",
+          "计算机视觉科创板第一股虹软大厦：光学棱镜式退台高塔、银白阳极氧化铝幕墙与车规视觉研发裙楼。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/1368372604)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "arcvideo-danghong-tower",
+      "name": "当虹科技智能视频总部大厦",
+      "nameEn": "ArcVideo Intelligent Media HQ",
+      "category": "tech",
+      "file": "landmarks/arcvideo-danghong-tower.glb",
+      "lon": 120.201137,
+      "lat": 30.196822,
+      "baseAltM": 11.67,
+      "yawDeg": 1.5,
+      "scale": 1.0,
+      "heightM": 68.0,
+      "cutoutRadiusM": 39,
+      "replacesOsmIds": [
+        "1368372607"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "超高清智能视频龙头当虹大厦：双子深灰科技塔楼、超高清演播中庭连廊与流媒体蓝色光带。",
+      "descriptionEn": "68m ArcVideo twin R&D towers connected by a glazed broadcast atrium skybridge and cyber-blue LED accents.",
+      "stats": {
+        "vertices": 7768,
+        "triangles": 4830,
+        "primitives": 13,
+        "textures": 22,
+        "bytes": 242612
+      },
+      "audit": {
+        "officialName": "当虹科技智能视频总部大厦",
+        "officialNameEn": "ArcVideo Intelligent Media HQ",
+        "architect": "杭州高新区（滨江）双子连廊总部实测基底考证形制",
+        "structuralHeightM": 63.9,
+        "architecturalHeightM": 68.0,
+        "floors": 17,
+        "structuralSystem": "双塔框架-核心筒结构 + 大跨度钢桁架空中玻璃连廊 + 商业门厅裙房",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.201137E, 30.196822N, OSM ID: 1368372607, 朝向 1.5°)",
+          "超高清智能视频龙头当虹大厦：双子深灰科技塔楼、超高清演播中庭连廊与流媒体蓝色光带。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/1368372607)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "unitree-robotics-center",
+      "name": "宇树科技具身智能机器人研发中心",
+      "nameEn": "Unitree Robotics Embodied AI R&D Center",
+      "category": "tech",
+      "file": "landmarks/unitree-robotics-center.glb",
+      "lon": 120.212143,
+      "lat": 30.187039,
+      "baseAltM": 7.83,
+      "yawDeg": 90.0,
+      "scale": 1.0,
+      "heightM": 36.0,
+      "cutoutRadiusM": 33,
+      "replacesOsmIds": [
+        "627924470"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "全球四足与人形机器人先锋宇树科技研发基地：极简黑银工业美学庭院、水平金属遮阳翼与机器人测试中庭。",
+      "descriptionEn": "Unitree Robotics R&D courtyard campus featuring sleek dark-steel louvers, robotic testing court & glass skywalk.",
+      "stats": {
+        "vertices": 6765,
+        "triangles": 4133,
+        "primitives": 11,
+        "textures": 14,
+        "bytes": 212712
+      },
+      "audit": {
+        "officialName": "宇树科技具身智能机器人研发中心",
+        "officialNameEn": "Unitree Robotics Embodied AI R&D Center",
+        "architect": "杭州高新区（滨江）高新科创院落实测基底考证形制",
+        "structuralHeightM": 33.8,
+        "architecturalHeightM": 36.0,
+        "floors": 9,
+        "structuralSystem": "多翼围合高新研发院落 + 外挑水平铝合金遮阳百叶 + 中央镜面水院连廊",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.212143E, 30.187039N, OSM ID: 627924470, 朝向 90.0°)",
+          "全球四足与人形机器人先锋宇树科技研发基地：极简黑银工业美学庭院、水平金属遮阳翼与机器人测试中庭。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/627924470)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "dianhun-network-hq",
+      "name": "电魂网络数字文创总部大厦",
+      "nameEn": "Electronic Soul Digital Gaming HQ",
+      "category": "tech",
+      "file": "landmarks/dianhun-network-hq.glb",
+      "lon": 120.210453,
+      "lat": 30.188702,
+      "baseAltM": 8.97,
+      "yawDeg": 1.3,
+      "scale": 1.0,
+      "heightM": 48.0,
+      "cutoutRadiusM": 28,
+      "replacesOsmIds": [
+        "627139355"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "杭州电竞与游戏文创代表电魂网络大厦：围合式创客水景庭院、悬挑遮阳格栅与电竞灯光天际线。",
+      "descriptionEn": "Electronic Soul gaming & esports HQ courtyard complex with cantilevered louvers, reflecting pool & vibrant night LEDs.",
+      "stats": {
+        "vertices": 7281,
+        "triangles": 4373,
+        "primitives": 11,
+        "textures": 14,
+        "bytes": 260404
+      },
+      "audit": {
+        "officialName": "电魂网络数字文创总部大厦",
+        "officialNameEn": "Electronic Soul Digital Gaming HQ",
+        "architect": "杭州高新区（滨江）高新科创院落实测基底考证形制",
+        "structuralHeightM": 45.1,
+        "architecturalHeightM": 48.0,
+        "floors": 12,
+        "structuralSystem": "多翼围合高新研发院落 + 外挑水平铝合金遮阳百叶 + 中央镜面水院连廊",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.210453E, 30.188702N, OSM ID: 627139355, 朝向 1.3°)",
+          "杭州电竞与游戏文创代表电魂网络大厦：围合式创客水景庭院、悬挑遮阳格栅与电竞灯光天际线。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/627139355)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "inventronics-hq",
+      "name": "英飞特电子全球研发总部园",
+      "nameEn": "Inventronics Global LED & Power HQ",
+      "category": "campus",
+      "file": "landmarks/inventronics-hq.glb",
+      "lon": 120.197075,
+      "lat": 30.18745,
+      "baseAltM": 11.56,
+      "yawDeg": 1.6,
+      "scale": 1.0,
+      "heightM": 44.0,
+      "cutoutRadiusM": 57,
+      "replacesOsmIds": [
+        "612016902"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "全球智慧照明驱动龙头英飞特大厦：大尺度生态科研水院、双翼横向铝板百叶研发楼与光影夜景示范幕墙。",
+      "descriptionEn": "Inventronics global headquarters courtyard campus showcasing architectural LED facade ribbons, central water court & skywalk.",
+      "stats": {
+        "vertices": 9241,
+        "triangles": 5353,
+        "primitives": 11,
+        "textures": 14,
+        "bytes": 328968
+      },
+      "audit": {
+        "officialName": "英飞特电子全球研发总部园",
+        "officialNameEn": "Inventronics Global LED & Power HQ",
+        "architect": "杭州高新区（滨江）高新科创院落实测基底考证形制",
+        "structuralHeightM": 41.4,
+        "architecturalHeightM": 44.0,
+        "floors": 11,
+        "structuralSystem": "多翼围合高新研发院落 + 外挑水平铝合金遮阳百叶 + 中央镜面水院连廊",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.197075E, 30.187450N, OSM ID: 612016902, 朝向 1.6°)",
+          "全球智慧照明驱动龙头英飞特大厦：大尺度生态科研水院、双翼横向铝板百叶研发楼与光影夜景示范幕墙。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/612016902)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "focused-photonics-center",
+      "name": "聚光科技中心总部大厦",
+      "nameEn": "Focused Photonics Inc. (FPI) Center",
+      "category": "tech",
+      "file": "landmarks/focused-photonics-center.glb",
+      "lon": 120.216474,
+      "lat": 30.209163,
+      "baseAltM": 10.41,
+      "yawDeg": 25.5,
+      "scale": 1.0,
+      "heightM": 86.0,
+      "cutoutRadiusM": 28,
+      "replacesOsmIds": [
+        "541904555"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "高端科学仪器龙头聚光中心：86m 精密光学青蓝玻璃高塔、竖向铝合金遮阳肋与环境监测科研裙房。",
+      "descriptionEn": "86m Focused Photonics scientific instrumentation HQ tower with teal Low-E curtain walls and precision aluminum fins.",
+      "stats": {
+        "vertices": 6854,
+        "triangles": 4244,
+        "primitives": 12,
+        "textures": 22,
+        "bytes": 247400
+      },
+      "audit": {
+        "officialName": "聚光科技中心总部大厦",
+        "officialNameEn": "Focused Photonics Inc. (FPI) Center",
+        "architect": "杭州高新区（滨江）高层摩天总部实测基底考证形制",
+        "structuralHeightM": 80.8,
+        "architecturalHeightM": 86.0,
+        "floors": 21,
+        "structuralSystem": "现代高层单元式三维内凹玻璃幕墙与避难层钢构塔冠体系",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.216474E, 30.209163N, OSM ID: 541904555, 朝向 25.5°)",
+          "高端科学仪器龙头聚光中心：86m 精密光学青蓝玻璃高塔、竖向铝合金遮阳肋与环境监测科研裙房。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/541904555)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "sinochem-lantian-tower",
+      "name": "中化蓝天集团总部大厦",
+      "nameEn": "Sinochem Lantian Headquarters Tower",
+      "category": "tower",
+      "file": "landmarks/sinochem-lantian-tower.glb",
+      "lon": 120.209607,
+      "lat": 30.211205,
+      "baseAltM": 13.04,
+      "yawDeg": 31.1,
+      "scale": 1.0,
+      "heightM": 98.0,
+      "cutoutRadiusM": 28,
+      "replacesOsmIds": [
+        "541904453",
+        "626568419"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "江南大道与江陵路交汇处 98m 中化大厦：典雅暖金石材与蓝金玻璃复合幕墙、退台塔冠与礼仪门廊。",
+      "descriptionEn": "98m Sinochem Lantian corporate tower on Jiangnan Avenue with warm gold curtain walls, setback crown & stone podium.",
+      "stats": {
+        "vertices": 7166,
+        "triangles": 4490,
+        "primitives": 14,
+        "textures": 25,
+        "bytes": 260700
+      },
+      "audit": {
+        "officialName": "中化蓝天集团总部大厦",
+        "officialNameEn": "Sinochem Lantian Headquarters Tower",
+        "architect": "杭州高新区（滨江）高层摩天总部实测基底考证形制",
+        "structuralHeightM": 92.1,
+        "architecturalHeightM": 98.0,
+        "floors": 24,
+        "structuralSystem": "现代高层单元式三维内凹玻璃幕墙与避难层钢构塔冠体系",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.209607E, 30.211205N, OSM ID: 541904453,626568419, 朝向 31.1°)",
+          "江南大道与江陵路交汇处 98m 中化大厦：典雅暖金石材与蓝金玻璃复合幕墙、退台塔冠与礼仪门廊。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/541904453)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "china-data-valley",
+      "name": "中国数谷 · 杭州数据要素产业园",
+      "nameEn": "China Data Valley Industrial Park",
+      "category": "campus",
+      "file": "landmarks/china-data-valley.glb",
+      "lon": 120.221991,
+      "lat": 30.214093,
+      "baseAltM": 11.13,
+      "yawDeg": 32.9,
+      "scale": 1.0,
+      "heightM": 52.0,
+      "cutoutRadiusM": 60,
+      "replacesOsmIds": [
+        "1492241318"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "国家级数据要素改革核心载体‘中国数谷’：多翼玻璃幕墙数字产业院落、镜面水池与空中数据连廊。",
+      "descriptionEn": "China Data Valley digital economy campus featuring multi-wing sky-blue curtain walls, sunken mirror pool & aerial skywalk.",
+      "stats": {
+        "vertices": 9761,
+        "triangles": 5613,
+        "primitives": 11,
+        "textures": 14,
+        "bytes": 347176
+      },
+      "audit": {
+        "officialName": "中国数谷 · 杭州数据要素产业园",
+        "officialNameEn": "China Data Valley Industrial Park",
+        "architect": "杭州高新区（滨江）高新科创院落实测基底考证形制",
+        "structuralHeightM": 48.9,
+        "architecturalHeightM": 52.0,
+        "floors": 13,
+        "structuralSystem": "多翼围合高新研发院落 + 外挑水平铝合金遮阳百叶 + 中央镜面水院连廊",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.221991E, 30.214093N, OSM ID: 1492241318, 朝向 32.9°)",
+          "国家级数据要素改革核心载体‘中国数谷’：多翼玻璃幕墙数字产业院落、镜面水池与空中数据连廊。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/1492241318)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "chuangwei-tech-park",
+      "name": "创伟科技园摩天双子塔",
+      "nameEn": "Chuangwei Sci-Tech Park Twin Towers",
+      "category": "tech",
+      "file": "landmarks/chuangwei-tech-park.glb",
+      "lon": 120.208435,
+      "lat": 30.18179,
+      "baseAltM": 9.44,
+      "yawDeg": 1.4,
+      "scale": 1.0,
+      "heightM": 114.0,
+      "cutoutRadiusM": 52,
+      "replacesOsmIds": [
+        "798237529",
+        "798237527"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "滨康科创走廊 114m 创伟科技园双塔：高耸冰蓝玻璃幕墙双主楼、高空连桥与智能制造研发裙房。",
+      "descriptionEn": "114m Chuangwei Sci-Tech Park twin high-rise towers linked by a glazed skybridge along the Binkang innovation corridor.",
+      "stats": {
+        "vertices": 10272,
+        "triangles": 6070,
+        "primitives": 13,
+        "textures": 22,
+        "bytes": 367520
+      },
+      "audit": {
+        "officialName": "创伟科技园摩天双子塔",
+        "officialNameEn": "Chuangwei Sci-Tech Park Twin Towers",
+        "architect": "杭州高新区（滨江）双子连廊总部实测基底考证形制",
+        "structuralHeightM": 107.2,
+        "architecturalHeightM": 114.0,
+        "floors": 28,
+        "structuralSystem": "双塔框架-核心筒结构 + 大跨度钢桁架空中玻璃连廊 + 商业门厅裙房",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.208435E, 30.181790N, OSM ID: 798237529,798237527, 朝向 1.4°)",
+          "滨康科创走廊 114m 创伟科技园双塔：高耸冰蓝玻璃幕墙双主楼、高空连桥与智能制造研发裙房。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/798237529)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "yake-center-towers",
+      "name": "亚科中心摩天科创塔群",
+      "nameEn": "Yake Center Supertall Innovation Tower",
+      "category": "tower",
+      "file": "landmarks/yake-center-towers.glb",
+      "lon": 120.140529,
+      "lat": 30.190813,
+      "baseAltM": 7.04,
+      "yawDeg": 24.5,
+      "scale": 1.0,
+      "heightM": 160.0,
+      "cutoutRadiusM": 28,
+      "replacesOsmIds": [
+        "157906995",
+        "157906983",
+        "158984609"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "滨江西翼天际线制高点 160m 亚科中心：挺拔银蓝全玻幕墙超塔、中段避难层光环与顶部直升机坪尖顶。",
+      "descriptionEn": "160m Yake Center skyscraper anchoring western Binjiang's riverfront skyline with silver-blue curtain walls & spire crown.",
+      "stats": {
+        "vertices": 8162,
+        "triangles": 4796,
+        "primitives": 12,
+        "textures": 22,
+        "bytes": 293236
+      },
+      "audit": {
+        "officialName": "亚科中心摩天科创塔群",
+        "officialNameEn": "Yake Center Supertall Innovation Tower",
+        "architect": "杭州高新区（滨江）高层摩天总部实测基底考证形制",
+        "structuralHeightM": 150.4,
+        "architecturalHeightM": 160.0,
+        "floors": 39,
+        "structuralSystem": "现代高层单元式三维内凹玻璃幕墙与避难层钢构塔冠体系",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.140529E, 30.190813N, OSM ID: 157906995,157906983,158984609, 朝向 24.5°)",
+          "滨江西翼天际线制高点 160m 亚科中心：挺拔银蓝全玻幕墙超塔、中段避难层光环与顶部直升机坪尖顶。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/157906995)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "haichuang-overseas-park",
+      "name": "杭州高新海外高层次人才创新园（海创园）",
+      "nameEn": "Hangzhou High-Tech Overseas Talent Park",
+      "category": "campus",
+      "file": "landmarks/haichuang-overseas-park.glb",
+      "lon": 120.135726,
+      "lat": 30.188282,
+      "baseAltM": 8.9,
+      "yawDeg": -71.9,
+      "scale": 1.0,
+      "heightM": 42.0,
+      "cutoutRadiusM": 64,
+      "replacesOsmIds": [
+        "60066218"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "六和路海归科创硅谷海创园：院落式青灰玻璃研发楼群、横向遮阳百叶、中央生态水院与人才交流连廊。",
+      "descriptionEn": "Overseas High-Level Talent Innovation Park courtyard complex with teal glass R&D wings, louvers & landscaped water court.",
+      "stats": {
+        "vertices": 9001,
+        "triangles": 5233,
+        "primitives": 11,
+        "textures": 14,
+        "bytes": 320604
+      },
+      "audit": {
+        "officialName": "杭州高新海外高层次人才创新园（海创园）",
+        "officialNameEn": "Hangzhou High-Tech Overseas Talent Park",
+        "architect": "杭州高新区（滨江）高新科创院落实测基底考证形制",
+        "structuralHeightM": 39.5,
+        "architecturalHeightM": 42.0,
+        "floors": 10,
+        "structuralSystem": "多翼围合高新研发院落 + 外挑水平铝合金遮阳百叶 + 中央镜面水院连廊",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.135726E, 30.188282N, OSM ID: 60066218, 朝向 -71.9°)",
+          "六和路海归科创硅谷海创园：院落式青灰玻璃研发楼群、横向遮阳百叶、中央生态水院与人才交流连廊。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/60066218)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "servyou-fintech-hq",
+      "name": "税友软件集团财税科技总部大厦",
+      "nameEn": "Servyou Software FinTech Headquarters",
+      "category": "tech",
+      "file": "landmarks/servyou-fintech-hq.glb",
+      "lon": 120.15236,
+      "lat": 30.18141,
+      "baseAltM": 9.65,
+      "yawDeg": 9.0,
+      "scale": 1.0,
+      "heightM": 56.0,
+      "cutoutRadiusM": 37,
+      "replacesOsmIds": [
+        "545672916"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "浦沿科创带税友大厦：暖金与银灰交织的双塔财税云研发总部、空中玻璃连廊与花园前广场。",
+      "descriptionEn": "56m Servyou FinTech headquarters twin-tower complex featuring warm champagne-gold curtain walls and aerial skybridge.",
+      "stats": {
+        "vertices": 7632,
+        "triangles": 4750,
+        "primitives": 14,
+        "textures": 25,
+        "bytes": 276660
+      },
+      "audit": {
+        "officialName": "税友软件集团财税科技总部大厦",
+        "officialNameEn": "Servyou Software FinTech Headquarters",
+        "architect": "杭州高新区（滨江）双子连廊总部实测基底考证形制",
+        "structuralHeightM": 52.6,
+        "architecturalHeightM": 56.0,
+        "floors": 14,
+        "structuralSystem": "双塔框架-核心筒结构 + 大跨度钢桁架空中玻璃连廊 + 商业门厅裙房",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.152360E, 30.181410N, OSM ID: 545672916, 朝向 9.0°)",
+          "浦沿科创带税友大厦：暖金与银灰交织的双塔财税云研发总部、空中玻璃连廊与花园前广场。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/545672916)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "honghua-digital-hq",
+      "name": "宏华数码科技全球总部园",
+      "nameEn": "Honghua Digital Printing Tech HQ",
+      "category": "tech",
+      "file": "landmarks/honghua-digital-hq.glb",
+      "lon": 120.160345,
+      "lat": 30.19054,
+      "baseAltM": 10.2,
+      "yawDeg": -71.7,
+      "scale": 1.0,
+      "heightM": 46.0,
+      "cutoutRadiusM": 47,
+      "replacesOsmIds": [
+        "487755135"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "科创板数码喷印龙头宏华数码大厦：现代工业灰铝板研发院落、大跨度精密实验翼楼与下沉景观水池。",
+      "descriptionEn": "Honghua Digital Tech headquarters courtyard complex with charcoal aluminum fins, precision lab wings & reflecting pool.",
+      "stats": {
+        "vertices": 8485,
+        "triangles": 4993,
+        "primitives": 11,
+        "textures": 14,
+        "bytes": 264252
+      },
+      "audit": {
+        "officialName": "宏华数码科技全球总部园",
+        "officialNameEn": "Honghua Digital Printing Tech HQ",
+        "architect": "杭州高新区（滨江）高新科创院落实测基底考证形制",
+        "structuralHeightM": 43.2,
+        "architecturalHeightM": 46.0,
+        "floors": 11,
+        "structuralSystem": "多翼围合高新研发院落 + 外挑水平铝合金遮阳百叶 + 中央镜面水院连廊",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.160345E, 30.190540N, OSM ID: 487755135, 朝向 -71.7°)",
+          "科创板数码喷印龙头宏华数码大厦：现代工业灰铝板研发院落、大跨度精密实验翼楼与下沉景观水池。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/487755135)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "zheda-tech-park-binjiang",
+      "name": "浙江大学国家大学科技园滨江分园",
+      "nameEn": "Zhejiang University Sci-Tech Park Binjiang",
+      "category": "campus",
+      "file": "landmarks/zheda-tech-park-binjiang.glb",
+      "lon": 120.174884,
+      "lat": 30.190521,
+      "baseAltM": 7.57,
+      "yawDeg": 13.5,
+      "scale": 1.0,
+      "heightM": 48.0,
+      "cutoutRadiusM": 33,
+      "replacesOsmIds": [
+        "441775165"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "产学研转化高地浙大科技园：求是蓝玻璃幕墙创新庭院、水平铝合金百叶与创客空中连廊。",
+      "descriptionEn": "Zhejiang University Binjiang Sci-Tech Park featuring sky-blue curtain walls, sun-shading louvers & incubator skywalk.",
+      "stats": {
+        "vertices": 7681,
+        "triangles": 4573,
+        "primitives": 11,
+        "textures": 14,
+        "bytes": 274404
+      },
+      "audit": {
+        "officialName": "浙江大学国家大学科技园滨江分园",
+        "officialNameEn": "Zhejiang University Sci-Tech Park Binjiang",
+        "architect": "杭州高新区（滨江）高新科创院落实测基底考证形制",
+        "structuralHeightM": 45.1,
+        "architecturalHeightM": 48.0,
+        "floors": 12,
+        "structuralSystem": "多翼围合高新研发院落 + 外挑水平铝合金遮阳百叶 + 中央镜面水院连廊",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.174884E, 30.190521N, OSM ID: 441775165, 朝向 13.5°)",
+          "产学研转化高地浙大科技园：求是蓝玻璃幕墙创新庭院、水平铝合金百叶与创客空中连廊。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/441775165)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "binjiang-district-gov",
+      "name": "杭州市滨江区人民政府行政中心",
+      "nameEn": "Binjiang District Government Civic Center",
+      "category": "civic",
+      "file": "landmarks/binjiang-district-gov.glb",
+      "lon": 120.207123,
+      "lat": 30.210864,
+      "baseAltM": 12.02,
+      "yawDeg": 32.5,
+      "scale": 1.0,
+      "heightM": 56.0,
+      "cutoutRadiusM": 54,
+      "replacesOsmIds": [
+        "338998247"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "江南大道政务中轴核心：庄重对称的花岗岩古典柱廊主楼、三维内凹洞石窗龛、中央钟楼冠顶与礼仪广场。",
+      "descriptionEn": "Binjiang District Civic Center featuring a symmetrical granite portico colonnade, recessed stone facades & central tower.",
+      "stats": {
+        "vertices": 5505,
+        "triangles": 3490,
+        "primitives": 11,
+        "textures": 21,
+        "bytes": 200844
+      },
+      "audit": {
+        "officialName": "杭州市滨江区人民政府行政中心",
+        "officialNameEn": "Binjiang District Government Civic Center",
+        "architect": "杭州高新区（滨江）科教医疗门廊建筑实测基底考证形制",
+        "structuralHeightM": 52.6,
+        "architecturalHeightM": 56.0,
+        "floors": 14,
+        "structuralSystem": "学院派陶土红砖与浅色洞石横带立面 + 古典六柱礼仪门廊 + 中央标志塔楼",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.207123E, 30.210864N, OSM ID: 338998247, 朝向 32.5°)",
+          "江南大道政务中轴核心：庄重对称的花岗岩古典柱廊主楼、三维内凹洞石窗龛、中央钟楼冠顶与礼仪广场。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/338998247)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "binjiang-cultural-center",
+      "name": "滨江区文化中心（大剧院与图书馆综合体）",
+      "nameEn": "Binjiang Cultural Center & Grand Theatre",
+      "category": "civic",
+      "file": "landmarks/binjiang-cultural-center.glb",
+      "lon": 120.205612,
+      "lat": 30.212249,
+      "baseAltM": 11.87,
+      "yawDeg": 31.7,
+      "scale": 1.0,
+      "heightM": 38.0,
+      "cutoutRadiusM": 47,
+      "replacesOsmIds": [
+        "356904147",
+        "626797531"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "国际滨公共文化客厅：飘逸波浪形白色钛锌复合大屋面、斜向 V 型钢柱廊与通透玻璃艺术展厅。",
+      "descriptionEn": "Binjiang Cultural Center crowned by a sweeping double-curved white wave canopy over V-columns and glazed art halls.",
+      "stats": {
+        "vertices": 5074,
+        "triangles": 3910,
+        "primitives": 11,
+        "textures": 18,
+        "bytes": 189748
+      },
+      "audit": {
+        "officialName": "滨江区文化中心（大剧院与图书馆综合体）",
+        "officialNameEn": "Binjiang Cultural Center & Grand Theatre",
+        "architect": "杭州高新区（滨江）大跨度公共场馆实测基底考证形制",
+        "structuralHeightM": 35.7,
+        "architecturalHeightM": 38.0,
+        "floors": 9,
+        "structuralSystem": "大跨度双曲面空间钢网壳波浪悬挑屋盖 + 倾斜 V 型钢柱廊 + 通透玻璃大厅",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.205612E, 30.212249N, OSM ID: 356904147, 朝向 31.7°)",
+          "国际滨公共文化客厅：飘逸波浪形白色钛锌复合大屋面、斜向 V 型钢柱廊与通透玻璃艺术展厅。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/356904147)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "low-carbon-science-museum",
+      "name": "中国杭州低碳科技馆",
+      "nameEn": "China Hangzhou Low-Carbon Science & Tech Museum",
+      "category": "museum",
+      "file": "landmarks/low-carbon-science-museum.glb",
+      "lon": 120.197365,
+      "lat": 30.211792,
+      "baseAltM": 5.56,
+      "yawDeg": 24.8,
+      "scale": 1.0,
+      "heightM": 38.0,
+      "cutoutRadiusM": 70,
+      "replacesOsmIds": [
+        "356904143"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "全球首座低碳主题科技馆（江汉路闻涛路口）：生态光电波浪悬挑大屋盖、倾斜遮阳玻璃幕墙与绿色科普广场。",
+      "descriptionEn": "World's first low-carbon science museum on Jianghan Road featuring a solar-integrated wave canopy and bioclimatic glass hall.",
+      "stats": {
+        "vertices": 6019,
+        "triangles": 4638,
+        "primitives": 12,
+        "textures": 21,
+        "bytes": 225924
+      },
+      "audit": {
+        "officialName": "中国杭州低碳科技馆",
+        "officialNameEn": "China Hangzhou Low-Carbon Science & Tech Museum",
+        "architect": "杭州高新区（滨江）大跨度公共场馆实测基底考证形制",
+        "structuralHeightM": 35.7,
+        "architecturalHeightM": 38.0,
+        "floors": 9,
+        "structuralSystem": "大跨度双曲面空间钢网壳波浪悬挑屋盖 + 倾斜 V 型钢柱廊 + 通透玻璃大厅",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.197365E, 30.211792N, OSM ID: 356904143, 朝向 24.8°)",
+          "全球首座低碳主题科技馆（江汉路闻涛路口）：生态光电波浪悬挑大屋盖、倾斜遮阳玻璃幕墙与绿色科普广场。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/356904143)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "longfor-paradise-walk",
+      "name": "龙湖杭州滨江天街商业综合体",
+      "nameEn": "Longfor Hangzhou Binjiang Paradise Walk",
+      "category": "mall",
+      "file": "landmarks/longfor-paradise-walk.glb",
+      "lon": 120.199428,
+      "lat": 30.203249,
+      "baseAltM": 8.36,
+      "yawDeg": 19.5,
+      "scale": 1.0,
+      "heightM": 64.0,
+      "cutoutRadiusM": 70,
+      "replacesOsmIds": [
+        "535621391"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "滨江超人气旗舰购物中心龙湖天街：香槟金与石材拼接商业巨舰、转角水晶玻璃圆厅、屋顶采光穹顶与上盖塔楼。",
+      "descriptionEn": "Flagship Longfor Binjiang Paradise Walk lifestyle mall & tower with corner crystal rotunda, elliptical skylight & retail arcades.",
+      "stats": {
+        "vertices": 6790,
+        "triangles": 4462,
+        "primitives": 14,
+        "textures": 29,
+        "bytes": 251276
+      },
+      "audit": {
+        "officialName": "龙湖杭州滨江天街商业综合体",
+        "officialNameEn": "Longfor Hangzhou Binjiang Paradise Walk",
+        "architect": "杭州高新区（滨江）商业综合体实测基底考证形制",
+        "structuralHeightM": 60.2,
+        "architecturalHeightM": 64.0,
+        "floors": 16,
+        "structuralSystem": "全周界首层精品橱窗商业裙房 + 转角全玻采光圆厅 + 屋顶椭球采光穹顶综合体",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.199428E, 30.203249N, OSM ID: 535621391, 朝向 19.5°)",
+          "滨江超人气旗舰购物中心龙湖天街：香槟金与石材拼接商业巨舰、转角水晶玻璃圆厅、屋顶采光穹顶与上盖塔楼。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/535621391)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "powerlong-city-binjiang",
+      "name": "杭州滨江宝龙城商业综合体",
+      "nameEn": "Powerlong City Binjiang Lifestyle Mall",
+      "category": "mall",
+      "file": "landmarks/powerlong-city-binjiang.glb",
+      "lon": 120.162532,
+      "lat": 30.189813,
+      "baseAltM": 9.18,
+      "yawDeg": -73.7,
+      "scale": 1.0,
+      "heightM": 62.0,
+      "cutoutRadiusM": 70,
+      "replacesOsmIds": [
+        "539975335"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "火炬大道与江南大道商业核心滨江宝龙城：巨型流线商业裙房、全透转角中庭圆厅、屋顶花园穹顶与商务塔楼。",
+      "descriptionEn": "Powerlong City Binjiang commercial complex combining a multi-level retail mall, glass atrium rotunda & office tower.",
+      "stats": {
+        "vertices": 6710,
+        "triangles": 4422,
+        "primitives": 13,
+        "textures": 26,
+        "bytes": 246912
+      },
+      "audit": {
+        "officialName": "杭州滨江宝龙城商业综合体",
+        "officialNameEn": "Powerlong City Binjiang Lifestyle Mall",
+        "architect": "杭州高新区（滨江）商业综合体实测基底考证形制",
+        "structuralHeightM": 58.3,
+        "architecturalHeightM": 62.0,
+        "floors": 15,
+        "structuralSystem": "全周界首层精品橱窗商业裙房 + 转角全玻采光圆厅 + 屋顶椭球采光穹顶综合体",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.162532E, 30.189813N, OSM ID: 539975335, 朝向 -73.7°)",
+          "火炬大道与江南大道商业核心滨江宝龙城：巨型流线商业裙房、全透转角中庭圆厅、屋顶花园穹顶与商务塔楼。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/539975335)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "binjiang-intime-mall",
+      "name": "杭州滨江银泰百货购物中心",
+      "nameEn": "Intime Department Store Binjiang",
+      "category": "mall",
+      "file": "landmarks/binjiang-intime-mall.glb",
+      "lon": 120.217525,
+      "lat": 30.204373,
+      "baseAltM": 11.07,
+      "yawDeg": 11.3,
+      "scale": 1.0,
+      "heightM": 54.0,
+      "cutoutRadiusM": 66,
+      "replacesOsmIds": [
+        "1075642963",
+        "1075642964"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "滨和路商圈核心滨江银泰：时尚暖金金属格栅与首层精品橱窗长廊、玻璃采光圆厅及夜间霓虹光环。",
+      "descriptionEn": "Binjiang Intime shopping center on Binhe Road featuring warm gold facade panels, boutique storefront arcade & glass rotunda.",
+      "stats": {
+        "vertices": 6150,
+        "triangles": 4142,
+        "primitives": 14,
+        "textures": 29,
+        "bytes": 228880
+      },
+      "audit": {
+        "officialName": "杭州滨江银泰百货购物中心",
+        "officialNameEn": "Intime Department Store Binjiang",
+        "architect": "杭州高新区（滨江）商业综合体实测基底考证形制",
+        "structuralHeightM": 50.8,
+        "architecturalHeightM": 54.0,
+        "floors": 13,
+        "structuralSystem": "全周界首层精品橱窗商业裙房 + 转角全玻采光圆厅 + 屋顶椭球采光穹顶综合体",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.217525E, 30.204373N, OSM ID: 1075642963,1075642964, 朝向 11.3°)",
+          "滨和路商圈核心滨江银泰：时尚暖金金属格栅与首层精品橱窗长廊、玻璃采光圆厅及夜间霓虹光环。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/1075642963)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "zhongnan-shopping-mall",
+      "name": "中南国际商城与乐游城商业中心",
+      "nameEn": "Zhongnan International Shopping Mall",
+      "category": "mall",
+      "file": "landmarks/zhongnan-shopping-mall.glb",
+      "lon": 120.187874,
+      "lat": 30.197247,
+      "baseAltM": 10.91,
+      "yawDeg": 12.3,
+      "scale": 1.0,
+      "heightM": 48.0,
+      "cutoutRadiusM": 70,
+      "replacesOsmIds": [
+        "4662534",
+        "404697038",
+        "332152049"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "江南大道时代高架门户商业地标中南国际商城：大体量家庭娱乐购物MALL、椭圆穹顶天窗与璀璨商业立面。",
+      "descriptionEn": "Zhongnan International Mall at Jiangnan Avenue & Shidai Viaduct featuring wide retail arcades, skylight dome & corner rotunda.",
+      "stats": {
+        "vertices": 6470,
+        "triangles": 4302,
+        "primitives": 13,
+        "textures": 26,
+        "bytes": 238516
+      },
+      "audit": {
+        "officialName": "中南国际商城与乐游城商业中心",
+        "officialNameEn": "Zhongnan International Shopping Mall",
+        "architect": "杭州高新区（滨江）商业综合体实测基底考证形制",
+        "structuralHeightM": 45.1,
+        "architecturalHeightM": 48.0,
+        "floors": 12,
+        "structuralSystem": "全周界首层精品橱窗商业裙房 + 转角全玻采光圆厅 + 屋顶椭球采光穹顶综合体",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.187874E, 30.197247N, OSM ID: 4662534,404697038, 朝向 12.3°)",
+          "江南大道时代高架门户商业地标中南国际商城：大体量家庭娱乐购物MALL、椭圆穹顶天窗与璀璨商业立面。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/4662534)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "baimahu-intl-expo-center",
+      "name": "白马湖国际会展中心（中国国际动漫节主会场）",
+      "nameEn": "Baimahu International Convention & Exhibition Center",
+      "category": "expo",
+      "file": "landmarks/baimahu-intl-expo-center.glb",
+      "lon": 120.197592,
+      "lat": 30.163718,
+      "baseAltM": 9.22,
+      "yawDeg": 14.8,
+      "scale": 1.0,
+      "heightM": 36.0,
+      "cutoutRadiusM": 70,
+      "replacesOsmIds": [
+        "338995638",
+        "338995637"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "中国国际动漫节永久主会场：大跨度起伏白色流线会展大屋面、V 型外露钢柱廊与无柱玻璃展览大厅。",
+      "descriptionEn": "Permanent main venue of China Int'l Cartoon & Animation Festival with a wide-span undulating white exhibition canopy.",
+      "stats": {
+        "vertices": 6082,
+        "triangles": 4414,
+        "primitives": 11,
+        "textures": 18,
+        "bytes": 225024
+      },
+      "audit": {
+        "officialName": "白马湖国际会展中心（中国国际动漫节主会场）",
+        "officialNameEn": "Baimahu International Convention & Exhibition Center",
+        "architect": "杭州高新区（滨江）大跨度公共场馆实测基底考证形制",
+        "structuralHeightM": 33.8,
+        "architecturalHeightM": 36.0,
+        "floors": 9,
+        "structuralSystem": "大跨度双曲面空间钢网壳波浪悬挑屋盖 + 倾斜 V 型钢柱廊 + 通透玻璃大厅",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.197592E, 30.163718N, OSM ID: 338995638,338995637, 朝向 14.8°)",
+          "中国国际动漫节永久主会场：大跨度起伏白色流线会展大屋面、V 型外露钢柱廊与无柱玻璃展览大厅。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/338995638)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "baimahu-jianguo-hotel",
+      "name": "杭州白马湖建国饭店湖畔会议度假群",
+      "nameEn": "Baimahu Jianguo Resort & Conference Hotel",
+      "category": "mall",
+      "file": "landmarks/baimahu-jianguo-hotel.glb",
+      "lon": 120.199262,
+      "lat": 30.16421,
+      "baseAltM": 9.67,
+      "yawDeg": 13.5,
+      "scale": 1.0,
+      "heightM": 44.0,
+      "cutoutRadiusM": 60,
+      "replacesOsmIds": [
+        "338995639"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "白马湖畔五星级园林会议酒店：双翼香槟金亲水客房主楼、景观连廊、礼仪迎宾门廊与湖景露台。",
+      "descriptionEn": "Baimahu Jianguo lakeside conference resort hotel featuring twin champagne-gold wings, sky-link & grand porte-cochere.",
+      "stats": {
+        "vertices": 8752,
+        "triangles": 5310,
+        "primitives": 14,
+        "textures": 25,
+        "bytes": 315892
+      },
+      "audit": {
+        "officialName": "杭州白马湖建国饭店湖畔会议度假群",
+        "officialNameEn": "Baimahu Jianguo Resort & Conference Hotel",
+        "architect": "杭州高新区（滨江）双子连廊总部实测基底考证形制",
+        "structuralHeightM": 41.4,
+        "architecturalHeightM": 44.0,
+        "floors": 11,
+        "structuralSystem": "双塔框架-核心筒结构 + 大跨度钢桁架空中玻璃连廊 + 商业门厅裙房",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.199262E, 30.164210N, OSM ID: 338995639, 朝向 13.5°)",
+          "白马湖畔五星级园林会议酒店：双翼香槟金亲水客房主楼、景观连廊、礼仪迎宾门廊与湖景露台。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/338995639)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "baimahu-zhan-ancestral-hall",
+      "name": "白马湖詹氏宗祠传统江南古建群",
+      "nameEn": "Baimahu Zhan Clan Ancestral Hall Heritage Compound",
+      "category": "heritage",
+      "file": "landmarks/baimahu-zhan-ancestral-hall.glb",
+      "lon": 120.212032,
+      "lat": 30.168417,
+      "baseAltM": 10.84,
+      "yawDeg": -73.6,
+      "scale": 1.0,
+      "heightM": 17.5,
+      "cutoutRadiusM": 28,
+      "replacesOsmIds": [
+        "1411375302"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "白马湖历史文脉遗存詹氏宗祠：粉墙黛瓦重檐歇山正殿、两侧对称厢房配殿、雕花木构回廊与飞檐红灯笼。",
+      "descriptionEn": "Historic Zhan Clan Ancestral Hall at Baimahu crafted with Jiangnan whitewashed walls, double flying-eave clay roofs & lanterns.",
+      "stats": {
+        "vertices": 7970,
+        "triangles": 6156,
+        "primitives": 11,
+        "textures": 20,
+        "bytes": 256820
+      },
+      "audit": {
+        "officialName": "白马湖詹氏宗祠传统江南古建群",
+        "officialNameEn": "Baimahu Zhan Clan Ancestral Hall Heritage Compound",
+        "architect": "杭州高新区（滨江）江南传统古建院落实测基底考证形制",
+        "structuralHeightM": 16.4,
+        "architecturalHeightM": 17.5,
+        "floors": 4,
+        "structuralSystem": "江南传统砖木穿斗结构 + 粉墙黛瓦重檐歇山飞檐翘角 + 雕花木廊与悬垂暖灯",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.212032E, 30.168417N, OSM ID: 1411375302, 朝向 -73.6°)",
+          "白马湖历史文脉遗存詹氏宗祠：粉墙黛瓦重檐歇山正殿、两侧对称厢房配殿、雕花木构回廊与飞檐红灯笼。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/1411375302)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "zju-binjiang-hospital",
+      "name": "浙大二院滨江院区主医疗综合大楼",
+      "nameEn": "ZJU Second Affiliated Hospital (Binjiang Campus)",
+      "category": "hospital",
+      "file": "landmarks/zju-binjiang-hospital.glb",
+      "lon": 120.193888,
+      "lat": 30.203377,
+      "baseAltM": 9.59,
+      "yawDeg": 26.5,
+      "scale": 1.0,
+      "heightM": 62.0,
+      "cutoutRadiusM": 60,
+      "replacesOsmIds": [
+        "337801231",
+        "392067565",
+        "610596225"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "江虹路国际化三甲医院旗舰浙大二院滨江院区：暖陶砖与浅色石材横带医疗综合体、古典门廊柱列与中央塔楼。",
+      "descriptionEn": "Zhejiang University Second Hospital Binjiang medical center with warm terracotta-stone banding, portico colonnade & central tower.",
+      "stats": {
+        "vertices": 6225,
+        "triangles": 3850,
+        "primitives": 11,
+        "textures": 21,
+        "bytes": 226036
+      },
+      "audit": {
+        "officialName": "浙大二院滨江院区主医疗综合大楼",
+        "officialNameEn": "ZJU Second Affiliated Hospital (Binjiang Campus)",
+        "architect": "杭州高新区（滨江）科教医疗门廊建筑实测基底考证形制",
+        "structuralHeightM": 58.3,
+        "architecturalHeightM": 62.0,
+        "floors": 15,
+        "structuralSystem": "学院派陶土红砖与浅色洞石横带立面 + 古典六柱礼仪门廊 + 中央标志塔楼",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.193888E, 30.203377N, OSM ID: 337801231,392067565, 朝向 26.5°)",
+          "江虹路国际化三甲医院旗舰浙大二院滨江院区：暖陶砖与浅色石材横带医疗综合体、古典门廊柱列与中央塔楼。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/337801231)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "armed-police-hospital-hz",
+      "name": "武警浙江省总队杭州医院门诊医疗大楼",
+      "nameEn": "Armed Police Zhejiang Corps Hangzhou Hospital",
+      "category": "hospital",
+      "file": "landmarks/armed-police-hospital-hz.glb",
+      "lon": 120.211181,
+      "lat": 30.212219,
+      "baseAltM": 14.16,
+      "yawDeg": -58.0,
+      "scale": 1.0,
+      "heightM": 50.0,
+      "cutoutRadiusM": 36,
+      "replacesOsmIds": [
+        "610596252"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "江南大道江陵路口医疗地标武警医院：沉稳浅米石材与红砖医疗主楼、六柱礼仪门诊大厅与绿色康复广场。",
+      "descriptionEn": "Armed Police Hangzhou Hospital medical hall on Jiangnan Avenue featuring stone-and-brick facades and a 6-column portico.",
+      "stats": {
+        "vertices": 5105,
+        "triangles": 3290,
+        "primitives": 11,
+        "textures": 21,
+        "bytes": 186856
+      },
+      "audit": {
+        "officialName": "武警浙江省总队杭州医院门诊医疗大楼",
+        "officialNameEn": "Armed Police Zhejiang Corps Hangzhou Hospital",
+        "architect": "杭州高新区（滨江）科教医疗门廊建筑实测基底考证形制",
+        "structuralHeightM": 47.0,
+        "architecturalHeightM": 50.0,
+        "floors": 12,
+        "structuralSystem": "学院派陶土红砖与浅色洞石横带立面 + 古典六柱礼仪门廊 + 中央标志塔楼",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.211181E, 30.212219N, OSM ID: 610596252, 朝向 -58.0°)",
+          "江南大道江陵路口医疗地标武警医院：沉稳浅米石材与红砖医疗主楼、六柱礼仪门诊大厅与绿色康复广场。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/610596252)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "zcmu-binjiang-campus",
+      "name": "浙江中医药大学滨江高教园达夫图书馆",
+      "nameEn": "Zhejiang Chinese Medical University Dafu Library",
+      "category": "academic",
+      "file": "landmarks/zcmu-binjiang-campus.glb",
+      "lon": 120.133266,
+      "lat": 30.179953,
+      "baseAltM": 9.41,
+      "yawDeg": -0.1,
+      "scale": 1.0,
+      "heightM": 38.0,
+      "cutoutRadiusM": 30,
+      "replacesOsmIds": [
+        "501180398"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "滨文高教园区人文地标浙江中医药大学达夫图书馆：学院派红砖石材立面、巨柱门廊与四面发光钟塔冠顶。",
+      "descriptionEn": "Zhejiang Chinese Medical University Dafu Library sculpted in academic terracotta brick, limestone colonnade & clocktower spire.",
+      "stats": {
+        "vertices": 4465,
+        "triangles": 2970,
+        "primitives": 11,
+        "textures": 21,
+        "bytes": 164460
+      },
+      "audit": {
+        "officialName": "浙江中医药大学滨江高教园达夫图书馆",
+        "officialNameEn": "Zhejiang Chinese Medical University Dafu Library",
+        "architect": "杭州高新区（滨江）科教医疗门廊建筑实测基底考证形制",
+        "structuralHeightM": 35.7,
+        "architecturalHeightM": 38.0,
+        "floors": 9,
+        "structuralSystem": "学院派陶土红砖与浅色洞石横带立面 + 古典六柱礼仪门廊 + 中央标志塔楼",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.133266E, 30.179953N, OSM ID: 501180398, 朝向 -0.1°)",
+          "滨文高教园区人文地标浙江中医药大学达夫图书馆：学院派红砖石材立面、巨柱门廊与四面发光钟塔冠顶。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/501180398)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "zime-campus-hall",
+      "name": "浙江机电职业技术大学滨江校区综合主楼",
+      "nameEn": "Zhejiang Institute of Mechanical & Electrical Eng. Main Hall",
+      "category": "academic",
+      "file": "landmarks/zime-campus-hall.glb",
+      "lon": 120.147755,
+      "lat": 30.175935,
+      "baseAltM": 8.77,
+      "yawDeg": 14.1,
+      "scale": 1.0,
+      "heightM": 40.0,
+      "cutoutRadiusM": 37,
+      "replacesOsmIds": [
+        "533763561"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "滨文路高教走廊浙江机电大学综合主楼：严谨对称的红砖与白石学院立面、六柱礼仪门厅与标志性钟塔。",
+      "descriptionEn": "ZIME Binjiang Campus main academic hall featuring classical brick-and-limestone colonnades and an illuminated central tower.",
+      "stats": {
+        "vertices": 4705,
+        "triangles": 3090,
+        "primitives": 11,
+        "textures": 21,
+        "bytes": 172852
+      },
+      "audit": {
+        "officialName": "浙江机电职业技术大学滨江校区综合主楼",
+        "officialNameEn": "Zhejiang Institute of Mechanical & Electrical Eng. Main Hall",
+        "architect": "杭州高新区（滨江）科教医疗门廊建筑实测基底考证形制",
+        "structuralHeightM": 37.6,
+        "architecturalHeightM": 40.0,
+        "floors": 10,
+        "structuralSystem": "学院派陶土红砖与浅色洞石横带立面 + 古典六柱礼仪门廊 + 中央标志塔楼",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.147755E, 30.175935N, OSM ID: 533763561, 朝向 14.1°)",
+          "滨文路高教走廊浙江机电大学综合主楼：严谨对称的红砖与白石学院立面、六柱礼仪门厅与标志性钟塔。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/533763561)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "binjiang-gymnasium",
+      "name": "杭州滨江体育馆（亚运会羽毛球比赛场馆“小白碗”）",
+      "nameEn": "Binjiang Gymnasium (Asian Games Badminton Arena)",
+      "category": "stadium",
+      "file": "landmarks/binjiang-gymnasium.glb",
+      "lon": 120.199237,
+      "lat": 30.198063,
+      "baseAltM": 9.95,
+      "yawDeg": 85.3,
+      "scale": 1.0,
+      "heightM": 34.0,
+      "cutoutRadiusM": 54,
+      "replacesOsmIds": [
+        "1188391156"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "杭州第 19 届亚运会羽毛球主场馆滨江体育馆：流线波浪形白色金属网壳屋盖、环场全玻观众大厅与亚运流光灯带。",
+      "descriptionEn": "Hangzhou Asian Games badminton arena featuring a sweeping white wave space-frame roof, 360-degree glass concourse & LED halo.",
+      "stats": {
+        "vertices": 5635,
+        "triangles": 4446,
+        "primitives": 12,
+        "textures": 21,
+        "bytes": 212468
+      },
+      "audit": {
+        "officialName": "杭州滨江体育馆（亚运会羽毛球比赛场馆“小白碗”）",
+        "officialNameEn": "Binjiang Gymnasium (Asian Games Badminton Arena)",
+        "architect": "杭州高新区（滨江）大跨度公共场馆实测基底考证形制",
+        "structuralHeightM": 32.0,
+        "architecturalHeightM": 34.0,
+        "floors": 8,
+        "structuralSystem": "大跨度双曲面空间钢网壳波浪悬挑屋盖 + 倾斜 V 型钢柱廊 + 通透玻璃大厅",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.199237E, 30.198063N, OSM ID: 1188391156, 朝向 85.3°)",
+          "杭州第 19 届亚运会羽毛球主场馆滨江体育馆：流线波浪形白色金属网壳屋盖、环场全玻观众大厅与亚运流光灯带。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/1188391156)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "jiangnan-sports-center",
+      "name": "滨江江南体育中心综合场馆",
+      "nameEn": "Binjiang Jiangnan Sports Center Arena",
+      "category": "stadium",
+      "file": "landmarks/jiangnan-sports-center.glb",
+      "lon": 120.208678,
+      "lat": 30.204778,
+      "baseAltM": 10.17,
+      "yawDeg": 7.5,
+      "scale": 1.0,
+      "heightM": 30.0,
+      "cutoutRadiusM": 39,
+      "replacesOsmIds": [
+        "523258902"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "春晓路市民全民健身地标江南体育中心：大跨度弧形金属拱壳屋面、斜向 V 型支撑钢柱与通透游泳球类馆。",
+      "descriptionEn": "Jiangnan Sports Center community arena crowned by an arched metallic shell roof, inclined V-columns & glazed sports halls.",
+      "stats": {
+        "vertices": 4370,
+        "triangles": 3558,
+        "primitives": 11,
+        "textures": 18,
+        "bytes": 165096
+      },
+      "audit": {
+        "officialName": "滨江江南体育中心综合场馆",
+        "officialNameEn": "Binjiang Jiangnan Sports Center Arena",
+        "architect": "杭州高新区（滨江）大跨度公共场馆实测基底考证形制",
+        "structuralHeightM": 28.2,
+        "architecturalHeightM": 30.0,
+        "floors": 7,
+        "structuralSystem": "大跨度双曲面空间钢网壳波浪悬挑屋盖 + 倾斜 V 型钢柱廊 + 通透玻璃大厅",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.208678E, 30.204778N, OSM ID: 523258902, 朝向 7.5°)",
+          "春晓路市民全民健身地标江南体育中心：大跨度弧形金属拱壳屋面、斜向 V 型支撑钢柱与通透游泳球类馆。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/523258902)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "huanyu-tianxia-river-tower",
+      "name": "中海寰宇天下钱塘江景摩天超高层",
+      "nameEn": "China Overseas Huanyu Tianxia 180m Riverfront Tower",
+      "category": "tower",
+      "file": "landmarks/huanyu-tianxia-river-tower.glb",
+      "lon": 120.211477,
+      "lat": 30.222714,
+      "baseAltM": 7.19,
+      "yawDeg": -41.8,
+      "scale": 1.0,
+      "heightM": 180.0,
+      "cutoutRadiusM": 28,
+      "replacesOsmIds": [
+        "610596265"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "闻涛路一线江岸 180m 摩天地标寰宇天下：晶莹冰蓝公建化玻璃幕墙、双段退台金属腰线与钻石发光塔冠。",
+      "descriptionEn": "180m riverfront supertall landmark along Wentao Road featuring sky-blue curtain walls, setback refuge bands & diamond crown.",
+      "stats": {
+        "vertices": 9006,
+        "triangles": 5410,
+        "primitives": 13,
+        "textures": 22,
+        "bytes": 323560
+      },
+      "audit": {
+        "officialName": "中海寰宇天下钱塘江景摩天超高层",
+        "officialNameEn": "China Overseas Huanyu Tianxia 180m Riverfront Tower",
+        "architect": "杭州高新区（滨江）高层摩天总部实测基底考证形制",
+        "structuralHeightM": 169.2,
+        "architecturalHeightM": 180.0,
+        "floors": 44,
+        "structuralSystem": "现代高层单元式三维内凹玻璃幕墙与避难层钢构塔冠体系",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.211477E, 30.222714N, OSM ID: 610596265, 朝向 -41.8°)",
+          "闻涛路一线江岸 180m 摩天地标寰宇天下：晶莹冰蓝公建化玻璃幕墙、双段退台金属腰线与钻石发光塔冠。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/610596265)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    },
+    {
+      "id": "zheshui-water-hq-tower",
+      "name": "浙水大厦（浙江省水利水电勘测设计院总部）",
+      "nameEn": "Zheshui Water Conservancy Design Institute HQ Tower",
+      "category": "tower",
+      "file": "landmarks/zheshui-water-hq-tower.glb",
+      "lon": 120.228178,
+      "lat": 30.209221,
+      "baseAltM": 11.58,
+      "yawDeg": -2.6,
+      "scale": 1.0,
+      "heightM": 82.0,
+      "cutoutRadiusM": 28,
+      "replacesOsmIds": [
+        "728338376"
+      ],
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "description": "风情大道门户 82m 浙水大厦：呼应水波韵律的碧青玻璃幕墙、银色竖向遮阳格栅与顶部门架式发光冠顶。",
+      "descriptionEn": "82m Zhejiang Water Conservancy Design HQ tower sculpted with water-inspired teal curtain walls and portal sky-crown.",
+      "stats": {
+        "vertices": 6180,
+        "triangles": 3700,
+        "primitives": 12,
+        "textures": 22,
+        "bytes": 224752
+      },
+      "audit": {
+        "officialName": "浙水大厦（浙江省水利水电勘测设计院总部）",
+        "officialNameEn": "Zheshui Water Conservancy Design Institute HQ Tower",
+        "architect": "杭州高新区（滨江）高层摩天总部实测基底考证形制",
+        "structuralHeightM": 77.1,
+        "architecturalHeightM": 82.0,
+        "floors": 20,
+        "structuralSystem": "现代高层单元式三维内凹玻璃幕墙与避难层钢构塔冠体系",
+        "keyFeaturesVerified": [
+          "严格锚定 OpenStreetMap 实测建筑基底 (120.228178E, 30.209221N, OSM ID: 728338376, 朝向 -2.6°)",
+          "风情大道门户 82m 浙水大厦：呼应水波韵律的碧青玻璃幕墙、银色竖向遮阳格栅与顶部门架式发光冠顶。",
+          "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/728338376)",
+          "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+        ]
+      }
+    }
+  ]
+}

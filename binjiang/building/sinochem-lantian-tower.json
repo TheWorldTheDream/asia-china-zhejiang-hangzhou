@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330108-sinochem-lantian-tower",
+  "slug": "sinochem-lantian-tower",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/binjiang",
+  "adcode": "330108",
+  "name": "中化蓝天集团总部大厦",
+  "nameEn": "Sinochem Lantian Headquarters Tower",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.209607,
+    "lat": 30.211205,
+    "baseAltM": 13.04,
+    "yawDeg": 31.1,
+    "cutoutRadiusM": 28,
+    "replacesOsmIds": [
+      "541904453",
+      "626568419"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "中化蓝天集团总部大厦",
+    "officialNameEn": "Sinochem Lantian Headquarters Tower",
+    "architect": "杭州高新区（滨江）高层摩天总部实测基底考证形制",
+    "structuralHeightM": 92.1,
+    "architecturalHeightM": 98.0,
+    "floors": 24,
+    "structuralSystem": "现代高层单元式三维内凹玻璃幕墙与避难层钢构塔冠体系",
+    "keyFeaturesVerified": [
+      "严格锚定 OpenStreetMap 实测建筑基底 (120.209607E, 30.211205N, OSM ID: 541904453,626568419, 朝向 31.1°)",
+      "江南大道与江陵路交汇处 98m 中化大厦：典雅暖金石材与蓝金玻璃复合幕墙、退台塔冠与礼仪门廊。",
+      "全立面采用 0.46m 真三维内凹窗框、金属窗梃、花岗岩台阶基座与共享 4 通道 PBR 材质库"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓 LED 光带 + 幕墙内透光感 + 首层礼仪门廊与行道灯暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap 杭州市滨江区实测建筑矢量档案 (way/541904453)",
+      "Copernicus GLO-30 DEM 与 ESA WorldCover 10m 裸地高程采样校准"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/sinochem-lantian-tower.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/binjiang/landmarks/sinochem-lantian-tower.glb",
+    "sha256": "4c7921c76ee7d83afb668daa8c3b5af66759b7ab6f2b5421b974630ebd5ad3da",
+    "bytes": 260700,
+    "vertices": 7166,
+    "triangles": 4490,
+    "primitives": 14,
+    "materialSlots": [
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_granite_paving_plaza",
+      "mat_facade_retail_podium",
+      "mat_glass_curtain_gold",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_steel_structural_dark",
+      "mat_wood_timber_traditional",
+      "foliage_camphor_canopy",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary",
+      "palace_luminaire_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_binjiang_landmarks.py (v5 WebGPU-LoD3-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}

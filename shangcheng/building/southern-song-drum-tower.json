@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330102-southern-song-drum-tower",
+  "slug": "southern-song-drum-tower",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/shangcheng",
+  "adcode": "330102",
+  "name": "南宋御街鼓楼城门与清河坊牌坊古街",
+  "nameEn": "Southern Song Imperial Street Drum Tower Gate & Qinghefang Paifang",
+  "category": "heritage",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.166731,
+    "lat": 30.240341,
+    "baseAltM": 18.71,
+    "yawDeg": 12.0,
+    "cutoutRadiusM": 54.0,
+    "replacesOsmIds": [
+      "450603874",
+      "450603875"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "杭州鼓楼（朝天门）与清河坊南宋御街历史街区入口",
+    "officialNameEn": "Hangzhou Drum Tower (Chaotian Gate) & Qinghefang Imperial Street",
+    "architect": "南宋临安城朝天门城楼传统营造形制复原",
+    "structuralHeightM": 28.0,
+    "architecturalHeightM": 29.5,
+    "floors": 3,
+    "structuralSystem": "11.2m 高条石砌筑贯通半圆拱券城台（含城垛与登城马道台阶）+ 二层重檐歇山顶传统木构城楼 + 四柱三间三楼冲天式牌坊",
+    "keyFeaturesVerified": [
+      "底部 46m×20m 城墙中央开辟 9.2m 宽真实镂空贯通半圆石拱券城门洞，青石板御道穿门而过",
+      "城台四周设完整雉堞垛口与双侧登城石阶，台上耸立重檐歇山顶朱柱木构鼓楼、报时大鼓与飞檐宫灯",
+      "北侧御街广场配套四柱三间三楼飞檐雕花牌坊及两侧粉墙黛瓦传统老字号街铺"
+    ],
+    "nightLighting": {
+      "signature": "城门石券金色洗拱灯 + 重檐城楼与清河坊牌坊翼角红金宫灯 + 古街木窗暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap 杭州鼓楼与望仙阁实测基底 (way/450603874, way/450603875)"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/southern-song-drum-tower.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/southern-song-drum-tower.glb",
+    "sha256": "76d686689a6a01e2863d28bd79c86445f3ef878e69fa4fa42e2780e0e491cd06",
+    "bytes": 550164,
+    "vertices": 12596,
+    "triangles": 10768,
+    "primitives": 13,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_facade_retail_podium",
+      "mat_facade_jiangnan_whitewall",
+      "mat_metal_champagne_bronze",
+      "mat_roof_clay_tile_jiangnan",
+      "mat_foliage_canopy_lush",
+      "hero_structural_dark_steel",
+      "hero_vermilion_timber",
+      "hero_carved_ebony_wood",
+      "mat_led_accent_secondary",
+      "palace_lantern_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}

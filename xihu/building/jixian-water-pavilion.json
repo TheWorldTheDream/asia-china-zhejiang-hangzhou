@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330106-jixian-water-pavilion",
+  "slug": "jixian-water-pavilion",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/xihu",
+  "adcode": "330106",
+  "name": "西湖集贤亭",
+  "nameEn": "Jixian Over-Water Pavilion at Hubin West Lake",
+  "category": "heritage",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.15502,
+    "lat": 30.251336,
+    "baseAltM": 4.15,
+    "yawDeg": 12.0,
+    "cutoutRadiusM": 38.0,
+    "replacesOsmIds": [
+      "979195293",
+      "979195294"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "西湖集贤亭",
+    "officialNameEn": "Jixian Over-Water Pavilion at Hubin West Lake",
+    "architect": "清代亭湾骑射旧址 · 宋式重檐六角攒尖临水亭榭考证",
+    "structuralHeightM": 13.6,
+    "architecturalHeightM": 14.5,
+    "floors": 3,
+    "structuralSystem": "湖滨一公园伸入西湖镜面的折线石栈与水中六角石筑平台，其上矗立宋韵重檐六角攒尖飞檐木亭、18 根内外檐柱、美人靠坐槛与 12 盏映水暖金宫灯。",
+    "keyFeaturesVerified": [
+      "湖滨一公园伸入西湖镜面的折线石栈与水中六角石筑平台，其上矗立宋韵重檐六角攒尖飞檐木亭、18 根内外檐柱、美人靠坐槛与 12 盏映水暖金宫灯。",
+      "WGS84 实测地理锚定 (120.155020E, 30.251336N, baseAltM=4.15m) 与四模式夜景泛光材质体系"
+    ],
+    "nightLighting": {
+      "signature": "古建飞檐暖金宫灯与洗墙泛光 / 现代场馆与总部天际轮廓 LED 及内透幕墙",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap & Copernicus DEM Verified Coordinates (120.155020E, 30.251336N)",
+      "清代亭湾骑射旧址 · 宋式重檐六角攒尖临水亭榭考证"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/jixian-water-pavilion.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/xihu/landmarks/jixian-water-pavilion.glb",
+    "sha256": "3d6269e500942ffc5c447f662e81ee0d116375588c87cb4aa149f12e65821c1d",
+    "bytes": 420448,
+    "vertices": 9068,
+    "triangles": 9954,
+    "primitives": 9,
+    "materialSlots": [
+      "mat_facade_office_stone",
+      "mat_granite_paving_plaza",
+      "mat_metal_champagne_bronze",
+      "mat_steel_structural_dark",
+      "mat_roof_clay_tile_jiangnan",
+      "mat_wood_timber_traditional",
+      "foliage_camphor_canopy",
+      "mat_led_accent_secondary",
+      "palace_luminaire_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}

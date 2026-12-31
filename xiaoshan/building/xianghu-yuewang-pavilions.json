@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330109-xianghu-yuewang-pavilions",
+  "slug": "xianghu-yuewang-pavilions",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
+  "adcode": "330109",
+  "name": "南宋官窑艺术馆 · 湘湖宋韵飞檐阁群",
+  "nameEn": "Southern Song Imperial Kiln Museum & Xianghu Pavilions",
+  "category": "heritage",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.245323,
+    "lat": 30.143511,
+    "baseAltM": 7.1,
+    "yawDeg": -7.5,
+    "cutoutRadiusM": 64,
+    "replacesOsmIds": [
+      "1110789830"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "湘湖南宋官窑艺术馆与越王城山麓宋韵文化阁群",
+    "officialNameEn": "Xianghu Southern Song Imperial Kiln Art Museum & Heritage Compound",
+    "architect": "江南宋韵白墙黛瓦重檐歇山传统院落形制",
+    "structuralHeightM": 24.5,
+    "architecturalHeightM": 26.0,
+    "floors": 2,
+    "structuralSystem": "传统江南举折凹曲重檐歇山青瓦木构屋顶 + 白墙木格窗主阁 + 东西对称厢房合院",
+    "keyFeaturesVerified": [
+      "锚定 OSM Way 1110789830 (南宋官窑艺术馆) 湘湖东南麓实测院落坐标与地形基座",
+      "主楼采用宋代举折曲线二重檐小青瓦屋面、四隅起翘暗木戗脊、正脊鎏金吻兽与木构外廊柱",
+      "东西两侧对称布置白墙黛瓦江南配殿，全部翼角下悬挂暖黄发光宫灯，与湘湖山水浑然一体"
+    ],
+    "nightLighting": {
+      "signature": "重檐翼角悬垂宫灯暖金光晕 + 木格花窗柔和内透 + 院落石阶庭院灯",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "palace_luminaire_warm"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap Way 1110789830 (湘湖南宋官窑艺术馆实测坐标)",
+      "湘湖国家旅游度假区宋韵文化建筑营造规范"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/xianghu-yuewang-pavilions.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/xianghu-yuewang-pavilions.glb",
+    "sha256": "b5ea720f1867cac56dcabe505646a54297b9a3740562e5bffe6ea434c2961fcd",
+    "bytes": 371144,
+    "vertices": 8690,
+    "triangles": 6516,
+    "primitives": 11,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_granite_paving_plaza",
+      "mat_facade_jiangnan_whitewall",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_steel_structural_dark",
+      "mat_roof_clay_tile_jiangnan",
+      "mat_wood_timber_traditional",
+      "foliage_camphor_canopy",
+      "palace_luminaire_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}

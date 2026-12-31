@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330106-world-trade-center-zhejiang",
+  "slug": "world-trade-center-zhejiang",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/xihu",
+  "adcode": "330106",
+  "name": "浙江世界贸易中心与世贸国际广场",
+  "nameEn": "World Trade Center Zhejiang Complex",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.135842,
+    "lat": 30.268783,
+    "baseAltM": 13.92,
+    "yawDeg": 53.6,
+    "cutoutRadiusM": 65.0,
+    "replacesOsmIds": [
+      "28756030"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "浙江世界贸易中心与世贸国际广场",
+    "officialNameEn": "World Trade Center Zhejiang Complex",
+    "architect": "现代城市地标与公共建筑考证形制",
+    "structuralHeightM": 96.0,
+    "architecturalHeightM": 96.0,
+    "floors": 24,
+    "structuralSystem": "三维内凹窗框幕墙 + 实体竖向格栅/飞檐构件 + 街道级台阶门廊体系",
+    "keyFeaturesVerified": [
+      "基于 OpenStreetMap 实测轮廓 (way/28756030, 223m×72m, 朝向 53.6°) 精雕 浙江世界贸易中心与世贸国际广场 三维内凹立面、屋顶构件与街道门廊景观。",
+      "绑定全局共享 4 通道 PBR 材质库并具备昼夜四模式动态夜景灯效"
+    ],
+    "nightLighting": {
+      "signature": "建筑天际线冠部轮廓灯 + 幕墙内透光感 + 首层门廊暖光照明",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "OpenStreetMap WGS84 实测建筑轮廓与坐标 (120.13584E, 30.26878N)"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/world-trade-center-zhejiang.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/xihu/landmarks/world-trade-center-zhejiang.glb",
+    "sha256": "b649226af8d0b61b8d840137597e109e74ca55106aee126dd5e28e40a68a8e05",
+    "bytes": 436860,
+    "vertices": 10752,
+    "triangles": 6310,
+    "primitives": 13,
+    "materialSlots": [
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_granite_paving_plaza",
+      "mat_facade_retail_podium",
+      "mat_glass_curtain_sky",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_steel_structural_dark",
+      "mat_wood_timber_traditional",
+      "foliage_camphor_canopy",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary",
+      "palace_luminaire_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_xihu_landmarks.py (LoD3 OSM-Calibrated)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:17:54Z"
+  }
+}
