@@ -30,6 +30,6 @@
 - [`hangzhou-mixc-one.json`](./hangzhou-mixc-one.json) — **杭州萧山万象汇**（56.0m · 4,262 tris · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)`）
 - [`xiaoshan-grand-theatre.json`](./xiaoshan-grand-theatre.json) — **萧山大剧院与文化中心艺术馆群**（38.0m · 4,366 tris · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)`）
 - [`xianghu-yuewang-pavilions.json`](./xianghu-yuewang-pavilions.json) — **南宋官窑艺术馆 · 湘湖宋韵飞檐阁群**（26.0m · 6,516 tris · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)`）
-- [`batch-lod2-buildings.json`](./batch-lod2-buildings.json) — 本区块 2,096 栋 OSM+DSM 批量三维化建筑溯源档案
+- [`batch-lod2-buildings.json`](./batch-lod2-buildings.json) — 本区块 1,976 栋 OSM+DSM 批量三维化建筑溯源档案
 
 全局规范详见仓库 [`docs/BUILDING_PROVENANCE.md`](../../../../../../docs/BUILDING_PROVENANCE.md)。

@@ -4,10 +4,10 @@
   "adcode": "330102",
   "name": "杭州市上城区（钱江新城 · 湖滨吴山 · 杭州东站）",
   "nameEn": "Shangcheng District, Hangzhou (Qianjiang New City CBD · Hubin & Wushan · East Railway Hub)",
-  "updatedAt": "2026-12-31T14:17:54Z",
+  "updatedAt": "2026-12-31T14:39:05Z",
   "summary": {
-    "heroLandmarksCount": 72,
-    "batchBuildingsCount": 6541
+    "heroLandmarksCount": 84,
+    "batchBuildingsCount": 6350
   },
   "landmarks": [
     {
@@ -30,7 +30,7 @@
       ],
       "recordFile": "building/hangzhou-citizen-center.json",
       "glbFile": "landmarks/hangzhou-citizen-center.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-hangzhou-golden-globe",
@@ -52,7 +52,7 @@
       ],
       "recordFile": "building/hangzhou-golden-globe.json",
       "glbFile": "landmarks/hangzhou-golden-globe.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-hangzhou-grand-theatre",
@@ -74,7 +74,7 @@
       ],
       "recordFile": "building/hangzhou-grand-theatre.json",
       "glbFile": "landmarks/hangzhou-grand-theatre.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-raffles-city-twins",
@@ -96,7 +96,7 @@
       ],
       "recordFile": "building/raffles-city-twins.json",
       "glbFile": "landmarks/raffles-city-twins.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-city-balcony-qiantang",
@@ -118,7 +118,7 @@
       ],
       "recordFile": "building/city-balcony-qiantang.json",
       "glbFile": "landmarks/city-balcony-qiantang.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-hangzhou-east-station",
@@ -140,7 +140,7 @@
       ],
       "recordFile": "building/hangzhou-east-station.json",
       "glbFile": "landmarks/hangzhou-east-station.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-chenghuang-pavilion",
@@ -162,7 +162,7 @@
       ],
       "recordFile": "building/chenghuang-pavilion.json",
       "glbFile": "landmarks/chenghuang-pavilion.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-pengbu-new-bridge",
@@ -184,20 +184,20 @@
       ],
       "recordFile": "building/pengbu-new-bridge.json",
       "glbFile": "landmarks/pengbu-new-bridge.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-hangzhou-mixc-complex",
       "slug": "hangzhou-mixc-complex",
       "tier": "LoD3-Hero",
-      "name": "杭州华润万象城与悦府超高层综合体",
-      "nameEn": "Hangzhou MixC Flagship Mall & Yuefu Supertall Complex",
+      "name": "杭州华润万象城 · 华润大厦与悦府超高层群",
+      "nameEn": "Hangzhou MixC Mall, China Resources Towers & Parklane Residences",
       "lon": 120.210922,
-      "lat": 30.25455,
+      "lat": 30.25485,
       "heightM": 222.0,
-      "triangles": 11204,
-      "bytes": 709444,
-      "sha256": "92fa0dddf4a0544f32bc699736975d476eac8a13e4347f25a69563f29cb02e86",
+      "triangles": 11570,
+      "bytes": 704168,
+      "sha256": "da807744b9d303f8e780ad43127e7c770a2eb8acc781cfe78006d3498d1b6819",
       "nightModes": [
         "daily",
         "asian_games",
@@ -206,7 +206,7 @@
       ],
       "recordFile": "building/hangzhou-mixc-complex.json",
       "glbFile": "landmarks/hangzhou-mixc-complex.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-ffc-fortune-twins",
@@ -228,7 +228,7 @@
       ],
       "recordFile": "building/ffc-fortune-twins.json",
       "glbFile": "landmarks/ffc-fortune-twins.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-hubin-in77-pavilion",
@@ -250,7 +250,7 @@
       ],
       "recordFile": "building/hubin-in77-pavilion.json",
       "glbFile": "landmarks/hubin-in77-pavilion.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-southern-song-drum-tower",
@@ -272,7 +272,271 @@
       ],
       "recordFile": "building/southern-song-drum-tower.json",
       "glbFile": "landmarks/southern-song-drum-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330102-pingan-finance-yuefang",
+      "slug": "pingan-finance-yuefang",
+      "tier": "LoD3-Hero",
+      "name": "杭州平安金融中心与悦坊四塔综合体",
+      "nameEn": "Hangzhou Ping An Finance Center & Yuefang Quad-Tower Complex",
+      "lon": 120.20795,
+      "lat": 30.2538,
+      "heightM": 162.0,
+      "triangles": 6596,
+      "bytes": 464868,
+      "sha256": "4df8c121fb3d1d997aab4bd0523459b78e2a2603405dd9e650ffc3755248cec0",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/pingan-finance-yuefang.json",
+      "glbFile": "landmarks/pingan-finance-yuefang.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330102-xizi-united-qingchun-plaza",
+      "slug": "xizi-united-qingchun-plaza",
+      "tier": "LoD3-Hero",
+      "name": "西子国际中心与庆春银泰双塔综合体",
+      "nameEn": "Xizi International Center & Qingchun Plaza Twin Towers",
+      "lon": 120.20725,
+      "lat": 30.25675,
+      "heightM": 182.0,
+      "triangles": 7510,
+      "bytes": 529304,
+      "sha256": "9e9f7628433593fc3356d48cea1f5fa105be875039284fd2e0d43c2742dc0abd",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/xizi-united-qingchun-plaza.json",
+      "glbFile": "landmarks/xizi-united-qingchun-plaza.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330102-qianjiang-times-square",
+      "slug": "qianjiang-times-square",
+      "tier": "LoD3-Hero",
+      "name": "钱江国际时代广场（黑金弧面三塔群）",
+      "nameEn": "Qianjiang International Times Square (3 Curved Obsidian-Gold Towers)",
+      "lon": 120.21465,
+      "lat": 30.25245,
+      "heightM": 198.0,
+      "triangles": 6350,
+      "bytes": 266380,
+      "sha256": "d90190d3febe6bfa7faabcac1b21d7956b7e5a35e329a6974f7f89fba03e471c",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/qianjiang-times-square.json",
+      "glbFile": "landmarks/qianjiang-times-square.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330102-zunbao-jinzun-yinzun",
+      "slug": "zunbao-jinzun-yinzun",
+      "tier": "LoD3-Hero",
+      "name": "尊宝大厦（金尊 · 银尊 260m 双子钻石尖塔）",
+      "nameEn": "Zunbao Mansion (Jinzun & Yinzun 260m Diamond-Spire Twin Towers)",
+      "lon": 120.21339,
+      "lat": 30.24853,
+      "heightM": 260.0,
+      "triangles": 2290,
+      "bytes": 146628,
+      "sha256": "76cdb7eb20a3b4fb24495794068ef2182de7daaadb6b6c2ace2c99effc95f759",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/zunbao-jinzun-yinzun.json",
+      "glbFile": "landmarks/zunbao-jinzun-yinzun.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330102-gt-land-jumeirah-portal",
+      "slug": "gt-land-jumeirah-portal",
+      "tier": "LoD3-Hero",
+      "name": "高德置地广场 · 杭州卓美亚酒店（门式超塔）",
+      "nameEn": "GT Land Plaza & Jumeirah Hangzhou (Sky-Portal Supertall)",
+      "lon": 120.20823,
+      "lat": 30.24851,
+      "heightM": 200.0,
+      "triangles": 4072,
+      "bytes": 287356,
+      "sha256": "1d1a8c476f81729315e5f53eda7f72b2e1ebe7f78a093ba87e495ad1ad91b45a",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/gt-land-jumeirah-portal.json",
+      "glbFile": "landmarks/gt-land-jumeirah-portal.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330102-boc-communications-tower",
+      "slug": "boc-communications-tower",
+      "tier": "LoD3-Hero",
+      "name": "交通银行浙江省分行金融大厦",
+      "nameEn": "Bank of Communications Zhejiang Financial Tower",
+      "lon": 120.21154,
+      "lat": 30.25112,
+      "heightM": 180.0,
+      "triangles": 5204,
+      "bytes": 360612,
+      "sha256": "e0d45e349db28952ca418cd7e911d7eca1a45f22479d443cf8f49fb674cfaf1c",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/boc-communications-tower.json",
+      "glbFile": "landmarks/boc-communications-tower.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330102-dikai-ginza-supertall",
+      "slug": "dikai-ginza-supertall",
+      "tier": "LoD3-Hero",
+      "name": "迪凯银座（210m 金融超塔）",
+      "nameEn": "Dikai Ginza Financial Supertall (210m)",
+      "lon": 120.21055,
+      "lat": 30.24975,
+      "heightM": 210.0,
+      "triangles": 5260,
+      "bytes": 379620,
+      "sha256": "26b701fc29e17228b9b891711f501e7aeb70b9599cf977e73f117625a16155a7",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/dikai-ginza-supertall.json",
+      "glbFile": "landmarks/dikai-ginza-supertall.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330102-wanyin-international-twins",
+      "slug": "wanyin-international-twins",
+      "tier": "LoD3-Hero",
+      "name": "万银国际大厦双子塔",
+      "nameEn": "Wanyin International Twin Office Towers",
+      "lon": 120.2133,
+      "lat": 30.25285,
+      "heightM": 138.0,
+      "triangles": 6230,
+      "bytes": 432036,
+      "sha256": "1a39eead0f9b2c77e3c24de62096d03f038c461889db4589c26053298c917e60",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/wanyin-international-twins.json",
+      "glbFile": "landmarks/wanyin-international-twins.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330102-abc-zhejiang-headquarters",
+      "slug": "abc-zhejiang-headquarters",
+      "tier": "LoD3-Hero",
+      "name": "中国农业银行浙江省分行总部大楼",
+      "nameEn": "Agricultural Bank of China Zhejiang Headquarters",
+      "lon": 120.21535,
+      "lat": 30.25355,
+      "heightM": 148.0,
+      "triangles": 4940,
+      "bytes": 353740,
+      "sha256": "399b71562c4bea876213f1b2fea41a8ba70a92b418ae5931c456f90eafddf1f5",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/abc-zhejiang-headquarters.json",
+      "glbFile": "landmarks/abc-zhejiang-headquarters.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330102-xincheng-intl-residences",
+      "slug": "xincheng-intl-residences",
+      "tier": "LoD3-Hero",
+      "name": "新城国际花园高层景观建筑群（万象城北翼）",
+      "nameEn": "Xincheng International Park Towers (MixC North)",
+      "lon": 120.21275,
+      "lat": 30.25795,
+      "heightM": 108.0,
+      "triangles": 6793,
+      "bytes": 484172,
+      "sha256": "6f5a5ca0495498ad8b09c8695332282080cba79bd450a9eb9c7f653373130154",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/xincheng-intl-residences.json",
+      "glbFile": "landmarks/xincheng-intl-residences.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330102-dongfang-runyuan-marina",
+      "slug": "dongfang-runyuan-marina",
+      "tier": "LoD3-Hero",
+      "name": "东方润园望江超高层尊邸群（万象城东翼）",
+      "nameEn": "Oriental Runyuan Riverfront Luxury Towers (MixC East)",
+      "lon": 120.21635,
+      "lat": 30.25625,
+      "heightM": 158.0,
+      "triangles": 6950,
+      "bytes": 488324,
+      "sha256": "46178ed5002aa92485e04230d756399e7bcd980e01f3f6872d460f5a365d6437",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/dongfang-runyuan-marina.json",
+      "glbFile": "landmarks/dongfang-runyuan-marina.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330102-citizen-service-hall-l",
+      "slug": "citizen-service-hall-l",
+      "tier": "LoD3-Hero",
+      "name": "杭州市民之家（市民中心L座弧顶政务馆）",
+      "nameEn": "Hangzhou Citizen Home Civic Hall (Block L)",
+      "lon": 120.20674,
+      "lat": 30.24939,
+      "heightM": 34.0,
+      "triangles": 3598,
+      "bytes": 201240,
+      "sha256": "c28d4f2f985d8ece4e27954fa7f4f1b5fb142f3a99838e14ee9b06c5d5f977dd",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/citizen-service-hall-l.json",
+      "glbFile": "landmarks/citizen-service-hall-l.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-hangzhou-lvfa-center",
@@ -294,7 +558,7 @@
       ],
       "recordFile": "building/hangzhou-lvfa-center.json",
       "glbFile": "landmarks/hangzhou-lvfa-center.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-udc-times-plaza",
@@ -316,7 +580,7 @@
       ],
       "recordFile": "building/udc-times-plaza.json",
       "glbFile": "landmarks/udc-times-plaza.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-songdu-tower",
@@ -338,7 +602,7 @@
       ],
       "recordFile": "building/songdu-tower.json",
       "glbFile": "landmarks/songdu-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-hongcheng-intl-tower",
@@ -360,7 +624,7 @@
       ],
       "recordFile": "building/hongcheng-intl-tower.json",
       "glbFile": "landmarks/hongcheng-intl-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-zhejiang-guomao-hq",
@@ -382,7 +646,7 @@
       ],
       "recordFile": "building/zhejiang-guomao-hq.json",
       "glbFile": "landmarks/zhejiang-guomao-hq.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-qianjiang-intl-times",
@@ -404,7 +668,7 @@
       ],
       "recordFile": "building/qianjiang-intl-times.json",
       "glbFile": "landmarks/qianjiang-intl-times.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-oceanwide-intl-center",
@@ -426,7 +690,7 @@
       ],
       "recordFile": "building/oceanwide-intl-center.json",
       "glbFile": "landmarks/oceanwide-intl-center.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-huacheng-intl-tower",
@@ -448,7 +712,7 @@
       ],
       "recordFile": "building/huacheng-intl-tower.json",
       "glbFile": "landmarks/huacheng-intl-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-oriental-runyuan-tower",
@@ -470,7 +734,7 @@
       ],
       "recordFile": "building/oriental-runyuan-tower.json",
       "glbFile": "landmarks/oriental-runyuan-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-liyou-business-plaza",
@@ -492,7 +756,7 @@
       ],
       "recordFile": "building/liyou-business-plaza.json",
       "glbFile": "landmarks/liyou-business-plaza.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-zunbao-gold-tower",
@@ -514,7 +778,7 @@
       ],
       "recordFile": "building/zunbao-gold-tower.json",
       "glbFile": "landmarks/zunbao-gold-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-zunbao-silver-tower",
@@ -536,7 +800,7 @@
       ],
       "recordFile": "building/zunbao-silver-tower.json",
       "glbFile": "landmarks/zunbao-silver-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-zhongtian-guokai-tower",
@@ -558,7 +822,7 @@
       ],
       "recordFile": "building/zhongtian-guokai-tower.json",
       "glbFile": "landmarks/zhongtian-guokai-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-gt-land-jumeirah-plaza",
@@ -580,7 +844,7 @@
       ],
       "recordFile": "building/gt-land-jumeirah-plaza.json",
       "glbFile": "landmarks/gt-land-jumeirah-plaza.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-dikai-city-star",
@@ -602,7 +866,7 @@
       ],
       "recordFile": "building/dikai-city-star.json",
       "glbFile": "landmarks/dikai-city-star.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-qiantang-aviation-tower",
@@ -624,7 +888,7 @@
       ],
       "recordFile": "building/qiantang-aviation-tower.json",
       "glbFile": "landmarks/qiantang-aviation-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-minsheng-financial-center",
@@ -646,7 +910,7 @@
       ],
       "recordFile": "building/minsheng-financial-center.json",
       "glbFile": "landmarks/minsheng-financial-center.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-world-packaging-center",
@@ -668,7 +932,7 @@
       ],
       "recordFile": "building/world-packaging-center.json",
       "glbFile": "landmarks/world-packaging-center.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-zhejiang-rcu-bank-hq",
@@ -690,7 +954,7 @@
       ],
       "recordFile": "building/zhejiang-rcu-bank-hq.json",
       "glbFile": "landmarks/zhejiang-rcu-bank-hq.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-taihe-mansion",
@@ -712,7 +976,7 @@
       ],
       "recordFile": "building/taihe-mansion.json",
       "glbFile": "landmarks/taihe-mansion.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-zhejiang-civil-rehab-center",
@@ -734,7 +998,7 @@
       ],
       "recordFile": "building/zhejiang-civil-rehab-center.json",
       "glbFile": "landmarks/zhejiang-civil-rehab-center.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-hangzhou-chengzhan-station",
@@ -756,7 +1020,7 @@
       ],
       "recordFile": "building/hangzhou-chengzhan-station.json",
       "glbFile": "landmarks/hangzhou-chengzhan-station.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-east-station-east-plaza",
@@ -778,7 +1042,7 @@
       ],
       "recordFile": "building/east-station-east-plaza.json",
       "glbFile": "landmarks/east-station-east-plaza.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-east-station-city-air-terminal",
@@ -800,7 +1064,7 @@
       ],
       "recordFile": "building/east-station-city-air-terminal.json",
       "glbFile": "landmarks/east-station-city-air-terminal.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-east-hub-tourist-center",
@@ -822,7 +1086,7 @@
       ],
       "recordFile": "building/east-hub-tourist-center.json",
       "glbFile": "landmarks/east-hub-tourist-center.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-hangzhou-metro-occ2",
@@ -844,7 +1108,7 @@
       ],
       "recordFile": "building/hangzhou-metro-occ2.json",
       "glbFile": "landmarks/hangzhou-metro-occ2.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-jianghemei-ocean-plaza",
@@ -866,7 +1130,7 @@
       ],
       "recordFile": "building/jianghemei-ocean-plaza.json",
       "glbFile": "landmarks/jianghemei-ocean-plaza.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-zju-second-hospital",
@@ -888,7 +1152,7 @@
       ],
       "recordFile": "building/zju-second-hospital.json",
       "glbFile": "landmarks/zju-second-hospital.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-zju-first-hospital-research",
@@ -910,7 +1174,7 @@
       ],
       "recordFile": "building/zju-first-hospital-research.json",
       "glbFile": "landmarks/zju-first-hospital-research.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-hangzhou-first-peoples-hospital",
@@ -932,7 +1196,7 @@
       ],
       "recordFile": "building/hangzhou-first-peoples-hospital.json",
       "glbFile": "landmarks/hangzhou-first-peoples-hospital.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-hangzhou-womens-hospital",
@@ -954,7 +1218,7 @@
       ],
       "recordFile": "building/hangzhou-womens-hospital.json",
       "glbFile": "landmarks/hangzhou-womens-hospital.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-hangzhou-third-hospital",
@@ -976,7 +1240,7 @@
       ],
       "recordFile": "building/hangzhou-third-hospital.json",
       "glbFile": "landmarks/hangzhou-third-hospital.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-hangzhou-public-library",
@@ -998,7 +1262,7 @@
       ],
       "recordFile": "building/hangzhou-public-library.json",
       "glbFile": "landmarks/hangzhou-public-library.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-hangzhou-youth-dev-center",
@@ -1020,7 +1284,7 @@
       ],
       "recordFile": "building/hangzhou-youth-dev-center.json",
       "glbFile": "landmarks/hangzhou-youth-dev-center.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-hangzhou-grand-mosque",
@@ -1042,7 +1306,7 @@
       ],
       "recordFile": "building/hangzhou-grand-mosque.json",
       "glbFile": "landmarks/hangzhou-grand-mosque.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-shangcheng-sports-center",
@@ -1064,7 +1328,7 @@
       ],
       "recordFile": "building/shangcheng-sports-center.json",
       "glbFile": "landmarks/shangcheng-sports-center.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-westlake-yintai-mall",
@@ -1086,7 +1350,7 @@
       ],
       "recordFile": "building/westlake-yintai-mall.json",
       "glbFile": "landmarks/westlake-yintai-mall.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-lixing-luxury-plaza",
@@ -1108,7 +1372,7 @@
       ],
       "recordFile": "building/lixing-luxury-plaza.json",
       "glbFile": "landmarks/lixing-luxury-plaza.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-yongjin-plaza",
@@ -1130,7 +1394,7 @@
       ],
       "recordFile": "building/yongjin-plaza.json",
       "glbFile": "landmarks/yongjin-plaza.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-grand-hyatt-hangzhou",
@@ -1152,7 +1416,7 @@
       ],
       "recordFile": "building/grand-hyatt-hangzhou.json",
       "glbFile": "landmarks/grand-hyatt-hangzhou.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-westlake-times-square",
@@ -1174,7 +1438,7 @@
       ],
       "recordFile": "building/westlake-times-square.json",
       "glbFile": "landmarks/westlake-times-square.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-hubin-in77-zone-a",
@@ -1196,7 +1460,7 @@
       ],
       "recordFile": "building/hubin-in77-zone-a.json",
       "glbFile": "landmarks/hubin-in77-zone-a.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-hangzhou-jiebai-new-century",
@@ -1218,7 +1482,7 @@
       ],
       "recordFile": "building/hangzhou-jiebai-new-century.json",
       "glbFile": "landmarks/hangzhou-jiebai-new-century.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-hu-qing-yu-tang",
@@ -1240,7 +1504,7 @@
       ],
       "recordFile": "building/hu-qing-yu-tang.json",
       "glbFile": "landmarks/hu-qing-yu-tang.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-hangzhou-museum-wushan",
@@ -1262,7 +1526,7 @@
       ],
       "recordFile": "building/hangzhou-museum-wushan.json",
       "glbFile": "landmarks/hangzhou-museum-wushan.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-china-finance-tax-museum",
@@ -1284,7 +1548,7 @@
       ],
       "recordFile": "building/china-finance-tax-museum.json",
       "glbFile": "landmarks/china-finance-tax-museum.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-zhejiang-shengli-theatre",
@@ -1306,7 +1570,7 @@
       ],
       "recordFile": "building/zhejiang-shengli-theatre.json",
       "glbFile": "landmarks/zhejiang-shengli-theatre.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-pboc-hangzhou-central-branch",
@@ -1328,7 +1592,7 @@
       ],
       "recordFile": "building/pboc-hangzhou-central-branch.json",
       "glbFile": "landmarks/pboc-hangzhou-central-branch.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-zhejiang-life-insurance-tower",
@@ -1350,7 +1614,7 @@
       ],
       "recordFile": "building/zhejiang-life-insurance-tower.json",
       "glbFile": "landmarks/zhejiang-life-insurance-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-dingan-mingdu-tower",
@@ -1372,7 +1636,7 @@
       ],
       "recordFile": "building/dingan-mingdu-tower.json",
       "glbFile": "landmarks/dingan-mingdu-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-jintai-business-tower",
@@ -1394,7 +1658,7 @@
       ],
       "recordFile": "building/jintai-business-tower.json",
       "glbFile": "landmarks/jintai-business-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-wahaha-hq-mansion",
@@ -1416,7 +1680,7 @@
       ],
       "recordFile": "building/wahaha-hq-mansion.json",
       "glbFile": "landmarks/wahaha-hq-mansion.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-hangzhou-tower-501",
@@ -1438,7 +1702,7 @@
       ],
       "recordFile": "building/hangzhou-tower-501.json",
       "glbFile": "landmarks/hangzhou-tower-501.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-qingchun-yintai-mall",
@@ -1460,7 +1724,7 @@
       ],
       "recordFile": "building/qingchun-yintai-mall.json",
       "glbFile": "landmarks/qingchun-yintai-mall.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-jiutian-intl-plaza",
@@ -1482,7 +1746,7 @@
       ],
       "recordFile": "building/jiutian-intl-plaza.json",
       "glbFile": "landmarks/jiutian-intl-plaza.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-haiyun-intl-mansion",
@@ -1504,7 +1768,7 @@
       ],
       "recordFile": "building/haiyun-intl-mansion.json",
       "glbFile": "landmarks/haiyun-intl-mansion.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-chouyin-bank-tower",
@@ -1526,7 +1790,7 @@
       ],
       "recordFile": "building/chouyin-bank-tower.json",
       "glbFile": "landmarks/chouyin-bank-tower.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-xindongfang-mansion",
@@ -1548,7 +1812,7 @@
       ],
       "recordFile": "building/xindongfang-mansion.json",
       "glbFile": "landmarks/xindongfang-mansion.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-hangzhou-chengtou-hq",
@@ -1570,7 +1834,7 @@
       ],
       "recordFile": "building/hangzhou-chengtou-hq.json",
       "glbFile": "landmarks/hangzhou-chengtou-hq.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     },
     {
       "buildingId": "cn-330102-shangcheng-civic-service-center",
@@ -1592,13 +1856,13 @@
       ],
       "recordFile": "building/shangcheng-civic-service-center.json",
       "glbFile": "landmarks/shangcheng-civic-service-center.glb",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)"
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)"
     }
   ],
   "batches": [
     {
       "batchId": "cn-330102-osm-dsm-urban-buildings",
-      "buildingsCount": 6541,
+      "buildingsCount": 6350,
       "recordFile": "building/batch-lod2-buildings.json"
     }
   ]

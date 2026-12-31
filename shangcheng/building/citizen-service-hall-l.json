@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330102-citizen-service-hall-l",
+  "slug": "citizen-service-hall-l",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/shangcheng",
+  "adcode": "330102",
+  "name": "杭州市民之家（市民中心L座弧顶政务馆）",
+  "nameEn": "Hangzhou Citizen Home Civic Hall (Block L)",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.20674,
+    "lat": 30.24939,
+    "baseAltM": 10.93,
+    "yawDeg": 54.0,
+    "cutoutRadiusM": 52.0,
+    "replacesOsmIds": [
+      "336828911"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "杭州市民之家（L座）",
+    "officialNameEn": "Hangzhou Citizen Home",
+    "architecturalHeightM": 34.0,
+    "keyFeaturesVerified": [
+      "流线波浪银翼屋盖与通高玻璃政务大厅"
+    ],
+    "nightLighting": {
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/citizen-service-hall-l.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/citizen-service-hall-l.glb",
+    "sha256": "c28d4f2f985d8ece4e27954fa7f4f1b5fb142f3a99838e14ee9b06c5d5f977dd",
+    "bytes": 201240,
+    "vertices": 4450,
+    "triangles": 3598,
+    "primitives": 11,
+    "materialSlots": [
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_steel_structural_dark",
+      "mat_shell_ptfe_perforated",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary",
+      "palace_luminaire_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:39:05Z"
+  }
+}

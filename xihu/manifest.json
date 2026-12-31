@@ -1,6 +1,6 @@
 {
   "schemaVersion": "theworld.region/v1",
-  "buildId": "v5-0dc893514dd4",
+  "buildId": "v5-4dfd31bafb95",
   "id": "asia/china/zhejiang/hangzhou/xihu",
   "adcode": "330106",
   "name": "杭州市西湖区（西湖十景 · 灵隐群山 · 浙大黄龙 · 西溪）",
@@ -81,24 +81,24 @@
     }
   },
   "stats": {
-    "buildingsCount": 6833,
-    "buildingsMidCount": 6621,
-    "landmarkCutouts": 212,
+    "buildingsCount": 6732,
+    "buildingsMidCount": 6523,
+    "landmarkCutouts": 209,
     "landmarksCount": 78,
     "heightSources": {
-      "osm": 43,
+      "osm": 42,
       "dsm": 446,
-      "typology": 6344
+      "typology": 6244
     },
     "buildingArchetypes": {
       "tech_headquarters": 26,
-      "modern_curtain_tower": 1369,
-      "residential_balcony_tower": 3041,
-      "academic_campus": 610,
+      "modern_curtain_tower": 1368,
+      "residential_balcony_tower": 3040,
+      "academic_campus": 608,
       "civic_arena_hub": 17,
-      "jiangnan_heritage": 1435,
+      "jiangnan_heritage": 1434,
       "financial_gold_tower": 10,
-      "industrial_depot": 106,
+      "industrial_depot": 13,
       "commercial_mall": 7
     },
     "maxBuildingHeightM": 78.0,
@@ -110,17 +110,17 @@
       "terrainLow": 535144,
       "terrainMid": 3773064,
       "water": 1229748,
-      "roads": 4098712,
-      "buildingsLow": 10233064,
-      "buildingsMid": 23946876
+      "roads": 3682508,
+      "buildingsLow": 9961312,
+      "buildingsMid": 23686384
     },
     "triangles": {
       "terrainLow": 15470,
       "terrainMid": 110322,
       "water": 33240,
-      "roads": 40954,
-      "buildingsLow": 108158,
-      "buildingsMid": 319067
+      "roads": 36792,
+      "buildingsLow": 105147,
+      "buildingsMid": 315531
     }
   },
   "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
@@ -145,10 +145,9 @@
     },
     {
       "name": "TheWorld Contributors (LoD3 Procedural Landmarks)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
-      "url": "https://github.com/TheWorldTheDream",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/theworld-3d/theworld",
       "notes": "Hangzhou Gate, Olympic Big Lotus, Xiaoshan Civic Center, Qiantang Bridge, Xianghu Water Hub."
     }
-  ],
-  "claAccepted": "TheWorld-CLA-v1.0"
+  ]
 }

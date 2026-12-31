@@ -4,10 +4,10 @@
   "adcode": "330108",
   "name": "杭州市滨江区（国际滨 · 互联网小镇 · 白马湖）",
   "nameEn": "Binjiang High-Tech District, Hangzhou (Internet Valley · Baimahu · Cherry-Blossom Riverfront)",
-  "updatedAt": "2026-12-31T14:17:54Z",
+  "updatedAt": "2026-12-31T14:38:59Z",
   "summary": {
     "heroLandmarksCount": 48,
-    "batchBuildingsCount": 4110
+    "batchBuildingsCount": 4000
   },
   "landmarks": [
     {
@@ -1070,7 +1070,7 @@
   "batches": [
     {
       "batchId": "cn-330108-osm-dsm-urban-buildings",
-      "buildingsCount": 4110,
+      "buildingsCount": 4000,
       "recordFile": "building/batch-lod2-buildings.json"
     }
   ]

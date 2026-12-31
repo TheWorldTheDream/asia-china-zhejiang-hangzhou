@@ -4,10 +4,10 @@
   "adcode": "330109",
   "name": "杭州市萧山区（钱江世纪城 · 奥体博览城 · 湘湖）",
   "nameEn": "Xiaoshan District, Hangzhou (Qianjiang Century City · Olympic Center · Xianghu)",
-  "updatedAt": "2026-12-31T14:17:54Z",
+  "updatedAt": "2026-12-31T14:38:54Z",
   "summary": {
     "heroLandmarksCount": 25,
-    "batchBuildingsCount": 2096
+    "batchBuildingsCount": 1976
   },
   "landmarks": [
     {
@@ -564,7 +564,7 @@
   "batches": [
     {
       "batchId": "cn-330109-osm-dsm-urban-buildings",
-      "buildingsCount": 2096,
+      "buildingsCount": 1976,
       "recordFile": "building/batch-lod2-buildings.json"
     }
   ]

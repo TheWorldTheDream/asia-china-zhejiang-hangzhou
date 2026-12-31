@@ -33,7 +33,7 @@
       "descriptionEn": "Qianjiang CBD central axis: 6 radial curved 106m glass towers connected by a 360° suspended sky-ring bridge, flanked by 4 square stone/glass civic halls & mirror pool.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "杭州市民中心（天圆地方）",
         "officialNameEn": "Hangzhou Citizen Center",
@@ -92,7 +92,7 @@
       "descriptionEn": "Sun of Qianjiang CBD: 85m-diameter golden faceted spherical hotel with 3D champagne-bronze meridian ribs, top atrium oculus & arc-shaped conference podium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "杭州国际会议中心（杭州洲际酒店 · 大金球）",
         "officialNameEn": "Hangzhou International Conference Center & InterContinental Hangzhou",
@@ -150,7 +150,7 @@
       "descriptionEn": "Moon of Qianjiang CBD: sweeping titanium double-curved crescent shell roof overhanging an inclined clear-glass cone opera hall & semicircular sunken reflecting pool.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "杭州大剧院（银色弯月）",
         "officialNameEn": "Hangzhou Grand Theatre",
@@ -206,7 +206,7 @@
       "descriptionEn": "UNStudio fluid icon: 250m & 244m helically twisting silver-blue glass twin skyscrapers with 3D spiraling aluminum fins rising from a figure-8 wave atrium mall.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "杭州来福士中心（双子流体扭转塔）",
         "officialNameEn": "Raffles City Hangzhou",
@@ -263,7 +263,7 @@
       "descriptionEn": "320m seawall promenade with twin 82m cantilevered V-wing riverfront viewing decks over Qiantang River, glass art pavilions, stepped amphitheater & LED edge ribbons.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "钱江新城城市阳台（一主二副跨江观景平台）",
         "officialNameEn": "Hangzhou Qianjiang New City Urban Balcony",
@@ -321,7 +321,7 @@
       "descriptionEn": "328m-wide sweeping silver-white hyperbolic wave truss roof ('Qiantang Tide') with 12 elliptical skylight oculi, 3D bifurcated V-piers & elevated departure viaduct ramps.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "铁路杭州东站综合交通枢纽",
         "officialNameEn": "Hangzhou East Railway Station",
@@ -378,7 +378,7 @@
       "descriptionEn": "Atop Wushan Hill (66m DEM ridge): 41.6m 7-story Song/Yuan imperial multi-gabled cruciform flying-eave pavilion with 4 cantilevered viewing verandas, stone terrace & golden lanterns.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "杭州吴山城隍阁（江湖汇观亭历史景区核心楼阁）",
         "officialNameEn": "Chenghuang Pavilion on Wushan Hill",
@@ -432,7 +432,7 @@
       "descriptionEn": "Double-deck expressway + Airport Express metro continuous 6-arch 'Qianjiang Tide Wave' steel truss bridge spanning Qiantang River with rainbow/gold night lighting.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "杭州新彭埠大桥（新建钱江二桥 · 空港高架路与地铁19号线公轨合建桥）",
         "officialNameEn": "New Pengbu Bridge (Qianjiang Second Bridge)",
@@ -469,29 +469,32 @@
     },
     {
       "id": "hangzhou-mixc-complex",
-      "name": "杭州华润万象城与悦府超高层综合体",
-      "nameEn": "Hangzhou MixC Flagship Mall & Yuefu Supertall Complex",
+      "name": "杭州华润万象城 · 华润大厦与悦府超高层群",
+      "nameEn": "Hangzhou MixC Mall, China Resources Towers & Parklane Residences",
       "category": "commercial",
       "file": "landmarks/hangzhou-mixc-complex.glb",
       "lon": 120.210922,
-      "lat": 30.25455,
-      "baseAltM": 9.94,
+      "lat": 30.25485,
+      "baseAltM": 10.08,
       "yawDeg": 54.0,
       "scale": 1.0,
-      "cutoutRadiusM": 128.0,
+      "cutoutRadiusM": 178.0,
       "replacesOsmIds": [
         "340388734",
         "612335393",
+        "612335394",
         "612335395",
+        "612335397",
+        "612335399",
         "612335401",
-        "612335399"
+        "627144552"
       ],
       "heightM": 222.0,
       "description": "钱江新城旗舰商业地标：多面体水晶玻璃转角圆厅与大型冰场天窗万象城购物中心裙房，配 222m 主塔与 186m 华润悦府超高层双塔群。",
       "descriptionEn": "Qianjiang CBD flagship commercial complex: luxury shopping podium with faceted crystal rotunda & ice-rink skylight dome, topped by 222m & 186m supertall towers.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "杭州华润万象城一期及悦府超高层城市综合体",
         "officialNameEn": "The MixC Hangzhou & Parklane Residences",
@@ -518,11 +521,11 @@
         ]
       },
       "stats": {
-        "vertices": 17330,
-        "triangles": 11204,
-        "primitives": 14,
-        "textures": 34,
-        "bytes": 709444
+        "vertices": 17083,
+        "triangles": 11570,
+        "primitives": 13,
+        "textures": 30,
+        "bytes": 704168
       }
     },
     {
@@ -546,7 +549,7 @@
       "descriptionEn": "John Portman-designed 258m & 188m curved lenticular ('sail-plan') glass twin skyscrapers withchampagne-gold ribs & iconic diagonal single-slope illuminated crowns.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "浙江财富金融中心（FFC 东西双塔）",
         "officialNameEn": "Zhejiang Fortune Financial Center (FFC)",
@@ -602,7 +605,7 @@
       "descriptionEn": "West Lake East Shore icon: 15m column-free structural clear-glass flagship pavilion with razor-thin cantilevered roof + pitched Jiangnan grey-tile courtyard blocks & glass skybridges.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "杭州湖滨银泰 in77 滨湖商业街区与全玻璃悬挑旗舰馆",
         "officialNameEn": "Hangzhou Hubin Yintai in77 Lakeside Flagship District",
@@ -657,7 +660,7 @@
       "descriptionEn": "Southern Song Imperial Street south gate: battered ashlar stone fortress wall with hollow walkable vaulted archway, double-eave wooden Drum Watchtower, red lanterns & Qinghefang Paifang.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "杭州鼓楼（朝天门）与清河坊南宋御街历史街区入口",
         "officialNameEn": "Hangzhou Drum Tower (Chaotian Gate) & Qinghefang Imperial Street",
@@ -693,6 +696,577 @@
       }
     },
     {
+      "id": "pingan-finance-yuefang",
+      "name": "杭州平安金融中心与悦坊四塔综合体",
+      "nameEn": "Hangzhou Ping An Finance Center & Yuefang Quad-Tower Complex",
+      "category": "tower",
+      "file": "landmarks/pingan-finance-yuefang.glb",
+      "lon": 120.20795,
+      "lat": 30.2538,
+      "baseAltM": 9.42,
+      "yawDeg": 54.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 92.0,
+      "replacesOsmIds": [
+        "611765440",
+        "611765441",
+        "611765442",
+        "611765443",
+        "611765447"
+      ],
+      "heightM": 162.0,
+      "description": "万象城西侧民心路对称金融巨构：4 座 148m–162m 竖向石材肋与香槟蓝玻金融塔楼围合平安悦坊玻璃穹顶商业中庭。",
+      "descriptionEn": "Quad symmetrical classical-stone-ribbed financial towers (148m–162m) framing the glazed Ping An Yuefang retail atrium directly west of MixC.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "杭州平安金融中心",
+        "officialNameEn": "Ping An Finance Center Hangzhou",
+        "architecturalHeightM": 162.0,
+        "keyFeaturesVerified": [
+          "四塔对称石材竖肋金融建筑群与中央玻璃采光商业街廊"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        }
+      },
+      "stats": {
+        "vertices": 11377,
+        "triangles": 6596,
+        "primitives": 15,
+        "textures": 35,
+        "bytes": 464868
+      }
+    },
+    {
+      "id": "xizi-united-qingchun-plaza",
+      "name": "西子国际中心与庆春银泰双塔综合体",
+      "nameEn": "Xizi International Center & Qingchun Plaza Twin Towers",
+      "category": "commercial",
+      "file": "landmarks/xizi-united-qingchun-plaza.glb",
+      "lon": 120.20725,
+      "lat": 30.25675,
+      "baseAltM": 11.6,
+      "yawDeg": 54.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 108.0,
+      "replacesOsmIds": [
+        "627134757",
+        "627134758",
+        "627134759",
+        "627134760",
+        "627134761",
+        "627134762",
+        "627134763",
+        "627134765"
+      ],
+      "heightM": 182.0,
+      "description": "万象城西北庆春广场核心：182m 双子高透蓝玻办公超塔、空中连廊与庆春商业裙房。",
+      "descriptionEn": "182m twin sky-glass corporate towers & shopping mall podium anchoring Qingchun Square northwest of MixC.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "西子国际中心",
+        "officialNameEn": "Xizi International Center",
+        "architecturalHeightM": 182.0,
+        "keyFeaturesVerified": [
+          "182m 双子超塔与庆春广场商业裙房"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        }
+      },
+      "stats": {
+        "vertices": 13152,
+        "triangles": 7510,
+        "primitives": 13,
+        "textures": 28,
+        "bytes": 529304
+      }
+    },
+    {
+      "id": "qianjiang-times-square",
+      "name": "钱江国际时代广场（黑金弧面三塔群）",
+      "nameEn": "Qianjiang International Times Square (3 Curved Obsidian-Gold Towers)",
+      "category": "tower",
+      "file": "landmarks/qianjiang-times-square.glb",
+      "lon": 120.21465,
+      "lat": 30.25245,
+      "baseAltM": 12.34,
+      "yawDeg": 54.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 96.0,
+      "replacesOsmIds": [
+        "612335384",
+        "612335385",
+        "612335386",
+        "612335387",
+        "612335388",
+        "612335389"
+      ],
+      "heightM": 198.0,
+      "description": "万象城东侧富春路标志性黑金弧面三塔综合体（198m/168m/132m 深曜黑玻璃圆柱塔身配香槟金水平环带）。",
+      "descriptionEn": "Iconic trio of 198m/168m/132m curved dark-obsidian & champagne-gold cylindrical hotel/office towers east of MixC.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "钱江国际时代广场",
+        "officialNameEn": "Qianjiang International Times Square",
+        "architecturalHeightM": 198.0,
+        "keyFeaturesVerified": [
+          "三座阶梯高度深黑弧面圆柱高塔与香槟金环向腰线"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        }
+      },
+      "stats": {
+        "vertices": 5462,
+        "triangles": 6350,
+        "primitives": 11,
+        "textures": 23,
+        "bytes": 266380
+      }
+    },
+    {
+      "id": "zunbao-jinzun-yinzun",
+      "name": "尊宝大厦（金尊 · 银尊 260m 双子钻石尖塔）",
+      "nameEn": "Zunbao Mansion (Jinzun & Yinzun 260m Diamond-Spire Twin Towers)",
+      "category": "tower",
+      "file": "landmarks/zunbao-jinzun-yinzun.glb",
+      "lon": 120.21339,
+      "lat": 30.24853,
+      "baseAltM": 11.47,
+      "yawDeg": 54.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 60.0,
+      "replacesOsmIds": [
+        "600802927",
+        "293132115"
+      ],
+      "heightM": 260.0,
+      "description": "钱江新城天际线经典地标：260m 八角形香槟金“金尊”与冰蓝“银尊”双子超高层，顶部冠以八面水晶金字塔尖顶与航标长针。",
+      "descriptionEn": "260m twin octagonal gold & silver supertalls crowned with tall illuminated pyramidal crystal spires.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "尊宝大厦（金尊·银尊）",
+        "officialNameEn": "Zunbao Mansion Twin Towers",
+        "architecturalHeightM": 260.0,
+        "keyFeaturesVerified": [
+          "八角切面金银双子塔身与发光金字塔双尖顶"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        }
+      },
+      "stats": {
+        "vertices": 3050,
+        "triangles": 2290,
+        "primitives": 15,
+        "textures": 35,
+        "bytes": 146628
+      }
+    },
+    {
+      "id": "gt-land-jumeirah-portal",
+      "name": "高德置地广场 · 杭州卓美亚酒店（门式超塔）",
+      "nameEn": "GT Land Plaza & Jumeirah Hangzhou (Sky-Portal Supertall)",
+      "category": "tower",
+      "file": "landmarks/gt-land-jumeirah-portal.glb",
+      "lon": 120.20823,
+      "lat": 30.24851,
+      "baseAltM": 9.57,
+      "yawDeg": 54.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 56.0,
+      "replacesOsmIds": [
+        "582256480"
+      ],
+      "heightM": 200.0,
+      "description": "市民中心与来福士对景核心：200m 非对称银蓝玻璃门式超塔与高空悬挑连体天桥，框景钱江新城中轴。",
+      "descriptionEn": "200m asymmetric silver-sky portal supertall complex with high-altitude cantilevered sky-bridge.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "杭州高德置地广场",
+        "officialNameEn": "GT Land Plaza Hangzhou",
+        "architecturalHeightM": 200.0,
+        "keyFeaturesVerified": [
+          "非对称门式双腿超塔与高空大跨度悬挑连体结构"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        }
+      },
+      "stats": {
+        "vertices": 6966,
+        "triangles": 4072,
+        "primitives": 11,
+        "textures": 24,
+        "bytes": 287356
+      }
+    },
+    {
+      "id": "boc-communications-tower",
+      "name": "交通银行浙江省分行金融大厦",
+      "nameEn": "Bank of Communications Zhejiang Financial Tower",
+      "category": "tower",
+      "file": "landmarks/boc-communications-tower.glb",
+      "lon": 120.21154,
+      "lat": 30.25112,
+      "baseAltM": 11.16,
+      "yawDeg": 54.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 42.0,
+      "replacesOsmIds": [
+        "293132116"
+      ],
+      "heightM": 180.0,
+      "description": "位于万象城与来福士之间的富春路金融高塔：180m 冰蓝单元式玻璃幕墙与晶钻斜切塔冠。",
+      "descriptionEn": "180m azure-blue curtain-wall banking headquarters on Fuchun Road between MixC and Raffles City.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "交通银行浙江省分行金融大厦",
+        "officialNameEn": "Bank of Communications Tower",
+        "architecturalHeightM": 180.0,
+        "keyFeaturesVerified": [
+          "180m 金融幕墙主塔与晶钻发光塔冠"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        }
+      },
+      "stats": {
+        "vertices": 8774,
+        "triangles": 5204,
+        "primitives": 12,
+        "textures": 28,
+        "bytes": 360612
+      }
+    },
+    {
+      "id": "dikai-ginza-supertall",
+      "name": "迪凯银座（210m 金融超塔）",
+      "nameEn": "Dikai Ginza Financial Supertall (210m)",
+      "category": "tower",
+      "file": "landmarks/dikai-ginza-supertall.glb",
+      "lon": 120.21055,
+      "lat": 30.24975,
+      "baseAltM": 10.32,
+      "yawDeg": 54.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 48.0,
+      "replacesOsmIds": [
+        "600800344",
+        "600800347"
+      ],
+      "heightM": 210.0,
+      "description": "富春路核心 210m 香槟金与天蓝退台金融摩天楼，设门式天际发光冠。",
+      "descriptionEn": "210m stepped sky-gold financial skyscraper on Fuchun Road with illuminated portal crown.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "迪凯银座",
+        "officialNameEn": "Dikai Ginza",
+        "architecturalHeightM": 210.0,
+        "keyFeaturesVerified": [
+          "210m 阶梯退台幕墙塔身与门式天际灯冠"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        }
+      },
+      "stats": {
+        "vertices": 9300,
+        "triangles": 5260,
+        "primitives": 13,
+        "textures": 31,
+        "bytes": 379620
+      }
+    },
+    {
+      "id": "wanyin-international-twins",
+      "name": "万银国际大厦双子塔",
+      "nameEn": "Wanyin International Twin Office Towers",
+      "category": "tower",
+      "file": "landmarks/wanyin-international-twins.glb",
+      "lon": 120.2133,
+      "lat": 30.25285,
+      "baseAltM": 12.19,
+      "yawDeg": 54.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 54.0,
+      "replacesOsmIds": [
+        "293132117",
+        "293132118"
+      ],
+      "heightM": 138.0,
+      "description": "万象城东南侧民心路与富春路交汇处 138m 青蓝玻璃幕墙双子商务塔楼。",
+      "descriptionEn": "138m twin teal-glass corporate towers with skybridge podium immediately southeast of MixC.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "万银国际大厦",
+        "officialNameEn": "Wanyin International",
+        "architecturalHeightM": 138.0,
+        "keyFeaturesVerified": [
+          "138m 双子商务塔与商业连廊裙房"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        }
+      },
+      "stats": {
+        "vertices": 10592,
+        "triangles": 6230,
+        "primitives": 13,
+        "textures": 28,
+        "bytes": 432036
+      }
+    },
+    {
+      "id": "abc-zhejiang-headquarters",
+      "name": "中国农业银行浙江省分行总部大楼",
+      "nameEn": "Agricultural Bank of China Zhejiang Headquarters",
+      "category": "tower",
+      "file": "landmarks/abc-zhejiang-headquarters.glb",
+      "lon": 120.21535,
+      "lat": 30.25355,
+      "baseAltM": 11.08,
+      "yawDeg": 54.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 62.0,
+      "replacesOsmIds": [
+        "612335390",
+        "612335391",
+        "293132493"
+      ],
+      "heightM": 148.0,
+      "description": "万象城东侧江锦路与富春路交汇处 148m 庄重石材框架与翡翠青玻银行总部大厦。",
+      "descriptionEn": "148m monumental stone-and-emerald curtain-wall banking headquarters east of MixC.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "中国农业银行浙江省分行大楼",
+        "officialNameEn": "ABC Zhejiang HQ",
+        "architecturalHeightM": 148.0,
+        "keyFeaturesVerified": [
+          "148m 银行总部主塔与礼仪门廊裙房"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        }
+      },
+      "stats": {
+        "vertices": 8660,
+        "triangles": 4940,
+        "primitives": 12,
+        "textures": 28,
+        "bytes": 353740
+      }
+    },
+    {
+      "id": "xincheng-intl-residences",
+      "name": "新城国际花园高层景观建筑群（万象城北翼）",
+      "nameEn": "Xincheng International Park Towers (MixC North)",
+      "category": "tower",
+      "file": "landmarks/xincheng-intl-residences.glb",
+      "lon": 120.21275,
+      "lat": 30.25795,
+      "baseAltM": 14.2,
+      "yawDeg": 54.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 88.0,
+      "replacesOsmIds": [
+        "293132507",
+        "293132508",
+        "293132509",
+        "627144555",
+        "627144556",
+        "627144557",
+        "627144558"
+      ],
+      "heightM": 108.0,
+      "description": "万象城北侧钱江路现代围合式高层玻璃阳台住区与中央水景庭院。",
+      "descriptionEn": "Modern high-rise glazed balcony residential towers & central water courtyard immediately north of MixC.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "新城国际花园",
+        "officialNameEn": "Xincheng International",
+        "architecturalHeightM": 108.0,
+        "keyFeaturesVerified": [
+          "围合式现代高层住宅群与中央景观水院"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        }
+      },
+      "stats": {
+        "vertices": 12121,
+        "triangles": 6793,
+        "primitives": 11,
+        "textures": 20,
+        "bytes": 484172
+      }
+    },
+    {
+      "id": "dongfang-runyuan-marina",
+      "name": "东方润园望江超高层尊邸群（万象城东翼）",
+      "nameEn": "Oriental Runyuan Riverfront Luxury Towers (MixC East)",
+      "category": "tower",
+      "file": "landmarks/dongfang-runyuan-marina.glb",
+      "lon": 120.21635,
+      "lat": 30.25625,
+      "baseAltM": 14.63,
+      "yawDeg": 54.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 76.0,
+      "replacesOsmIds": [
+        "293132495",
+        "293132496",
+        "293132500",
+        "293132501",
+        "627144554"
+      ],
+      "heightM": 158.0,
+      "description": "万象城东侧之江路江畔 158m 双联弧面宽景阳台豪宅塔楼群。",
+      "descriptionEn": "158m panoramic riverfront luxury twin residential towers east of MixC.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "东方润园江景高层群",
+        "officialNameEn": "Oriental Runyuan Towers",
+        "architecturalHeightM": 158.0,
+        "keyFeaturesVerified": [
+          "158m 望江超高层双塔与园林基座"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        }
+      },
+      "stats": {
+        "vertices": 12032,
+        "triangles": 6950,
+        "primitives": 14,
+        "textures": 31,
+        "bytes": 488324
+      }
+    },
+    {
+      "id": "citizen-service-hall-l",
+      "name": "杭州市民之家（市民中心L座弧顶政务馆）",
+      "nameEn": "Hangzhou Citizen Home Civic Hall (Block L)",
+      "category": "civic",
+      "file": "landmarks/citizen-service-hall-l.glb",
+      "lon": 120.20674,
+      "lat": 30.24939,
+      "baseAltM": 10.93,
+      "yawDeg": 54.0,
+      "scale": 1.0,
+      "cutoutRadiusM": 52.0,
+      "replacesOsmIds": [
+        "336828911"
+      ],
+      "heightM": 34.0,
+      "description": "衔接市民中心与来福士的波浪银翼玻璃政务服务大厅。",
+      "descriptionEn": "Sweeping silver wave-canopy glazed civic service hall between Citizen Center and Raffles City.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+      "audit": {
+        "officialName": "杭州市民之家（L座）",
+        "officialNameEn": "Hangzhou Citizen Home",
+        "architecturalHeightM": 34.0,
+        "keyFeaturesVerified": [
+          "流线波浪银翼屋盖与通高玻璃政务大厅"
+        ],
+        "nightLighting": {
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        }
+      },
+      "stats": {
+        "vertices": 4450,
+        "triangles": 3598,
+        "primitives": 11,
+        "textures": 24,
+        "bytes": 201240
+      }
+    },
+    {
       "id": "hangzhou-lvfa-center",
       "name": "杭州绿发中心",
       "nameEn": "Hangzhou Lvfa Center Supertall (280m)",
@@ -712,7 +1286,7 @@
       "descriptionEn": "OSM-calibrated (52m×34m, 280m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "杭州绿发中心",
         "officialNameEn": "Hangzhou Lvfa Center Supertall (280m)",
@@ -768,7 +1342,7 @@
       "descriptionEn": "OSM-calibrated (124m×50m, 220m) twin high-rise towers linked by an elevated glazed skybridge & retail podium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "UDC时代大厦",
         "officialNameEn": "UDC Times Twin Towers (220m)",
@@ -824,7 +1398,7 @@
       "descriptionEn": "OSM-calibrated (53m×20m, 240m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "宋都大厦",
         "officialNameEn": "Songdu Headquarters Tower (240m)",
@@ -880,7 +1454,7 @@
       "descriptionEn": "OSM-calibrated (82m×44m, 200m) twin high-rise towers linked by an elevated glazed skybridge & retail podium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "宏程国际大厦",
         "officialNameEn": "Hongcheng International Tower (200m)",
@@ -936,7 +1510,7 @@
       "descriptionEn": "OSM-calibrated (48m×45m, 220m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "浙江国贸商业金融总部大楼",
         "officialNameEn": "Zhejiang International Trade & Finance HQ (220m)",
@@ -992,7 +1566,7 @@
       "descriptionEn": "OSM-calibrated (45m×43m, 220m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "钱江国际时代广场",
         "officialNameEn": "Qianjiang International Times Square (220m)",
@@ -1048,7 +1622,7 @@
       "descriptionEn": "OSM-calibrated (38m×35m, 200m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "泛海国际中心",
         "officialNameEn": "Oceanwide International Center (200m)",
@@ -1104,7 +1678,7 @@
       "descriptionEn": "OSM-calibrated (36m×33m, 180m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "华成国际发展大厦",
         "officialNameEn": "Huacheng International Development Tower (180m)",
@@ -1160,7 +1734,7 @@
       "descriptionEn": "OSM-calibrated (92m×28m, 220m) twin high-rise towers linked by an elevated glazed skybridge & retail podium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "东方润园",
         "officialNameEn": "Oriental Runyuan Riverfront High-Rise (220m)",
@@ -1216,7 +1790,7 @@
       "descriptionEn": "OSM-calibrated (131m×43m, 120m) twin high-rise towers linked by an elevated glazed skybridge & retail podium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "利有商务大厦",
         "officialNameEn": "Liyou Commercial Plaza (120m)",
@@ -1272,7 +1846,7 @@
       "descriptionEn": "OSM-calibrated (38m×36m, 137m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "尊宝大厦金尊",
         "officialNameEn": "Zunbao Mansion Gold Tower",
@@ -1328,7 +1902,7 @@
       "descriptionEn": "OSM-calibrated (38m×34m, 137m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "尊宝大厦银尊",
         "officialNameEn": "Zunbao Mansion Silver Tower",
@@ -1384,7 +1958,7 @@
       "descriptionEn": "OSM-calibrated (39m×34m, 137m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "中天国开大厦",
         "officialNameEn": "Zhongtian Guokai Financial Tower",
@@ -1440,7 +2014,7 @@
       "descriptionEn": "OSM-calibrated (176m×149m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "高德置地广场",
         "officialNameEn": "GT Land Plaza Hangzhou",
@@ -1496,7 +2070,7 @@
       "descriptionEn": "OSM-calibrated (124m×55m, 78m) twin high-rise towers linked by an elevated glazed skybridge & retail podium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "迪凯·城星国际",
         "officialNameEn": "Dikai City Star International",
@@ -1552,7 +2126,7 @@
       "descriptionEn": "OSM-calibrated (111m×49m, 78m) twin high-rise towers linked by an elevated glazed skybridge & retail podium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "钱塘航空大厦",
         "officialNameEn": "Qiantang Aviation Mansion",
@@ -1608,7 +2182,7 @@
       "descriptionEn": "OSM-calibrated (119m×28m, 78m) twin high-rise towers linked by an elevated glazed skybridge & retail podium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "民生金融中心",
         "officialNameEn": "Minsheng Financial Center",
@@ -1664,7 +2238,7 @@
       "descriptionEn": "OSM-calibrated (52m×51m, 68m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "世包国际中心",
         "officialNameEn": "World Packaging International Center",
@@ -1720,7 +2294,7 @@
       "descriptionEn": "OSM-calibrated (62m×49m, 120m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "浙江农商联合银行大楼",
         "officialNameEn": "Zhejiang Rural Commercial United Bank HQ",
@@ -1776,7 +2350,7 @@
       "descriptionEn": "OSM-calibrated (84m×21m, 120m) twin high-rise towers linked by an elevated glazed skybridge & retail podium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "泰和大厦",
         "officialNameEn": "Taihe Mansion High-Rise",
@@ -1832,7 +2406,7 @@
       "descriptionEn": "OSM-calibrated (112m×32m) terracotta-brick & warm stone colonnade complex with classical portico & central tower.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "浙江民政康复中心",
         "officialNameEn": "Zhejiang Civil Rehabilitation Medical Center",
@@ -1888,7 +2462,7 @@
       "descriptionEn": "OSM-calibrated (269m×196m) double-curved spatial canopy hall with V-column colonnade & 3D recessed glass concourse.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "杭州站",
         "officialNameEn": "Hangzhou Railway Station (Chengzhan Hub)",
@@ -1944,7 +2518,7 @@
       "descriptionEn": "OSM-calibrated (442m×114m) double-curved spatial canopy hall with V-column colonnade & 3D recessed glass concourse.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "火车东站（东广场）",
         "officialNameEn": "Hangzhou East Station East Concourse Plaza",
@@ -2000,7 +2574,7 @@
       "descriptionEn": "OSM-calibrated (97m×71m) double-curved spatial canopy hall with V-column colonnade & 3D recessed glass concourse.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "杭州萧山国际机场火车东站航站楼",
         "officialNameEn": "Hangzhou East Station City Air Terminal",
@@ -2056,7 +2630,7 @@
       "descriptionEn": "OSM-calibrated (119m×117m) double-curved spatial canopy hall with V-column colonnade & 3D recessed glass concourse.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "旅游集散中心",
         "officialNameEn": "Hangzhou East Hub Tourist Dispatch Center",
@@ -2112,7 +2686,7 @@
       "descriptionEn": "OSM-calibrated (148m×96m) R&D courtyard HQ with anodized horizontal sun-louvers, sunken reflecting pool & aerial skybridge.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "杭州地铁第二控制中心（OCC）",
         "officialNameEn": "Hangzhou Metro 2nd Operations Control Center (OCC)",
@@ -2168,7 +2742,7 @@
       "descriptionEn": "OSM-calibrated (135m×80m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "江和美海洋生活广场",
         "officialNameEn": "Jianghemei Ocean Park Lifestyle Plaza",
@@ -2224,7 +2798,7 @@
       "descriptionEn": "OSM-calibrated (197m×64m) terracotta-brick & warm stone colonnade complex with classical portico & central tower.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "浙江大学医学院附属第二医院",
         "officialNameEn": "ZJU School of Medicine 2nd Affiliated Hospital",
@@ -2280,7 +2854,7 @@
       "descriptionEn": "OSM-calibrated (128m×14m) terracotta-brick & warm stone colonnade complex with classical portico & central tower.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "浙江省第一医院教学科研中心",
         "officialNameEn": "ZJU 1st Affiliated Hospital Teaching & Research Center",
@@ -2336,7 +2910,7 @@
       "descriptionEn": "OSM-calibrated (74m×51m) terracotta-brick & warm stone colonnade complex with classical portico & central tower.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "杭州市第一人民医院教学楼",
         "officialNameEn": "Hangzhou First People's Hospital",
@@ -2392,7 +2966,7 @@
       "descriptionEn": "OSM-calibrated (114m×101m) terracotta-brick & warm stone colonnade complex with classical portico & central tower.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "杭州市妇产科医院",
         "officialNameEn": "Hangzhou Women's & Obstetrics Hospital",
@@ -2448,7 +3022,7 @@
       "descriptionEn": "OSM-calibrated (86m×66m) terracotta-brick & warm stone colonnade complex with classical portico & central tower.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "杭州市第三人民医院急诊楼&住院部",
         "officialNameEn": "Hangzhou Third People's Hospital Inpatient Complex",
@@ -2504,7 +3078,7 @@
       "descriptionEn": "OSM-calibrated (140m×137m) double-curved spatial canopy hall with V-column colonnade & 3D recessed glass concourse.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "杭州市图书馆（市民中心J座）",
         "officialNameEn": "Hangzhou Public Library (Citizen Center Hall J)",
@@ -2560,7 +3134,7 @@
       "descriptionEn": "OSM-calibrated (140m×135m) double-curved spatial canopy hall with V-column colonnade & 3D recessed glass concourse.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "杭州青少年发展中心（K座）",
         "officialNameEn": "Hangzhou Youth Development Center (Hall K)",
@@ -2616,7 +3190,7 @@
       "descriptionEn": "OSM-calibrated (109m×90m) double-curved spatial canopy hall with V-column colonnade & 3D recessed glass concourse.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "杭州清真寺",
         "officialNameEn": "Hangzhou Grand Mosque",
@@ -2672,7 +3246,7 @@
       "descriptionEn": "OSM-calibrated (215m×212m) double-curved spatial canopy hall with V-column colonnade & 3D recessed glass concourse.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "上城体育中心",
         "officialNameEn": "Shangcheng District Sports Center Arena",
@@ -2728,7 +3302,7 @@
       "descriptionEn": "OSM-calibrated (211m×135m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "西湖银泰",
         "officialNameEn": "West Lake Yintai Lifestyle Mall",
@@ -2784,7 +3358,7 @@
       "descriptionEn": "OSM-calibrated (181m×174m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "利星名品广场",
         "officialNameEn": "Lixing Luxury Shopping Plaza",
@@ -2840,7 +3414,7 @@
       "descriptionEn": "OSM-calibrated (134m×125m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "涌金广场",
         "officialNameEn": "Yongjin Plaza West Lake",
@@ -2896,7 +3470,7 @@
       "descriptionEn": "OSM-calibrated (138m×82m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "杭州君悦酒店",
         "officialNameEn": "Grand Hyatt Hangzhou Lakeside",
@@ -2952,7 +3526,7 @@
       "descriptionEn": "OSM-calibrated (134m×100m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "西湖时代广场",
         "officialNameEn": "West Lake Times Square",
@@ -3008,7 +3582,7 @@
       "descriptionEn": "OSM-calibrated (106m×97m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "湖滨银泰in77 A区",
         "officialNameEn": "Hubin Yintai in77 Zone A Luxury Courtyard",
@@ -3064,7 +3638,7 @@
       "descriptionEn": "OSM-calibrated (109m×84m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "解百新世纪",
         "officialNameEn": "Hangzhou Jiebai New Century Shopping Complex",
@@ -3120,7 +3694,7 @@
       "descriptionEn": "OSM-calibrated (99m×46m) Jiangnan white-wall & dark clay-tile courtyard pavilion with flying eaves, timber colonnade & warm lanterns.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "胡庆余堂",
         "officialNameEn": "Hu Qing Yu Tang Traditional Chinese Pharmacy Museum",
@@ -3176,7 +3750,7 @@
       "descriptionEn": "OSM-calibrated (68m×56m) Jiangnan white-wall & dark clay-tile courtyard pavilion with flying eaves, timber colonnade & warm lanterns.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "杭州博物馆南馆",
         "officialNameEn": "Hangzhou Museum South Hall (Wushan)",
@@ -3232,7 +3806,7 @@
       "descriptionEn": "OSM-calibrated (123m×87m) Jiangnan white-wall & dark clay-tile courtyard pavilion with flying eaves, timber colonnade & warm lanterns.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "中国财税博物馆",
         "officialNameEn": "China Finance and Taxation Museum",
@@ -3288,7 +3862,7 @@
       "descriptionEn": "OSM-calibrated (83m×59m) double-curved spatial canopy hall with V-column colonnade & 3D recessed glass concourse.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "浙江胜利剧院",
         "officialNameEn": "Zhejiang Shengli Historic Theatre",
@@ -3344,7 +3918,7 @@
       "descriptionEn": "OSM-calibrated (67m×65m) terracotta-brick & warm stone colonnade complex with classical portico & central tower.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "中国人民银行 杭州中心支行",
         "officialNameEn": "People's Bank of China Hangzhou Central Branch",
@@ -3400,7 +3974,7 @@
       "descriptionEn": "OSM-calibrated (69m×62m, 86m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "浙江人寿大厦",
         "officialNameEn": "Zhejiang Life Insurance Tower",
@@ -3456,7 +4030,7 @@
       "descriptionEn": "OSM-calibrated (284m×40m, 78m) twin high-rise towers linked by an elevated glazed skybridge & retail podium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "定安名都商务大厦",
         "officialNameEn": "Ding'an Mingdu Commercial Mansion",
@@ -3512,7 +4086,7 @@
       "descriptionEn": "OSM-calibrated (73m×34m, 58m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "金泰商务大厦",
         "officialNameEn": "Jintai Commercial Tower",
@@ -3568,7 +4142,7 @@
       "descriptionEn": "OSM-calibrated (72m×62m, 68m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "娃哈哈大厦",
         "officialNameEn": "Wahaha Headquarters Mansion",
@@ -3624,7 +4198,7 @@
       "descriptionEn": "OSM-calibrated (154m×65m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "杭州大厦501",
         "officialNameEn": "Hangzhou Tower 501 Urban Plaza",
@@ -3680,7 +4254,7 @@
       "descriptionEn": "OSM-calibrated (115m×84m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "银泰百货",
         "officialNameEn": "Qingchun Yintai Department Store",
@@ -3736,7 +4310,7 @@
       "descriptionEn": "OSM-calibrated (184m×76m) urban commercial mall & hotel complex with corner crystal glass rotunda & skylight atrium.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "九天国际",
         "officialNameEn": "Jiutian International Commercial Plaza",
@@ -3792,7 +4366,7 @@
       "descriptionEn": "OSM-calibrated (118m×105m, 68m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "海运国际大厦",
         "officialNameEn": "Haiyun International Maritime Mansion",
@@ -3848,7 +4422,7 @@
       "descriptionEn": "OSM-calibrated (132m×66m, 68m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "稠银大厦",
         "officialNameEn": "Chouzhou Bank Mansion",
@@ -3904,7 +4478,7 @@
       "descriptionEn": "OSM-calibrated (121m×92m, 68m) LoD3 curtain-wall high-rise tower with refuge belt & illuminated sky-crown.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "新东方大厦",
         "officialNameEn": "Xindongfang Commercial Mansion",
@@ -3960,7 +4534,7 @@
       "descriptionEn": "OSM-calibrated (105m×70m) R&D courtyard HQ with anodized horizontal sun-louvers, sunken reflecting pool & aerial skybridge.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "杭州城投大厦",
         "officialNameEn": "Hangzhou Urban Construction Investment HQ",
@@ -4016,7 +4590,7 @@
       "descriptionEn": "OSM-calibrated (104m×66m) terracotta-brick & warm stone colonnade complex with classical portico & central tower.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
       "audit": {
         "officialName": "杭州市上城区综合服务中心",
         "officialNameEn": "Shangcheng District Integrated Civic Service Center",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "theworld.region/v1",
-  "buildId": "v5-ae5adf9ad339",
+  "buildId": "v5-80aa45b11ceb",
   "id": "asia/china/zhejiang/hangzhou/binjiang",
   "adcode": "330108",
   "name": "杭州市滨江区（国际滨 · 互联网小镇 · 白马湖）",
@@ -81,23 +81,23 @@
     }
   },
   "stats": {
-    "buildingsCount": 4110,
-    "buildingsMidCount": 4013,
+    "buildingsCount": 4000,
+    "buildingsMidCount": 3903,
     "landmarkCutouts": 97,
     "landmarksCount": 48,
     "heightSources": {
-      "osm": 747,
+      "osm": 746,
       "dsm": 2,
-      "typology": 3361
+      "typology": 3252
     },
     "buildingArchetypes": {
       "residential_balcony_tower": 2595,
-      "modern_curtain_tower": 876,
+      "modern_curtain_tower": 875,
       "jiangnan_heritage": 25,
-      "academic_campus": 298,
-      "tech_headquarters": 33,
+      "academic_campus": 297,
+      "tech_headquarters": 32,
       "financial_gold_tower": 19,
-      "industrial_depot": 148,
+      "industrial_depot": 41,
       "commercial_mall": 10,
       "civic_arena_hub": 9
     },
@@ -110,17 +110,17 @@
       "terrainLow": 535136,
       "terrainMid": 3773060,
       "water": 887336,
-      "roads": 3285512,
-      "buildingsLow": 8167476,
-      "buildingsMid": 21001508
+      "roads": 3116508,
+      "buildingsLow": 7916420,
+      "buildingsMid": 20758548
     },
     "triangles": {
       "terrainLow": 15470,
       "terrainMid": 110322,
       "water": 27522,
-      "roads": 32822,
-      "buildingsLow": 88632,
-      "buildingsMid": 286376
+      "roads": 31132,
+      "buildingsLow": 85879,
+      "buildingsMid": 283123
     }
   },
   "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
@@ -145,10 +145,9 @@
     },
     {
       "name": "TheWorld Contributors (LoD3 Procedural Landmarks)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
-      "url": "https://github.com/TheWorldTheDream",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/theworld-3d/theworld",
       "notes": "Hangzhou Gate, Olympic Big Lotus, Xiaoshan Civic Center, Qiantang Bridge, Xianghu Water Hub."
     }
-  ],
-  "claAccepted": "TheWorld-CLA-v1.0"
+  ]
 }

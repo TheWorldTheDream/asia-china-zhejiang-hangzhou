@@ -1,6 +1,6 @@
 {
   "schemaVersion": "theworld.region/v1",
-  "buildId": "v5-11f0a63f7576",
+  "buildId": "v5-854215f33eea",
   "id": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
   "name": "杭州市萧山区（钱江世纪城 · 奥体博览城 · 湘湖）",
@@ -81,17 +81,17 @@
     }
   },
   "stats": {
-    "buildingsCount": 2096,
-    "buildingsMidCount": 1992,
-    "landmarkCutouts": 104,
+    "buildingsCount": 1976,
+    "buildingsMidCount": 1882,
+    "landmarkCutouts": 94,
     "landmarksCount": 25,
     "heightSources": {
       "osm": 902,
       "dsm": 21,
-      "typology": 1173
+      "typology": 1053
     },
     "buildingArchetypes": {
-      "industrial_depot": 138,
+      "industrial_depot": 28,
       "residential_balcony_tower": 1161,
       "modern_curtain_tower": 455,
       "civic_arena_hub": 7,
@@ -110,17 +110,17 @@
       "terrainLow": 535140,
       "terrainMid": 3773060,
       "water": 609384,
-      "roads": 3652108,
-      "buildingsLow": 3254520,
-      "buildingsMid": 10139788
+      "roads": 3429904,
+      "buildingsLow": 2960440,
+      "buildingsMid": 9896668
     },
     "triangles": {
       "terrainLow": 15470,
       "terrainMid": 110322,
       "water": 18122,
-      "roads": 36488,
-      "buildingsLow": 34520,
-      "buildingsMid": 135938
+      "roads": 34266,
+      "buildingsLow": 31280,
+      "buildingsMid": 132676
     }
   },
   "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
@@ -145,10 +145,9 @@
     },
     {
       "name": "TheWorld Contributors (LoD3 Procedural Landmarks)",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)",
-      "url": "https://github.com/TheWorldTheDream",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/theworld-3d/theworld",
       "notes": "Hangzhou Gate, Olympic Big Lotus, Xiaoshan Civic Center, Qiantang Bridge, Xianghu Water Hub."
     }
-  ],
-  "claAccepted": "TheWorld-CLA-v1.0"
+  ]
 }

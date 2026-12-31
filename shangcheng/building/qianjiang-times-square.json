@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330102-qianjiang-times-square",
+  "slug": "qianjiang-times-square",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/zhejiang/hangzhou/shangcheng",
+  "adcode": "330102",
+  "name": "钱江国际时代广场（黑金弧面三塔群）",
+  "nameEn": "Qianjiang International Times Square (3 Curved Obsidian-Gold Towers)",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.21465,
+    "lat": 30.25245,
+    "baseAltM": 12.34,
+    "yawDeg": 54.0,
+    "cutoutRadiusM": 96.0,
+    "replacesOsmIds": [
+      "612335384",
+      "612335385",
+      "612335386",
+      "612335387",
+      "612335388",
+      "612335389"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "钱江国际时代广场",
+    "officialNameEn": "Qianjiang International Times Square",
+    "architecturalHeightM": 198.0,
+    "keyFeaturesVerified": [
+      "三座阶梯高度深黑弧面圆柱高塔与香槟金环向腰线"
+    ],
+    "nightLighting": {
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/qianjiang-times-square.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/qianjiang-times-square.glb",
+    "sha256": "d90190d3febe6bfa7faabcac1b21d7956b7e5a35e329a6974f7f89fba03e471c",
+    "bytes": 266380,
+    "vertices": 5462,
+    "triangles": 6350,
+    "primitives": 11,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
+      "mat_facade_retail_podium",
+      "mat_glass_curtain_charcoal",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_steel_structural_dark",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_secondary",
+      "palace_luminaire_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_shangcheng_landmarks.py (v4 WebGPU-PBR)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:39:05Z"
+  }
+}

@@ -53,6 +53,6 @@
 - [`jiangnan-sports-center.json`](./jiangnan-sports-center.json) — **滨江江南体育中心综合场馆**（30.0m · 3,558 tris · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)`）
 - [`huanyu-tianxia-river-tower.json`](./huanyu-tianxia-river-tower.json) — **中海寰宇天下钱塘江景摩天超高层**（180.0m · 5,410 tris · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)`）
 - [`zheshui-water-hq-tower.json`](./zheshui-water-hq-tower.json) — **浙水大厦（浙江省水利水电勘测设计院总部）**（82.0m · 3,700 tris · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)`）
-- [`batch-lod2-buildings.json`](./batch-lod2-buildings.json) — 本区块 4,110 栋 OSM+DSM 批量三维化建筑溯源档案
+- [`batch-lod2-buildings.json`](./batch-lod2-buildings.json) — 本区块 4,000 栋 OSM+DSM 批量三维化建筑溯源档案
 
 全局规范详见仓库 [`docs/BUILDING_PROVENANCE.md`](../../../../../../docs/BUILDING_PROVENANCE.md)。

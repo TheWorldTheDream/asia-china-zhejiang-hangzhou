@@ -83,6 +83,6 @@
 - [`zju-agri-med-library.json`](./zju-agri-med-library.json) — **浙江大学紫金港农医图书馆**（36.0m · 3,814 tris · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)`）
 - [`zju-yongqian-student-center.json`](./zju-yongqian-student-center.json) — **浙江大学玉泉永谦学生活动中心**（34.0m · 2,836 tris · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)`）
 - [`intl-small-hydropower-hq.json`](./intl-small-hydropower-hq.json) — **南山路国际小水电中心**（24.0m · 2,970 tris · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 Default / >=50%-City Commercial Grant)`）
-- [`batch-lod2-buildings.json`](./batch-lod2-buildings.json) — 本区块 6,833 栋 OSM+DSM 批量三维化建筑溯源档案
+- [`batch-lod2-buildings.json`](./batch-lod2-buildings.json) — 本区块 6,732 栋 OSM+DSM 批量三维化建筑溯源档案
 
 全局规范详见仓库 [`docs/BUILDING_PROVENANCE.md`](../../../../../../docs/BUILDING_PROVENANCE.md)。
