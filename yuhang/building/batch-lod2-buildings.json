@@ -14,13 +14,13 @@
   ],
   "buildingCounts": {
     "lod1Total": 7895,
-    "lod2WithLandmarkCutouts": 7861,
-    "landmarkCutoutsExcluded": 34,
+    "lod2WithLandmarkCutouts": 7859,
+    "landmarkCutoutsExcluded": 36,
     "heightInferenceBreakdown": {
-      "osm": 523,
+      "osm": 521,
       "dsm": 149,
       "typology": 7218,
-      "reference": 5
+      "reference": 7
     },
     "maxInferredHeightM": 320.0
   },
@@ -55,11 +55,11 @@
   "artifacts": {
     "lod1": {
       "file": "../metro/overlays/yuhang-low.glb",
-      "sha256": "b808441999f96fdc3622da00fff21f9ed939d29cbcda5e486aebfaf770e78338",
-      "bytes": 10016828,
-      "vertices": 236282,
-      "triangles": 127416,
-      "primitives": 16,
+      "sha256": "e79ea692832599405c6f4712825cf2e674594854aff8b6b82052410b57c02298",
+      "bytes": 10046584,
+      "vertices": 236995,
+      "triangles": 127771,
+      "primitives": 18,
       "materialSlots": [
         "buildings_lod1_massing",
         "landmark_proxy__hangzhou-west-station",
@@ -76,16 +76,18 @@
         "landmark_proxy__efc-australia-centre-t7",
         "landmark_proxy__efc-us-centre-t4",
         "landmark_proxy__efc-us-centre-t5",
+        "landmark_proxy__efc-wecan-t1",
+        "landmark_proxy__efc-wecan-t3",
         "landmark_proxy__efc-live-galleries"
       ],
       "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
     },
     "lod2": {
       "file": "../metro/overlays/yuhang-mid.glb",
-      "sha256": "b86b6fd0528769890f863d899afa5dd582d8521535a58f2d6416077781d241c4",
-      "bytes": 30373516,
-      "vertices": 813816,
-      "triangles": 415310,
+      "sha256": "a158df2e08688eb8db03aa662fb56c0271a069ba76f169a3e51983f4a80138b1",
+      "bytes": 30357164,
+      "vertices": 813354,
+      "triangles": 415070,
       "primitives": 16,
       "materialSlots": [
         "mat_glass_curtain_sky",
@@ -108,5 +110,5 @@
       "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
     }
   },
-  "verifiedAt": "2027-01-01T13:20:55Z"
+  "verifiedAt": "2027-01-01T13:58:29Z"
 }

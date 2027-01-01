@@ -2,7 +2,7 @@
   "asset": {
     "version": "1.1",
     "generator": "TheWorld Hangzhou Metro",
-    "tilesetVersion": "metro-50f6533203b4"
+    "tilesetVersion": "metro-eafaf5eb0b02"
   },
   "geometricError": 1200,
   "root": {
@@ -70566,10 +70566,10 @@
       {
         "boundingVolume": {
           "box": [
-            4.41048,
+            6.11318,
             32.00003,
             9.41901,
-            200.99801,
+            202.70072,
             0.0,
             0.0,
             0.0,
@@ -70601,6 +70601,86 @@
         "geometricError": 0,
         "content": {
           "uri": "../yuhang/landmarks/efc-live-galleries.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            2.87213,
+            0.0,
+            48.6675,
+            29.20762,
+            0.0,
+            0.0,
+            0.0,
+            14.10123,
+            0.0,
+            0.0,
+            0.0,
+            51.4325
+          ]
+        },
+        "transform": [
+          1.001436754055,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.999978351505,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          -17935.742,
+          8655.832,
+          5.0,
+          1.0
+        ],
+        "geometricError": 0,
+        "content": {
+          "uri": "../yuhang/landmarks/efc-wecan-t1.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            1.67329,
+            0.0,
+            48.6675,
+            32.58942,
+            0.0,
+            0.0,
+            0.0,
+            21.08615,
+            0.0,
+            0.0,
+            0.0,
+            51.4325
+          ]
+        },
+        "transform": [
+          1.001436754055,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.999978351505,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          -17950.542,
+          8718.333,
+          5.0,
+          1.0
+        ],
+        "geometricError": 0,
+        "content": {
+          "uri": "../yuhang/landmarks/efc-wecan-t3.glb"
         }
       }
     ]

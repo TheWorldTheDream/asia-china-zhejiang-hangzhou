@@ -1,7 +1,7 @@
 {
   "schemaVersion": "theworld.metro-engine-export/v1",
   "regionId": "asia/china/zhejiang/hangzhou",
-  "buildId": "metro-50f6533203b4",
+  "buildId": "metro-eafaf5eb0b02",
   "name": "杭州市 · 连续城区",
   "nameEn": "Hangzhou Continuous Urban Scene",
   "wgs84Origin": {
@@ -4268,8 +4268,8 @@
         "targetRatio": 0.1,
         "denominatorBuildingPolygonParts": 7895,
         "targetVerifiedBuildings": 790,
-        "verifiedBuildings": 12,
-        "verifiedRatio": 0.0015199493350221659,
+        "verifiedBuildings": 14,
+        "verifiedRatio": 0.001773274224192527,
         "priority": "文一西路沿线天际线，以及用户指定的良渚遗址、原奥克斯万达、阿里巴巴西溪园区、天元中学。",
         "countingRule": "完整有效去重源建筑轮廓作分母，近期实拍验证的独立建筑作分子；园区分栋核查，非建筑遗址/构件不计建筑精修。",
         "tallBuildingInventory": "building/tall-building-inventory.json"
@@ -106174,6 +106174,142 @@
       },
       "category": "commercial",
       "countsTowardBuildingCoverage": false
+    },
+    {
+      "id": "efc-wecan-t1",
+      "districtId": "asia/china/zhejiang/hangzhou/yuhang",
+      "file": "../yuhang/landmarks/efc-wecan-t1.glb",
+      "name": "欧美金融城 · 万创国际 T1",
+      "nameEn": "EFC WECAN T1",
+      "wgs84": {
+        "lon": 119.998727048,
+        "lat": 30.283081849,
+        "baseAltM": 5.0
+      },
+      "threejs": {
+        "positionM": [
+          -17935.742,
+          5.0,
+          -8655.832
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.001436754055,
+          1,
+          0.999978351505
+        ]
+      },
+      "unity": {
+        "positionM": [
+          17935.742,
+          5.0,
+          -8655.832
+        ],
+        "worldEnuPositionM": [
+          -17935.742,
+          5.0,
+          8655.832
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.001436754055,
+          1,
+          0.999978351505
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          865583.24,
+          -1793574.25,
+          500.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999978351505,
+          1.001436754055,
+          1
+        ]
+      },
+      "category": "tower",
+      "countsTowardBuildingCoverage": true,
+      "tallBuildingRank": 10,
+      "towerPartId": "way/641923484"
+    },
+    {
+      "id": "efc-wecan-t3",
+      "districtId": "asia/china/zhejiang/hangzhou/yuhang",
+      "file": "../yuhang/landmarks/efc-wecan-t3.glb",
+      "name": "欧美金融城 · 万创国际 T3",
+      "nameEn": "EFC WECAN T3",
+      "wgs84": {
+        "lon": 119.998573346,
+        "lat": 30.283645652,
+        "baseAltM": 5.0
+      },
+      "threejs": {
+        "positionM": [
+          -17950.542,
+          5.0,
+          -8718.333
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.001436754055,
+          1,
+          0.999978351505
+        ]
+      },
+      "unity": {
+        "positionM": [
+          17950.542,
+          5.0,
+          -8718.333
+        ],
+        "worldEnuPositionM": [
+          -17950.542,
+          5.0,
+          8718.333
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.001436754055,
+          1,
+          0.999978351505
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          871833.33,
+          -1795054.21,
+          500.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999978351505,
+          1.001436754055,
+          1
+        ]
+      },
+      "category": "tower",
+      "countsTowardBuildingCoverage": true,
+      "tallBuildingRank": 11,
+      "towerPartId": "way/641923476"
     }
   ],
   "provenance": "provenance.json",

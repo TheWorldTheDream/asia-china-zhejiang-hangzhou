@@ -68,21 +68,25 @@
     },
     "641923476": {
       "osmId": "641923476",
-      "name": "EFC T3",
-      "reference": "https://www.sidd.com.cn/kongjianyanjie/518.html",
-      "archetype": "modern_curtain_tower",
-      "facadeMaterial": "mat_glass_curtain_teal",
-      "roofMaterial": "mat_concrete_architectural",
-      "rationale": "建筑分栋图及项目实景辅助选材，保留原轮廓和推算高度，不计近期实拍精模。"
-    },
-    "641923484": {
-      "osmId": "641923484",
-      "name": "EFC T1",
-      "reference": "https://www.sidd.com.cn/kongjianyanjie/518.html",
+      "name": "欧美金融城 · 万创国际 T3",
+      "heightM": 100.0,
+      "heightSource": "Architectural project record",
+      "reference": "https://kknews.cc/zh-hk/design/jpk8ozl.html",
       "archetype": "modern_curtain_tower",
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
-      "rationale": "建筑分栋图及项目实景辅助选材，保留原轮廓和推算高度，不计近期实拍精模。"
+      "rationale": "MZA 项目说明列出两幢 100 米公寓，采用其发布的整米数。26 层依源轮廓标签。近期照片只辨认冠部和端面，主要窗带参考幕墙顾问的同组实景。"
+    },
+    "641923484": {
+      "osmId": "641923484",
+      "name": "欧美金融城 · 万创国际 T1",
+      "heightM": 100.0,
+      "heightSource": "Architectural project record",
+      "reference": "https://kknews.cc/zh-hk/design/jpk8ozl.html",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "MZA 项目说明列出两幢 100 米公寓，采用其发布的整米数。楼号依分栋图，26 层依源轮廓标签。字牌按南向照片简化为自制立体字。"
     }
   }
 }

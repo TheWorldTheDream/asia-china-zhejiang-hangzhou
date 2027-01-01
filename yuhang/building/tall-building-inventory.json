@@ -5,7 +5,7 @@
   "screeningComplete": false,
   "scope": "Newly confirmed independent buildings in the Yuhang city landmark work layer. Other source-tag and floor-estimate candidates remain in the city refinement backlog; this inventory does not certify that every Hangzhou tall building has been reviewed.",
   "thresholdM": 100,
-  "count": 9,
+  "count": 11,
   "buildings": [
     {
       "rank": 1,
@@ -775,6 +775,32 @@
       "landmarkId": "efc-us-centre-t5",
       "reviewStatus": "confirmed-height-and-recent-exterior-photo",
       "notes": "采用项目资料的 108 米，25 层按窗带和标准层高估计。近期视图仅见冠部局部，其他细部参考设计方历史照片。"
+    },
+    {
+      "rank": 10,
+      "district": "yuhang",
+      "name": "欧美金融城 · 万创国际 T1",
+      "heightM": 100.0,
+      "heightUrl": "https://kknews.cc/zh-hk/design/jpk8ozl.html",
+      "sourceIds": [
+        "way/641923484"
+      ],
+      "landmarkId": "efc-wecan-t1",
+      "reviewStatus": "confirmed-height-and-recent-exterior-photo",
+      "notes": "MZA 项目说明列出两幢 100 米公寓，采用其发布的整米数。楼号依分栋图，26 层依源轮廓标签。字牌按南向照片简化为自制立体字。"
+    },
+    {
+      "rank": 11,
+      "district": "yuhang",
+      "name": "欧美金融城 · 万创国际 T3",
+      "heightM": 100.0,
+      "heightUrl": "https://kknews.cc/zh-hk/design/jpk8ozl.html",
+      "sourceIds": [
+        "way/641923476"
+      ],
+      "landmarkId": "efc-wecan-t3",
+      "reviewStatus": "confirmed-height-and-recent-exterior-photo",
+      "notes": "MZA 项目说明列出两幢 100 米公寓，采用其发布的整米数。26 层依源轮廓标签。近期照片只辨认冠部和端面，主要窗带参考幕墙顾问的同组实景。"
     }
   ],
   "pendingCandidates": "../../refinement-backlog.json",

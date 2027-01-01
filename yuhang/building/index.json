@@ -4,13 +4,13 @@
   "adcode": "330110",
   "name": "杭州 · 余杭精修工作层",
   "nameEn": "Hangzhou Yuhang Landmark Work Layer",
-  "updatedAt": "2027-01-01T13:07:12Z",
+  "updatedAt": "2027-01-01T13:57:54Z",
   "summary": {
-    "heroLandmarksCount": 16,
-    "registeredLandmarksCount": 34,
-    "recentPhotoVerifiedBuildingCount": 12,
+    "heroLandmarksCount": 18,
+    "registeredLandmarksCount": 36,
+    "recentPhotoVerifiedBuildingCount": 14,
     "qualityCounts": {
-      "verified-recent": 16,
+      "verified-recent": 18,
       "legacy-unverified": 0,
       "procedural": 18
     },
@@ -742,9 +742,9 @@
       "lon": 119.997,
       "lat": 30.283,
       "heightM": 21.56,
-      "triangles": 65962,
-      "bytes": 2885248,
-      "sha256": "7411ded53ab58e8941f176d649378d75b809455b2fe8015299db70da2b8f9e34",
+      "triangles": 76674,
+      "bytes": 3296560,
+      "sha256": "0a84e1be01c2af4d18d9e72e4b842635ea88fa0cee59c7bf97abcc2a8f8ea98e",
       "nightModes": [
         "daily",
         "asian_games",
@@ -753,6 +753,52 @@
       ],
       "recordFile": "building/efc-live-galleries.json",
       "glbFile": "landmarks/efc-live-galleries.glb",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330110-efc-wecan-t1",
+      "slug": "efc-wecan-t1",
+      "tier": "LoD3-Hero",
+      "qualityStatus": "verified-recent",
+      "name": "欧美金融城 · 万创国际 T1",
+      "nameEn": "EFC WECAN T1",
+      "lon": 119.998727048,
+      "lat": 30.283081849,
+      "heightM": 100.0,
+      "triangles": 51184,
+      "bytes": 3525800,
+      "sha256": "0319ac84aa23a1b138e3f511a6eecebd061f8273a49bd476fe4c79923b9bd5fc",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/efc-wecan-t1.json",
+      "glbFile": "landmarks/efc-wecan-t1.glb",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330110-efc-wecan-t3",
+      "slug": "efc-wecan-t3",
+      "tier": "LoD3-Hero",
+      "qualityStatus": "verified-recent",
+      "name": "欧美金融城 · 万创国际 T3",
+      "nameEn": "EFC WECAN T3",
+      "lon": 119.998573346,
+      "lat": 30.283645652,
+      "heightM": 100.0,
+      "triangles": 55336,
+      "bytes": 3817828,
+      "sha256": "070aaa91ad25997c32f8d450ee059e1f745fcef23a44c7d61f1e9901c634f9bd",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/efc-wecan-t3.json",
+      "glbFile": "landmarks/efc-wecan-t3.glb",
       "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)"
     }
   ],

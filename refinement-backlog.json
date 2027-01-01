@@ -122,15 +122,15 @@
     "registrationQualityCounts": {
       "legacy-unverified": 115,
       "procedural": 1441,
-      "verified-recent": 34
+      "verified-recent": 36
     },
-    "reportedRecentPhotoVerifiedBuildingAssets": 28,
+    "reportedRecentPhotoVerifiedBuildingAssets": 30,
     "sharedRegistrationsNeedingTowerPartReview": 42,
-    "currentTaskConfirmedVerifiedIndependent100mTowers": 9,
-    "confirmedTowersOutsideOsmHeightScreen": 5,
+    "currentTaskConfirmedVerifiedIndependent100mTowers": 11,
+    "confirmedTowersOutsideOsmHeightScreen": 7,
     "sceneCompiledFootprints": 51337,
     "newDetailedSceneMinimumRecentBuildingsAt5Percent": 2567,
-    "reportedRecentBuildingAssetsToSceneFootprintsPct": 0.054542,
+    "reportedRecentBuildingAssetsToSceneFootprintsPct": 0.058437,
     "newDetailedReleaseEligibility": "pending-refinement-and-evidence"
   },
   "detailedStoragePatchCoverage": [
@@ -306,7 +306,9 @@
         "efc-live-galleries",
         "efc-uk-centre-t2",
         "efc-us-centre-t4",
-        "efc-us-centre-t5"
+        "efc-us-centre-t5",
+        "efc-wecan-t1",
+        "efc-wecan-t3"
       ],
       "reportedVerifiedRecentAssets": [
         "efc-australia-centre-t7",
@@ -314,7 +316,9 @@
         "efc-live-galleries",
         "efc-uk-centre-t2",
         "efc-us-centre-t4",
-        "efc-us-centre-t5"
+        "efc-us-centre-t5",
+        "efc-wecan-t1",
+        "efc-wecan-t3"
       ],
       "contextReferences": [
         {
@@ -326,9 +330,19 @@
           "url": "https://mza-us.com/work/hangzhou-efc/",
           "usage": "identity-and-engineering-context-only",
           "recentExteriorPhotoEvidence": false
+        },
+        {
+          "url": "https://kknews.cc/zh-hk/design/jpk8ozl.html",
+          "usage": "identity-and-engineering-context-only",
+          "recentExteriorPhotoEvidence": false
+        },
+        {
+          "url": "https://www.sidd.com.cn/kongjianyanjie/518.html",
+          "usage": "identity-and-engineering-context-only",
+          "recentExteriorPhotoEvidence": false
         }
       ],
-      "reviewNote": "英国中心东座 T2、西座 T6 各 220 米。美国中心 T4、T5 独立登记。澳洲中心 T7 高度仍为估算，暂不列入已核准的百米楼。T1、T3、T8 待逐栋核对，商业连廊另计。"
+      "reviewNote": "英国中心东座 T2、西座 T6 各 220 米。美国中心 T4、T5 和万创国际两幢 100 米公寓 T1、T3 分别登记。澳洲中心 T7 高度为估算。T8 仍待近距离实拍核对。商业连廊另计。"
     },
     {
       "id": "liangzhu-museum",
@@ -41187,6 +41201,34 @@
       "landmarkId": "efc-us-centre-t5",
       "reviewStatus": "confirmed-height-and-recent-exterior-photo",
       "notes": "采用项目资料的 108 米，25 层按窗带和标准层高估计。近期视图仅见冠部局部，其他细部参考设计方历史照片。",
+      "screeningReason": "osm-height-and-levels-below-screening-threshold-or-missing"
+    },
+    {
+      "rank": 10,
+      "district": "yuhang",
+      "name": "欧美金融城 · 万创国际 T1",
+      "heightM": 100.0,
+      "heightUrl": "https://kknews.cc/zh-hk/design/jpk8ozl.html",
+      "sourceIds": [
+        "way/641923484"
+      ],
+      "landmarkId": "efc-wecan-t1",
+      "reviewStatus": "confirmed-height-and-recent-exterior-photo",
+      "notes": "MZA 项目说明列出两幢 100 米公寓，采用其发布的整米数。楼号依分栋图，26 层依源轮廓标签。字牌按南向照片简化为自制立体字。",
+      "screeningReason": "osm-height-and-levels-below-screening-threshold-or-missing"
+    },
+    {
+      "rank": 11,
+      "district": "yuhang",
+      "name": "欧美金融城 · 万创国际 T3",
+      "heightM": 100.0,
+      "heightUrl": "https://kknews.cc/zh-hk/design/jpk8ozl.html",
+      "sourceIds": [
+        "way/641923476"
+      ],
+      "landmarkId": "efc-wecan-t3",
+      "reviewStatus": "confirmed-height-and-recent-exterior-photo",
+      "notes": "MZA 项目说明列出两幢 100 米公寓，采用其发布的整米数。26 层依源轮廓标签。近期照片只辨认冠部和端面，主要窗带参考幕墙顾问的同组实景。",
       "screeningReason": "osm-height-and-levels-below-screening-threshold-or-missing"
     }
   ],

@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330110-efc-wecan-t1",
+  "slug": "efc-wecan-t1",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
+  "regionId": "asia/china/zhejiang/hangzhou/yuhang",
+  "adcode": "330110",
+  "name": "欧美金融城 · 万创国际 T1",
+  "nameEn": "EFC WECAN T1",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 119.998727048,
+    "lat": 30.283081849,
+    "baseAltM": 5.0,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      641923484
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "欧美金融城 · 万创国际 T1",
+    "officialNameEn": "EFC WECAN T1",
+    "floors": 26,
+    "architecturalHeightM": 100.0,
+    "structuralSystem": "高层公寓楼板外侧为横向金属挑板及玻璃幕墙，端部收分为窄边玻璃。内部受力体系未实测。",
+    "keyFeaturesVerified": [
+      "万创国际南楼在英国中心东侧。南立面深色分层玻璃、浅色窗帘、窗间横向挑板和双行浅色字牌可辨。",
+      "面向运河的长边约 50 米，转角通高玻璃带比中段窗带更深，东侧接临街入口。"
+    ],
+    "modelAssumptions": [
+      "MZA 项目说明列出两幢 100 米公寓，采用其发布的整米数。楼号依分栋图，26 层依源轮廓标签。字牌按南向照片简化为自制立体字。",
+      "两张照片从西南、东南分别观察。楼号和位置按总平面复核，不以酒店名称推断经营范围。酒店与幕墙顾问的未定年照片只作辅助。遮挡处的窗间距、雨篷弧度、入口位置和机房布置依可见比例推算。"
+    ],
+    "nightLighting": {
+      "signature": "大堂暖光、分户窗光及双行标识。以项目夜景图为构造补充，分户亮灯与色温均为示意。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.sidd.com.cn/kongjianyanjie/518.html",
+      "https://www.archina.com/index.php?a=show&g=works&id=12712&m=index",
+      "https://www.forcitis.com/en/case/s-f1fc53be-f7ce-435c-ad35-9e4418913848",
+      "https://www.credaward.com/project/245230/",
+      "https://mza-us.com/work/hangzhou-efc/",
+      "https://kknews.cc/zh-hk/design/jpk8ozl.html",
+      "https://www.marriott.com/en-us/hotels/hghez-marriott-executive-apartments-hangzhou/photos/",
+      "https://m.thepaper.cn/newsDetail_forward_33218716"
+    ],
+    "siteRegistration": {
+      "sourceType": "osm",
+      "sourceIds": [
+        "way/641923484"
+      ],
+      "axisDegrees": 5.58,
+      "alignment": "采用源建筑最小外接矩形的中心和长边方向，按项目分栋图辨认楼号。"
+    },
+    "geographicAttribution": "© OpenStreetMap contributors, ODbL 1.0. https://www.openstreetmap.org/copyright",
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": true,
+    "photoReviewedSha256": "0319ac84aa23a1b138e3f511a6eecebd061f8273a49bd476fe4c79923b9bd5fc",
+    "photoReferences": [
+      {
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "captureDate": "2025-03-17",
+        "dateEvidence": "《都市快报》记者陈中秋组图，原始 JPEG 的 Canon EOS 5D Mark IV EXIF DateTimeOriginal 为 2025:03:17 12:39:02。未使用网页时间或后期修改时间。",
+        "descriptionUrl": "https://www.dskb.cn/articles/2026-11-08/FMAXTGog1Gr",
+        "imageUrl": "https://hbjt-kbw.oss-cn-hangzhou.aliyuncs.com/front-upload/image/jpeg/ac80a2e1-bf5f-4819-894a-e7ef57ae4208.jpg",
+        "imageSha256": "6e026ba1f7ef6a23e497a32d6d7b0ea64275efa972e42313797230670c3d3213",
+        "viewHeightEvidence": "创景路站附近花田内向上仰拍，近景有花丛与行人。无实测机位高度。",
+        "observation": "原图右侧、英国中心东塔外缘旁，可读万豪字牌的一部分及顶层横向窗带。屋顶右缘约在 (1840,845)。"
+      },
+      {
+        "sourceType": "camera-photo",
+        "viewType": "elevated",
+        "captureDate": "2026",
+        "dateEvidence": "同一幅实拍中，后方云门 A 塔的倒 U 形钢拱已合龙，吊机仍在。杭州发布记录首次合龙在 2026-05-22（https://m.thepaper.cn/newsDetail_forward_33218716）。杭州网于 2026-11-06 刊出此图。两项证据将拍摄时间限定在此区间，未将刊发日作为拍摄日。",
+        "descriptionUrl": "https://ori.hangzhou.com.cn/content/content_9368043.htm",
+        "imageUrl": "https://ori.hangzhou.com.cn/images/2026-11/06/e7452832-e79c-41b6-a81a-9a6a717a92ce.jpg",
+        "imageSha256": "00124d21ea1f6594f9551a70fcc107159faa1067042b06a839a48b5d878bb341",
+        "viewHeightEvidence": "南侧高位远摄，近处可见屋面，后方云门 A、B 塔楼同时入镜。未披露机位、拍摄平台或离地高度。",
+        "observation": "右侧前排楼顶约 (2965,727)，可见两行白字、阳面深蓝玻璃、横挑板、逐间分隔的浅色帘幕和窄侧面。"
+      }
+    ],
+    "heightSource": "https://kknews.cc/zh-hk/design/jpk8ozl.html",
+    "heightStatus": "documented",
+    "photoMatch": {
+      "method": "按实拍原图左上角为像素原点。以英国中心双塔、美国中心高座及奥克斯楼冠为参照，对照两组不同视向的投影和分栋总平面。透视配准只作辨识，非测绘。",
+      "footprint": "way/641923484",
+      "southImageSizePx": [
+        3840,
+        2160
+      ],
+      "southwestImageSizePx": [
+        2000,
+        1333
+      ],
+      "occlusion": "东塔遮挡大部分西南立面。"
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/efc-wecan-t1.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/yuhang/landmarks/efc-wecan-t1.glb",
+    "sha256": "0319ac84aa23a1b138e3f511a6eecebd061f8273a49bd476fe4c79923b9bd5fc",
+    "bytes": 3525800,
+    "vertices": 99982,
+    "triangles": 51184,
+    "primitives": 14,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_metal_anodized_silver",
+      "mat_stone_granite_plaza",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/refine_yuhang_corridor_2027.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2027-01-01T13:57:54Z"
+  }
+}

@@ -1896,18 +1896,92 @@
       "qualityTier": "photo-reviewed",
       "countsTowardBuildingCoverage": false,
       "stats": {
-        "vertices": 77191,
-        "triangles": 65962,
-        "primitives": 14,
+        "vertices": 87999,
+        "triangles": 76674,
+        "primitives": 15,
         "textures": 16,
-        "bytes": 2885248,
-        "sha256": "7411ded53ab58e8941f176d649378d75b809455b2fe8015299db70da2b8f9e34"
+        "bytes": 3296560,
+        "sha256": "0a84e1be01c2af4d18d9e72e4b842635ea88fa0cee59c7bf97abcc2a8f8ea98e"
       },
       "focusDistanceM": 170,
       "focusPitchDeg": 22,
       "focusYawDeg": 17,
       "focusLon": 119.997358824,
       "focusLat": 30.282844237
+    },
+    {
+      "id": "efc-wecan-t1",
+      "name": "欧美金融城 · 万创国际 T1",
+      "nameEn": "EFC WECAN T1",
+      "category": "tower",
+      "file": "landmarks/efc-wecan-t1.glb",
+      "lon": 119.998727048,
+      "lat": 30.283081849,
+      "baseAltM": 5.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        641923484
+      ],
+      "heightM": 100.0,
+      "floors": 26,
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/refine_yuhang_corridor_2027.py",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+      "qualityTier": "photo-reviewed",
+      "countsTowardBuildingCoverage": true,
+      "stats": {
+        "vertices": 99982,
+        "triangles": 51184,
+        "primitives": 14,
+        "textures": 16,
+        "bytes": 3525800,
+        "sha256": "0319ac84aa23a1b138e3f511a6eecebd061f8273a49bd476fe4c79923b9bd5fc"
+      },
+      "focusDistanceM": 224,
+      "focusPitchDeg": 17,
+      "focusYawDeg": 32,
+      "independentBuildingId": "osm-way-641923484",
+      "tallBuildingRank": 10,
+      "towerPartId": "way/641923484"
+    },
+    {
+      "id": "efc-wecan-t3",
+      "name": "欧美金融城 · 万创国际 T3",
+      "nameEn": "EFC WECAN T3",
+      "category": "tower",
+      "file": "landmarks/efc-wecan-t3.glb",
+      "lon": 119.998573346,
+      "lat": 30.283645652,
+      "baseAltM": 5.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        641923476
+      ],
+      "heightM": 100.0,
+      "floors": 26,
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/refine_yuhang_corridor_2027.py",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+      "qualityTier": "photo-reviewed",
+      "countsTowardBuildingCoverage": true,
+      "stats": {
+        "vertices": 108330,
+        "triangles": 55336,
+        "primitives": 14,
+        "textures": 16,
+        "bytes": 3817828,
+        "sha256": "070aaa91ad25997c32f8d450ee059e1f745fcef23a44c7d61f1e9901c634f9bd"
+      },
+      "focusDistanceM": 202,
+      "focusPitchDeg": 42,
+      "focusYawDeg": 64,
+      "independentBuildingId": "osm-way-641923476",
+      "tallBuildingRank": 11,
+      "towerPartId": "way/641923476"
     }
   ]
 }
