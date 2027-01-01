@@ -1,0 +1,186 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330109-guili-center-north",
+  "slug": "guili-center-north",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
+  "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
+  "adcode": "330109",
+  "name": "新世界瑰郦中心北塔",
+  "nameEn": "New World Guili Center North Tower",
+  "category": "skyscraper",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.254790767,
+    "lat": 30.234832108,
+    "baseAltM": 12.81,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      "1089987750"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "新世界瑰郦中心北塔",
+    "officialNameEn": "New World Guili Center North Tower",
+    "architect": "浙江省建筑设计研究院",
+    "architecturalHeightM": 250,
+    "modelMaximumY": 250.0,
+    "floors": 59,
+    "structuralSystem": "曲面三角形平面，玻璃幕墙配通气扇和铝合金装饰翼。承重系统未推断。",
+    "keyFeaturesVerified": [
+      "浙江省建筑设计研究院说明两塔采用曲面三角形平面，白色铝合金装饰翼与通风窗结合。",
+      "两塔各高 250 米，按现场报道采用 59 层。各自保留独立的地图中心和朝向。",
+      "可见四道浅色设备带。设备带在通透转角前中断，各侧竖翼沿弧面改变朝向。"
+    ],
+    "referenceSources": [
+      "https://house.hangzhou.com.cn/content/2025-07/08/content_9034453.html",
+      "https://m.sohu.com/a/914003863_100203501/",
+      "https://www.openstreetmap.org/way/1089987750"
+    ],
+    "modelAssumptions": [
+      "按相对位置命名南、北塔，未将未核对方位的 T1、T2 编号强行分配。",
+      "三条连续曲线由三个角点及九个中间测点拟合。窗扇数、避难层标高、屋面内收和灯光分布为近似。",
+      "附属酒店 T3 仅随北塔建一次。依实景门框、两塔间距及原商业地块 way/604013273 限定范围，参考项目资料暂按 12 层。后侧、进深和屋面缺实测数据，不另计高楼。"
+    ],
+    "recentPhotoVerified": true,
+    "photoReviewDate": "2027-01-01",
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Xiaoshan_Farm_CBD.jpg",
+        "dateEvidence": "Wikimedia Commons imageinfo.extmetadata.DateTimeOriginal: 2025-08-13 18:49:24",
+        "captureDate": "2025-08-13",
+        "author": "Takashishin / Wikimedia Commons (CC BY-SA 4.0)",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "萧山农场田埂地面视角，可见近处稻田及楼群相互遮挡。相机 AGL 未知。",
+        "sha256": "148bfe4473f98a8b82f3fbf603769cd81849e31f69f9693e98a95fefeb248ad3",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "画面左侧一对塔楼中靠右的一座。北塔高出住宅，设备带在背光中呈暗色，近乎平顶的屋冠有窄边。"
+      },
+      {
+        "descriptionUrl": "https://tidenews.com.cn/news.html?id=3595507",
+        "dateEvidence": "当季现场图片有收割机作业，报道明示本轮收割自 10 月 22 日开始，10 月 24 日发稿。",
+        "captureDate": "2026-10",
+        "author": "盈丰街道供图，潮新闻 章然",
+        "captureInterval": [
+          "2026-10-22",
+          "2026-10-24"
+        ],
+        "imageId": "2113934443918774272_1280px.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "可见收割机和稻田地面，近地向西拍摄。机位高度未公布。",
+        "sha256": "e62ba256e951eb5eeb5b3ddec419f35bd91740f7637a97e0682c4652deb2b3b3",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "收割机上方右侧一座。转角连续绿玻璃、竖向白色铝肋、避难层留空。"
+      }
+    ],
+    "supplementaryReferences": [
+      {
+        "descriptionUrl": "https://house.hangzhou.com.cn/content/2025-07/08/content_9034453.html",
+        "dateEvidence": "2025-07-08 的现场探营明确系近期取景，6 月底已完成竣工审批，镜头为当期探访双塔及铝翼的组照。未给出拍摄日，另有 8 月带元数据的独立远景。",
+        "captureDate": "2025-07",
+        "author": "潮新闻 印梦怡 / 杭州网",
+        "imageId": "a6476cc5-47c0-43be-9236-b6264aab7ee9.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "街角人行道仰拍，距地高度未标定。",
+        "sha256": "39116d692c588611ed84498f314b7415e15d44647ea887d4ce58eda8a0b99f92",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "路口方向可见两塔之间低矮的酒店体量，塔身四条浅色横带在转角前结束。"
+      },
+      {
+        "descriptionUrl": "https://house.hangzhou.com.cn/content/2025-07/08/content_9034453.html",
+        "dateEvidence": "2025-07-08 的现场探营明确系近期取景，6 月底已完成竣工审批，镜头为当期探访双塔及铝翼的组照。未给出拍摄日，另有 8 月带元数据的独立远景。",
+        "captureDate": "2025-07",
+        "author": "潮新闻 印梦怡 / 杭州网",
+        "imageId": "b7dbb4a2-9799-4ba6-a20a-c8ffadd9bb37.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "沿水渠岸边向上拍摄，地面视角，机位高度未测。",
+        "sha256": "39bb3c9581c26e9881f9b9a0ff494011bf13f9d5841e75fb7a490c387135bb0e",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "沿水渠仰视，三面玻璃的接缝细而连续，可见中间低层体量的深框檐口。"
+      },
+      {
+        "descriptionUrl": "https://house.hangzhou.com.cn/content/2025-07/08/content_9034453.html",
+        "dateEvidence": "2025-07-08 的现场探营明确系近期取景，6 月底已完成竣工审批，镜头为当期探访双塔及铝翼的组照。未给出拍摄日，另有 8 月带元数据的独立远景。",
+        "captureDate": "2025-07",
+        "author": "潮新闻 印梦怡 / 杭州网",
+        "imageId": "8b572ab7-fd64-4f92-9d7f-7dd3880bf993.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "external-camera",
+        "viewHeightEvidence": "长焦外立面细节，无法从画面判断具体机位高度。",
+        "sha256": "62218919dc714670c71c7b04338c166bb604495aaa812cc853a5b0091543ff16",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "同组近景显示转角为深色玻璃，白色金属片有显著进深，横向百叶与玻璃局部交接。"
+      }
+    ],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "1089987750"
+      ],
+      "pivotWGS84": [
+        120.254790767,
+        30.234832108
+      ],
+      "baseAltM": 12.81,
+      "yawDeg": 0,
+      "method": "保留原 OSM 平面与城市轴向，按地区 DEM 定位。仅按已核对的源轮廓编号替换，不用半径挖去邻楼。"
+    },
+    "constructionStatus": "existing",
+    "nightLighting": {
+      "signature": "白天亮边由材料高光和遮挡形成。夜间只模拟少量窗灯和大堂灯，不给整片幕墙加自发光。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_stone_granite_plaza"
+    ],
+    "photoReviewedSha256": "93e5df2cae0ed3be8bbdbdb0bb5a026f76766a10a946ff2bea40e5dbd4ada04e"
+  },
+  "modelArtifact": {
+    "file": "landmarks/guili-center-north.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/guili-center-north.glb",
+    "sha256": "93e5df2cae0ed3be8bbdbdb0bb5a026f76766a10a946ff2bea40e5dbd4ada04e",
+    "bytes": 4094052,
+    "vertices": 114160,
+    "triangles": 70256,
+    "primitives": 14,
+    "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_stone_granite_plaza",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_hangzhou_shixin.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2027-01-01T17:30:58Z"
+  }
+}

@@ -3,9 +3,9 @@
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "generatedAt": "2026-12-31T13:33:07Z",
   "summary": {
-    "totalOverrides": 1634,
+    "totalOverrides": 1644,
     "byArchetype": {
-      "modern_curtain_tower": 332,
+      "modern_curtain_tower": 341,
       "civic_arena_hub": 13,
       "jiangnan_heritage": 8,
       "residential_balcony_tower": 942,
@@ -13,7 +13,7 @@
       "financial_gold_tower": 17,
       "industrial_depot": 168,
       "tech_headquarters": 11,
-      "commercial_mall": 28
+      "commercial_mall": 29
     }
   },
   "overrides": {
@@ -14938,6 +14938,86 @@
       "reference": "OSM building=roof. Open canopy over the original plan. Post spacing and panel depth are estimated.",
       "heightM": 4.35,
       "heightSource": "Single-deck airport shelter clearance estimate from OSM use. No height survey available."
+    },
+    "581811453": {
+      "osmId": "581811453",
+      "archetype": "modern_curtain_tower",
+      "name": "丽晶国际",
+      "heightM": 208,
+      "heightSource": "https://hznews.hangzhou.com.cn/chengshi/content/2023-02/21/content_8475262_0.htm",
+      "reviewedLandmark": "hz-tall-xiaoshan-009-581811453"
+    },
+    "920617152": {
+      "osmId": "920617152",
+      "archetype": "modern_curtain_tower",
+      "name": "山水时代 A 座",
+      "heightM": 248.9,
+      "heightSource": "https://www.sohu.com/a/1039948151_121484367",
+      "reviewedLandmark": "hz-tall-xiaoshan-002-920617152"
+    },
+    "920617153": {
+      "osmId": "920617153",
+      "archetype": "modern_curtain_tower",
+      "name": "山水时代 B 座",
+      "heightM": 177.4,
+      "heightSource": "https://www.sohu.com/a/1039948151_121484367",
+      "reviewedLandmark": "hz-tall-xiaoshan-083-920617153"
+    },
+    "1089987750": {
+      "osmId": "1089987750",
+      "archetype": "modern_curtain_tower",
+      "name": "新世界瑰郦中心北塔",
+      "heightM": 250,
+      "heightSource": "https://house.hangzhou.com.cn/content/2025-07/08/content_9034453.html",
+      "reviewedLandmark": "guili-center-north"
+    },
+    "1089987749": {
+      "osmId": "1089987749",
+      "archetype": "modern_curtain_tower",
+      "name": "新世界瑰郦中心南塔",
+      "heightM": 250,
+      "heightSource": "https://house.hangzhou.com.cn/content/2025-07/08/content_9034453.html",
+      "reviewedLandmark": "guili-center-south"
+    },
+    "1444652622": {
+      "osmId": "1444652622",
+      "archetype": "modern_curtain_tower",
+      "name": "杭州 SKP B 座（在建）",
+      "heightM": 215.0,
+      "heightSource": "https://www.sohu.com/a/791049630_99964967",
+      "reviewedLandmark": "hangzhou-skp-b"
+    },
+    "1444652621": {
+      "osmId": "1444652621",
+      "archetype": "modern_curtain_tower",
+      "name": "杭州 SKP C 座（在建）",
+      "heightM": 204.05,
+      "heightSource": "https://www.sohu.com/a/791049630_99964967",
+      "reviewedLandmark": "hangzhou-skp-c"
+    },
+    "1444652620": {
+      "osmId": "1444652620",
+      "archetype": "modern_curtain_tower",
+      "name": "杭州 SKP D 座（在建）",
+      "heightM": 204.05,
+      "heightSource": "https://www.sohu.com/a/791049630_99964967",
+      "reviewedLandmark": "hangzhou-skp-d"
+    },
+    "1444652619": {
+      "osmId": "1444652619",
+      "archetype": "modern_curtain_tower",
+      "name": "杭州 SKP E 座（在建）",
+      "heightM": 230.0,
+      "heightSource": "https://www.sohu.com/a/791049630_99964967",
+      "reviewedLandmark": "hangzhou-skp-e"
+    },
+    "1444652623": {
+      "osmId": "1444652623",
+      "archetype": "commercial_mall",
+      "name": "杭州 SKP A 座商场（在建）",
+      "heightM": 45,
+      "heightSource": "https://www.guandian.hk/article/20261206/10090647.html",
+      "reviewedLandmark": "hz-mega-xiaoshan-027-1444652623"
     }
   }
 }

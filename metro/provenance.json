@@ -717,8 +717,8 @@
       },
       "stats": {
         "buildingsCount": 3912,
-        "buildingsMidCount": 2620,
-        "landmarkCutouts": 1292
+        "buildingsMidCount": 2614,
+        "landmarkCutouts": 1298
       }
     },
     "xihu": {
@@ -3774,14 +3774,14 @@
     "inputFootprints": 51337,
     "districtFootprints": 28895,
     "districtDuplicatesRemoved": 0,
-    "districtBuildingsMidCount": 27043,
-    "landmarksCount": 1593,
-    "landmarkBuildingsCount": 1582,
-    "landmarkCutouts": 1852,
-    "recentPhotoVerifiedBuildingCount": 31,
-    "recentPhotoVerifiedLandmarksCount": 37,
+    "districtBuildingsMidCount": 27037,
+    "landmarksCount": 1599,
+    "landmarkBuildingsCount": 1586,
+    "landmarkCutouts": 1858,
+    "recentPhotoVerifiedBuildingCount": 40,
+    "recentPhotoVerifiedLandmarksCount": 47,
     "legacyPhotoAuditPendingCount": 115,
-    "proceduralLandmarksCount": 1441,
+    "proceduralLandmarksCount": 1437,
     "siteSurfacesCount": 1
   },
   "artifacts": {
@@ -3803,11 +3803,11 @@
     },
     "metro/districts/xiaoshan-low.glb": {
       "bytes": 5512160,
-      "sha256": "88fc768d202bab336e7cf65fdee3181c9f54470eea7bc8b16aaaf9e71ff8d011"
+      "sha256": "67e7bb50fbe785b2ab049fe09e50cfea6276e9f62227d6eb799c32c11a3481e8"
     },
     "metro/districts/xiaoshan-mid.glb": {
-      "bytes": 11355660,
-      "sha256": "c3f5337425003507c4867561aad21f92a9f8daff722d86c5ef9de4d65901d951"
+      "bytes": 11311208,
+      "sha256": "8f29f762d67e1ed4359c638376d77ebf7400f84e58d88a99ee38a653df419fbe"
     },
     "metro/districts/xihu-low.glb": {
       "bytes": 8440188,
@@ -4235,7 +4235,7 @@
     },
     "metro/r2c4/buildings/low.glb": {
       "bytes": 8120288,
-      "sha256": "4d639c9785af096734b3a96d495e7f2f17e86528f9b901a7de8b8dde19efd775"
+      "sha256": "8c3a6adcdf5070697c92b3c682c4b2a626d751380aee5768741f5a97e71b7b84"
     },
     "metro/r2c4/buildings/mid.glb": {
       "bytes": 715576,
@@ -4812,6 +4812,6 @@
   },
   "contextEncodingAudit": {
     "file": "metro/context-color-encoding.json",
-    "sha256": "e8fc85543f391be48ee8f8aee4c6d29a30e734c7b1bee3e825731ce98ca47504"
+    "sha256": "a8d8d5753ba95268c0025cff3d2a2ef20a63fdf0bfcb752f4fb84d2b423e22f8"
   }
 }

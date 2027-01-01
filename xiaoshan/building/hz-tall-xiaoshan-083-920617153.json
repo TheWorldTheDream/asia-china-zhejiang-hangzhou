@@ -2,86 +2,138 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-hz-tall-xiaoshan-083-920617153",
   "slug": "hz-tall-xiaoshan-083-920617153",
-  "tier": "LoD2-Enhanced",
-  "qualityStatus": "procedural",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "萧山建筑 (920617153)",
-  "nameEn": "Building 920617153",
+  "name": "山水时代 B 座",
+  "nameEn": "Shanshui Times Tower B",
   "category": "skyscraper",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.243414,
     "lat": 30.243295,
     "baseAltM": 12.44,
-    "yawDeg": 0.0,
-    "cutoutRadiusM": 4.0,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
       "920617153"
     ]
   },
   "architecturalAudit": {
-    "officialName": "萧山建筑 (920617153)",
-    "officialNameEn": "Building 920617153",
-    "architect": "未核实",
-    "architecturalHeightM": 177.0,
-    "sourceFootprints": [
-      {
-        "sourceId": "920617153",
-        "sourceUrl": "https://www.openstreetmap.org/way/920617153",
-        "heightM": 177.0,
-        "heightSource": "OSM height tag; individual architectural measurement pending.",
-        "baseAltM": 12.49,
-        "additionalSources": [],
-        "originalHeightTag": "177",
-        "sourceLevels": null
-      }
-    ],
-    "modelLocalTopM": 177.05,
-    "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+    "officialName": "山水时代 B 座",
+    "officialNameEn": "Shanshui Times Tower B",
+    "architect": null,
+    "architecturalHeightM": 177.4,
+    "modelMaximumY": 177.4,
+    "floors": 43,
+    "structuralSystem": "可见铝合金竖梃和玻璃围护。内承重体系待工程资料核实。",
     "keyFeaturesVerified": [
-      "OSM way/920617153 mapped exterior outline and any courtyard holes retained; height 177.00m.",
-      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 30/52). Individual facade, roof type, entrances, structure and lighting are unverified."
+      "两座塔楼共用三层商业裙房，分别对应两个独立 OSM 建筑部件。",
+      "南侧仰视可辨连续银色竖梃、内凹玻璃窗扇和深色设备层。",
+      "靠丽晶国际一侧的低塔檐口朝侧面倾斜，顶部可读“山水置业”。"
     ],
-    "photoReferences": [],
-    "recentPhotoVerified": false,
     "referenceSources": [
+      "https://www.sohu.com/a/1039948151_121484367",
+      "https://www.shanshuishidai.cn/",
+      "https://house.hangzhou.com.cn/content/2025-07/08/content_9034453.html",
       "https://www.openstreetmap.org/way/920617153"
     ],
-    "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
+    "modelAssumptions": [
+      "采用项目资料的 177.4 米，与 OSM 的 177 米相符。其他报道中的更高数值未作竣工实测依据。",
+      "以临公园照片估计檐口高差、窗格模数和避难层位置。背面、屋面检修区和窗扇开启细节未经现场测绘。",
+      "低区裙房保留独立登记，塔楼在裙顶以下收进基础。裙房立面不计入塔楼核验范围。"
+    ],
+    "recentPhotoVerified": true,
+    "photoReviewDate": "2027-01-01",
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Xiaoshan_Farm_CBD.jpg",
+        "dateEvidence": "Wikimedia Commons imageinfo.extmetadata.DateTimeOriginal: 2025-08-13 18:49:24",
+        "captureDate": "2025-08-13",
+        "author": "Takashishin / Wikimedia Commons (CC BY-SA 4.0)",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "萧山农场田埂地面视角，可见近处稻田及楼群相互遮挡。相机 AGL 未知。",
+        "sha256": "148bfe4473f98a8b82f3fbf603769cd81849e31f69f9693e98a95fefeb248ad3",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "同一视线下，低塔在高塔和丽晶国际之间，露出独立的斜檐和部分窄向竖梃。底层被前景遮挡。"
+      }
+    ],
+    "supplementaryReferences": [
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Regent_International_Center_03.jpg",
+        "dateEvidence": "Wikimedia Commons imageinfo.extmetadata.DateTimeOriginal: 2025-01-19 16:43:08",
+        "captureDate": "2025-01-19",
+        "author": "Huandy618 / Wikimedia Commons (CC0)",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "从公共步道仰拍，机位高度未标定。",
+        "sha256": "bef7fd60f3703148078be8d3b6286b9a9840c1db603842ead0141343ab455c46",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "近公园视角中央偏左的楼体：竖梃密，左高右低斜檐和独立字牌清楚可见。"
+      }
+    ],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "920617153"
+      ],
+      "pivotWGS84": [
+        120.243414,
+        30.243295
+      ],
+      "baseAltM": 12.44,
+      "yawDeg": 0,
+      "method": "保留原 OSM 平面与城市轴向，按地区 DEM 定位。仅按已核对的源轮廓编号替换，不用半径挖去邻楼。"
+    },
+    "constructionStatus": "existing",
     "nightLighting": {
-      "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
+      "signature": "低强度窗灯和屋顶字牌单独控制。灯光开闭及色温近似，未复原节庆灯光脚本。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
       ]
-    }
+    },
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver"
+    ],
+    "photoReviewedSha256": "8eb1722fd54505b7ba7ba0d13408e271ef59ac2e72df0d09cb777da5ceb7b167"
   },
   "modelArtifact": {
     "file": "landmarks/hz-tall-xiaoshan-083-920617153.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-tall-xiaoshan-083-920617153.glb",
-    "sha256": "082b185f37d23d78dde83e61c217001d005ad5804570ca55b9a535acb9c89828",
-    "bytes": 61396,
-    "vertices": 1418,
-    "triangles": 706,
-    "primitives": 5,
+    "sha256": "8eb1722fd54505b7ba7ba0d13408e271ef59ac2e72df0d09cb777da5ceb7b167",
+    "bytes": 2514208,
+    "vertices": 71159,
+    "triangles": 36840,
+    "primitives": 12,
     "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
       "mat_concrete_architectural",
       "mat_metal_anodized_silver",
-      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
       "mat_concrete_architectural",
-      "mat_concrete_architectural"
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+    "generator": "pipeline/build_hangzhou_shixin.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2027-01-01T02:09:19Z"
+    "verifiedAt": "2027-01-01T17:30:58Z"
   }
 }

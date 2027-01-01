@@ -1796,8 +1796,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-002-920617152",
-      "name": "萧山建筑 (920617152)",
-      "nameEn": "Building 920617152",
+      "name": "山水时代 A 座",
+      "nameEn": "Shanshui Times Tower A",
       "file": "landmarks/hz-tall-xiaoshan-002-920617152.glb",
       "wgs84": {
         "lon": 120.244046,
@@ -2252,7 +2252,7 @@
     {
       "id": "hz-tall-xiaoshan-009-581811453",
       "name": "丽晶国际",
-      "nameEn": "Regent International",
+      "nameEn": "Regent International Center",
       "file": "landmarks/hz-tall-xiaoshan-009-581811453.glb",
       "wgs84": {
         "lon": 120.241922,
@@ -6996,8 +6996,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-083-920617153",
-      "name": "萧山建筑 (920617153)",
-      "nameEn": "Building 920617153",
+      "name": "山水时代 B 座",
+      "nameEn": "Shanshui Times Tower B",
       "file": "landmarks/hz-tall-xiaoshan-083-920617153.glb",
       "wgs84": {
         "lon": 120.243414,
@@ -30201,8 +30201,8 @@
     },
     {
       "id": "hz-mega-xiaoshan-027-1444652623",
-      "name": "萧山建筑 (1444652623)",
-      "nameEn": "Building 1444652623",
+      "name": "杭州 SKP A 座商场（在建）",
+      "nameEn": "Hangzhou SKP Retail Podium (under construction)",
       "file": "landmarks/hz-mega-xiaoshan-027-1444652623.glb",
       "wgs84": {
         "lon": 120.247117,
@@ -40406,8 +40406,8 @@
     },
     {
       "id": "hz-mega-xiaoshan-184-581811454",
-      "name": "山水时代",
-      "nameEn": "Building 581811454",
+      "name": "山水时代商业裙房",
+      "nameEn": "Shanshui Times Retail Podium",
       "file": "landmarks/hz-mega-xiaoshan-184-581811454.glb",
       "wgs84": {
         "lon": 120.243633,
@@ -80756,6 +80756,396 @@
           1457657.83,
           -1265380.32,
           725.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "guili-center-north",
+      "name": "新世界瑰郦中心北塔",
+      "nameEn": "New World Guili Center North Tower",
+      "file": "landmarks/guili-center-north.glb",
+      "wgs84": {
+        "lon": 120.254790767,
+        "lat": 30.234832108,
+        "baseAltM": 12.81
+      },
+      "threejs": {
+        "positionM": [
+          -10621.137,
+          12.81,
+          -13006.781
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          10621.137,
+          12.81,
+          -13006.781
+        ],
+        "worldEnuPositionM": [
+          -10621.137,
+          12.81,
+          13006.781
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1300678.1,
+          -1062113.73,
+          1281.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "guili-center-south",
+      "name": "新世界瑰郦中心南塔",
+      "nameEn": "New World Guili Center South Tower",
+      "file": "landmarks/guili-center-south.glb",
+      "wgs84": {
+        "lon": 120.2547675,
+        "lat": 30.233633108,
+        "baseAltM": 12.03
+      },
+      "threejs": {
+        "positionM": [
+          -10623.38,
+          12.03,
+          -12873.867
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          10623.38,
+          12.03,
+          -12873.867
+        ],
+        "worldEnuPositionM": [
+          -10623.38,
+          12.03,
+          12873.867
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1287386.66,
+          -1062337.96,
+          1203.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hangzhou-skp-b",
+      "name": "杭州 SKP B 座（在建）",
+      "nameEn": "Hangzhou SKP Tower B (under construction)",
+      "file": "landmarks/hangzhou-skp-b.glb",
+      "wgs84": {
+        "lon": 120.247229787,
+        "lat": 30.241583688,
+        "baseAltM": 10.55
+      },
+      "threejs": {
+        "positionM": [
+          -11349.808,
+          10.55,
+          -13755.223
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          11349.808,
+          10.55,
+          -13755.223
+        ],
+        "worldEnuPositionM": [
+          -11349.808,
+          10.55,
+          13755.223
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1375522.34,
+          -1134980.77,
+          1055.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hangzhou-skp-c",
+      "name": "杭州 SKP C 座（在建）",
+      "nameEn": "Hangzhou SKP Tower C (under construction)",
+      "file": "landmarks/hangzhou-skp-c.glb",
+      "wgs84": {
+        "lon": 120.24657825,
+        "lat": 30.242064775,
+        "baseAltM": 10.67
+      },
+      "threejs": {
+        "positionM": [
+          -11412.598,
+          10.67,
+          -13808.554
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          11412.598,
+          10.67,
+          -13808.554
+        ],
+        "worldEnuPositionM": [
+          -11412.598,
+          10.67,
+          13808.554
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1380855.4,
+          -1141259.79,
+          1067.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hangzhou-skp-d",
+      "name": "杭州 SKP D 座（在建）",
+      "nameEn": "Hangzhou SKP Tower D (under construction)",
+      "file": "landmarks/hangzhou-skp-d.glb",
+      "wgs84": {
+        "lon": 120.2458772,
+        "lat": 30.242405075,
+        "baseAltM": 11.08
+      },
+      "threejs": {
+        "positionM": [
+          -11480.16,
+          11.08,
+          -13846.278
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          11480.16,
+          11.08,
+          -13846.278
+        ],
+        "worldEnuPositionM": [
+          -11480.16,
+          11.08,
+          13846.278
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1384627.78,
+          -1148015.98,
+          1108.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hangzhou-skp-e",
+      "name": "杭州 SKP E 座（在建）",
+      "nameEn": "Hangzhou SKP Tower E (under construction)",
+      "file": "landmarks/hangzhou-skp-e.glb",
+      "wgs84": {
+        "lon": 120.245305675,
+        "lat": 30.2415678,
+        "baseAltM": 11.3
+      },
+      "threejs": {
+        "positionM": [
+          -11535.239,
+          11.3,
+          -13753.462
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          11535.239,
+          11.3,
+          -13753.462
+        ],
+        "worldEnuPositionM": [
+          -11535.239,
+          11.3,
+          13753.462
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1375346.22,
+          -1153523.91,
+          1130.0
         ],
         "rotationPYRDeg": [
           0.0,

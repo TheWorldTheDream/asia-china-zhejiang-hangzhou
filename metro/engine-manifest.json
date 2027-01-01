@@ -1,7 +1,7 @@
 {
   "schemaVersion": "theworld.metro-engine-export/v1",
   "regionId": "asia/china/zhejiang/hangzhou",
-  "buildId": "metro-ee2fbc5a230d",
+  "buildId": "metro-9c8d8fdcd1f6",
   "name": "杭州市 · 连续城区",
   "nameEn": "Hangzhou Continuous Urban Scene",
   "wgs84Origin": {
@@ -6061,8 +6061,8 @@
       "id": "hz-tall-xiaoshan-002-920617152",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-002-920617152.glb",
-      "name": "萧山建筑 (920617152)",
-      "nameEn": "Building 920617152",
+      "name": "山水时代 A 座",
+      "nameEn": "Shanshui Times Tower A",
       "wgs84": {
         "lon": 120.244046,
         "lat": 30.242884,
@@ -6074,10 +6074,10 @@
           11.77,
           -4199.664
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -6094,12 +6094,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -6111,13 +6111,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -6510,7 +6510,7 @@
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-009-581811453.glb",
       "name": "丽晶国际",
-      "nameEn": "Regent International",
+      "nameEn": "Regent International Center",
       "wgs84": {
         "lon": 120.241922,
         "lat": 30.24413,
@@ -6522,10 +6522,10 @@
           13.2,
           -4337.791
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -6542,12 +6542,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -6559,13 +6559,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -11181,8 +11181,8 @@
       "id": "hz-tall-xiaoshan-083-920617153",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-083-920617153.glb",
-      "name": "萧山建筑 (920617153)",
-      "nameEn": "Building 920617153",
+      "name": "山水时代 B 座",
+      "nameEn": "Shanshui Times Tower B",
       "wgs84": {
         "lon": 120.243414,
         "lat": 30.243295,
@@ -11194,10 +11194,10 @@
           12.44,
           -4245.226
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -11214,12 +11214,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -11231,13 +11231,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -34029,8 +34029,8 @@
       "id": "hz-mega-xiaoshan-027-1444652623",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-mega-xiaoshan-027-1444652623.glb",
-      "name": "萧山建筑 (1444652623)",
-      "nameEn": "Building 1444652623",
+      "name": "杭州 SKP A 座商场（在建）",
+      "nameEn": "Hangzhou SKP Retail Podium (under construction)",
       "wgs84": {
         "lon": 120.247117,
         "lat": 30.241264,
@@ -34042,10 +34042,10 @@
           10.56,
           -4020.078
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -34062,12 +34062,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -34079,13 +34079,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -44077,8 +44077,8 @@
       "id": "hz-mega-xiaoshan-184-581811454",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-mega-xiaoshan-184-581811454.glb",
-      "name": "山水时代",
-      "nameEn": "Building 581811454",
+      "name": "山水时代商业裙房",
+      "nameEn": "Shanshui Times Retail Podium",
       "wgs84": {
         "lon": 120.243633,
         "lat": 30.24319,
@@ -44090,10 +44090,10 @@
           12.24,
           -4233.586
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -44110,12 +44110,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -44127,13 +44127,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -83814,6 +83814,390 @@
           1.000013345489,
           0.999117395519,
           1.0
+        ]
+      }
+    },
+    {
+      "id": "guili-center-north",
+      "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
+      "file": "../xiaoshan/landmarks/guili-center-north.glb",
+      "name": "新世界瑰郦中心北塔",
+      "nameEn": "New World Guili Center North Tower",
+      "wgs84": {
+        "lon": 120.254790767,
+        "lat": 30.234832108,
+        "baseAltM": 12.81
+      },
+      "threejs": {
+        "positionM": [
+          6719.973,
+          12.81,
+          -3307.065
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -6719.973,
+          12.81,
+          -3307.065
+        ],
+        "worldEnuPositionM": [
+          6719.973,
+          12.81,
+          3307.065
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          330706.47,
+          671997.31,
+          1281.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000013345489,
+          0.999117395519,
+          1
+        ]
+      }
+    },
+    {
+      "id": "guili-center-south",
+      "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
+      "file": "../xiaoshan/landmarks/guili-center-south.glb",
+      "name": "新世界瑰郦中心南塔",
+      "nameEn": "New World Guili Center South Tower",
+      "wgs84": {
+        "lon": 120.2547675,
+        "lat": 30.233633108,
+        "baseAltM": 12.03
+      },
+      "threejs": {
+        "positionM": [
+          6717.733,
+          12.03,
+          -3174.149
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -6717.733,
+          12.03,
+          -3174.149
+        ],
+        "worldEnuPositionM": [
+          6717.733,
+          12.03,
+          3174.149
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          317414.85,
+          671773.28,
+          1203.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000013345489,
+          0.999117395519,
+          1
+        ]
+      }
+    },
+    {
+      "id": "hangzhou-skp-b",
+      "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
+      "file": "../xiaoshan/landmarks/hangzhou-skp-b.glb",
+      "name": "杭州 SKP B 座（在建）",
+      "nameEn": "Hangzhou SKP Tower B (under construction)",
+      "wgs84": {
+        "lon": 120.247229787,
+        "lat": 30.241583688,
+        "baseAltM": 10.55
+      },
+      "threejs": {
+        "positionM": [
+          5991.946,
+          10.55,
+          -4055.517
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -5991.946,
+          10.55,
+          -4055.517
+        ],
+        "worldEnuPositionM": [
+          5991.946,
+          10.55,
+          4055.517
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          405551.71,
+          599194.58,
+          1055.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000013345489,
+          0.999117395519,
+          1
+        ]
+      }
+    },
+    {
+      "id": "hangzhou-skp-c",
+      "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
+      "file": "../xiaoshan/landmarks/hangzhou-skp-c.glb",
+      "name": "杭州 SKP C 座（在建）",
+      "nameEn": "Hangzhou SKP Tower C (under construction)",
+      "wgs84": {
+        "lon": 120.24657825,
+        "lat": 30.242064775,
+        "baseAltM": 10.67
+      },
+      "threejs": {
+        "positionM": [
+          5929.211,
+          10.67,
+          -4108.848
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -5929.211,
+          10.67,
+          -4108.848
+        ],
+        "worldEnuPositionM": [
+          5929.211,
+          10.67,
+          4108.848
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          410884.84,
+          592921.1,
+          1067.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000013345489,
+          0.999117395519,
+          1
+        ]
+      }
+    },
+    {
+      "id": "hangzhou-skp-d",
+      "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
+      "file": "../xiaoshan/landmarks/hangzhou-skp-d.glb",
+      "name": "杭州 SKP D 座（在建）",
+      "nameEn": "Hangzhou SKP Tower D (under construction)",
+      "wgs84": {
+        "lon": 120.2458772,
+        "lat": 30.242405075,
+        "baseAltM": 11.08
+      },
+      "threejs": {
+        "positionM": [
+          5861.709,
+          11.08,
+          -4146.573
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -5861.709,
+          11.08,
+          -4146.573
+        ],
+        "worldEnuPositionM": [
+          5861.709,
+          11.08,
+          4146.573
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          414657.27,
+          586170.87,
+          1108.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000013345489,
+          0.999117395519,
+          1
+        ]
+      }
+    },
+    {
+      "id": "hangzhou-skp-e",
+      "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
+      "file": "../xiaoshan/landmarks/hangzhou-skp-e.glb",
+      "name": "杭州 SKP E 座（在建）",
+      "nameEn": "Hangzhou SKP Tower E (under construction)",
+      "wgs84": {
+        "lon": 120.245305675,
+        "lat": 30.2415678,
+        "baseAltM": 11.3
+      },
+      "threejs": {
+        "positionM": [
+          5806.678,
+          11.3,
+          -4053.756
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -5806.678,
+          11.3,
+          -4053.756
+        ],
+        "worldEnuPositionM": [
+          5806.678,
+          11.3,
+          4053.756
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          405375.58,
+          580667.8,
+          1130.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000013345489,
+          0.999117395519,
+          1
         ]
       }
     },

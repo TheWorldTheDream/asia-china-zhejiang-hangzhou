@@ -1,7 +1,7 @@
 {
   "schemaVersion": "theworld.refinement-backlog/v1",
   "id": "asia/china/zhejiang/hangzhou",
-  "reviewDate": "2027-01-01",
+  "reviewDate": "2027-01-02",
   "sceneBounds": [
     119.67,
     29.84,
@@ -76,7 +76,7 @@
     "sceneHighRiseSourceCandidates": 842,
     "outsideSceneHighRiseSourceCandidates": 0,
     "sceneCandidatesWithoutRegisteredReplacement": 234,
-    "sceneCandidatesWithReportedRecentAsset": 15,
+    "sceneCandidatesWithReportedRecentAsset": 18,
     "sceneCandidateAdministrativeMemberships": {
       "330102": 122,
       "330105": 1,
@@ -121,16 +121,16 @@
     },
     "registrationQualityCounts": {
       "legacy-unverified": 115,
-      "procedural": 1441,
-      "verified-recent": 37
+      "procedural": 1437,
+      "verified-recent": 47
     },
-    "reportedRecentPhotoVerifiedBuildingAssets": 31,
+    "reportedRecentPhotoVerifiedBuildingAssets": 40,
     "sharedRegistrationsNeedingTowerPartReview": 42,
-    "currentTaskConfirmedVerifiedIndependent100mTowers": 11,
-    "confirmedTowersOutsideOsmHeightScreen": 7,
+    "currentTaskConfirmedVerifiedIndependent100mTowers": 20,
+    "confirmedTowersOutsideOsmHeightScreen": 13,
     "sceneCompiledFootprints": 51337,
     "newDetailedSceneMinimumRecentBuildingsAt5Percent": 2567,
-    "reportedRecentBuildingAssetsToSceneFootprintsPct": 0.060385,
+    "reportedRecentBuildingAssetsToSceneFootprintsPct": 0.077917,
     "newDetailedReleaseEligibility": "pending-refinement-and-evidence"
   },
   "detailedStoragePatchCoverage": [
@@ -175,9 +175,9 @@
         30.285
       ],
       "compiledFootprints": 3912,
-      "registeredAssets": 1242,
-      "reportedRecentBuildingAssets": 14,
-      "reportedRecentBuildingCoveragePct": 0.357873,
+      "registeredAssets": 1248,
+      "reportedRecentBuildingAssets": 23,
+      "reportedRecentBuildingCoveragePct": 0.587935,
       "targetRecentBuildingsAt5Percent": 196,
       "showcaseTargetAt30Percent": 1174,
       "scopeNote": "Compatibility storage/detailed patch, not a separate city production or navigation unit. Registered assets need independent physical-building review before strict tower counts."
@@ -7592,26 +7592,28 @@
       "sourceMinimumHeightTag": null,
       "sourceLayer": null,
       "sourceLocation": null,
-      "independentArchitecturalHeightStatus": "pending-source-and-physical-tower-verification",
-      "physicalTowerAndPodiumStatus": "pending-review-do-not-merge-by-overlap-alone",
+      "independentArchitecturalHeightStatus": "confirmed-height-citation-and-independent-recent-model",
+      "physicalTowerAndPodiumStatus": "reviewed-independent-building-in-current-task-inventory",
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-009-581811453",
           "name": "丽晶国际",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-009-581811453.glb",
-          "reportedQualityStatus": "procedural",
-          "reportedRecentPhotoVerified": false,
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 180.0,
-          "tallBuildingRank": null,
-          "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 180.0,
-          "reportedTriangles": 740,
+          "modelHeightM": 208,
+          "tallBuildingRank": 101,
+          "independentBuildingId": "hz-xs-581811453",
+          "recordedArchitecturalHeightM": 208,
+          "reportedTriangles": 112698,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-009-581811453.json"
         }
       ],
-      "numericReplacementIdMatchRequiresTypeReview": true,
-      "countsAsVerifiedIndependent100mTower": false
+      "numericReplacementIdMatchRequiresTypeReview": false,
+      "countsAsVerifiedIndependent100mTower": true,
+      "verifiedArchitecturalHeightM": 208,
+      "heightCitation": "https://hznews.hangzhou.com.cn/chengshi/content/2023-02/21/content_8475262_0.htm"
     },
     {
       "sourceId": "w581811457",
@@ -40133,26 +40135,28 @@
       "sourceMinimumHeightTag": null,
       "sourceLayer": null,
       "sourceLocation": null,
-      "independentArchitecturalHeightStatus": "pending-source-and-physical-tower-verification",
-      "physicalTowerAndPodiumStatus": "pending-review-do-not-merge-by-overlap-alone",
+      "independentArchitecturalHeightStatus": "confirmed-height-citation-and-independent-recent-model",
+      "physicalTowerAndPodiumStatus": "reviewed-independent-building-in-current-task-inventory",
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-002-920617152",
-          "name": "萧山建筑 (920617152)",
+          "name": "山水时代 A 座",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-002-920617152.glb",
-          "reportedQualityStatus": "procedural",
-          "reportedRecentPhotoVerified": false,
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 249.0,
-          "tallBuildingRank": null,
-          "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 249.0,
-          "reportedTriangles": 706,
+          "modelHeightM": 248.9,
+          "tallBuildingRank": 102,
+          "independentBuildingId": "hz-xs-920617152",
+          "recordedArchitecturalHeightM": 248.9,
+          "reportedTriangles": 44384,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-002-920617152.json"
         }
       ],
-      "numericReplacementIdMatchRequiresTypeReview": true,
-      "countsAsVerifiedIndependent100mTower": false
+      "numericReplacementIdMatchRequiresTypeReview": false,
+      "countsAsVerifiedIndependent100mTower": true,
+      "verifiedArchitecturalHeightM": 248.9,
+      "heightCitation": "https://www.sohu.com/a/1039948151_121484367"
     },
     {
       "sourceId": "w920617153",
@@ -40184,26 +40188,28 @@
       "sourceMinimumHeightTag": null,
       "sourceLayer": null,
       "sourceLocation": null,
-      "independentArchitecturalHeightStatus": "pending-source-and-physical-tower-verification",
-      "physicalTowerAndPodiumStatus": "pending-review-do-not-merge-by-overlap-alone",
+      "independentArchitecturalHeightStatus": "confirmed-height-citation-and-independent-recent-model",
+      "physicalTowerAndPodiumStatus": "reviewed-independent-building-in-current-task-inventory",
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-083-920617153",
-          "name": "萧山建筑 (920617153)",
+          "name": "山水时代 B 座",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-083-920617153.glb",
-          "reportedQualityStatus": "procedural",
-          "reportedRecentPhotoVerified": false,
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 177.0,
-          "tallBuildingRank": null,
-          "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 177.0,
-          "reportedTriangles": 706,
+          "modelHeightM": 177.4,
+          "tallBuildingRank": 103,
+          "independentBuildingId": "hz-xs-920617153",
+          "recordedArchitecturalHeightM": 177.4,
+          "reportedTriangles": 36840,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-083-920617153.json"
         }
       ],
-      "numericReplacementIdMatchRequiresTypeReview": true,
-      "countsAsVerifiedIndependent100mTower": false
+      "numericReplacementIdMatchRequiresTypeReview": false,
+      "countsAsVerifiedIndependent100mTower": true,
+      "verifiedArchitecturalHeightM": 177.4,
+      "heightCitation": "https://www.sohu.com/a/1039948151_121484367"
     },
     {
       "sourceId": "w921144015",
@@ -40498,6 +40504,96 @@
     }
   ],
   "confirmedTowersOutsideOsmHeightScreen": [
+    {
+      "rank": 104,
+      "district": "xiaoshan",
+      "name": "新世界瑰郦中心北塔",
+      "heightM": 250,
+      "heightUrl": "https://house.hangzhou.com.cn/content/2025-07/08/content_9034453.html",
+      "sourceIds": [
+        "way/1089987750"
+      ],
+      "landmarkId": "guili-center-north",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按相对位置命名南、北塔，未将未核对方位的 T1、T2 编号强行分配。",
+      "screeningReason": "osm-height-and-levels-below-screening-threshold-or-missing"
+    },
+    {
+      "rank": 105,
+      "district": "xiaoshan",
+      "name": "新世界瑰郦中心南塔",
+      "heightM": 250,
+      "heightUrl": "https://house.hangzhou.com.cn/content/2025-07/08/content_9034453.html",
+      "sourceIds": [
+        "way/1089987749"
+      ],
+      "landmarkId": "guili-center-south",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按相对位置命名南、北塔，未将未核对方位的 T1、T2 编号强行分配。",
+      "screeningReason": "osm-height-and-levels-below-screening-threshold-or-missing"
+    },
+    {
+      "rank": 106,
+      "district": "xiaoshan",
+      "name": "杭州 SKP B 座（在建）",
+      "heightM": 215.0,
+      "heightUrl": "https://www.sohu.com/a/791049630_99964967",
+      "sourceIds": [
+        "way/1444652622"
+      ],
+      "landmarkId": "hangzhou-skp-b",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "under-construction",
+      "notes": "高度和层数为项目技术指标，施工现场顶部标高未实测。现场记录截至 2026 年末，幕墙后续施工会改变外观。",
+      "screeningReason": "osm-height-and-levels-below-screening-threshold-or-missing"
+    },
+    {
+      "rank": 107,
+      "district": "xiaoshan",
+      "name": "杭州 SKP C 座（在建）",
+      "heightM": 204.05,
+      "heightUrl": "https://www.sohu.com/a/791049630_99964967",
+      "sourceIds": [
+        "way/1444652621"
+      ],
+      "landmarkId": "hangzhou-skp-c",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "under-construction",
+      "notes": "高度和层数为项目技术指标，施工现场顶部标高未实测。现场记录截至 2026 年末，幕墙后续施工会改变外观。",
+      "screeningReason": "osm-height-and-levels-below-screening-threshold-or-missing"
+    },
+    {
+      "rank": 108,
+      "district": "xiaoshan",
+      "name": "杭州 SKP D 座（在建）",
+      "heightM": 204.05,
+      "heightUrl": "https://www.sohu.com/a/791049630_99964967",
+      "sourceIds": [
+        "way/1444652620"
+      ],
+      "landmarkId": "hangzhou-skp-d",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "under-construction",
+      "notes": "高度和层数为项目技术指标，施工现场顶部标高未实测。现场记录截至 2026 年末，幕墙后续施工会改变外观。",
+      "screeningReason": "osm-height-and-levels-below-screening-threshold-or-missing"
+    },
+    {
+      "rank": 109,
+      "district": "xiaoshan",
+      "name": "杭州 SKP E 座（在建）",
+      "heightM": 230.0,
+      "heightUrl": "https://www.sohu.com/a/791049630_99964967",
+      "sourceIds": [
+        "way/1444652619"
+      ],
+      "landmarkId": "hangzhou-skp-e",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "under-construction",
+      "notes": "高度和层数为项目技术指标，施工现场顶部标高未实测。现场记录截至 2026 年末，幕墙后续施工会改变外观。",
+      "screeningReason": "osm-height-and-levels-below-screening-threshold-or-missing"
+    },
     {
       "rank": 1,
       "district": "yuhang",

@@ -2,86 +2,134 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-hz-mega-xiaoshan-027-1444652623",
   "slug": "hz-mega-xiaoshan-027-1444652623",
-  "tier": "LoD2-Enhanced",
-  "qualityStatus": "procedural",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "萧山建筑 (1444652623)",
-  "nameEn": "Building 1444652623",
-  "category": "procedural_building",
+  "name": "杭州 SKP A 座商场（在建）",
+  "nameEn": "Hangzhou SKP Retail Podium (under construction)",
+  "category": "commercial",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.247117,
     "lat": 30.241264,
     "baseAltM": 10.56,
-    "yawDeg": 0.0,
-    "cutoutRadiusM": 6.0,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
       "1444652623"
     ]
   },
   "architecturalAudit": {
-    "officialName": "萧山建筑 (1444652623)",
-    "officialNameEn": "Building 1444652623",
-    "architect": "未核实",
-    "architecturalHeightM": 16.6,
-    "sourceFootprints": [
-      {
-        "sourceId": "1444652623",
-        "sourceUrl": "https://www.openstreetmap.org/way/1444652623",
-        "heightM": 16.6,
-        "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
-        "baseAltM": 10.57,
-        "additionalSources": [],
-        "originalHeightTag": null,
-        "sourceLevels": null
-      }
-    ],
-    "modelLocalTopM": 16.61,
-    "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+    "officialName": "杭州 SKP A 座商场（在建）",
+    "officialNameEn": "Hangzhou SKP Retail Podium (under construction)",
+    "architect": null,
+    "architecturalHeightM": 45,
+    "modelMaximumY": 44.81,
+    "floors": 6,
+    "structuralSystem": null,
     "keyFeaturesVerified": [
-      "OSM way/1444652623 mapped exterior outline and any courtyard holes retained; height 16.60m.",
-      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 4/4). Individual facade, roof type, entrances, structure and lighting are unverified."
+      "商场主体与 B 塔共用地块。后场立面已见水平分隔、外保温及局部竖向起伏的试挂样板。"
     ],
-    "photoReferences": [],
-    "recentPhotoVerified": false,
     "referenceSources": [
+      "https://www.guandian.hk/article/20261206/10090647.html",
+      "https://www.sohu.com/a/791049630_99964967",
+      "https://www.sina.cn/news/detail/5288609915079385.html",
       "https://www.openstreetmap.org/way/1444652623"
     ],
-    "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
+    "modelAssumptions": [
+      "45 米及地上六层为设计指标。主区按 12 月报道表现到第四层，局部后场墙体较高。各分段标高和样板位置未实测。"
+    ],
+    "recentPhotoVerified": true,
+    "photoReviewDate": "2027-01-01",
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://www.sina.cn/news/detail/5378530946845270.html",
+        "dateEvidence": "12 月 21 日现场记录明确描述 2026 年 12 月首次局部试挂，连续图片显示保温板、试挂样板及同场施工中的塔楼。拍摄日未逐张披露。",
+        "captureDate": "2026-12",
+        "author": "九里Song / 新浪",
+        "imageId": "0067EK1Agy1ik8cut0zkqj31vh2n9b2a.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "街角人行道仰拍，距地高度未标定。",
+        "sha256": "761d021ee0794bb7a9bb27d56926e31ab3821f8b1d643deb49b99c8201d6b782",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "场地一角外保温板覆盖大部分设备用房外墙，带状深色分缝明显。"
+      },
+      {
+        "descriptionUrl": "https://www.sina.cn/news/detail/5368166645498213.html",
+        "dateEvidence": "拍摄者于 2026-11-22 说明本周双休日到访，实拍四座塔楼封顶后玻璃、楼板和临时爬架的安装状态。单帧不区分周六或周日。",
+        "captureDate": "2026-11",
+        "author": "九里Song / 新浪",
+        "captureInterval": [
+          "2026-11-21",
+          "2026-11-22"
+        ],
+        "imageId": "0067EK1Agy1ijbaiohkmoj32zk3xm1l0.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "街角人行道仰拍，距地高度未标定。",
+        "sha256": "42f2a040afd32b37ff0cbddeeed5e228290e68c226483a8d8bbdeb220bba94af",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "路口图中最外侧商场转角高度超过蓝色围护段，幕墙尚未完成。"
+      }
+    ],
+    "supplementaryReferences": [],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "1444652623"
+      ],
+      "pivotWGS84": [
+        120.247117,
+        30.241264
+      ],
+      "baseAltM": 10.56,
+      "yawDeg": 0,
+      "method": "保留原 OSM 平面与城市轴向，按地区 DEM 定位。仅按已核对的源轮廓编号替换，不用半径挖去邻楼。"
+    },
+    "constructionStatus": "under-construction",
     "nightLighting": {
-      "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
+      "signature": "施工状态，不添加商业灯带。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
       ]
-    }
+    },
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_stone_granite_plaza"
+    ],
+    "photoReviewedSha256": "4aa6ebc7a441df2288ef5e5a37948a30ae6d4a6a6f568db38e3cc4eb8fa0cc6f"
   },
   "modelArtifact": {
     "file": "landmarks/hz-mega-xiaoshan-027-1444652623.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-mega-xiaoshan-027-1444652623.glb",
-    "sha256": "7d3f5bfa90c3a5c44761a1008ccc5f3ad81d392879edeb384ede51d90c9467f1",
-    "bytes": 42560,
-    "vertices": 924,
-    "triangles": 452,
-    "primitives": 5,
+    "sha256": "4aa6ebc7a441df2288ef5e5a37948a30ae6d4a6a6f568db38e3cc4eb8fa0cc6f",
+    "bytes": 353840,
+    "vertices": 9286,
+    "triangles": 7792,
+    "primitives": 7,
     "materialSlots": [
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
       "mat_concrete_architectural",
       "mat_metal_anodized_silver",
-      "mat_glass_clear_structural",
-      "mat_concrete_architectural",
-      "mat_concrete_architectural"
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+    "generator": "pipeline/build_hangzhou_shixin.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2027-01-01T02:09:19Z"
+    "verifiedAt": "2027-01-01T17:30:58Z"
   }
 }

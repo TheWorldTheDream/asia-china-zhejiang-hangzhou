@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "theworld.tall-building-inventory/v1",
+  "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
+  "status": "in-progress",
+  "screeningComplete": false,
+  "thresholdM": 100,
+  "scope": "市心路沿线分批核验的独立高楼。序号为稳定索引，未列项目仍须核对。裙房和物理相连的同一栋建筑不重复计算。",
+  "buildings": [
+    {
+      "rank": 101,
+      "district": "xiaoshan",
+      "name": "丽晶国际",
+      "heightM": 208,
+      "heightUrl": "https://hznews.hangzhou.com.cn/chengshi/content/2023-02/21/content_8475262_0.htm",
+      "sourceIds": [
+        "way/581811453"
+      ],
+      "landmarkId": "hz-tall-xiaoshan-009-581811453",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "地图标签为 180 米、38 层，采用现场报道的 208 米和项目资料中两翼 39/36 层。层数按对外主层计，不把室内夹层另建为阳台。"
+    },
+    {
+      "rank": 102,
+      "district": "xiaoshan",
+      "name": "山水时代 A 座",
+      "heightM": 248.9,
+      "heightUrl": "https://www.sohu.com/a/1039948151_121484367",
+      "sourceIds": [
+        "way/920617152"
+      ],
+      "landmarkId": "hz-tall-xiaoshan-002-920617152",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "采用项目资料的 248.9 米，与 OSM 的 249 米相符。其他报道中的更高数值未作竣工实测依据。"
+    },
+    {
+      "rank": 103,
+      "district": "xiaoshan",
+      "name": "山水时代 B 座",
+      "heightM": 177.4,
+      "heightUrl": "https://www.sohu.com/a/1039948151_121484367",
+      "sourceIds": [
+        "way/920617153"
+      ],
+      "landmarkId": "hz-tall-xiaoshan-083-920617153",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "采用项目资料的 177.4 米，与 OSM 的 177 米相符。其他报道中的更高数值未作竣工实测依据。"
+    },
+    {
+      "rank": 104,
+      "district": "xiaoshan",
+      "name": "新世界瑰郦中心北塔",
+      "heightM": 250,
+      "heightUrl": "https://house.hangzhou.com.cn/content/2025-07/08/content_9034453.html",
+      "sourceIds": [
+        "way/1089987750"
+      ],
+      "landmarkId": "guili-center-north",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按相对位置命名南、北塔，未将未核对方位的 T1、T2 编号强行分配。"
+    },
+    {
+      "rank": 105,
+      "district": "xiaoshan",
+      "name": "新世界瑰郦中心南塔",
+      "heightM": 250,
+      "heightUrl": "https://house.hangzhou.com.cn/content/2025-07/08/content_9034453.html",
+      "sourceIds": [
+        "way/1089987749"
+      ],
+      "landmarkId": "guili-center-south",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按相对位置命名南、北塔，未将未核对方位的 T1、T2 编号强行分配。"
+    },
+    {
+      "rank": 106,
+      "district": "xiaoshan",
+      "name": "杭州 SKP B 座（在建）",
+      "heightM": 215.0,
+      "heightUrl": "https://www.sohu.com/a/791049630_99964967",
+      "sourceIds": [
+        "way/1444652622"
+      ],
+      "landmarkId": "hangzhou-skp-b",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "under-construction",
+      "notes": "高度和层数为项目技术指标，施工现场顶部标高未实测。现场记录截至 2026 年末，幕墙后续施工会改变外观。"
+    },
+    {
+      "rank": 107,
+      "district": "xiaoshan",
+      "name": "杭州 SKP C 座（在建）",
+      "heightM": 204.05,
+      "heightUrl": "https://www.sohu.com/a/791049630_99964967",
+      "sourceIds": [
+        "way/1444652621"
+      ],
+      "landmarkId": "hangzhou-skp-c",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "under-construction",
+      "notes": "高度和层数为项目技术指标，施工现场顶部标高未实测。现场记录截至 2026 年末，幕墙后续施工会改变外观。"
+    },
+    {
+      "rank": 108,
+      "district": "xiaoshan",
+      "name": "杭州 SKP D 座（在建）",
+      "heightM": 204.05,
+      "heightUrl": "https://www.sohu.com/a/791049630_99964967",
+      "sourceIds": [
+        "way/1444652620"
+      ],
+      "landmarkId": "hangzhou-skp-d",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "under-construction",
+      "notes": "高度和层数为项目技术指标，施工现场顶部标高未实测。现场记录截至 2026 年末，幕墙后续施工会改变外观。"
+    },
+    {
+      "rank": 109,
+      "district": "xiaoshan",
+      "name": "杭州 SKP E 座（在建）",
+      "heightM": 230.0,
+      "heightUrl": "https://www.sohu.com/a/791049630_99964967",
+      "sourceIds": [
+        "way/1444652619"
+      ],
+      "landmarkId": "hangzhou-skp-e",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "under-construction",
+      "notes": "高度和层数为项目技术指标，施工现场顶部标高未实测。现场记录截至 2026 年末，幕墙后续施工会改变外观。"
+    }
+  ],
+  "count": 9
+}

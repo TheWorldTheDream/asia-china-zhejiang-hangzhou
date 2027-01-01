@@ -14,13 +14,13 @@
   ],
   "buildingCounts": {
     "lod1Total": 3912,
-    "lod2WithLandmarkCutouts": 2620,
-    "landmarkCutoutsExcluded": 1292,
+    "lod2WithLandmarkCutouts": 2614,
+    "landmarkCutoutsExcluded": 1298,
     "heightInferenceBreakdown": {
-      "osm": 1516,
+      "osm": 1513,
       "dsm": 16,
-      "typology": 2347,
-      "reference": 33
+      "typology": 2340,
+      "reference": 43
     },
     "maxInferredHeightM": 310.0
   },
@@ -80,7 +80,7 @@
   "artifacts": {
     "lod1": {
       "file": "buildings/low.glb",
-      "sha256": "da7fd6094c8301d80ab1f55a594d6e637f28bfbde5b91dacdb11d1baf7e5fc90",
+      "sha256": "504928767f1d21b6476cd7f76f652746df80763db760552fdc4aa30b4136c6f0",
       "bytes": 6337208,
       "vertices": 125762,
       "triangles": 66856,
@@ -92,10 +92,10 @@
     },
     "lod2": {
       "file": "buildings/mid.glb",
-      "sha256": "467afa51f96d74bb65fcb49d3ce84ce062f8ca405429d5cc429f1c5cc434c10f",
-      "bytes": 11901208,
-      "vertices": 307323,
-      "triangles": 156509,
+      "sha256": "2a9d5aee1b057e4514a4ae2eab4f00c14a14fc104ffeb413511c4231c83985a7",
+      "bytes": 11855700,
+      "vertices": 306135,
+      "triangles": 155885,
       "primitives": 20,
       "materialSlots": [
         "mat_glass_curtain_sky",
@@ -122,5 +122,5 @@
       "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
     }
   },
-  "verifiedAt": "2027-01-01T02:38:23Z"
+  "verifiedAt": "2027-01-01T17:33:25Z"
 }

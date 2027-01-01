@@ -2,86 +2,182 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-hz-tall-xiaoshan-009-581811453",
   "slug": "hz-tall-xiaoshan-009-581811453",
-  "tier": "LoD2-Enhanced",
-  "qualityStatus": "procedural",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
   "name": "丽晶国际",
-  "nameEn": "Regent International",
+  "nameEn": "Regent International Center",
   "category": "skyscraper",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.241922,
     "lat": 30.24413,
     "baseAltM": 13.2,
-    "yawDeg": 0.0,
-    "cutoutRadiusM": 4.0,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
       "581811453"
     ]
   },
   "architecturalAudit": {
     "officialName": "丽晶国际",
-    "officialNameEn": "Regent International",
-    "architect": "未核实",
-    "architecturalHeightM": 180.0,
-    "sourceFootprints": [
-      {
-        "sourceId": "581811453",
-        "sourceUrl": "https://www.openstreetmap.org/way/581811453",
-        "heightM": 180.0,
-        "heightSource": "OSM height tag; individual architectural measurement pending.",
-        "baseAltM": 13.21,
-        "additionalSources": [],
-        "originalHeightTag": "180",
-        "sourceLevels": "38"
-      }
+    "officialNameEn": "Regent International Center",
+    "architect": null,
+    "architecturalHeightM": 208,
+    "modelMaximumY": 208.0,
+    "floors": [
+      39,
+      36
     ],
-    "modelLocalTopM": 180.01,
-    "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+    "structuralSystem": "连体双翼，连续楼板、退进阳台与玻璃围护。未推断内部承重结构。",
     "keyFeaturesVerified": [
-      "OSM way/581811453 mapped exterior outline and any courtyard holes retained; height 180.00m.",
-      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 12/38). Individual facade, roof type, entrances, structure and lighting are unverified."
+      "保留原始 S 形平面主轴，连体两翼在上部逐级退台。",
+      "近景可见阳台边梁、金属护栏、向内退进的窗扇和连续转角玻璃。",
+      "内弯入口有宽台阶、双层门厅和深色出挑雨篷。"
     ],
-    "photoReferences": [],
-    "recentPhotoVerified": false,
     "referenceSources": [
+      "https://hznews.hangzhou.com.cn/chengshi/content/2023-02/21/content_8475262_0.htm",
+      "https://mqjwb.tidenews.com.cn/epaper/article/2013-05-24/2150513",
+      "https://www.kan3721.com/newhouse/xinxi.php?itemid=724",
       "https://www.openstreetmap.org/way/581811453"
     ],
-    "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
+    "modelAssumptions": [
+      "地图标签为 180 米、38 层，采用现场报道的 208 米和项目资料中两翼 39/36 层。层数按对外主层计，不把室内夹层另建为阳台。",
+      "遮帘、楼层高度分配、顶部检修构件和入口尺寸按实景比例估计。未模拟独立住户室内。"
+    ],
+    "recentPhotoVerified": true,
+    "photoReviewDate": "2027-01-01",
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://static.nfnews.com/content/202512/30/c12038675.html?enterColumnId=653",
+        "dateEvidence": "2025-12-30 记者明确为近期实地探访。门前带落叶树的当次实景图和图源目录均为当月，未标明具体日。",
+        "captureDate": "2025-12",
+        "author": "南方+ 长三角观察",
+        "imageId": "b91fb1fb2e7443b4a5896876ce4c020d_batchwm.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "从门厅前仰拍，未公布机位高度。",
+        "sha256": "2c061e18d2767d9d96e00232e930240721113fa20249d9d40f87dfab23ce8416",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "正面可辨两侧逐层出挑的浅色板边、贯穿弯角的玻璃护栏以及阳台后方不同深度的窗扇。"
+      },
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Xiaoshan_Farm_CBD.jpg",
+        "dateEvidence": "Wikimedia Commons imageinfo.extmetadata.DateTimeOriginal: 2025-08-13 18:49:24",
+        "captureDate": "2025-08-13",
+        "author": "Takashishin / Wikimedia Commons (CC BY-SA 4.0)",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "萧山农场田埂地面视角，可见近处稻田及楼群相互遮挡。相机 AGL 未知。",
+        "sha256": "148bfe4473f98a8b82f3fbf603769cd81849e31f69f9693e98a95fefeb248ad3",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "远景右侧相邻高塔背后可见转折的水平阳台、顶层多级后退轮廓。"
+      }
+    ],
+    "supplementaryReferences": [
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Regent_International_Center_01.jpg",
+        "dateEvidence": "Wikimedia Commons imageinfo.extmetadata.DateTimeOriginal: 2025-01-14 20:32:06",
+        "captureDate": "2025-01-14",
+        "author": "Huandy618 / Wikimedia Commons (CC0)",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "从公共步道仰拍，机位高度未标定。",
+        "sha256": "32b66bbc028385ee1301c03adc1e6bd4d99830bdf1d1f94094fb326aff5e25e2",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "夜景出现沿曲面连续的隔层横向灯光和零散室内光。"
+      },
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Regent_International_Center_02.jpg",
+        "dateEvidence": "Wikimedia Commons imageinfo.extmetadata.DateTimeOriginal: 2025-01-19 16:43:04",
+        "captureDate": "2025-01-19",
+        "author": "Huandy618 / Wikimedia Commons (CC0)",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "从公共步道仰拍，机位高度未标定。",
+        "sha256": "8c0a243aef38232601bc3f04d4799cf003d5e77582bdd5b10777f92570403a5a",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "较低机位下两翼相连，转角玻璃和多级退台清晰。"
+      },
+      {
+        "descriptionUrl": "https://tidenews.com.cn/news.html?id=3056791",
+        "dateEvidence": "2025-02-27 的现场走访记录，报道明确近期探访，取现场章节的门厅照片，未以首页实景资料图判定当期外观。",
+        "captureDate": "2025-02",
+        "author": "潮新闻 徐叔竞、詹慧雯",
+        "imageId": "1895009965215420420_1280px.png",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "从台阶下方仰拍，画面包含道路、入口和裙房。",
+        "sha256": "b918e09931f29f21c20fc93b82fee2cc7c23cfc30e62fd575a6810cfed5bb889",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "大堂外侧可见宽台阶、深色雨棚、后退的门扇和两边石材挡墙。"
+      }
+    ],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "581811453"
+      ],
+      "pivotWGS84": [
+        120.241922,
+        30.24413
+      ],
+      "baseAltM": 13.2,
+      "yawDeg": 0,
+      "method": "保留原 OSM 平面与城市轴向，按地区 DEM 定位。仅按已核对的源轮廓编号替换，不用半径挖去邻楼。"
+    },
+    "constructionStatus": "existing",
     "nightLighting": {
-      "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
+      "signature": "夜景实拍可见隔层的连续浅色灯带和局部房间亮灯。实际户内亮灯数、灯色及亮度以稳定近似代替。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
       ]
-    }
+    },
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_stone_granite_plaza"
+    ],
+    "photoReviewedSha256": "c99107bcc2c4c80ff81710023beb9fb9096880c767c7a3c5a4f4f58cbd4e751b"
   },
   "modelArtifact": {
     "file": "landmarks/hz-tall-xiaoshan-009-581811453.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-tall-xiaoshan-009-581811453.glb",
-    "sha256": "54c0729268d6d969c37799293b369b38033655765d8fec2593448e7bf658c02f",
-    "bytes": 64444,
-    "vertices": 1500,
-    "triangles": 740,
-    "primitives": 5,
+    "sha256": "c99107bcc2c4c80ff81710023beb9fb9096880c767c7a3c5a4f4f58cbd4e751b",
+    "bytes": 6417176,
+    "vertices": 178802,
+    "triangles": 112698,
+    "primitives": 14,
     "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_metal_anodized_silver",
+      "mat_stone_granite_plaza",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
       "mat_concrete_architectural",
       "mat_metal_anodized_silver",
       "mat_glass_clear_structural",
-      "mat_concrete_architectural",
       "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+    "generator": "pipeline/build_hangzhou_shixin.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2027-01-01T02:09:19Z"
+    "verifiedAt": "2027-01-01T17:30:58Z"
   }
 }

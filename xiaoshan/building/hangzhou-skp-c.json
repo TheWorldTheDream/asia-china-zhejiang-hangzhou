@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330109-hangzhou-skp-c",
+  "slug": "hangzhou-skp-c",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
+  "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
+  "adcode": "330109",
+  "name": "杭州 SKP C 座（在建）",
+  "nameEn": "Hangzhou SKP Tower C (under construction)",
+  "category": "skyscraper",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.24657825,
+    "lat": 30.242064775,
+    "baseAltM": 10.67,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      "1444652621"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "杭州 SKP C 座（在建）",
+    "officialNameEn": "Hangzhou SKP Tower C (under construction)",
+    "architect": null,
+    "architecturalHeightM": 204.05,
+    "modelMaximumY": 204.05,
+    "floors": 49,
+    "structuralSystem": "外露的楼板、周边柱、楼顶钢构以及局部玻璃幕墙。核心筒细部与受力体系未测绘。",
+    "keyFeaturesVerified": [
+      "鸿宁路侧双办公楼中偏东的一座，短边圆转，下部为深色玻璃和断续竖梃。",
+      "工程总平面标明四栋高楼的相互位置。照片中已安装玻璃的下部楼层与仍裸露的上部框架分界明显。"
+    ],
+    "referenceSources": [
+      "https://www.sohu.com/a/791049630_99964967",
+      "https://www.sina.cn/news/detail/5288609915079385.html",
+      "https://www.guandian.hk/article/20261206/10090647.html",
+      "https://cdn.keyland.com.cn/mnews/82402.html",
+      "https://www.openstreetmap.org/way/1444652621"
+    ],
+    "modelAssumptions": [
+      "高度和层数为项目技术指标，施工现场顶部标高未实测。现场记录截至 2026 年末，幕墙后续施工会改变外观。",
+      "玻璃分界、红色临边防护、柱距、核心筒与塔冠深度根据楼板分隔和照片比例估算。省略施工机械与临时塔吊。"
+    ],
+    "recentPhotoVerified": true,
+    "photoReviewDate": "2027-01-01",
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://www.sina.cn/news/detail/5368166645498213.html",
+        "dateEvidence": "拍摄者于 2026-11-22 说明本周双休日到访，实拍四座塔楼封顶后玻璃、楼板和临时爬架的安装状态。单帧不区分周六或周日。",
+        "captureDate": "2026-11",
+        "author": "九里Song / 新浪",
+        "captureInterval": [
+          "2026-11-21",
+          "2026-11-22"
+        ],
+        "imageId": "0067EK1Agy1ijbailigt2j32ny3zxqv7.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "由绿化带向上拍摄，画面包括街道和路口，机位未标高。",
+        "sha256": "0fd0b55ecfa9738ebf66702967c9e0a964c15b184520f5daf6bb97230952d400",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "鸿宁路一侧看向建筑，双办公楼中紧邻切角 B 塔的一座，下部玻璃在约四成高度处终止。"
+      },
+      {
+        "descriptionUrl": "https://www.sina.cn/news/detail/5368166645498213.html",
+        "dateEvidence": "拍摄者于 2026-11-22 说明本周双休日到访，实拍四座塔楼封顶后玻璃、楼板和临时爬架的安装状态。单帧不区分周六或周日。",
+        "captureDate": "2026-11",
+        "author": "九里Song / 新浪",
+        "captureInterval": [
+          "2026-11-21",
+          "2026-11-22"
+        ],
+        "imageId": "0067EK1Agy1ijbaimtr46j33k52qg1l0.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "街角人行道仰拍，距地高度未标定。",
+        "sha256": "8c567e6e875c6e6fb5eb3a4fd76be364a3d39d8f77a5d31d6c08f7516e67282c",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "路口斜向观察，鸿宁路侧双办公楼中偏东的一座，短边圆转，下部为深色玻璃和断续竖梃。"
+      }
+    ],
+    "supplementaryReferences": [],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "1444652621"
+      ],
+      "pivotWGS84": [
+        120.24657825,
+        30.242064775
+      ],
+      "baseAltM": 10.67,
+      "yawDeg": 0,
+      "method": "保留原 OSM 平面与城市轴向，按地区 DEM 定位。仅按已核对的源轮廓编号替换，不用半径挖去邻楼。"
+    },
+    "constructionStatus": "under-construction",
+    "nightLighting": {
+      "signature": "保留施工态，未模拟交付后的酒店灯光或办公窗灯。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_stone_granite_plaza"
+    ],
+    "photoReviewedSha256": "99b6dcef54fb719ee211cd9c321e3bfcdd477861287da9b716cd4c366bc30a40"
+  },
+  "modelArtifact": {
+    "file": "landmarks/hangzhou-skp-c.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hangzhou-skp-c.glb",
+    "sha256": "99b6dcef54fb719ee211cd9c321e3bfcdd477861287da9b716cd4c366bc30a40",
+    "bytes": 1587120,
+    "vertices": 43027,
+    "triangles": 32604,
+    "primitives": 10,
+    "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
+      "mat_concrete_architectural",
+      "mat_metal_champagne_bronze",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_hangzhou_shixin.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2027-01-01T17:30:58Z"
+  }
+}
