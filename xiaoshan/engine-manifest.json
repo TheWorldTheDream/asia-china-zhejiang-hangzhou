@@ -82588,6 +82588,136 @@
           1.0
         ]
       }
+    },
+    {
+      "id": "yunzhen-northwest",
+      "name": "云臻铭座（立泰中心）西北塔",
+      "nameEn": "Yunzhen · Litai Centre Northwest Tower",
+      "file": "landmarks/yunzhen-northwest.glb",
+      "wgs84": {
+        "lon": 120.2573087,
+        "lat": 30.233385075,
+        "baseAltM": 7.01
+      },
+      "threejs": {
+        "positionM": [
+          -10378.478,
+          7.01,
+          -12846.371
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          10378.478,
+          7.01,
+          -12846.371
+        ],
+        "worldEnuPositionM": [
+          -10378.478,
+          7.01,
+          12846.371
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1284637.1,
+          -1037847.78,
+          701.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yunzhen-southeast",
+      "name": "云臻铭座（立泰中心）东南塔",
+      "nameEn": "Yunzhen · Litai Centre Southeast Tower",
+      "file": "landmarks/yunzhen-southeast.glb",
+      "wgs84": {
+        "lon": 120.2579106,
+        "lat": 30.233010525,
+        "baseAltM": 8.33
+      },
+      "threejs": {
+        "positionM": [
+          -10320.471,
+          8.33,
+          -12804.851
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          10320.471,
+          8.33,
+          -12804.851
+        ],
+        "worldEnuPositionM": [
+          -10320.471,
+          8.33,
+          12804.851
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1280485.05,
+          -1032047.12,
+          833.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
     }
   ]
 }

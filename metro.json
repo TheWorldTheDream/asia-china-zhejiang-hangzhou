@@ -5,7 +5,7 @@
   "name": "杭州市 · 连续城区",
   "nameEn": "Hangzhou Continuous Urban Scene",
   "description": "统一加载余杭、萧山、西湖及相邻城区的真实 OSM 建筑、地形、路网和水系。此范围为声明矩形内的连续城区，不代表整个杭州市行政域。",
-  "buildId": "metro-785fd9f48e21",
+  "buildId": "metro-846c84faf35d",
   "contextColourEncoding": "normalized-rgba8",
   "origin": {
     "lon": 120.185,
@@ -122,10 +122,10 @@
       },
       "stats": {
         "buildingsCount": 3912,
-        "buildingsMidCount": 2595,
-        "landmarkCutouts": 1317,
-        "silhouetteSourceCount": 14,
-        "landmarkSilhouettes": 15
+        "buildingsMidCount": 2593,
+        "landmarkCutouts": 1319,
+        "silhouetteSourceCount": 16,
+        "landmarkSilhouettes": 17
       }
     },
     "xihu": {
@@ -4038,18 +4038,18 @@
         "heightSources": {
           "osm": 1648,
           "dsm": 14,
-          "typology": 4375,
-          "reference": 80
+          "typology": 4373,
+          "reference": 82
         },
         "maxBuildingHeightM": 310.0,
         "triangles": {
-          "low": 103783,
+          "low": 103909,
           "mid": 9677,
           "roads": 145264,
           "water": 3905
         },
-        "silhouetteSourceCount": 10,
-        "landmarkSilhouettes": 9
+        "silhouetteSourceCount": 12,
+        "landmarkSilhouettes": 11
       }
     },
     {
@@ -5264,24 +5264,24 @@
     "inputFootprints": 51337,
     "districtFootprints": 28895,
     "districtDuplicatesRemoved": 0,
-    "districtBuildingsMidCount": 27018,
-    "landmarksCount": 1621,
-    "landmarkBuildingsCount": 1597,
-    "landmarkCutouts": 1877,
-    "recentPhotoVerifiedBuildingCount": 87,
-    "recentPhotoVerifiedLandmarksCount": 94,
+    "districtBuildingsMidCount": 27016,
+    "landmarksCount": 1623,
+    "landmarkBuildingsCount": 1599,
+    "landmarkCutouts": 1879,
+    "recentPhotoVerifiedBuildingCount": 89,
+    "recentPhotoVerifiedLandmarksCount": 96,
     "legacyPhotoAuditPendingCount": 112,
     "proceduralLandmarksCount": 1415,
     "siteSurfacesCount": 1,
     "heightSources": {
       "osm": 3575,
       "dsm": 845,
-      "typology": 46799,
-      "reference": 118
+      "typology": 46797,
+      "reference": 120
     },
-    "cityBuildingLandmarkRatio": 0.0016946841459376278,
-    "detailedBuildingLandmarkRatio": 0.003010901540058834,
+    "cityBuildingLandmarkRatio": 0.001733642402166079,
+    "detailedBuildingLandmarkRatio": 0.003080117667416508,
     "maxBuildingHeightM": 320.0,
-    "contextBytes": 532277556
+    "contextBytes": 532291336
   }
 }

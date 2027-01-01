@@ -41,14 +41,31 @@
       "https://www.openstreetmap.org/way/581848042"
     ],
     "modelAssumptions": [
-      "原 OSM 四边形同时包住主楼、商铺和入口前的院子。保留原定位和北侧轴向，沿该轴估算主楼约 45 × 32 米。",
+      "原 OSM 四边形同时包住主楼、商铺和入口前的院子。保留原定位和北侧轴向，以历史斜拍中两幢立泰塔楼、钱江电气和路口校正，主楼屋面约 42 × 39 米。",
       "以李忠拍摄的 1599 × 1066 原图 202505191543213605.jpg 为主，从左上角计像素。使用原片相机位置和 70 毫米等效焦距，以瑰郦双塔、博亚和博地 C 及前排屋顶校正朝向。横向投影约有十余像素误差。高架铁路以下的细节和背面按同一小区的其他实景近似。",
       "第二机位按瑰郦双塔、博亚、博地、望朝和山水时代校准，区分前方浅色楼与后方的深色塔楼。",
-      "低层商业、设备间和院口无测绘尺寸。标牌按可读尾字和项目名称自绘，未复制标志，朝向与字距有误差。"
+      "楼顶两侧板列以深色斜板概括，未核实用途。低层商业、设备间和院口无测绘尺寸。标牌按可读尾字和项目名称自绘，未复制标志，朝向与字距有误差。"
     ],
     "recentPhotoVerified": true,
     "photoReviewDate": "2027-01-01",
     "photoReferences": [
+      {
+        "descriptionUrl": "https://tidenews.com.cn/news.html?id=3595507",
+        "dateEvidence": "当季现场图片有收割机作业，报道明示本轮收割自 10 月 22 日开始，10 月 24 日发稿。",
+        "captureDate": "2026-10",
+        "author": "盈丰街道供图，潮新闻 章然",
+        "captureInterval": [
+          "2026-10-22",
+          "2026-10-24"
+        ],
+        "imageId": "2113934443918774272_1280px.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "可见收割机和稻田地面，近地向西拍摄。机位高度未公布。",
+        "sha256": "e62ba256e951eb5eeb5b3ddec419f35bd91740f7637a97e0682c4652deb2b3b3",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "收割机上方瑰郦南塔前，白字“亨德利”可辨。短面上部整排深色密肋，下端有一道前后错台。"
+      },
       {
         "imageId": "75b89cdbly1iirno8i67bj21hc0u0jyi.jpg",
         "descriptionUrl": "https://m.weibo.cn/2/detail/5362527375726571",
@@ -85,6 +102,45 @@
       }
     ],
     "supplementaryReferences": [
+      {
+        "descriptionUrl": "https://www.kan3721.com/newhouse/show-2130.html",
+        "dateEvidence": "画面中瑰郦中心仍在施工，不能据资料页推断拍摄日期。仅用于核对楼体和屋顶的相对关系。",
+        "captureDate": "",
+        "author": "杭州看房网 / 立泰中心",
+        "imageId": "220503103350.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "oblique-aerial",
+        "viewHeightEvidence": "可以俯看见闽商楼顶、立泰两楼主体以及飞虹路与市心北路的交叉口。未注明设备与高度。",
+        "sha256": "1a67f753734897c15a1d45facb2bd8ff3ff0df488fe640660814b1bb1b061a4a",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "上空看去，闽商屋顶近方形。中间为狭长机房，两端各有小平台，两侧的深色板列长度不同。"
+      },
+      {
+        "descriptionUrl": "https://www.kan3721.com/newhouse/show-2130.html",
+        "dateEvidence": "画面中瑰郦中心仍在施工，不能据资料页推断拍摄日期。仅用于核对楼体和屋顶的相对关系。",
+        "captureDate": "",
+        "author": "杭州看房网 / 立泰中心",
+        "imageId": "230117035936.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "oblique-aerial",
+        "viewHeightEvidence": "从施工场地的西南侧高处斜视路口，画面经过全景拼接，未给出拍摄高度。",
+        "sha256": "a1d71490163c03edf405ad2c46657bef92bfb9cd2b6ca43e450fff6bd50c9454",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "全景中塔楼南端内收。屋顶中央有两块浅色矩形，旁边有错开的深色板列。院口及低翼位于前面。"
+      },
+      {
+        "descriptionUrl": "https://house.hangzhou.com.cn/content/2025-07/08/content_9034453.html",
+        "dateEvidence": "文中双塔前的社交平台图片没有原始拍摄日。仅核对立面和遮挡关系，不据转载日期计算时效。",
+        "captureDate": "",
+        "author": "潮新闻 印梦怡 / 杭州网，文中分享的网民实拍原图",
+        "imageId": "1cb0b2fa-2f0b-4a18-8f2b-a09e9e350510.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "透过稻田和高架铁路望向瑰郦中心，前景可见未收割作物。没有镜头离地高度。",
+        "sha256": "ab1b20e856546d591c38d0ef6bdb0996f1e9f07f521e9aee812034a09b7bb590",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "双子楼前深色楼顶角有浅色亨德利三字，短面顶部一整段包以通高竖片。"
+      },
       {
         "descriptionUrl": "https://www.minshangdasha.cn/index.html",
         "dateEvidence": "塔吊位于西面的瑰郦工地，画面应早于交付，无法核实拍摄日期，仅辅助核对。",
@@ -143,15 +199,15 @@
       "mat_stone_granite_plaza",
       "mat_stone_travertine_warm"
     ],
-    "photoReviewedSha256": "42be784e9fe5eee86b3be751ad8961f7638c37c9a33851688e39b4b261e0eb1f"
+    "photoReviewedSha256": "fe1ed470f13a6ace9f00bec38f91693a0f764a8f5be94706ef4ffd03f4c63bea"
   },
   "modelArtifact": {
     "file": "landmarks/hz-xs-refined-069-581848042.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-xs-refined-069-581848042.glb",
-    "sha256": "42be784e9fe5eee86b3be751ad8961f7638c37c9a33851688e39b4b261e0eb1f",
-    "bytes": 2516780,
-    "vertices": 68861,
-    "triangles": 48700,
+    "sha256": "fe1ed470f13a6ace9f00bec38f91693a0f764a8f5be94706ef4ffd03f4c63bea",
+    "bytes": 2814440,
+    "vertices": 77110,
+    "triangles": 54314,
     "primitives": 15,
     "materialSlots": [
       "mat_glass_clear_structural",
@@ -178,6 +234,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2027-01-01T23:13:04Z"
+    "verifiedAt": "2027-01-01T23:39:00Z"
   }
 }

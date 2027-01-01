@@ -1,7 +1,7 @@
 {
   "schemaVersion": "theworld.metro-engine-export/v1",
   "regionId": "asia/china/zhejiang/hangzhou",
-  "buildId": "metro-785fd9f48e21",
+  "buildId": "metro-846c84faf35d",
   "name": "杭州市 · 连续城区",
   "nameEn": "Hangzhou Continuous Urban Scene",
   "wgs84Origin": {
@@ -85596,6 +85596,134 @@
           202261.27,
           755740.12,
           1111.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000013345489,
+          0.999117395519,
+          1
+        ]
+      }
+    },
+    {
+      "id": "yunzhen-northwest",
+      "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
+      "file": "../xiaoshan/landmarks/yunzhen-northwest.glb",
+      "name": "云臻铭座（立泰中心）西北塔",
+      "nameEn": "Yunzhen · Litai Centre Northwest Tower",
+      "wgs84": {
+        "lon": 120.2573087,
+        "lat": 30.233385075,
+        "baseAltM": 7.01
+      },
+      "threejs": {
+        "positionM": [
+          6962.418,
+          7.01,
+          -3146.653
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -6962.418,
+          7.01,
+          -3146.653
+        ],
+        "worldEnuPositionM": [
+          6962.418,
+          7.01,
+          3146.653
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          314665.26,
+          696241.84,
+          701.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000013345489,
+          0.999117395519,
+          1
+        ]
+      }
+    },
+    {
+      "id": "yunzhen-southeast",
+      "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
+      "file": "../xiaoshan/landmarks/yunzhen-southeast.glb",
+      "name": "云臻铭座（立泰中心）东南塔",
+      "nameEn": "Yunzhen · Litai Centre Southeast Tower",
+      "wgs84": {
+        "lon": 120.2579106,
+        "lat": 30.233010525,
+        "baseAltM": 8.33
+      },
+      "threejs": {
+        "positionM": [
+          7020.374,
+          8.33,
+          -3105.132
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -7020.374,
+          8.33,
+          -3105.132
+        ],
+        "worldEnuPositionM": [
+          7020.374,
+          8.33,
+          3105.132
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          310513.15,
+          702037.38,
+          833.0
         ],
         "rotationPYRDeg": [
           0,

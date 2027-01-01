@@ -1,0 +1,198 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330109-yunzhen-southeast",
+  "slug": "yunzhen-southeast",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
+  "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
+  "adcode": "330109",
+  "name": "云臻铭座（立泰中心）东南塔",
+  "nameEn": "Yunzhen · Litai Centre Southeast Tower",
+  "category": "skyscraper",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.2579106,
+    "lat": 30.233010525,
+    "baseAltM": 8.33,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      "1089987753"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "云臻铭座（立泰中心）东南塔",
+    "officialNameEn": "Yunzhen · Litai Centre Southeast Tower",
+    "architect": null,
+    "architecturalHeightM": 103.0,
+    "modelMaximumY": 103.0,
+    "floors": 22,
+    "structuralSystem": "玻璃幕墙，银灰色金属竖向构件。主体结构和机房标高待核。",
+    "keyFeaturesVerified": [
+      "楼盘资料载两幢地上 22 层，商业在一、二层，标准层高 4.2 米。",
+      "第 1171 至 1246 像素。前排深蓝楼上有密排银灰色竖肋，短面的浅灰带止于最上部整段玻璃之下。顶角露出两级浅色压顶。",
+      "左边缘第 0 至 18 像素。只露出一段通高深蓝色玻璃和屋顶轮廓，可借此与靠近闽商的另一幢区分。",
+      "早期斜拍显示两座塔楼屋顶各有狭长凸起，两侧有成排深色矩形，低层商业连通。"
+    ],
+    "referenceSources": [
+      "https://www.kan3721.com/newhouse/xinxi.php?itemid=2222",
+      "https://www.kan3721.com/newhouse/show-2130.html",
+      "https://m.kan3721.com/show-2222.html",
+      "https://apiv4.cst123.cn/cst/news/shareDetail?id=1109144347359576064",
+      "https://tidenews.com.cn/news.html?id=3595507",
+      "https://house.hangzhou.com.cn/content/2025-07/08/content_9034453.html",
+      "https://www.openstreetmap.org/way/1089987753"
+    ],
+    "modelAssumptions": [
+      "按 22 层、标准层 4.2 米估算。以同一画面中的 100 米闽商大厦校正两处实拍的屋顶投影，高度约 103 米。无竣工实测数据，可能相差数米，暂列入百米盘点。商业两层共约 12 米，屋顶围护按约 6.5 米处理。",
+      "以李忠拍摄的 1599 × 1066 原图 202505191543213605.jpg 为主，从左上角计像素。使用原片相机位置和 70 毫米等效焦距，以瑰郦双塔、博亚和博地 C 及前排屋顶校正朝向。横向投影约有十余像素误差。高架铁路以下的细节和背面按同一小区的其他实景近似。",
+      "各自保留原 OSM 轴线和四角控制范围。西北塔文件独占两塔之间的低层商业，避免重复绘制。两座的入口、不可见的端面、背面、转角半径和设备平台只按可见构造近似，不推断顶层招牌内容。两层商业的开间及挑檐比例参考楼盘设计示意和旧时斜拍，未取得近期近景。"
+    ],
+    "recentPhotoVerified": true,
+    "photoReviewDate": "2027-01-01",
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://apiv4.cst123.cn/cst/news/shareDetail?id=1109144347359576064",
+        "dateEvidence": "原图 EXIF DateTimeOriginal 为 2025:05:19 10:25:13，报道正文明确记录 5 月 19 日世纪田园小麦开镰。",
+        "captureDate": "2025-05-19",
+        "author": "李忠 / 杭州新闻",
+        "imageId": "202505191543213605.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "drone",
+        "viewHeightEvidence": "报道原图的 DJI XMP 显示相对起飞点 9.7 米，画面可见田间机械和高架铁路。未测得各楼处的离地高度。",
+        "sha256": "dfde1a26d0e29a02f9589294020f4a870e2cfd60152ed5fb2b8456ddae594169",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "第 1171 至 1246 像素。前排深蓝楼上有密排银灰色竖肋，短面的浅灰带止于最上部整段玻璃之下。顶角露出两级浅色压顶。"
+      },
+      {
+        "descriptionUrl": "https://tidenews.com.cn/news.html?id=3595507",
+        "dateEvidence": "当季现场图片有收割机作业，报道明示本轮收割自 10 月 22 日开始，10 月 24 日发稿。",
+        "captureDate": "2026-10",
+        "author": "盈丰街道供图，潮新闻 章然",
+        "captureInterval": [
+          "2026-10-22",
+          "2026-10-24"
+        ],
+        "imageId": "2113934443918774272_1280px.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "可见收割机和稻田地面，近地向西拍摄。机位高度未公布。",
+        "sha256": "e62ba256e951eb5eeb5b3ddec419f35bd91740f7637a97e0682c4652deb2b3b3",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "左边缘第 0 至 18 像素。只露出一段通高深蓝色玻璃和屋顶轮廓，可借此与靠近闽商的另一幢区分。"
+      }
+    ],
+    "supplementaryReferences": [
+      {
+        "descriptionUrl": "https://www.kan3721.com/newhouse/show-2130.html",
+        "dateEvidence": "画面中瑰郦中心仍在施工，不能据资料页推断拍摄日期。仅用于核对楼体和屋顶的相对关系。",
+        "captureDate": "",
+        "author": "杭州看房网 / 立泰中心",
+        "imageId": "220503103350.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "oblique-aerial",
+        "viewHeightEvidence": "可以俯看见闽商楼顶、立泰两楼主体以及飞虹路与市心北路的交叉口。未注明设备与高度。",
+        "sha256": "1a67f753734897c15a1d45facb2bd8ff3ff0df488fe640660814b1bb1b061a4a",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "两幢塔楼各有独立完整的屋顶，短边可见竖向分格，中央低层屋面与塔身分开。"
+      },
+      {
+        "descriptionUrl": "https://www.kan3721.com/newhouse/show-2130.html",
+        "dateEvidence": "画面中瑰郦中心仍在施工，不能据资料页推断拍摄日期。仅用于核对楼体和屋顶的相对关系。",
+        "captureDate": "",
+        "author": "杭州看房网 / 立泰中心",
+        "imageId": "230117035936.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "oblique-aerial",
+        "viewHeightEvidence": "从施工场地的西南侧高处斜视路口，画面经过全景拼接，未给出拍摄高度。",
+        "sha256": "a1d71490163c03edf405ad2c46657bef92bfb9cd2b6ca43e450fff6bd50c9454",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "近闽商大厦的一幢为西北塔，近路口圆形地面设施的一幢为东南塔，低层部分向内退让。"
+      },
+      {
+        "descriptionUrl": "https://house.hangzhou.com.cn/content/2025-07/08/content_9034453.html",
+        "dateEvidence": "文中双塔前的社交平台图片没有原始拍摄日。仅核对立面和遮挡关系，不据转载日期计算时效。",
+        "captureDate": "",
+        "author": "潮新闻 印梦怡 / 杭州网，文中分享的网民实拍原图",
+        "imageId": "1cb0b2fa-2f0b-4a18-8f2b-a09e9e350510.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "透过稻田和高架铁路望向瑰郦中心，前景可见未收割作物。没有镜头离地高度。",
+        "sha256": "ab1b20e856546d591c38d0ef6bdb0996f1e9f07f521e9aee812034a09b7bb590",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "瑰郦左边，西北塔的短面中央有四列连续浅色格栅，东南塔的蓝色长立面只在左侧露出一角。"
+      }
+    ],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "1089987753"
+      ],
+      "pivotWGS84": [
+        120.2579106,
+        30.233010525
+      ],
+      "baseAltM": 8.33,
+      "yawDeg": 0,
+      "method": "保留原 OSM 轴线与定位，分别按同一投影点采样独立地区和杭州全城的中模地形。仅替换所列源轮廓。",
+      "metroBaseAltM": 11.16,
+      "metroMethod": "城市模式按建筑中心在已有城市地形中模上的高程落地。分区模式沿用地区基准。"
+    },
+    "constructionStatus": "existing",
+    "nightLighting": {
+      "signature": "按分户模拟局部亮灯，首层门厅有暖色檐灯。没有据以判断灯光时序的近期夜景。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm"
+    ],
+    "heightEstimated": true,
+    "photoReviewedSha256": "39966e3e9b6cbe8a54d82e088661dbd9cfb856b88e12749b1fc6fe90f689eaa0"
+  },
+  "modelArtifact": {
+    "file": "landmarks/yunzhen-southeast.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/yunzhen-southeast.glb",
+    "sha256": "39966e3e9b6cbe8a54d82e088661dbd9cfb856b88e12749b1fc6fe90f689eaa0",
+    "bytes": 2526624,
+    "vertices": 69937,
+    "triangles": 44420,
+    "primitives": 16,
+    "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_stone_travertine_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_hangzhou_shixin.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2027-01-01T23:42:05Z"
+  }
+}

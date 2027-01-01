@@ -4,13 +4,13 @@
   "adcode": "330109",
   "name": "杭州市萧山区（钱江世纪城 · 萧山国际机场 · 亚运村 · 湘湖 · 全域）",
   "nameEn": "Xiaoshan District, Hangzhou (Century City · Xiaoshan Int'l Airport · Asian Games Village · Xianghu)",
-  "updatedAt": "2027-01-01T23:13:04Z",
+  "updatedAt": "2027-01-01T23:42:05Z",
   "summary": {
-    "heroLandmarksCount": 73,
-    "registeredLandmarksCount": 1270,
-    "recentPhotoVerifiedBuildingCount": 70,
+    "heroLandmarksCount": 75,
+    "registeredLandmarksCount": 1272,
+    "recentPhotoVerifiedBuildingCount": 72,
     "qualityCounts": {
-      "verified-recent": 73,
+      "verified-recent": 75,
       "legacy-unverified": 16,
       "procedural": 1181
     },
@@ -994,8 +994,8 @@
       "lat": 30.222939,
       "heightM": 175.8,
       "triangles": 30778,
-      "bytes": 1981848,
-      "sha256": "63c45953ff8b0950b0cf2419f6c6d2d3b28b9b1199b0893513f05be2fa155a62",
+      "bytes": 1970532,
+      "sha256": "e795d110d94d980afbe9e50b559bfe14b69884f0d8324f7cb70183e4e25d3660",
       "nightModes": [
         "daily",
         "asian_games",
@@ -3202,8 +3202,8 @@
       "lat": 30.223565,
       "heightM": 175.8,
       "triangles": 33142,
-      "bytes": 2135188,
-      "sha256": "6d89f02bc5c5563cc5e942413dc7a1a0a3f962dbb137848026103109690a78b9",
+      "bytes": 2124060,
+      "sha256": "7b19e5ae7f533e90b3d86ca517876857feac8879fde961785e99cb0619a5a481",
       "nightModes": [
         "daily",
         "asian_games",
@@ -15897,9 +15897,9 @@
       "lon": 120.256429,
       "lat": 30.233637,
       "heightM": 100.0,
-      "triangles": 48700,
-      "bytes": 2516780,
-      "sha256": "42be784e9fe5eee86b3be751ad8961f7638c37c9a33851688e39b4b261e0eb1f",
+      "triangles": 54314,
+      "bytes": 2814440,
+      "sha256": "fe1ed470f13a6ace9f00bec38f91693a0f764a8f5be94706ef4ffd03f4c63bea",
       "nightModes": [
         "daily",
         "asian_games",
@@ -29202,6 +29202,52 @@
       ],
       "recordFile": "building/ganghui-retail.json",
       "glbFile": "landmarks/ganghui-retail.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330109-yunzhen-northwest",
+      "slug": "yunzhen-northwest",
+      "tier": "LoD3-Hero",
+      "qualityStatus": "verified-recent",
+      "name": "云臻铭座（立泰中心）西北塔",
+      "nameEn": "Yunzhen · Litai Centre Northwest Tower",
+      "lon": 120.2573087,
+      "lat": 30.233385075,
+      "heightM": 103.0,
+      "triangles": 47220,
+      "bytes": 2696024,
+      "sha256": "abc260eadc7dd43b55eb519e9b7efb4d641da440e9014f017490df298feeb74d",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/yunzhen-northwest.json",
+      "glbFile": "landmarks/yunzhen-northwest.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330109-yunzhen-southeast",
+      "slug": "yunzhen-southeast",
+      "tier": "LoD3-Hero",
+      "qualityStatus": "verified-recent",
+      "name": "云臻铭座（立泰中心）东南塔",
+      "nameEn": "Yunzhen · Litai Centre Southeast Tower",
+      "lon": 120.2579106,
+      "lat": 30.233010525,
+      "heightM": 103.0,
+      "triangles": 44420,
+      "bytes": 2526624,
+      "sha256": "39966e3e9b6cbe8a54d82e088661dbd9cfb856b88e12749b1fc6fe90f689eaa0",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/yunzhen-southeast.json",
+      "glbFile": "landmarks/yunzhen-southeast.glb",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     }
   ],

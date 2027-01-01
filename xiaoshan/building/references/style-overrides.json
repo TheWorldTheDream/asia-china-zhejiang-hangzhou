@@ -3,9 +3,9 @@
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "generatedAt": "2026-12-31T13:33:07Z",
   "summary": {
-    "totalOverrides": 1663,
+    "totalOverrides": 1665,
     "byArchetype": {
-      "modern_curtain_tower": 351,
+      "modern_curtain_tower": 353,
       "civic_arena_hub": 13,
       "jiangnan_heritage": 8,
       "residential_balcony_tower": 942,
@@ -15292,6 +15292,22 @@
       "heightM": 24.61,
       "heightSource": "https://zjrb.zjol.com.cn/html/2018-06/21/content_3145614.htm",
       "supportingPart": "tailong-bank-base"
+    },
+    "1089987752": {
+      "osmId": "1089987752",
+      "archetype": "modern_curtain_tower",
+      "name": "云臻铭座（立泰中心）西北塔",
+      "heightM": 103.0,
+      "heightSource": "https://www.kan3721.com/newhouse/xinxi.php?itemid=2222",
+      "reviewedLandmark": "yunzhen-northwest"
+    },
+    "1089987753": {
+      "osmId": "1089987753",
+      "archetype": "modern_curtain_tower",
+      "name": "云臻铭座（立泰中心）东南塔",
+      "heightM": 103.0,
+      "heightSource": "https://www.kan3721.com/newhouse/xinxi.php?itemid=2222",
+      "reviewedLandmark": "yunzhen-southeast"
     }
   }
 }

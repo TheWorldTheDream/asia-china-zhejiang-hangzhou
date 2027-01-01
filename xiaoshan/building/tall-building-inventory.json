@@ -646,8 +646,38 @@
       "landmarkId": "hz-xs-refined-069-581848042",
       "reviewStatus": "verified-recent",
       "constructionStatus": "existing",
-      "notes": "原 OSM 四边形同时包住主楼、商铺和入口前的院子。保留原定位和北侧轴向，沿该轴估算主楼约 45 × 32 米。"
+      "notes": "原 OSM 四边形同时包住主楼、商铺和入口前的院子。保留原定位和北侧轴向，以历史斜拍中两幢立泰塔楼、钱江电气和路口校正，主楼屋面约 42 × 39 米。"
+    },
+    {
+      "rank": 146,
+      "district": "xiaoshan",
+      "name": "云臻铭座（立泰中心）西北塔",
+      "heightM": 103.0,
+      "heightUrl": "https://www.kan3721.com/newhouse/xinxi.php?itemid=2222",
+      "sourceIds": [
+        "way/1089987752"
+      ],
+      "landmarkId": "yunzhen-northwest",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按 22 层、标准层 4.2 米估算。以同一画面中的 100 米闽商大厦校正两处实拍的屋顶投影，高度约 103 米。无竣工实测数据，可能相差数米，暂列入百米盘点。商业两层共约 12 米，屋顶围护按约 6.5 米处理。",
+      "heightEstimated": true
+    },
+    {
+      "rank": 147,
+      "district": "xiaoshan",
+      "name": "云臻铭座（立泰中心）东南塔",
+      "heightM": 103.0,
+      "heightUrl": "https://www.kan3721.com/newhouse/xinxi.php?itemid=2222",
+      "sourceIds": [
+        "way/1089987753"
+      ],
+      "landmarkId": "yunzhen-southeast",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按 22 层、标准层 4.2 米估算。以同一画面中的 100 米闽商大厦校正两处实拍的屋顶投影，高度约 103 米。无竣工实测数据，可能相差数米，暂列入百米盘点。商业两层共约 12 米，屋顶围护按约 6.5 米处理。",
+      "heightEstimated": true
     }
   ],
-  "count": 45
+  "count": 47
 }

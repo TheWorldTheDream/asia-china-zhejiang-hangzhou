@@ -18,7 +18,7 @@
     "市心北路": {
       "segments": 31,
       "footprints": 176,
-      "candidates": 121,
+      "candidates": 123,
       "supplementalModels": 0
     },
     "市心中路": {
@@ -53,11 +53,11 @@
   },
   "summary": {
     "footprints": 235,
-    "candidates": 131,
+    "candidates": 133,
     "supplementalModels": 3,
-    "currentModels": 56,
+    "currentModels": 58,
     "pendingCandidateParts": 66,
-    "sourceHeightUnknown": 86
+    "sourceHeightUnknown": 84
   },
   "footprints": [
     {
@@ -1244,11 +1244,11 @@
       "name": null,
       "sourceHeightM": null,
       "sourceFloors": null,
-      "modelHeightM": null,
-      "landmarkId": null,
-      "modelName": null,
-      "candidate": false,
-      "status": "height"
+      "modelHeightM": 103.0,
+      "landmarkId": "yunzhen-northwest",
+      "modelName": "云臻铭座（立泰中心）西北塔",
+      "candidate": true,
+      "status": "current"
     },
     {
       "sourceId": "way/1089987753",
@@ -1261,11 +1261,11 @@
       "name": null,
       "sourceHeightM": null,
       "sourceFloors": null,
-      "modelHeightM": null,
-      "landmarkId": null,
-      "modelName": null,
-      "candidate": false,
-      "status": "height"
+      "modelHeightM": 103.0,
+      "landmarkId": "yunzhen-southeast",
+      "modelName": "云臻铭座（立泰中心）东南塔",
+      "candidate": true,
+      "status": "current"
     },
     {
       "sourceId": "way/608108274",
