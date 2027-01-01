@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330110-efc-british-centre-source-tower",
+  "slug": "efc-british-centre-source-tower",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
+  "regionId": "asia/china/zhejiang/hangzhou/yuhang",
+  "adcode": "330110",
+  "name": "欧美金融城 · 英国中心西座 T6",
+  "nameEn": "EFC UK Centre West T6",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 119.996605499,
+    "lat": 30.282584202,
+    "baseAltM": 5.0,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      641923497
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "欧美金融城 · 英国中心西座 T6",
+    "officialNameEn": "EFC UK Centre West T6",
+    "floors": 46,
+    "architecturalHeightM": 220.0,
+    "structuralSystem": "核心筒与周边柱支撑楼板，外覆分层玻璃和金属遮阳构件。",
+    "keyFeaturesVerified": [
+      "84 号西地块的英国中心西座。标准层约 54 × 42 米，层高 4.2 米。",
+      "长边有逐层外挑窗带与角部百叶。短边为三段式构图，中段透亮，边跨窗带较深。",
+      "双层花园窗、约 10 米净高入口大堂、银色角柱、镂空楼冠和 EFC 字样。"
+    ],
+    "modelAssumptions": [
+      "认证文件载明 West Tower T6，故保留旧西座入口。OSM 西座 232 米、47 层和北面 T6 名称与设计资料不符。",
+      "设计方的早期照片与线图只作构造补充。转角半径、机电构件与分缝依照可见比例估算。"
+    ],
+    "nightLighting": {
+      "signature": "暖白楼冠、局部水平灯带和分组办公窗按照片层次表达。亮窗分布为固定种子示意，不采集租户信息。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.sidd.com.cn/kongjianyanjie/518.html",
+      "https://www.archina.com/index.php?a=show&g=works&id=12712&m=index",
+      "https://www.forcitis.com/en/case/s-f1fc53be-f7ce-435c-ad35-9e4418913848",
+      "https://www.credaward.com/project/245230/",
+      "https://video-intl.alicdn.com/trust-center/ISO22301.pdf#page=1",
+      "https://www.llinkslaw.com/news/projects-and-cases/1021"
+    ],
+    "siteRegistration": {
+      "sourceType": "osm",
+      "sourceIds": [
+        "way/641923497"
+      ],
+      "axisDegrees": 10.72,
+      "alignment": "采用源建筑最小外接矩形的中心和长边方向，按项目分栋图辨认楼号。"
+    },
+    "geographicAttribution": "© OpenStreetMap contributors, ODbL 1.0. https://www.openstreetmap.org/copyright",
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": true,
+    "photoReviewedSha256": "8a04321342a967238a1f9c144142ac8585de57a9323710d1f0d00903b185c607",
+    "photoReferences": [
+      {
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "captureDate": "2025-03-17",
+        "dateEvidence": "《都市快报》记者陈中秋组图，原始 JPEG 的 Canon EOS 5D Mark IV EXIF DateTimeOriginal 为 2025:03:17 12:39:02。未使用网页时间或后期修改时间。",
+        "descriptionUrl": "https://www.dskb.cn/articles/2026-11-08/FMAXTGog1Gr",
+        "imageUrl": "https://hbjt-kbw.oss-cn-hangzhou.aliyuncs.com/front-upload/image/jpeg/ac80a2e1-bf5f-4819-894a-e7ef57ae4208.jpg",
+        "imageSha256": "6e026ba1f7ef6a23e497a32d6d7b0ea64275efa972e42313797230670c3d3213",
+        "viewHeightEvidence": "创景路站附近花田内向上仰拍，近景有花丛与行人。无实测机位高度。",
+        "observation": "花田方向近侧的深色西塔，短边三分、银白角柱、正面逐层明暗带及顶端字样清楚。"
+      },
+      {
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "captureDate": "2025-03-22",
+        "dateEvidence": "《都市快报》记者陈中秋组图，原始 JPEG 的 Canon EOS 5D Mark IV EXIF DateTimeOriginal 为 2025:03:22 18:33:21。未使用网页时间或后期修改时间。",
+        "descriptionUrl": "https://www.dskb.cn/articles/2026-11-08/FMAXTGog1Gr",
+        "imageUrl": "https://hbjt-kbw.oss-cn-hangzhou.aliyuncs.com/front-upload/image/jpeg/1299c5b4-ea56-479a-800b-8d263bbea417.jpg",
+        "imageSha256": "155a28a4216823d8b51d842238138c8317f6c6df89fc3edb731a1927142c8443",
+        "viewHeightEvidence": "未来科技城学术交流中心草坪的地面机位，背景楼群位于帐篷或灯组后方。未标定相机高度。",
+        "observation": "夜景从北侧看可见高座的竖向暖色冠灯，横向细灯带与零散窗光。"
+      }
+    ],
+    "heightSource": "https://www.archina.com/index.php?a=show&g=works&id=12712&m=index",
+    "heightStatus": "documented"
+  },
+  "modelArtifact": {
+    "file": "landmarks/efc-british-centre-source-tower.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/yuhang/landmarks/efc-british-centre-source-tower.glb",
+    "sha256": "8a04321342a967238a1f9c144142ac8585de57a9323710d1f0d00903b185c607",
+    "bytes": 2824688,
+    "vertices": 79860,
+    "triangles": 41516,
+    "primitives": 15,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/refine_yuhang_corridor_2027.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2027-01-01T13:07:12Z"
+  }
+}

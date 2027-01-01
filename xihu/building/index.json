@@ -4,7 +4,7 @@
   "adcode": "330106",
   "name": "杭州市西湖区（西湖十景 · 灵隐群山 · 浙大黄龙 · 西溪）",
   "nameEn": "Xihu District, Hangzhou (West Lake World Heritage · Lingyin Hills · ZJU & Huanglong · Xixi)",
-  "updatedAt": "2027-01-01T02:09:19Z",
+  "updatedAt": "2027-01-01T08:07:57Z",
   "summary": {
     "heroLandmarksCount": 0,
     "registeredLandmarksCount": 89,
@@ -27,10 +27,10 @@
       "nameEn": "Leifeng Pagoda on Sunset Hill (71.7m)",
       "lon": 120.14498,
       "lat": 30.233876,
-      "heightM": 71.7,
-      "triangles": 15975,
-      "bytes": 757252,
-      "sha256": "500feeb49a9c14faef0d8d41d16373de2a2bef7f0841ddd0af8d673b7ea842f3",
+      "heightM": 71.679,
+      "triangles": 96024,
+      "bytes": 5582396,
+      "sha256": "c11eafe676b7cd59e47529b80ddc0a7b86125843854935c78af1be12e9ca597e",
       "nightModes": [
         "daily",
         "asian_games",

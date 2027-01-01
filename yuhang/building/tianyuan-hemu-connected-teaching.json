@@ -1,0 +1,122 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330110-tianyuan-hemu-connected-teaching",
+  "slug": "tianyuan-hemu-connected-teaching",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
+  "regionId": "asia/china/zhejiang/hangzhou/yuhang",
+  "adcode": "330110",
+  "name": "天元公学和睦校区整体教学楼（4号楼）",
+  "nameEn": "天元公学和睦校区整体教学楼（4号楼）",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.00622431812025,
+    "lat": 30.252827891470766,
+    "baseAltM": 6.287,
+    "yawDeg": -5.391619295146164,
+    "cutoutRadiusM": 0.25,
+    "replacesOsmIds": []
+  },
+  "architecturalAudit": {
+    "officialName": "天元公学和睦校区整体教学楼（4号楼）",
+    "architecturalHeightM": 23.58,
+    "floors": 6,
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": false,
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://www.tygx.com/ajax/scenery_ajax/132",
+        "imageUrl": "https://www.tygx.com/bocupload/2025/10/23/17612025776656wi3q5.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "captureDate": "2025-07-11",
+        "dateEvidence": "Original Canon JPEG ExifIFD DateTimeOriginal and DateTimeDigitized=2025:07:11 17:30:55; XMP CreateDate agrees.",
+        "viewHeightEvidence": "Ground courtyard view; actual camera height unknown, no AGL claim.",
+        "observation": "Hemu red masonry courtyard with open galleries, metal railings and a large reversing stair. Both 4# and 5# have six-storey courts; the photo cannot yet be bound uniquely to either building. Campus-level material reference only.",
+        "imageSha256": "5b63d48d04a565e6b53a277a0a7a899ccc122247fb0946a574ec59b1f7793ae3",
+        "certifiesSpecificBuilding": false
+      }
+    ],
+    "historicalPhotoReferences": [
+      {
+        "descriptionUrl": "https://www.archina.com/index.php?a=show&g=works&id=159140&m=index",
+        "imageUrl": "http://www.archina.com/uploadWX/20250902/68b6b1d3e669c175680353976101.jpeg",
+        "sourceType": "camera-photo",
+        "viewType": "oblique-aerial",
+        "captureDate": null,
+        "dateEvidence": "The article is dated 2025-09-02, but the original photo has no retained capture metadata. Publication date is not used as a capture date.",
+        "viewHeightEvidence": "Actual oblique aerial camera, height above ground unknown.",
+        "observation": "Actual south-facing campus photograph independently identifies 4# by its connected primary/secondary courts and central front axis, 5# as the separate square high-school court east of 4#, the red shallow hip roofs, gridded facades and physical open galleries.",
+        "imageSha256": "3763882a8c798004c917e7f40a4d0eae8c9700ef8a8a2edb94d47ca6428414d2",
+        "certifiesSpecificBuilding": true,
+        "usage": "Historical/undated supplementary exterior identity and massing; no recent certification. No source pixels included."
+      }
+    ],
+    "keyFeaturesVerified": [],
+    "structuralSystem": "Concrete room wings surrounding open courts, terracotta/red envelope, shallow red metal pitched roofs.",
+    "observedFeatures": [
+      "官方竣工总图的独立栋号、教学功能、院落/连接关系和最高六层。",
+      "实际航拍的红色浅坡屋顶、通透院落、实体窗框及内院廊道。"
+    ],
+    "modelAssumptions": [
+      "造型采用原创建筑参数，不嵌入图纸像素，也不逐线复制原始矢量图。",
+      "总图为杭州坐标系、1985国家高程；图中H为绝对顶标高，建筑模型高度采用H约28.88m与地面约5.30m的差作相对估算23.58m，未宣称等于许可建筑高度。",
+      "场景基底沿用杭州统一受控地形；因1985国家高程与地形垂直基准未完整转换，模型向下延伸3m。",
+      "位置由真实竣工图与OSM校园边界作局部拟合，误差及点位见raw registration；未宣称测绘级WGS84转换。",
+      "窗格宽度、栏杆间距、廊道深度、局部坡屋顶坡度为有外景支持的合理近似；未编造校名牌或夜景灯带。",
+      "未将尚未定位的近期照片折返楼梯复制到所有院落。该细节与独栋认证继续待核。",
+      "cutoutRadiusM=0.25仅提供非空位置提示；当前OSM源校园内无building足迹，不删除校园边界或相邻建筑。"
+    ],
+    "nightLighting": {
+      "signature": "No verified night lighting; emissive factors explicitly zero.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://ghzy.hangzhou.gov.cn/art/2025/8/28/art_1228968948_182352.html",
+      "https://www.archina.com/index.php?a=show&g=works&id=159140&m=index",
+      "https://www.tygx.com/ajax/scenery_ajax/132",
+      "https://www.openstreetmap.org/way/1315717904"
+    ],
+    "spatialAudit": {
+      "sourceCampusId": "way/1315717904",
+      "officialBuildingNumber": 4,
+      "sourcePlan": "https://ghzy.hangzhou.gov.cn/art/2025/8/28/art_1228968948_182352.html",
+      "sourcePlanSha256": "c600039fbfe80ff2a2988fc08be2f412ec33cb533f3ca5855731eaafc65063f5",
+      "status": "boundary-alignment-reviewed-provisional",
+      "placementUncertaintyM": 15,
+      "registrationFile": "raw-sources/hangzhou/yuhang/tianyuan-other-2027/hemu-site-plan-registration.json",
+      "sourceFootprintAvailability": "Official as-built facts available; no OSM building polygon in pinned or 2026-12-31 regional source."
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/tianyuan-hemu-connected-teaching.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/yuhang/landmarks/tianyuan-hemu-connected-teaching.glb",
+    "sha256": "da4459a79736b5c32bf44bb6d13cc9bfea532c9e9f382bcd31e6901bdf1a7510",
+    "bytes": 7703432,
+    "vertices": 202496,
+    "triangles": 101248,
+    "primitives": 5,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_concrete_architectural"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/refine_yuhang_tianyuan_hemu_2027.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2027-01-01T08:59:34Z"
+  }
+}

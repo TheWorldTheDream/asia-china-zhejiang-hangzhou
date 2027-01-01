@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330110-liangzhu-south-visitor-centre",
+  "slug": "liangzhu-south-visitor-centre",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
+  "regionId": "asia/china/zhejiang/hangzhou/yuhang",
+  "adcode": "330110",
+  "name": "良渚古城南入口访客中心（足迹身份待复核）",
+  "nameEn": "Liangzhu South Entrance Visitor Centre",
+  "category": "heritage",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 119.9831135,
+    "lat": 30.3827917,
+    "baseAltM": 6.353,
+    "yawDeg": 0,
+    "replacesOsmIds": [
+      639634244
+    ],
+    "placementStatus": "provisional-source-identity-match"
+  },
+  "countsTowardBuildingCoverage": true,
+  "architecturalAudit": {
+    "officialName": "良渚古城南入口访客中心（足迹身份待复核）",
+    "architecturalHeightM": 4.92,
+    "heightStatus": "approximate-photo-ratio",
+    "floors": 1,
+    "structuralSystem": "现存低矮南入口游客服务建筑；坡屋面、土黄色围护和开敞/通透入口。",
+    "keyFeaturesVerified": [
+      "2026-10-19真实外景可见灰棕粗纹缓坡屋面、土黄色墙面、深色落地入口与竖向木框。"
+    ],
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": false,
+    "photoReferences": [
+      {
+        "id": "liangzhu-entrance-xinhua-20261019",
+        "title": "良渚古城遗址公园访客中心入口广场外景",
+        "descriptionUrl": "https://app.xinhuanet.com/news/article.html?articleId=2026102087e2072bbaef44f9a35f87bfc0cda13d",
+        "originalImageUrl": "https://zj.news.cn/20261020/87e2072bbaef44f9a35f87bfc0cda13d/2026102087e2072bbaef44f9a35f87bfc0cda13d_20261020ad41a4e5260c49a9a2d86c50464a6a69.jpg",
+        "imageUrl": "https://cbgccdn.thecover.cn/@/catchimages/20261019/1792413790515091910.jpg-cgwapimg.jpg",
+        "mirrorDescriptionUrl": "https://cbgc.scol.com.cn/news/8072473",
+        "localFile": "xinhua-20261019-park-cbgc.jpg",
+        "captureDate": "2026-10-19",
+        "dateEvidence": "新华社2026-10-20良渚遗址发现90周年摄影报道，首图图注明确10月19日拍摄；同图在四川日报川观新闻2026-10-19晚报转载，亦注明当天拍摄及徐昱署名。不是据上传日期倒推。",
+        "artist": "新华社记者徐昱",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "行人视角的广场近地照片；未公布相机离地高度，不能认定无人机。",
+        "observation": "图片正面可辨访客中心入口两侧低矮黄土色围护、棕灰小坡瓦屋面、深色落地入口及连续竖向门框。中央现存高雕塑位于圆形花坛，前方为石铺广场；左侧入口通廊敞开。只见前立面，背侧和精确尺寸未测。",
+        "placementNote": "首图说明为公园，图片访客中心标识清楚；具体南访客入口地理位置须和OSM足迹及官方导览进一步交叉核对。",
+        "rights": "新华社及原权利人保留；仅事实研究，不随资产分发，不作纹理。",
+        "limits": [
+          "原站zj.news.cn图片请求返回504，实际目视的是四川日报新闻页面转载的同署名首图。",
+          "可支持入口现存外观，不支持远处莫角山台地或反山保护棚的整体几何。"
+        ],
+        "imageSha256": "4b1ed41ba94853a46311feb8316a67869a46edaa299855b717cfda76ccf6aff5",
+        "photoReviewDate": "2027-01-01"
+      }
+    ],
+    "sourceFootprints": {
+      "type": "MultiPolygon",
+      "coordinates": [
+        [
+          [
+            [
+              119.9830038,
+              30.3827467
+            ],
+            [
+              119.9832125,
+              30.3827335
+            ],
+            [
+              119.9832247,
+              30.3828367
+            ],
+            [
+              119.983013,
+              30.3828499
+            ],
+            [
+              119.9830038,
+              30.3827467
+            ]
+          ]
+        ]
+      ]
+    },
+    "sourceFootprintMatchStatus": "provisional",
+    "assumptions": [
+      "近期照片只确定实际南入口建筑组外观；具体每栋与OSM矩形足迹的身份对应尚待有地理定位的外景确认，不能计入建筑精修率。",
+      "屋檐高、坡度、背面、内部和屋面纤维细部未实测，按前立面比例克制近似。共享库暂无茅草材料，以低金属浅色粗糙材质与三维纤维近似；不宣称屋面为石材或瓦。",
+      "图像只供研究，任何相机图像像素未进入材质和模型。"
+    ],
+    "nightLighting": {
+      "status": "pending-current-night-camera-evidence",
+      "signature": "未添加未经核实的灯带或自发光墙。"
+    },
+    "referenceSources": [
+      "https://app.xinhuanet.com/news/article.html?articleId=2026102087e2072bbaef44f9a35f87bfc0cda13d",
+      "https://www.guoturen.com/guihua-329.html",
+      "https://www.lzsite.cn/wap/details.aspx?id=3250"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/liangzhu-south-visitor-centre.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/yuhang/landmarks/liangzhu-south-visitor-centre.glb",
+    "sha256": "3bb0d9a526a772260ebfdab5b4cd33d386f59671ad6753ed385e1213fd011739",
+    "vertices": 8738,
+    "triangles": 7162,
+    "primitives": 5,
+    "textures": 17,
+    "bytes": 374316,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_facade_jiangnan_whitewall",
+      "mat_metal_champagne_bronze",
+      "mat_stone_travertine_warm",
+      "mat_glass_clear_structural"
+    ]
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/refine_yuhang_liangzhu_2027.py",
+    "source": "OpenStreetMap contributors via Geofabrik Zhejiang; public camera photographs used as factual references only",
+    "sourceTimestamp": "2026-12-31T21:24:20Z",
+    "sourcePbfSha256": "e92ababfd84cdf09911cd15ff931e6f47414ab2d9544db7f0954212e99abb227",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+    "sourceLicense": "ODbL-1.0"
+  },
+  "registrationProposal": {
+    "id": "liangzhu-south-visitor-centre",
+    "file": "landmarks/liangzhu-south-visitor-centre.glb",
+    "name": "良渚古城南入口访客中心（足迹身份待复核）",
+    "nameEn": "Liangzhu South Entrance Visitor Centre",
+    "category": "civic",
+    "lon": 119.9831135,
+    "lat": 30.3827917,
+    "baseAltM": 6.353,
+    "heightM": 4.92,
+    "yawDeg": 0,
+    "scale": 1,
+    "replacesOsmIds": [
+      639634244
+    ],
+    "countsTowardBuildingCoverage": true,
+    "qualityTier": "procedural-footprint",
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/refine_yuhang_liangzhu_2027.py",
+    "license": "TheWorld-Reciprocal-1.0",
+    "placementStatus": "provisional-source-identity-match",
+    "activationStatus": "disabled-pending-placement-identity"
+  }
+}

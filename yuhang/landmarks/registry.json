@@ -1,0 +1,1913 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "asia/china/zhejiang/hangzhou/yuhang",
+  "productionUnit": "hangzhou-city",
+  "landmarks": [
+    {
+      "id": "alibaba-xixi-c1",
+      "name": "阿里巴巴西溪园区 C1 办公楼",
+      "nameEn": "Alibaba Xixi Campus C1 Office",
+      "category": "office",
+      "file": "landmarks/alibaba-xixi-c1.glb",
+      "lon": 120.01927900642383,
+      "lat": 30.28617269464891,
+      "baseAltM": 4.781,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 80.0,
+      "qualityTier": "procedural-footprint",
+      "countsTowardBuildingCoverage": true,
+      "replacesOsmIds": [
+        "relation/18754987"
+      ],
+      "cutoutRadiusM": 0,
+      "extentRadiusM": 100,
+      "focusDistanceM": 240,
+      "focusPitchDeg": 22,
+      "author": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/refine_yuhang_alibaba_2027.py",
+      "stats": {
+        "sha256": "465dc0599543a693131ccf05fae9719d8b831b90871a74e566c4a46e070ac7f2",
+        "bytes": 6516960,
+        "vertices": 171246,
+        "triangles": 85574,
+        "primitives": 7,
+        "materialSlots": [
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_glass_clear_structural",
+          "mat_stone_granite_plaza"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "alibaba-xixi-c2",
+      "name": "阿里巴巴西溪园区 C2 办公楼",
+      "nameEn": "Alibaba Xixi Campus C2 Office",
+      "category": "office",
+      "file": "landmarks/alibaba-xixi-c2.glb",
+      "lon": 120.01895080887125,
+      "lat": 30.287096780939883,
+      "baseAltM": 4.415,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 80.0,
+      "qualityTier": "procedural-footprint",
+      "countsTowardBuildingCoverage": true,
+      "replacesOsmIds": [
+        "relation/18754986"
+      ],
+      "cutoutRadiusM": 0,
+      "extentRadiusM": 100,
+      "focusDistanceM": 240,
+      "focusPitchDeg": 22,
+      "author": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/refine_yuhang_alibaba_2027.py",
+      "stats": {
+        "sha256": "0169aef276e12271461db1ec56e3d37dc149be6262fd43447b86d7aafdcd82bd",
+        "bytes": 6333420,
+        "vertices": 166446,
+        "triangles": 83174,
+        "primitives": 6,
+        "materialSlots": [
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_stone_granite_plaza"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "alibaba-xixi-c3",
+      "name": "阿里巴巴西溪园区 C3 办公楼",
+      "nameEn": "Alibaba Xixi Campus C3 Office",
+      "category": "office",
+      "file": "landmarks/alibaba-xixi-c3.glb",
+      "lon": 120.01732616874978,
+      "lat": 30.28667613659223,
+      "baseAltM": 4.427,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 80.0,
+      "qualityTier": "procedural-footprint",
+      "countsTowardBuildingCoverage": true,
+      "replacesOsmIds": [
+        "relation/18754985"
+      ],
+      "cutoutRadiusM": 0,
+      "extentRadiusM": 100,
+      "focusDistanceM": 240,
+      "focusPitchDeg": 22,
+      "author": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/refine_yuhang_alibaba_2027.py",
+      "stats": {
+        "sha256": "99d54b212a432ea4d499876278ac75acc71e6fb1fc4bf90f983d51c98bfeb133",
+        "bytes": 6321800,
+        "vertices": 166110,
+        "triangles": 83006,
+        "primitives": 7,
+        "materialSlots": [
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_glass_clear_structural",
+          "mat_stone_granite_plaza"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "alibaba-xixi-c4",
+      "name": "阿里巴巴西溪园区 C4 办公楼",
+      "nameEn": "Alibaba Xixi Campus C4 Office",
+      "category": "office",
+      "file": "landmarks/alibaba-xixi-c4.glb",
+      "lon": 120.01578205841969,
+      "lat": 30.285766330824156,
+      "baseAltM": 4.613,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 80.0,
+      "qualityTier": "procedural-footprint",
+      "countsTowardBuildingCoverage": true,
+      "replacesOsmIds": [
+        "relation/18754984"
+      ],
+      "cutoutRadiusM": 0,
+      "extentRadiusM": 100,
+      "focusDistanceM": 240,
+      "focusPitchDeg": 22,
+      "author": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/refine_yuhang_alibaba_2027.py",
+      "stats": {
+        "sha256": "bc6d14f648527d29345e007bc30223c3d006daf0bf78cf06afec44c8e407bfea",
+        "bytes": 6308800,
+        "vertices": 165798,
+        "triangles": 82850,
+        "primitives": 6,
+        "materialSlots": [
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_stone_granite_plaza"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "alibaba-xixi-c5",
+      "name": "阿里巴巴西溪园区 C5 办公楼",
+      "nameEn": "Alibaba Xixi Campus C5 Office",
+      "category": "office",
+      "file": "landmarks/alibaba-xixi-c5.glb",
+      "lon": 120.0161196280894,
+      "lat": 30.284868517337348,
+      "baseAltM": 5.113,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 80.0,
+      "qualityTier": "procedural-footprint",
+      "countsTowardBuildingCoverage": true,
+      "replacesOsmIds": [
+        "relation/18754983"
+      ],
+      "cutoutRadiusM": 0,
+      "extentRadiusM": 100,
+      "focusDistanceM": 240,
+      "focusPitchDeg": 22,
+      "author": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/refine_yuhang_alibaba_2027.py",
+      "stats": {
+        "sha256": "2d06da937864ba4e4a3fbaf310a45cbba1e91ef86b88843823e6e7e803288f41",
+        "bytes": 6461092,
+        "vertices": 169806,
+        "triangles": 84854,
+        "primitives": 6,
+        "materialSlots": [
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_stone_granite_plaza"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "alibaba-xixi-c6",
+      "name": "阿里巴巴西溪园区 C6 办公楼",
+      "nameEn": "Alibaba Xixi Campus C6 Office",
+      "category": "office",
+      "file": "landmarks/alibaba-xixi-c6.glb",
+      "lon": 120.01644129424606,
+      "lat": 30.283908014548775,
+      "baseAltM": 5.622,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 80.0,
+      "qualityTier": "procedural-footprint",
+      "countsTowardBuildingCoverage": true,
+      "replacesOsmIds": [
+        "relation/18754982"
+      ],
+      "cutoutRadiusM": 0,
+      "extentRadiusM": 100,
+      "focusDistanceM": 240,
+      "focusPitchDeg": 22,
+      "author": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/refine_yuhang_alibaba_2027.py",
+      "stats": {
+        "sha256": "4297b5be6269ea2feb991b68a795211356dccf54aeb02a5bd1a0dedef79d00b1",
+        "bytes": 6516968,
+        "vertices": 171246,
+        "triangles": 85574,
+        "primitives": 7,
+        "materialSlots": [
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_glass_clear_structural",
+          "mat_stone_granite_plaza"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "efc-british-centre-source-tower",
+      "name": "欧美金融城 · 英国中心西座 T6",
+      "nameEn": "EFC UK Centre West T6",
+      "category": "tower",
+      "file": "landmarks/efc-british-centre-source-tower.glb",
+      "lon": 119.996605499,
+      "lat": 30.282584202,
+      "baseAltM": 5.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        641923497
+      ],
+      "heightM": 220.0,
+      "floors": 46,
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/refine_yuhang_corridor_2027.py",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+      "qualityTier": "photo-reviewed",
+      "countsTowardBuildingCoverage": true,
+      "stats": {
+        "vertices": 79860,
+        "triangles": 41516,
+        "primitives": 15,
+        "textures": 13,
+        "bytes": 2824688,
+        "sha256": "8a04321342a967238a1f9c144142ac8585de57a9323710d1f0d00903b185c607"
+      },
+      "focusDistanceM": 533,
+      "focusPitchDeg": 14,
+      "focusYawDeg": 328,
+      "independentBuildingId": "osm-way-641923497",
+      "tallBuildingRank": 4,
+      "towerPartId": "way/641923497"
+    },
+    {
+      "id": "aux-hangzhou-future-center-tower",
+      "name": "奥克斯杭州未来中心独立塔楼",
+      "nameEn": "AUX Hangzhou Future Center Tower",
+      "category": "tower",
+      "file": "landmarks/aux-hangzhou-future-center-tower.glb",
+      "lon": 119.9936885883181,
+      "lat": 30.283072823329746,
+      "baseAltM": 5.37,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        1451294419
+      ],
+      "heightM": 273.8,
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/refine_yuhang_wanda_2027.py",
+      "license": "CC-BY-4.0",
+      "qualityTier": "photo-reviewed",
+      "countsTowardBuildingCoverage": true,
+      "stats": {
+        "vertices": 157152,
+        "triangles": 78488,
+        "primitives": 5,
+        "textures": 13,
+        "bytes": 5978892
+      },
+      "focusDistanceM": 500,
+      "focusPitchDeg": 18,
+      "focusYawDeg": 235,
+      "towerPartId": "way/1451294419",
+      "tallBuildingRank": 3,
+      "independentBuildingId": "osm-way-1451294419"
+    },
+    {
+      "id": "cangqian-wanda-plaza",
+      "name": "杭州仓前万达广场（原奥克斯广场）",
+      "nameEn": "Cangqian Wanda Plaza (formerly AUX Plaza)",
+      "category": "commercial",
+      "file": "landmarks/cangqian-wanda-plaza.glb",
+      "lon": 119.9934247550284,
+      "lat": 30.283644777989814,
+      "baseAltM": 5.37,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        1451294421,
+        643268748
+      ],
+      "heightM": 25.14,
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/refine_yuhang_wanda_2027.py",
+      "license": "CC-BY-4.0",
+      "qualityTier": "procedural-footprint",
+      "countsTowardBuildingCoverage": true,
+      "stats": {
+        "vertices": 95068,
+        "triangles": 47482,
+        "primitives": 6,
+        "textures": 16,
+        "bytes": 3621640
+      },
+      "focusDistanceM": 310,
+      "focusPitchDeg": 24,
+      "focusYawDeg": 210,
+      "reviewNote": "近期实拍仅部分外景，首层/屋面及雨篷位置仍待核实；源足迹和相机事实辅助的程序化工作模型，不计入10%精修。"
+    },
+    {
+      "id": "tianyuan-qianxuesen-liuyi-tower",
+      "name": "天元公学钱学森路校区 · 六艺天元楼",
+      "nameEn": "Tianyuan Qianxuesen Campus · Liuyi Tower",
+      "category": "civic",
+      "file": "landmarks/tianyuan-qianxuesen-liuyi-tower.glb",
+      "lon": 119.95186802156346,
+      "lat": 30.274483418630176,
+      "baseAltM": 8.3066,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 46.349999999999994,
+      "replacesOsmIds": [
+        "relation/16071479"
+      ],
+      "cutoutRadiusM": 0,
+      "extentRadiusM": 34.28,
+      "author": "TheWorld contributors",
+      "generator": "pipeline/refine_yuhang_tianyuan_2027.py",
+      "license": "CC-BY-4.0",
+      "qualityTier": "procedural-footprint",
+      "description": "OSM精确庭院足迹与现场照片启发的工作模型；楼栋身份、高度与屋面近照待逐栋复核，不计实拍精修配额。",
+      "countsTowardBuildingCoverage": true,
+      "stats": {
+        "vertices": 175024,
+        "triangles": 87400,
+        "primitives": 5,
+        "textures": 13,
+        "bytes": 6657732
+      }
+    },
+    {
+      "id": "tianyuan-qianxuesen-living-court",
+      "name": "天元公学钱学森路校区 · 西北生活楼",
+      "nameEn": "Tianyuan Qianxuesen Campus · Living Court",
+      "category": "civic",
+      "file": "landmarks/tianyuan-qianxuesen-living-court.glb",
+      "lon": 119.95106839743025,
+      "lat": 30.275065023473896,
+      "baseAltM": 8.4775,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 27.349999999999998,
+      "replacesOsmIds": [
+        "relation/16071477"
+      ],
+      "cutoutRadiusM": 0,
+      "extentRadiusM": 60.9,
+      "author": "TheWorld contributors",
+      "generator": "pipeline/refine_yuhang_tianyuan_2027.py",
+      "license": "CC-BY-4.0",
+      "qualityTier": "procedural-footprint",
+      "description": "OSM精确庭院足迹与现场照片启发的工作模型；楼栋身份、高度与屋面近照待逐栋复核，不计实拍精修配额。",
+      "countsTowardBuildingCoverage": true,
+      "stats": {
+        "vertices": 194604,
+        "triangles": 97176,
+        "primitives": 5,
+        "textures": 13,
+        "bytes": 7401612
+      }
+    },
+    {
+      "id": "tianyuan-qianxuesen-primary-court",
+      "name": "天元公学钱学森路校区 · 东北小学教学庭院",
+      "nameEn": "Tianyuan Qianxuesen Campus · Primary Court",
+      "category": "civic",
+      "file": "landmarks/tianyuan-qianxuesen-primary-court.glb",
+      "lon": 119.95254236942294,
+      "lat": 30.275101007208807,
+      "baseAltM": 8.3455,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 19.75,
+      "replacesOsmIds": [
+        "relation/16071480"
+      ],
+      "cutoutRadiusM": 0,
+      "extentRadiusM": 56.41,
+      "author": "TheWorld contributors",
+      "generator": "pipeline/refine_yuhang_tianyuan_2027.py",
+      "license": "CC-BY-4.0",
+      "qualityTier": "procedural-footprint",
+      "description": "OSM精确庭院足迹与现场照片启发的工作模型；楼栋身份、高度与屋面近照待逐栋复核，不计实拍精修配额。",
+      "countsTowardBuildingCoverage": true,
+      "stats": {
+        "vertices": 128320,
+        "triangles": 64048,
+        "primitives": 5,
+        "textures": 13,
+        "bytes": 4882952
+      }
+    },
+    {
+      "id": "tianyuan-qianxuesen-junior-court",
+      "name": "天元公学钱学森路校区 · 东南初中教学庭院",
+      "nameEn": "Tianyuan Qianxuesen Campus · Junior Court",
+      "category": "civic",
+      "file": "landmarks/tianyuan-qianxuesen-junior-court.glb",
+      "lon": 119.95274115469027,
+      "lat": 30.274044543988577,
+      "baseAltM": 8.3775,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 19.75,
+      "replacesOsmIds": [
+        "relation/10780409"
+      ],
+      "cutoutRadiusM": 0,
+      "extentRadiusM": 48.47,
+      "author": "TheWorld contributors",
+      "generator": "pipeline/refine_yuhang_tianyuan_2027.py",
+      "license": "CC-BY-4.0",
+      "qualityTier": "procedural-footprint",
+      "description": "OSM精确庭院足迹与现场照片启发的工作模型；楼栋身份、高度与屋面近照待逐栋复核，不计实拍精修配额。",
+      "countsTowardBuildingCoverage": true,
+      "stats": {
+        "vertices": 109028,
+        "triangles": 54416,
+        "primitives": 5,
+        "textures": 13,
+        "bytes": 4150024
+      }
+    },
+    {
+      "id": "tianyuan-qianxuesen-senior-court",
+      "name": "天元公学钱学森路校区 · 西南高中教学庭院",
+      "nameEn": "Tianyuan Qianxuesen Campus · Senior Court",
+      "category": "civic",
+      "file": "landmarks/tianyuan-qianxuesen-senior-court.glb",
+      "lon": 119.951104708672,
+      "lat": 30.27393274294519,
+      "baseAltM": 8.2303,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 19.75,
+      "replacesOsmIds": [
+        "relation/10780410"
+      ],
+      "cutoutRadiusM": 0,
+      "extentRadiusM": 47.59,
+      "author": "TheWorld contributors",
+      "generator": "pipeline/refine_yuhang_tianyuan_2027.py",
+      "license": "CC-BY-4.0",
+      "qualityTier": "procedural-footprint",
+      "description": "OSM精确庭院足迹与现场照片启发的工作模型；楼栋身份、高度与屋面近照待逐栋复核，不计实拍精修配额。",
+      "countsTowardBuildingCoverage": true,
+      "stats": {
+        "vertices": 109988,
+        "triangles": 54896,
+        "primitives": 5,
+        "textures": 13,
+        "bytes": 4186504
+      }
+    },
+    {
+      "id": "tianyuan-qianxuesen-exchange-court",
+      "name": "天元公学钱学森路校区 · 西南国际交流中心",
+      "nameEn": "Tianyuan Qianxuesen Campus · Exchange Court",
+      "category": "civic",
+      "file": "landmarks/tianyuan-qianxuesen-exchange-court.glb",
+      "lon": 119.9500071482256,
+      "lat": 30.273886297758107,
+      "baseAltM": 8.165,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 19.75,
+      "replacesOsmIds": [
+        "relation/16071478"
+      ],
+      "cutoutRadiusM": 0,
+      "extentRadiusM": 45.3,
+      "author": "TheWorld contributors",
+      "generator": "pipeline/refine_yuhang_tianyuan_2027.py",
+      "license": "CC-BY-4.0",
+      "qualityTier": "procedural-footprint",
+      "description": "OSM精确庭院足迹与现场照片启发的工作模型；楼栋身份、高度与屋面近照待逐栋复核，不计实拍精修配额。",
+      "countsTowardBuildingCoverage": true,
+      "stats": {
+        "vertices": 100400,
+        "triangles": 50144,
+        "primitives": 5,
+        "textures": 13,
+        "bytes": 3822664
+      }
+    },
+    {
+      "id": "tianyuan-qianxuesen-east-activity-volume",
+      "name": "天元公学钱学森路校区 · 东侧公共活动建筑体量（身份待核）",
+      "nameEn": "Tianyuan Qianxuesen Campus · East Activity Volume",
+      "category": "civic",
+      "file": "landmarks/tianyuan-qianxuesen-east-activity-volume.glb",
+      "lon": 119.9533713862808,
+      "lat": 30.275021627244197,
+      "baseAltM": 8.499,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 11.649999999999999,
+      "replacesOsmIds": [
+        "way/777894263"
+      ],
+      "cutoutRadiusM": 0,
+      "extentRadiusM": 53.91,
+      "author": "TheWorld contributors",
+      "generator": "pipeline/refine_yuhang_tianyuan_2027.py",
+      "license": "CC-BY-4.0",
+      "qualityTier": "procedural-footprint",
+      "description": "OSM精确庭院足迹与现场照片启发的工作模型；楼栋身份、高度与屋面近照待逐栋复核，不计实拍精修配额。",
+      "countsTowardBuildingCoverage": false,
+      "stats": {
+        "vertices": 714,
+        "triangles": 288,
+        "primitives": 2,
+        "textures": 3,
+        "bytes": 29468
+      }
+    },
+    {
+      "id": "tianyuan-west-tianyuan-tower",
+      "name": "天元公学西站校区天元楼（1号楼）",
+      "nameEn": "天元公学西站校区天元楼（1号楼）",
+      "category": "civic",
+      "file": "landmarks/tianyuan-west-tianyuan-tower.glb",
+      "lon": 119.97411000663246,
+      "lat": 30.289180359114418,
+      "baseAltM": 7.048,
+      "heightM": 91.25,
+      "floors": 17,
+      "yawDeg": 12.0,
+      "scale": 1,
+      "cutoutRadiusM": 0.25,
+      "replacesOsmIds": [],
+      "qualityTier": "procedural-footprint",
+      "countsTowardBuildingCoverage": true,
+      "independentBuildingId": "tianyuan-west-tianyuan-tower",
+      "author": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/refine_yuhang_tianyuan_other_2027.py",
+      "stats": {
+        "sha256": "d9711aad5cc86418dc283e1dbf9feea3dfc619c56cdc3b7cd474e1b2514981ca",
+        "bytes": 4616288,
+        "vertices": 121214,
+        "triangles": 60606,
+        "primitives": 6,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_champagne_bronze",
+          "mat_stone_granite_plaza",
+          "mat_concrete_architectural"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      },
+      "focusDistanceM": 220,
+      "focusPitchDeg": 20,
+      "focusYawDeg": 145,
+      "placementReviewStatus": "provisional-public-site-plan-georeference",
+      "description": "实拍支持的原创建筑工作模型；单栋位置与平面尺寸仍待更精确来源复核，不计近期实拍精修配额。"
+    },
+    {
+      "id": "tianyuan-west-courtyard-building",
+      "name": "天元公学西站校区庭院教学楼（2号楼）",
+      "nameEn": "天元公学西站校区庭院教学楼（2号楼）",
+      "category": "civic",
+      "file": "landmarks/tianyuan-west-courtyard-building.glb",
+      "lon": 119.97332376346337,
+      "lat": 30.28916060036568,
+      "baseAltM": 7.001,
+      "heightM": 34.46,
+      "floors": 9,
+      "yawDeg": 12.0,
+      "scale": 1,
+      "cutoutRadiusM": 0.25,
+      "replacesOsmIds": [],
+      "qualityTier": "procedural-footprint",
+      "countsTowardBuildingCoverage": true,
+      "independentBuildingId": "tianyuan-west-courtyard-building",
+      "author": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/refine_yuhang_tianyuan_other_2027.py",
+      "stats": {
+        "sha256": "6d7535d0e43fe75083db8061c8567a9b7fdc75623f2a0964a72cf18ac4874400",
+        "bytes": 5953828,
+        "vertices": 156416,
+        "triangles": 78208,
+        "primitives": 6,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_champagne_bronze",
+          "mat_stone_granite_plaza",
+          "mat_concrete_architectural"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      },
+      "focusDistanceM": 155,
+      "focusPitchDeg": 20,
+      "focusYawDeg": 145,
+      "placementReviewStatus": "provisional-public-site-plan-georeference",
+      "description": "实拍支持的原创建筑工作模型；单栋位置与平面尺寸仍待更精确来源复核，不计近期实拍精修配额。"
+    },
+    {
+      "id": "tianyuan-hemu-connected-teaching",
+      "name": "天元公学和睦校区整体教学楼（4号楼）",
+      "nameEn": "天元公学和睦校区整体教学楼（4号楼）",
+      "category": "civic",
+      "file": "landmarks/tianyuan-hemu-connected-teaching.glb",
+      "lon": 120.00622431812025,
+      "lat": 30.252827891470766,
+      "baseAltM": 6.287,
+      "heightM": 23.58,
+      "floors": 6,
+      "yawDeg": -5.391619295146164,
+      "scale": 1,
+      "cutoutRadiusM": 0.25,
+      "replacesOsmIds": [],
+      "qualityTier": "procedural-footprint",
+      "countsTowardBuildingCoverage": true,
+      "independentBuildingId": "tianyuan-hemu-official-building-4",
+      "author": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/refine_yuhang_tianyuan_hemu_2027.py",
+      "stats": {
+        "sha256": "da4459a79736b5c32bf44bb6d13cc9bfea532c9e9f382bcd31e6901bdf1a7510",
+        "bytes": 7703432,
+        "vertices": 202496,
+        "triangles": 101248,
+        "primitives": 5,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_champagne_bronze",
+          "mat_concrete_architectural"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      },
+      "focusDistanceM": 250,
+      "focusPitchDeg": 35,
+      "focusYawDeg": 150,
+      "placementReviewStatus": "official-asbuilt-plan-aligned-to-osm-site-boundary",
+      "description": "2025年官方竣工总图与实际外景支持的教学楼工作模型；近期庭院照片的独栋楼号待核，不计近期实拍精修配额。"
+    },
+    {
+      "id": "tianyuan-hemu-highschool",
+      "name": "天元公学和睦校区高中教学楼（5号楼）",
+      "nameEn": "天元公学和睦校区高中教学楼（5号楼）",
+      "category": "civic",
+      "file": "landmarks/tianyuan-hemu-highschool.glb",
+      "lon": 120.00754679053931,
+      "lat": 30.253104714328952,
+      "baseAltM": 6.05,
+      "heightM": 23.58,
+      "floors": 6,
+      "yawDeg": -5.391619295146164,
+      "scale": 1,
+      "cutoutRadiusM": 0.25,
+      "replacesOsmIds": [],
+      "qualityTier": "procedural-footprint",
+      "countsTowardBuildingCoverage": true,
+      "independentBuildingId": "tianyuan-hemu-official-building-5",
+      "author": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/refine_yuhang_tianyuan_hemu_2027.py",
+      "stats": {
+        "sha256": "62decdd4958d3f242e83b4b9cc89b1fa7a135688b193a73460c495d987ca446c",
+        "bytes": 1758976,
+        "vertices": 46064,
+        "triangles": 23032,
+        "primitives": 5,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_champagne_bronze",
+          "mat_concrete_architectural"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      },
+      "focusDistanceM": 135,
+      "focusPitchDeg": 35,
+      "focusYawDeg": 150,
+      "placementReviewStatus": "official-asbuilt-plan-aligned-to-osm-site-boundary",
+      "description": "2025年官方竣工总图与实际外景支持的教学楼工作模型；近期庭院照片的独栋楼号待核，不计近期实拍精修配额。"
+    },
+    {
+      "id": "hangzhou-west-station",
+      "name": "杭州西站",
+      "nameEn": "Hangzhou West Railway Station",
+      "category": "station",
+      "file": "landmarks/hangzhou-west-station.glb",
+      "lon": 119.981885555,
+      "lat": 30.30083491,
+      "baseAltM": 7.4,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        1006124832,
+        1084433425
+      ],
+      "heightM": 57.06,
+      "floors": null,
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/refine_yuhang_corridor_2027.py",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+      "qualityTier": "photo-reviewed",
+      "countsTowardBuildingCoverage": true,
+      "stats": {
+        "vertices": 147277,
+        "triangles": 140176,
+        "primitives": 16,
+        "textures": 17,
+        "bytes": 5575832,
+        "sha256": "99be7aec20c3051675a5452fa20ba9422ae358f1b3f94f2ed50c724aaf03da7c"
+      },
+      "focusDistanceM": 698,
+      "focusPitchDeg": 53,
+      "focusYawDeg": 143,
+      "independentBuildingId": "osm-way-1006124832"
+    },
+    {
+      "id": "hangzhou-west-station-approach",
+      "name": "杭州西站 · 高架落客与站侧楼",
+      "nameEn": "West Station elevated forecourt and side pavilions",
+      "category": "transport",
+      "file": "landmarks/hangzhou-west-station-approach.glb",
+      "lon": 119.981885555,
+      "lat": 30.30083491,
+      "baseAltM": 7.4,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        1084433402,
+        1084433404,
+        1084433405,
+        1084433406,
+        1084433417,
+        1084433418,
+        1084433419
+      ],
+      "heightM": 47.86,
+      "floors": null,
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/refine_yuhang_corridor_2027.py",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+      "qualityTier": "photo-reviewed",
+      "countsTowardBuildingCoverage": false,
+      "stats": {
+        "vertices": 65651,
+        "triangles": 43568,
+        "primitives": 13,
+        "textures": 13,
+        "bytes": 2379896,
+        "sha256": "d15f1cace7d70f283afc7aa1c3ced9702f388ade7b1b3e9d6178511820fafebb"
+      },
+      "focusDistanceM": 784,
+      "focusPitchDeg": 39,
+      "focusYawDeg": 119
+    },
+    {
+      "id": "hangzhou-west-platforms",
+      "name": "杭州西站 · 高架站场",
+      "nameEn": "West Station viaduct and platforms",
+      "category": "bridge",
+      "file": "landmarks/hangzhou-west-platforms.glb",
+      "lon": 119.981885555,
+      "lat": 30.30083491,
+      "baseAltM": 7.4,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0.25,
+      "replacesOsmIds": [],
+      "heightM": 22.51,
+      "floors": null,
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/refine_yuhang_corridor_2027.py",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+      "qualityTier": "photo-reviewed",
+      "countsTowardBuildingCoverage": false,
+      "stats": {
+        "vertices": 183175,
+        "triangles": 99042,
+        "primitives": 10,
+        "textures": 16,
+        "bytes": 6736028,
+        "sha256": "774811070378806637c7dbd5715578ce6b6e210ebac66dcb2203d095f7e57062"
+      },
+      "focusDistanceM": 975,
+      "focusPitchDeg": 27,
+      "focusYawDeg": 64
+    },
+    {
+      "id": "hangzhou-west-cloud-gate",
+      "name": "杭州西站 · 云门",
+      "nameEn": "Hangzhou West Cloud Gate",
+      "category": "commercial",
+      "file": "landmarks/hangzhou-west-cloud-gate.glb",
+      "lon": 119.982045311,
+      "lat": 30.299007176,
+      "baseAltM": 7.4,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        1070123393
+      ],
+      "heightM": 80.0,
+      "floors": 14,
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/refine_yuhang_corridor_2027.py",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+      "qualityTier": "photo-reviewed",
+      "countsTowardBuildingCoverage": true,
+      "stats": {
+        "vertices": 55122,
+        "triangles": 58014,
+        "primitives": 9,
+        "textures": 17,
+        "bytes": 2125640,
+        "sha256": "c2cc4f725e47573b2f1c3a5ec0422194eb92fb5b471aa0b2dd02b9b6965ce717"
+      },
+      "focusDistanceM": 335,
+      "focusPitchDeg": 14,
+      "focusYawDeg": 6,
+      "independentBuildingId": "osm-way-1070123393"
+    },
+    {
+      "id": "yunmen-centre-tower-a",
+      "name": "云门中心 A 塔（金手指）",
+      "nameEn": "Yunmen Centre A",
+      "category": "tower",
+      "file": "landmarks/yunmen-centre-tower-a.glb",
+      "lon": 119.983620499,
+      "lat": 30.298960671,
+      "baseAltM": 7.4,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0.25,
+      "replacesOsmIds": [],
+      "heightM": 320.0,
+      "floors": 61,
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/refine_yuhang_corridor_2027.py",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+      "qualityTier": "photo-reviewed",
+      "countsTowardBuildingCoverage": true,
+      "stats": {
+        "vertices": 78368,
+        "triangles": 98878,
+        "primitives": 9,
+        "textures": 10,
+        "bytes": 3113536,
+        "sha256": "991488f1e65fb48972f59b44b0a47d8998a7d17f3d16e14ef7150261d76b0d96"
+      },
+      "focusDistanceM": 705,
+      "focusPitchDeg": 9,
+      "focusYawDeg": 356,
+      "independentBuildingId": "YH-18-F09/A",
+      "tallBuildingRank": 1,
+      "towerPartId": "YH-18-F09/A",
+      "sitePlan": {
+        "sourceType": "dimensioned-site-plan",
+        "sourcePartId": "YH-18-F09/A",
+        "sourceUrl": "https://cdn.keyland.com.cn/news/75293.html",
+        "osmLanduseParcel": "way/1070123397",
+        "sourceFootprint": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                119.98391127,
+                30.299212303
+              ],
+              [
+                119.98390253,
+                30.299226112
+              ],
+              [
+                119.983889253,
+                30.299234984
+              ],
+              [
+                119.983871579,
+                30.299239996
+              ],
+              [
+                119.983778656,
+                30.299252476
+              ],
+              [
+                119.983686381,
+                30.299257561
+              ],
+              [
+                119.983594751,
+                30.299255249
+              ],
+              [
+                119.983503769,
+                30.299245543
+              ],
+              [
+                119.983413432,
+                30.29922844
+              ],
+              [
+                119.983323742,
+                30.299203942
+              ],
+              [
+                119.983307141,
+                30.299196674
+              ],
+              [
+                119.983295558,
+                30.299186165
+              ],
+              [
+                119.983289318,
+                30.29917137
+              ],
+              [
+                119.983277337,
+                30.299093083
+              ],
+              [
+                119.983272842,
+                30.299015289
+              ],
+              [
+                119.983275834,
+                30.298937988
+              ],
+              [
+                119.983286312,
+                30.298861179
+              ],
+              [
+                119.983304277,
+                30.298784863
+              ],
+              [
+                119.983329728,
+                30.29870904
+              ],
+              [
+                119.983338469,
+                30.298695231
+              ],
+              [
+                119.983351746,
+                30.298686358
+              ],
+              [
+                119.98336942,
+                30.298681346
+              ],
+              [
+                119.983462342,
+                30.298668866
+              ],
+              [
+                119.983554618,
+                30.298663782
+              ],
+              [
+                119.983646247,
+                30.298666093
+              ],
+              [
+                119.98373723,
+                30.2986758
+              ],
+              [
+                119.983827567,
+                30.298692903
+              ],
+              [
+                119.983917257,
+                30.298717401
+              ],
+              [
+                119.983933858,
+                30.298724669
+              ],
+              [
+                119.983945441,
+                30.298735177
+              ],
+              [
+                119.983951681,
+                30.298749972
+              ],
+              [
+                119.983963662,
+                30.298828259
+              ],
+              [
+                119.983968157,
+                30.298906053
+              ],
+              [
+                119.983965165,
+                30.298983355
+              ],
+              [
+                119.983954687,
+                30.299060163
+              ],
+              [
+                119.983936722,
+                30.299136479
+              ],
+              [
+                119.98391127,
+                30.299212303
+              ]
+            ]
+          ]
+        },
+        "alignment": "按图上云门 180 × 60 米长宽定标，图纸比例约 5.34 像素/米。取云门北边及西站中轴配准，向东轴转角 4.34°。四塔只使用分栋轮廓，未挖去整宗地。",
+        "footprintAccuracy": "图纸量读与配准有米级误差，圆角及柱网非实测。"
+      },
+      "focusLon": 119.982391013,
+      "focusLat": 30.2988689
+    },
+    {
+      "id": "yunmen-centre-tower-b",
+      "name": "云门中心 B 塔",
+      "nameEn": "Yunmen Centre B",
+      "category": "tower",
+      "file": "landmarks/yunmen-centre-tower-b.glb",
+      "lon": 119.980493895,
+      "lat": 30.298805561,
+      "baseAltM": 7.4,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0.25,
+      "replacesOsmIds": [],
+      "heightM": 300.0,
+      "floors": 68,
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/refine_yuhang_corridor_2027.py",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+      "qualityTier": "photo-reviewed",
+      "countsTowardBuildingCoverage": true,
+      "stats": {
+        "vertices": 76917,
+        "triangles": 97938,
+        "primitives": 9,
+        "textures": 10,
+        "bytes": 3061456,
+        "sha256": "703ecb2affcca3fe6e4a43a547ef8703f745a283ac251ce8ef4686f7130ccc4c"
+      },
+      "focusDistanceM": 704,
+      "focusPitchDeg": 12,
+      "focusYawDeg": 12,
+      "independentBuildingId": "YH-18-F09/B",
+      "tallBuildingRank": 2,
+      "towerPartId": "YH-18-F09/B",
+      "sitePlan": {
+        "sourceType": "dimensioned-site-plan",
+        "sourcePartId": "YH-18-F09/B",
+        "sourceUrl": "https://cdn.keyland.com.cn/news/75293.html",
+        "osmLanduseParcel": "way/1070123397",
+        "sourceFootprint": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                119.980766221,
+                30.299035624
+              ],
+              [
+                119.980759605,
+                30.299047097
+              ],
+              [
+                119.980748651,
+                30.299054388
+              ],
+              [
+                119.980734037,
+                30.299057932
+              ],
+              [
+                119.980646001,
+                30.299065205
+              ],
+              [
+                119.980558419,
+                30.299067281
+              ],
+              [
+                119.980471292,
+                30.29906416
+              ],
+              [
+                119.980384618,
+                30.299055843
+              ],
+              [
+                119.980298399,
+                30.299042328
+              ],
+              [
+                119.980212634,
+                30.299023617
+              ],
+              [
+                119.980198803,
+                30.299018201
+              ],
+              [
+                119.980189242,
+                30.29900956
+              ],
+              [
+                119.980184696,
+                30.298997352
+              ],
+              [
+                119.980178172,
+                30.29892621
+              ],
+              [
+                119.980176715,
+                30.2988554
+              ],
+              [
+                119.980180327,
+                30.298784924
+              ],
+              [
+                119.980189006,
+                30.298714782
+              ],
+              [
+                119.980202753,
+                30.298644974
+              ],
+              [
+                119.980221568,
+                30.298575498
+              ],
+              [
+                119.980228185,
+                30.298564025
+              ],
+              [
+                119.980239138,
+                30.298556734
+              ],
+              [
+                119.980253752,
+                30.298553191
+              ],
+              [
+                119.980341788,
+                30.298545918
+              ],
+              [
+                119.98042937,
+                30.298543841
+              ],
+              [
+                119.980516498,
+                30.298546962
+              ],
+              [
+                119.980603171,
+                30.29855528
+              ],
+              [
+                119.980689391,
+                30.298568794
+              ],
+              [
+                119.980775156,
+                30.298587506
+              ],
+              [
+                119.980788986,
+                30.298592921
+              ],
+              [
+                119.980798547,
+                30.298601562
+              ],
+              [
+                119.980803094,
+                30.29861377
+              ],
+              [
+                119.980809618,
+                30.298684913
+              ],
+              [
+                119.980811074,
+                30.298755722
+              ],
+              [
+                119.980807463,
+                30.298826198
+              ],
+              [
+                119.980798783,
+                30.29889634
+              ],
+              [
+                119.980785036,
+                30.298966149
+              ],
+              [
+                119.980766221,
+                30.299035624
+              ]
+            ]
+          ]
+        },
+        "alignment": "按图上云门 180 × 60 米长宽定标，图纸比例约 5.34 像素/米。取云门北边及西站中轴配准，向东轴转角 4.34°。四塔只使用分栋轮廓，未挖去整宗地。",
+        "footprintAccuracy": "图纸量读与配准有米级误差，圆角及柱网非实测。"
+      },
+      "focusLon": 119.981561743,
+      "focusLat": 30.298814323
+    },
+    {
+      "id": "yunmen-centre-tower-c",
+      "name": "云门中心 C 塔",
+      "nameEn": "Yunmen Centre C",
+      "category": "tower",
+      "file": "landmarks/yunmen-centre-tower-c.glb",
+      "lon": 119.980100778,
+      "lat": 30.297899917,
+      "baseAltM": 7.4,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0.25,
+      "replacesOsmIds": [],
+      "heightM": 213.0,
+      "floors": 49,
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/refine_yuhang_corridor_2027.py",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+      "qualityTier": "photo-reviewed",
+      "countsTowardBuildingCoverage": true,
+      "stats": {
+        "vertices": 25911,
+        "triangles": 27781,
+        "primitives": 7,
+        "textures": 10,
+        "bytes": 1005952,
+        "sha256": "b0cd779545d0e93fc6a0e54a2c2e92fa122559f093ef041df284002ca696bd43"
+      },
+      "focusDistanceM": 444,
+      "focusPitchDeg": 19,
+      "focusYawDeg": 327,
+      "independentBuildingId": "YH-18-F09/C",
+      "tallBuildingRank": 6,
+      "towerPartId": "YH-18-F09/C",
+      "sitePlan": {
+        "sourceType": "dimensioned-site-plan",
+        "sourcePartId": "YH-18-F09/C",
+        "sourceUrl": "https://cdn.keyland.com.cn/news/75293.html",
+        "osmLanduseParcel": "way/1070123397",
+        "sourceFootprint": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                119.980081045,
+                30.298125686
+              ],
+              [
+                119.980011282,
+                30.298121094
+              ],
+              [
+                119.97998728,
+                30.298124943
+              ],
+              [
+                119.979915267,
+                30.298183076
+              ],
+              [
+                119.979900608,
+                30.298186183
+              ],
+              [
+                119.979890406,
+                30.298182435
+              ],
+              [
+                119.979836821,
+                30.298132319
+              ],
+              [
+                119.979841506,
+                30.298116887
+              ],
+              [
+                119.979893903,
+                30.298082792
+              ],
+              [
+                119.979920889,
+                30.298054353
+              ],
+              [
+                119.979932547,
+                30.298023548
+              ],
+              [
+                119.979955874,
+                30.297756674
+              ],
+              [
+                119.979949591,
+                30.297724778
+              ],
+              [
+                119.979923735,
+                30.29769259
+              ],
+              [
+                119.979867476,
+                30.29764085
+              ],
+              [
+                119.979855457,
+                30.297618529
+              ],
+              [
+                119.979856896,
+                30.297602068
+              ],
+              [
+                119.979866068,
+                30.297591364
+              ],
+              [
+                119.979883965,
+                30.297589375
+              ],
+              [
+                119.980369088,
+                30.297621303
+              ],
+              [
+                119.980386435,
+                30.297625611
+              ],
+              [
+                119.980393641,
+                30.297637393
+              ],
+              [
+                119.980392202,
+                30.297653853
+              ],
+              [
+                119.980376441,
+                30.297674347
+              ],
+              [
+                119.980311833,
+                30.297718132
+              ],
+              [
+                119.980280677,
+                30.297746568
+              ],
+              [
+                119.980268923,
+                30.297777276
+              ],
+              [
+                119.980245597,
+                30.298044151
+              ],
+              [
+                119.980251767,
+                30.298076129
+              ],
+              [
+                119.980273501,
+                30.298107775
+              ],
+              [
+                119.980319373,
+                30.298148337
+              ],
+              [
+                119.980321322,
+                30.298164206
+              ],
+              [
+                119.980259639,
+                30.298206736
+              ],
+              [
+                119.980248902,
+                30.298209105
+              ],
+              [
+                119.980234951,
+                30.298204116
+              ],
+              [
+                119.980173866,
+                30.298137222
+              ],
+              [
+                119.980150807,
+                30.298130277
+              ],
+              [
+                119.980081045,
+                30.298125686
+              ]
+            ]
+          ]
+        },
+        "alignment": "按图上云门 180 × 60 米长宽定标，图纸比例约 5.34 像素/米。取云门北边及西站中轴配准，向东轴转角 4.34°。四塔只使用分栋轮廓，未挖去整宗地。",
+        "footprintAccuracy": "图纸量读与配准有米级误差，圆角及柱网非实测。"
+      }
+    },
+    {
+      "id": "yunmen-centre-tower-d",
+      "name": "云门中心 D 塔",
+      "nameEn": "Yunmen Centre D",
+      "category": "tower",
+      "file": "landmarks/yunmen-centre-tower-d.glb",
+      "lon": 119.984173335,
+      "lat": 30.298170205,
+      "baseAltM": 7.4,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0.25,
+      "replacesOsmIds": [],
+      "heightM": 213.0,
+      "floors": 49,
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/refine_yuhang_corridor_2027.py",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+      "qualityTier": "photo-reviewed",
+      "countsTowardBuildingCoverage": true,
+      "stats": {
+        "vertices": 25911,
+        "triangles": 27781,
+        "primitives": 7,
+        "textures": 10,
+        "bytes": 1005952,
+        "sha256": "584071b908bc8c5e268d5a9e5f1e235f7ff8ff67ec6427dbfcf5107d027d9dbd"
+      },
+      "focusDistanceM": 444,
+      "focusPitchDeg": 19,
+      "focusYawDeg": 31,
+      "independentBuildingId": "YH-18-F09/D",
+      "tallBuildingRank": 7,
+      "towerPartId": "YH-18-F09/D",
+      "sitePlan": {
+        "sourceType": "dimensioned-site-plan",
+        "sourcePartId": "YH-18-F09/D",
+        "sourceUrl": "https://cdn.keyland.com.cn/news/75293.html",
+        "osmLanduseParcel": "way/1070123397",
+        "sourceFootprint": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                119.984153601,
+                30.298395973
+              ],
+              [
+                119.984083839,
+                30.298391382
+              ],
+              [
+                119.984059837,
+                30.29839523
+              ],
+              [
+                119.983987824,
+                30.298453364
+              ],
+              [
+                119.983973165,
+                30.29845647
+              ],
+              [
+                119.983962963,
+                30.298452723
+              ],
+              [
+                119.983909377,
+                30.298402607
+              ],
+              [
+                119.983914062,
+                30.298387174
+              ],
+              [
+                119.983966459,
+                30.29835308
+              ],
+              [
+                119.983993445,
+                30.298324641
+              ],
+              [
+                119.984005103,
+                30.298293836
+              ],
+              [
+                119.98402843,
+                30.298026961
+              ],
+              [
+                119.984022148,
+                30.297995066
+              ],
+              [
+                119.983996291,
+                30.297962878
+              ],
+              [
+                119.983940033,
+                30.297911138
+              ],
+              [
+                119.983928014,
+                30.297888816
+              ],
+              [
+                119.983929452,
+                30.297872356
+              ],
+              [
+                119.983938624,
+                30.297861652
+              ],
+              [
+                119.983956521,
+                30.297859663
+              ],
+              [
+                119.984441644,
+                30.29789159
+              ],
+              [
+                119.984458991,
+                30.297895898
+              ],
+              [
+                119.984466197,
+                30.297907681
+              ],
+              [
+                119.984464759,
+                30.297924141
+              ],
+              [
+                119.984448997,
+                30.297944634
+              ],
+              [
+                119.984384389,
+                30.297988419
+              ],
+              [
+                119.984353234,
+                30.298016856
+              ],
+              [
+                119.984341479,
+                30.298047564
+              ],
+              [
+                119.984318153,
+                30.298314438
+              ],
+              [
+                119.984324324,
+                30.298346417
+              ],
+              [
+                119.984346058,
+                30.298378062
+              ],
+              [
+                119.984391929,
+                30.298418624
+              ],
+              [
+                119.984393878,
+                30.298434493
+              ],
+              [
+                119.984332195,
+                30.298477023
+              ],
+              [
+                119.984321458,
+                30.298479392
+              ],
+              [
+                119.984307507,
+                30.298474403
+              ],
+              [
+                119.984246422,
+                30.29840751
+              ],
+              [
+                119.984223363,
+                30.298400565
+              ],
+              [
+                119.984153601,
+                30.298395973
+              ]
+            ]
+          ]
+        },
+        "alignment": "按图上云门 180 × 60 米长宽定标，图纸比例约 5.34 像素/米。取云门北边及西站中轴配准，向东轴转角 4.34°。四塔只使用分栋轮廓，未挖去整宗地。",
+        "footprintAccuracy": "图纸量读与配准有米级误差，圆角及柱网非实测。"
+      }
+    },
+    {
+      "id": "yunmen-centre-terraces",
+      "name": "云门中心 · 南广场与裙楼",
+      "nameEn": "Yunmen Centre south plaza",
+      "category": "commercial",
+      "file": "landmarks/yunmen-centre-terraces.glb",
+      "lon": 119.982045311,
+      "lat": 30.299007176,
+      "baseAltM": 7.4,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0.25,
+      "replacesOsmIds": [],
+      "heightM": 23.48,
+      "floors": 4,
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/refine_yuhang_corridor_2027.py",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+      "qualityTier": "photo-reviewed",
+      "countsTowardBuildingCoverage": false,
+      "stats": {
+        "vertices": 110694,
+        "triangles": 69516,
+        "primitives": 8,
+        "textures": 13,
+        "bytes": 4216764,
+        "sha256": "8b8a397e9988a274a28e6a3f5eaf14a452d78c31f1170fd517af074aea76829f"
+      },
+      "focusDistanceM": 545,
+      "focusPitchDeg": 44,
+      "focusYawDeg": 20
+    },
+    {
+      "id": "efc-uk-centre-t2",
+      "name": "欧美金融城 · 英国中心东座 T2",
+      "nameEn": "EFC UK Centre East T2",
+      "category": "tower",
+      "file": "landmarks/efc-uk-centre-t2.glb",
+      "lon": 119.998046649,
+      "lat": 30.282787496,
+      "baseAltM": 5.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        641923475
+      ],
+      "heightM": 220.0,
+      "floors": 46,
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/refine_yuhang_corridor_2027.py",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+      "qualityTier": "photo-reviewed",
+      "countsTowardBuildingCoverage": true,
+      "stats": {
+        "vertices": 79860,
+        "triangles": 41516,
+        "primitives": 15,
+        "textures": 13,
+        "bytes": 2824644,
+        "sha256": "1abb537707ab558d4d3a00e36a026138e54684ed75aecd6688d1288dfaa4ef0e"
+      },
+      "focusDistanceM": 431,
+      "focusPitchDeg": 13,
+      "focusYawDeg": 0,
+      "independentBuildingId": "osm-way-641923475",
+      "tallBuildingRank": 5,
+      "towerPartId": "way/641923475"
+    },
+    {
+      "id": "efc-australia-centre-t7",
+      "name": "欧美金融城 · 澳洲中心南楼 T7",
+      "nameEn": "EFC Australia Centre South T7",
+      "category": "tower",
+      "file": "landmarks/efc-australia-centre-t7.glb",
+      "lon": 119.995610847,
+      "lat": 30.282776048,
+      "baseAltM": 5.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        641923496
+      ],
+      "heightM": 175.5,
+      "floors": 43,
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/refine_yuhang_corridor_2027.py",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+      "qualityTier": "photo-reviewed",
+      "countsTowardBuildingCoverage": true,
+      "stats": {
+        "vertices": 54611,
+        "triangles": 27304,
+        "primitives": 14,
+        "textures": 13,
+        "bytes": 1930180,
+        "sha256": "861cad5324cd4200ec5f07f83b14a15773de1a8b9527f7128fd1da399e2f3f8e"
+      },
+      "focusDistanceM": 413,
+      "focusPitchDeg": 17,
+      "focusYawDeg": 324,
+      "independentBuildingId": "osm-way-641923496",
+      "heightEstimated": true
+    },
+    {
+      "id": "efc-us-centre-t4",
+      "name": "欧美金融城 · 美国中心 T4",
+      "nameEn": "EFC US Centre T4",
+      "category": "tower",
+      "file": "landmarks/efc-us-centre-t4.glb",
+      "lon": 119.997747497,
+      "lat": 30.283736403,
+      "baseAltM": 5.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        641923474
+      ],
+      "heightM": 182.0,
+      "floors": 42,
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/refine_yuhang_corridor_2027.py",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+      "qualityTier": "photo-reviewed",
+      "countsTowardBuildingCoverage": true,
+      "stats": {
+        "vertices": 98217,
+        "triangles": 49080,
+        "primitives": 13,
+        "textures": 13,
+        "bytes": 3455132,
+        "sha256": "61f0c698632f8fa2b6da08c1eefddc7f4e98d8a4edd17cbabba91d1fa55f1be7"
+      },
+      "focusDistanceM": 345,
+      "focusPitchDeg": 23,
+      "focusYawDeg": 258,
+      "independentBuildingId": "osm-way-641923474",
+      "tallBuildingRank": 8,
+      "towerPartId": "way/641923474"
+    },
+    {
+      "id": "efc-us-centre-t5",
+      "name": "欧美金融城 · 美国中心 T5",
+      "nameEn": "EFC US Centre T5",
+      "category": "tower",
+      "file": "landmarks/efc-us-centre-t5.glb",
+      "lon": 119.998328148,
+      "lat": 30.284214552,
+      "baseAltM": 5.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        641923473
+      ],
+      "heightM": 108.0,
+      "floors": 25,
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/refine_yuhang_corridor_2027.py",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+      "qualityTier": "photo-reviewed",
+      "countsTowardBuildingCoverage": true,
+      "stats": {
+        "vertices": 54497,
+        "triangles": 27220,
+        "primitives": 13,
+        "textures": 13,
+        "bytes": 1924916,
+        "sha256": "29815b8ad23ad86dab15ab723aeb0b1fd5f841c2e65f2455421a57dc26088cb0"
+      },
+      "focusDistanceM": 206,
+      "focusPitchDeg": 22,
+      "focusYawDeg": 205,
+      "independentBuildingId": "osm-way-641923473",
+      "tallBuildingRank": 9,
+      "towerPartId": "way/641923473"
+    },
+    {
+      "id": "efc-live-galleries",
+      "name": "欧美金融城 · 欧美广场与景兴路连廊",
+      "nameEn": "EFC LIVE and Jingxing Road galleries",
+      "category": "commercial",
+      "file": "landmarks/efc-live-galleries.glb",
+      "lon": 119.997,
+      "lat": 30.283,
+      "baseAltM": 5.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        20827685,
+        1527147973,
+        1449306779
+      ],
+      "heightM": 21.56,
+      "floors": null,
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/refine_yuhang_corridor_2027.py",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+      "qualityTier": "photo-reviewed",
+      "countsTowardBuildingCoverage": false,
+      "stats": {
+        "vertices": 77191,
+        "triangles": 65962,
+        "primitives": 14,
+        "textures": 16,
+        "bytes": 2885248,
+        "sha256": "7411ded53ab58e8941f176d649378d75b809455b2fe8015299db70da2b8f9e34"
+      },
+      "focusDistanceM": 170,
+      "focusPitchDeg": 22,
+      "focusYawDeg": 17,
+      "focusLon": 119.997358824,
+      "focusLat": 30.282844237
+    }
+  ]
+}

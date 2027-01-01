@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330110-tianyuan-qianxuesen-exchange-court",
+  "slug": "tianyuan-qianxuesen-exchange-court",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
+  "regionId": "asia/china/zhejiang/hangzhou/yuhang",
+  "adcode": "330110",
+  "name": "天元公学钱学森路校区 · 西南国际交流中心",
+  "nameEn": "Tianyuan Qianxuesen Campus · Exchange Court",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 119.9500071482256,
+    "lat": 30.273886297758107,
+    "baseAltM": 8.165,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      "relation/16071478"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "天元公学钱学森路校区",
+    "floors": 5,
+    "floorsVerifiedForSourceFootprint": false,
+    "sourceFootprintIdentityStatus": "provisional-campus-position-match",
+    "architecturalHeightM": null,
+    "modeledHeightM": 19.75,
+    "structuralSystem": "有露天庭院的校园教学/生活楼；本工作模型保留原始外环及内孔。",
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": false,
+    "photoReferences": [
+      {
+        "file": "eastday-16.jpg",
+        "imageUrl": "https://edu.eastday.com/images/thumbnailimg/month_2611/202611060334152902.jpg",
+        "descriptionUrl": "https://edu.eastday.com/node2/jypd/n5/20261106/u1ai69678.html",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "captureDateRange": [
+          "2026-09-01",
+          "2026-11-06"
+        ],
+        "dateEvidence": "东方网教育频道2026-11-06现场研修记事明确“这个秋天”赴杭州，随后到天元公学钱学森路校区参访；照片位于相应现场段落，按整个秋季至刊发日的保守区间，不认定某一天。",
+        "observation": "实际校园地面外景，左侧红陶建筑、蓝灰窗、窗头百叶，树木间可见架空柱廊与二层连廊。",
+        "viewHeightEvidence": "地面参访相机，AGL未测。",
+        "imageSha256": "c4a1591f563c30b0c276cc86e5111d3e36314afcb69c92ea30e7b51f8e52e9c9",
+        "usage": "仅核对建筑事实；无照片像素分发。",
+        "campus": "qianxuesen",
+        "captureDate": "2026"
+      },
+      {
+        "file": "eastday-17.jpg",
+        "imageUrl": "https://edu.eastday.com/images/thumbnailimg/month_2611/202611060334157885.jpg",
+        "descriptionUrl": "https://edu.eastday.com/node2/jypd/n5/20261106/u1ai69678.html",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "captureDateRange": [
+          "2026-09-01",
+          "2026-11-06"
+        ],
+        "dateEvidence": "东方网教育频道2026-11-06现场研修记事明确“这个秋天”赴杭州，随后到天元公学钱学森路校区参访；照片位于相应现场段落，按整个秋季至刊发日的保守区间，不认定某一天。",
+        "observation": "随行教师位于校园露天庭院，四周红陶色教学楼、白色曲线回廊栏板、露天连廊及背景六艺楼局部立面可辨；独立楼对应仍需用平面布局匹配。",
+        "viewHeightEvidence": "地面参访相机，AGL未测。",
+        "imageSha256": "349cf0b930379670af8b48a956e4829d9cb5a22ebf7ea5c368462015988602eb",
+        "usage": "仅核对建筑事实；无照片像素分发。",
+        "campus": "qianxuesen",
+        "captureDate": "2026"
+      }
+    ],
+    "historicalPhotoReferences": [
+      {
+        "file": "gallery-0.jpg",
+        "imageUrl": "https://www.tygx.com/bocupload/2025/10/23/17611839160301zbdgs.jpg",
+        "descriptionUrl": "https://www.tygx.com/about/school.html",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "captureDate": null,
+        "dateEvidence": "原图无EXIF；URL中2025为上传路径，不能证明实际拍摄日期。",
+        "currentPhotoEligibility": "pending-capture-date",
+        "observation": "地面隔河视角能见天元公学桥、沿河红陶色建筑、内凹方窗、深色窗上百叶、立面檐口。",
+        "viewHeightEvidence": "相机离地高度及航拍飞行参数均未知。",
+        "imageSha256": "3cc3f143fda03c183e8d3e0d0a666c0e43236657757cabc2205064a507eaeaaa",
+        "usage": "只用于建筑事实研究；照片像素不进入模型/贴图/分发资产。",
+        "campus": "qianxuesen"
+      },
+      {
+        "file": "gallery-1.jpg",
+        "imageUrl": "https://www.tygx.com/bocupload/2025/10/23/1761183836094631u5e.jpg",
+        "descriptionUrl": "https://www.tygx.com/about/school.html",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "captureDate": null,
+        "dateEvidence": "原图无EXIF；URL中2025为上传路径，不能证明实际拍摄日期。",
+        "currentPhotoEligibility": "pending-capture-date",
+        "observation": "地面局部外景见红陶面、蓝灰玻璃、金属上挑百叶、坡屋面及小型采光窗，桥栏结构可辨。",
+        "viewHeightEvidence": "相机离地高度及航拍飞行参数均未知。",
+        "imageSha256": "35534b07fc83f2263bce178455878283ffa711c94810c41e0700a993d0335476",
+        "usage": "只用于建筑事实研究；照片像素不进入模型/贴图/分发资产。",
+        "campus": "qianxuesen"
+      },
+      {
+        "file": "gallery-2.jpg",
+        "imageUrl": "https://www.tygx.com/bocupload/2025/10/23/17611838198592v82pq.jpg",
+        "descriptionUrl": "https://www.tygx.com/about/school.html",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "captureDate": null,
+        "dateEvidence": "原图无EXIF；URL中2025为上传路径，不能证明实际拍摄日期。",
+        "currentPhotoEligibility": "pending-capture-date",
+        "observation": "地面外景更宽，近桥与后方红陶楼和较高六艺楼部分立面可见。",
+        "viewHeightEvidence": "相机离地高度及航拍飞行参数均未知。",
+        "imageSha256": "b82c70d0f476212672b3d03f8c99770d91fb16208b6db068eb8946c80ce052e1",
+        "usage": "只用于建筑事实研究；照片像素不进入模型/贴图/分发资产。",
+        "campus": "qianxuesen"
+      }
+    ],
+    "referenceSources": [
+      "https://www.eol.cn/zhejiang/zhejiang_news/202003/t20200319_1717433.shtml",
+      "https://www.tygx.com/contact_us.html",
+      "https://edu.eastday.com/node2/jypd/n5/20261106/u1ai69678.html",
+      "https://www.openstreetmap.org/relation/16071478"
+    ],
+    "keyFeaturesVerified": [
+      "2026年秋访校现场照片确认钱学森路校区红陶色外墙、深色窗头百叶、架空连廊和浅色庭院栏板。",
+      "源OSM外环和庭院孔洞完整保留，不用包围盒替代校园建筑。"
+    ],
+    "modelingAssumptions": [
+      "各栋身份按2020年官方报道的校园方位暂匹配，尚需逐栋标识或总平面复核；不能当作已认证单栋。",
+      "楼层来自公开校园介绍；未查到单栋测得建筑高度，统一3.8m层高只用于明确标注的工作体量。",
+      "近期照片遮挡屋面及多处外墙，本次保留克制的平屋面与压顶工作表示，不虚构未知坡屋顶、屋冠、设备及夜景灯光。",
+      "东侧不规则活动楼缺乏具体外景身份匹配，仅保留源轮廓体量，楼层3层是估计。"
+    ],
+    "nightLighting": {
+      "status": "unverified-no-signature-emission",
+      "signature": "未增加未经核验的灯带、广告或整楼发光。"
+    },
+    "outstandingEvidence": [
+      "逐栋近期完整外景与屋面照片",
+      "12层六艺楼与其余校园源轮廓的独立身份复核",
+      "每栋实测或可靠工程高度",
+      "夜景及地面入口细节"
+    ],
+    "modelReviewSha256": "2084e02e3544ca48366fa3db1ee4f05692999b3a9becfe4b3dc850589b10876b"
+  },
+  "modelArtifact": {
+    "file": "landmarks/tianyuan-qianxuesen-exchange-court.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/yuhang/landmarks/tianyuan-qianxuesen-exchange-court.glb",
+    "sha256": "2084e02e3544ca48366fa3db1ee4f05692999b3a9becfe4b3dc850589b10876b",
+    "bytes": 3822664,
+    "vertices": 100400,
+    "triangles": 50144,
+    "primitives": 5,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_stone_travertine_warm",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors",
+    "generator": "pipeline/refine_yuhang_tianyuan_2027.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2027-01-01T08:39:55Z"
+  }
+}

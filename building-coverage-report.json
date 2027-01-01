@@ -1,0 +1,303 @@
+{
+  "schemaVersion": "theworld.building-coverage/v1",
+  "scene": {
+    "name": "杭州",
+    "bounds": [
+      119.67,
+      29.84,
+      120.7,
+      30.57
+    ],
+    "fullHangzhouAdministrativeExtent": false,
+    "completeSourceCoverageDistricts": [
+      "xiaoshan",
+      "xihu",
+      "yuhang"
+    ],
+    "notes": "Continuous Hangzhou scene covering all source building centroids in Xiaoshan, Xihu and Yuhang. Ten source extracts are deduplicated; parts outside the declared rectangle remain explicitly excluded. Fuyang, Linan and other outer districts are not claimed complete."
+  },
+  "source": {
+    "name": "OpenStreetMap contributors via Geofabrik Zhejiang",
+    "url": "https://download.geofabrik.de/asia/china/zhejiang/index.html",
+    "pbf_url": "https://download.geofabrik.de/asia/china/zhejiang-latest.osm.pbf",
+    "timestamp": "2026-12-01T20:58:13Z",
+    "sha256": "ece9a731cfba6ef68ee2f69d7487aad4b7689365f756f0eb085f4dae0916e289",
+    "attribution": "© OpenStreetMap contributors",
+    "license": "ODbL-1.0",
+    "license_url": "https://www.openstreetmap.org/copyright"
+  },
+  "inventory": {
+    "tenDistrictUniqueSourceBuildingIds": 56291,
+    "tenDistrictSourcePolygonParts": 56360,
+    "retainedSceneBuildingPolygonParts": 51337,
+    "retainedSceneUniqueSourceBuildingIds": 51268,
+    "excludedPolygonPartsByReason": {
+      "subsurface-layer-or-tunnel": 315,
+      "unverified-transport-surface-or-small-outline": 1260,
+      "explicit-underground": 15,
+      "reviewed-duplicate-or-relation-member": 17,
+      "below-18m2-or-degenerate-outline": 67,
+      "outside-declared-scene-bounds": 3349
+    },
+    "randomSampling": false,
+    "overviewFeatureCap": null,
+    "notes": "One OSM multipolygon can contain multiple detached shells; source IDs, polygon parts and actual independent buildings are distinct counts."
+  },
+  "sourceDistrictMembershipAudit": {
+    "shangcheng": {
+      "rawBuildingMemberships": 8039,
+      "retainedBuildingPolygonParts": 7786,
+      "retainedUniqueSourceBuildingIds": 7785,
+      "excludedPolygonPartsByReason": {
+        "subsurface-layer-or-tunnel": 50,
+        "unverified-transport-surface-or-small-outline": 194,
+        "explicit-underground": 7,
+        "reviewed-duplicate-or-relation-member": 1,
+        "below-18m2-or-degenerate-outline": 2
+      },
+      "allSourceCentroidsInsideSceneBounds": true
+    },
+    "gongshu": {
+      "rawBuildingMemberships": 9881,
+      "retainedBuildingPolygonParts": 9672,
+      "retainedUniqueSourceBuildingIds": 9670,
+      "excludedPolygonPartsByReason": {
+        "unverified-transport-surface-or-small-outline": 163,
+        "subsurface-layer-or-tunnel": 39,
+        "below-18m2-or-degenerate-outline": 7,
+        "explicit-underground": 2
+      },
+      "allSourceCentroidsInsideSceneBounds": true
+    },
+    "xihu": {
+      "rawBuildingMemberships": 9344,
+      "retainedBuildingPolygonParts": 9127,
+      "retainedUniqueSourceBuildingIds": 9072,
+      "excludedPolygonPartsByReason": {
+        "explicit-underground": 3,
+        "subsurface-layer-or-tunnel": 53,
+        "below-18m2-or-degenerate-outline": 17,
+        "unverified-transport-surface-or-small-outline": 196,
+        "reviewed-duplicate-or-relation-member": 3
+      },
+      "allSourceCentroidsInsideSceneBounds": true
+    },
+    "binjiang": {
+      "rawBuildingMemberships": 4146,
+      "retainedBuildingPolygonParts": 4021,
+      "retainedUniqueSourceBuildingIds": 4018,
+      "excludedPolygonPartsByReason": {
+        "reviewed-duplicate-or-relation-member": 4,
+        "below-18m2-or-degenerate-outline": 6,
+        "subsurface-layer-or-tunnel": 18,
+        "unverified-transport-surface-or-small-outline": 99,
+        "explicit-underground": 1
+      },
+      "allSourceCentroidsInsideSceneBounds": true
+    },
+    "xiaoshan": {
+      "rawBuildingMemberships": 4237,
+      "retainedBuildingPolygonParts": 3976,
+      "retainedUniqueSourceBuildingIds": 3972,
+      "excludedPolygonPartsByReason": {
+        "unverified-transport-surface-or-small-outline": 201,
+        "subsurface-layer-or-tunnel": 45,
+        "reviewed-duplicate-or-relation-member": 1,
+        "below-18m2-or-degenerate-outline": 18
+      },
+      "allSourceCentroidsInsideSceneBounds": true
+    },
+    "yuhang": {
+      "rawBuildingMemberships": 8141,
+      "retainedBuildingPolygonParts": 7895,
+      "retainedUniqueSourceBuildingIds": 7892,
+      "excludedPolygonPartsByReason": {
+        "subsurface-layer-or-tunnel": 54,
+        "unverified-transport-surface-or-small-outline": 173,
+        "below-18m2-or-degenerate-outline": 14,
+        "reviewed-duplicate-or-relation-member": 8
+      },
+      "allSourceCentroidsInsideSceneBounds": true
+    },
+    "fuyang": {
+      "rawBuildingMemberships": 2968,
+      "retainedBuildingPolygonParts": 2898,
+      "retainedUniqueSourceBuildingIds": 2898,
+      "excludedPolygonPartsByReason": {
+        "below-18m2-or-degenerate-outline": 1,
+        "unverified-transport-surface-or-small-outline": 46,
+        "subsurface-layer-or-tunnel": 9,
+        "outside-declared-scene-bounds": 14
+      },
+      "allSourceCentroidsInsideSceneBounds": false
+    },
+    "linan": {
+      "rawBuildingMemberships": 5705,
+      "retainedBuildingPolygonParts": 2338,
+      "retainedUniqueSourceBuildingIds": 2338,
+      "excludedPolygonPartsByReason": {
+        "outside-declared-scene-bounds": 3335,
+        "unverified-transport-surface-or-small-outline": 26,
+        "subsurface-layer-or-tunnel": 6
+      },
+      "allSourceCentroidsInsideSceneBounds": false
+    },
+    "linping": {
+      "rawBuildingMemberships": 1380,
+      "retainedBuildingPolygonParts": 1321,
+      "retainedUniqueSourceBuildingIds": 1321,
+      "excludedPolygonPartsByReason": {
+        "subsurface-layer-or-tunnel": 22,
+        "unverified-transport-surface-or-small-outline": 37
+      },
+      "allSourceCentroidsInsideSceneBounds": true
+    },
+    "qiantang": {
+      "rawBuildingMemberships": 2506,
+      "retainedBuildingPolygonParts": 2351,
+      "retainedUniqueSourceBuildingIds": 2350,
+      "excludedPolygonPartsByReason": {
+        "unverified-transport-surface-or-small-outline": 128,
+        "subsurface-layer-or-tunnel": 23,
+        "explicit-underground": 3,
+        "below-18m2-or-degenerate-outline": 2
+      },
+      "allSourceCentroidsInsideSceneBounds": true
+    }
+  },
+  "focusAreaSourceCoverage": {
+    "yuhang": {
+      "nameZh": "余杭",
+      "sourceAdministrativeMemberships": 8141,
+      "retainedScenePolygonPartsWithThisMembership": 7895,
+      "retainedUniqueSourceIdsWithThisMembership": 7892,
+      "outsideSceneBoundsPolygonParts": 0,
+      "previousDetailedOverlayPolygonParts": 0,
+      "notesZh": "按行政区来源归属核对覆盖，同一跨界要素可能归属多区；三项数量不得相加为全城总量。既有详细覆盖层与全域背景范围不同。"
+    },
+    "xiaoshan": {
+      "nameZh": "萧山",
+      "sourceAdministrativeMemberships": 4237,
+      "retainedScenePolygonPartsWithThisMembership": 3976,
+      "retainedUniqueSourceIdsWithThisMembership": 3972,
+      "outsideSceneBoundsPolygonParts": 0,
+      "previousDetailedOverlayPolygonParts": 3912,
+      "notesZh": "按行政区来源归属核对覆盖，同一跨界要素可能归属多区；三项数量不得相加为全城总量。既有详细覆盖层与全域背景范围不同。"
+    },
+    "xihu": {
+      "nameZh": "西湖",
+      "sourceAdministrativeMemberships": 9344,
+      "retainedScenePolygonPartsWithThisMembership": 9127,
+      "retainedUniqueSourceIdsWithThisMembership": 9072,
+      "outsideSceneBoundsPolygonParts": 0,
+      "previousDetailedOverlayPolygonParts": 6729,
+      "notesZh": "按行政区来源归属核对覆盖，同一跨界要素可能归属多区；三项数量不得相加为全城总量。既有详细覆盖层与全域背景范围不同。"
+    }
+  },
+  "detailedOverlays": {
+    "binjiang": {
+      "bounds": [
+        120.122,
+        30.148,
+        120.23,
+        30.232
+      ],
+      "sourceBuildingPolygonParts": 3995,
+      "registeredBuildingLandmarks": 103,
+      "recentPhotoVerifiedBuildings": 2,
+      "recentPhotoVerifiedRatio": 0.00050063,
+      "notes": "Existing detailed overlay extent; not the whole administrative district or a scene denominator."
+    },
+    "shangcheng": {
+      "bounds": [
+        120.156,
+        30.212,
+        120.264,
+        30.31
+      ],
+      "sourceBuildingPolygonParts": 6348,
+      "registeredBuildingLandmarks": 120,
+      "recentPhotoVerifiedBuildings": 0,
+      "recentPhotoVerifiedRatio": 0.0,
+      "notes": "Existing detailed overlay extent; not the whole administrative district or a scene denominator."
+    },
+    "xiaoshan": {
+      "bounds": [
+        120.135,
+        29.95,
+        120.595,
+        30.285
+      ],
+      "sourceBuildingPolygonParts": 3912,
+      "registeredBuildingLandmarks": 1238,
+      "recentPhotoVerifiedBuildings": 14,
+      "recentPhotoVerifiedRatio": 0.00357873,
+      "notes": "Existing detailed overlay extent; not the whole administrative district or a scene denominator."
+    },
+    "xihu": {
+      "bounds": [
+        120.062,
+        30.195,
+        120.162,
+        30.305
+      ],
+      "sourceBuildingPolygonParts": 6729,
+      "registeredBuildingLandmarks": 89,
+      "recentPhotoVerifiedBuildings": 0,
+      "recentPhotoVerifiedRatio": 0.0,
+      "notes": "Existing detailed overlay extent; not the whole administrative district or a scene denominator."
+    }
+  },
+  "landmarkOverlays": {
+    "yuhang": {
+      "ownedSourceBuildingPolygonParts": 7895,
+      "registeredBuildingLandmarks": 29,
+      "recentPhotoVerifiedBuildings": 12,
+      "refinement": {
+        "status": "in-progress",
+        "incomplete": true,
+        "targetRatio": 0.1,
+        "denominatorBuildingPolygonParts": 7895,
+        "targetVerifiedBuildings": 790,
+        "verifiedBuildings": 12,
+        "verifiedRatio": 0.0015199493350221659,
+        "priority": "文一西路沿线天际线，以及用户指定的良渚遗址、原奥克斯万达、阿里巴巴西溪园区、天元中学。",
+        "countingRule": "完整有效去重源建筑轮廓作分母，近期实拍验证的独立建筑作分子；园区分栋核查，非建筑遗址/构件不计建筑精修。",
+        "tallBuildingInventory": "building/tall-building-inventory.json"
+      },
+      "notes": "In-progress city landmark overlay; ordinary LoD2 buildings do not count as refined landmarks."
+    }
+  },
+  "refinement": {
+    "recentPhotoVerifiedBuildingsInExistingOverlays": 16,
+    "recentPhotoVerifiedBuildingsIncludingLandmarkOverlays": 28,
+    "metropolitanContextRatio": 0.00054542,
+    "detailedRatiosAreReportedPerExistingOverlay": true,
+    "newDetailedRegionPublished": false,
+    "notes": "Procedural context and grandfathered registrations do not certify current photographs. New detailed coverage remains subject to the 5% release gate and all confirmed ≥100 m / representative-building requirements."
+  },
+  "evidence": {
+    "preparedOsmSha256": "41b48c0f3f6c1dbf79d5551405609f9a3aed080f47086a2eac75d6e747237ec4",
+    "sourceDistrictSha256": {
+      "330102": "4848aa704b886085079b437ae5a52c93ff1ab3a0daa818a3f8176e1d6244eeea",
+      "330105": "04dff438089a34e94efb7c95adabfa6faf2e66de899e6c74a1c970a94778e40c",
+      "330106": "5ccecf8ed821527f96bc67237bb63ad74411a18a7fd08f84950b44eb58b9ad00",
+      "330108": "059a72fb5a3abaece7cae88aedbbb35543b902e79a0b455d5a262b34d5a20948",
+      "330109": "7f263e4b65dd97a6add6024a1404385c00cab2a06cdea2df9d047bc600d8a2b2",
+      "330110": "a7fdc234854378fa5bcf2d4877a526727c023ae6222a52da33c2dcf446759038",
+      "330111": "cc0a6d7e5fca3763ab58a8d18a3d091b2d112a4ed683e0a5ebef16006738335a",
+      "330112": "8e4feddcc9c0fe3d4ffb82d2193f57fe7fb6409b4b8a37cea6f4508a8a51e3a7",
+      "330113": "c62b8c97709d8e5052c0f0e6d18d09c0bd2f7bf4d82faa0b71f5e41b2ca0b851",
+      "330114": "2a0e698abdfa0001d787ae3fef1068000f0d2935c210f169dbe1acac71a262d0"
+    },
+    "preparationCompiler": "pipeline/prepare_hangzhou_metro_sources.py",
+    "coverageAudit": "pipeline/audit_hangzhou_osm_coverage.py"
+  },
+  "buildVerification": {
+    "status": "passed",
+    "renderedLowBuildingPolygonParts": 51337,
+    "contextTiles": 48,
+    "metroBuildId": "metro-50f6533203b4",
+    "metroManifestSha256": "6f7a03a995a6e4447fed22ac0d904e4023d9a08f0e20520dda2892026269c7ce"
+  }
+}

@@ -46,29 +46,42 @@
     "photoReferences": [],
     "photoReviewDate": "2027-01-01",
     "recentPhotoVerified": false,
-    "modelLimitations": "未获得与本坐标同一建筑的可靠近期外景图。删除虚构的越王阁群、重檐宝顶、独立对称厢房；8.9m低层矩形模型为保守的足迹占位，外观尚未验证。"
+    "modelLimitations": "未获得与本坐标同一建筑的可靠近期外景图。删除虚构的越王阁群、重檐宝顶、独立对称厢房；8.9m低层矩形模型为保守的足迹占位，外观尚未验证。",
+    "materialRepair": {
+      "reviewDate": "2027-01-01",
+      "generator": "pipeline/repair_xiaoshan_civic_materials.py",
+      "replacements": [
+        {
+          "from": "charcoal-metal",
+          "to": "mat_metal_anodized_silver"
+        }
+      ],
+      "geometryPayloadSha256": "fb77acbdc82efd68efcfdf69838a42c00a880d368b2295ffa9fc13711a24f943",
+      "geometryUnchanged": true,
+      "note": "临时材质改为全局共享PBR槽；建筑几何、照片核验状态和精修计数保持原分级。"
+    }
   },
   "modelArtifact": {
     "file": "landmarks/xianghu-yuewang-pavilions.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/xianghu-yuewang-pavilions.glb",
-    "sha256": "5bb9b6ae3cd9555cb656a87cbef9b67e00d57b0f1a7cf31334aac654afe1e47e",
-    "bytes": 138068,
+    "sha256": "b5ccc1ba23a6646139a9ad03ffb37baa85319a8b989f28af4b877d4548a0f3bd",
+    "bytes": 138720,
     "vertices": 3510,
     "triangles": 1754,
     "primitives": 3,
     "materialSlots": [
       "mat_concrete_architectural",
       "mat_glass_clear_structural",
-      "charcoal-metal"
+      "mat_metal_anodized_silver"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/refine_xiaoshan_civic_landmarks.py",
+    "generator": "pipeline/repair_xiaoshan_civic_materials.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2027-01-01T02:00:00Z"
+    "verifiedAt": "2027-01-01T08:07:57Z"
   }
 }

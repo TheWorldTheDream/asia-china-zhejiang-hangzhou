@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330110-liangzhu-south-wall-section",
+  "slug": "liangzhu-south-wall-section",
+  "tier": "LoD2-ProceduralLandform",
+  "qualityStatus": "procedural",
+  "regionId": "asia/china/zhejiang/hangzhou/yuhang",
+  "adcode": "330110",
+  "name": "良渚南城墙现存阶梯剖面及垫石（探坑范围待测）",
+  "nameEn": "良渚南城墙现存阶梯剖面及垫石（探坑范围待测）",
+  "category": "heritage",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 119.9868272,
+    "lat": 30.3852236,
+    "baseAltM": 7.333,
+    "yawDeg": 0,
+    "replacesOsmIds": [],
+    "placementStatus": "source-point-known-exposure-extent-pending"
+  },
+  "countsTowardBuildingCoverage": false,
+  "architecturalAudit": {
+    "officialName": "良渚南城墙现存阶梯剖面及垫石（探坑范围待测）",
+    "architecturalHeightM": 3.6,
+    "heightStatus": "source-derived-landform-and-explicit-photo-estimates",
+    "floors": 0,
+    "structuralSystem": "现存考古遗址地表与剖面；不存在的古代宫殿不重建。",
+    "keyFeaturesVerified": [
+      "近期实拍可辨现存遗址的地表展示、黄土剖面/垫石或台地现场；近期照片不被当作古代建筑存留。"
+    ],
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": false,
+    "photoReferences": [
+      {
+        "id": "liangzhu-xinhua-202504-12",
+        "title": "南城墙遗址绿坡与标识",
+        "descriptionUrl": "https://www.xinhuanet.com/photo/20250424/4a0b3d84720348e7aa0923bd3912ad67/c.html?page=3",
+        "imageUrl": "https://www.xinhuanet.com/photo/20250424/4a0b3d84720348e7aa0923bd3912ad67/202504244a0b3d84720348e7aa0923bd3912ad67_202504249c781f2885ae4aa4bc9d57043e5f3e96.jpg",
+        "localFile": "xinhua202504-12.jpg",
+        "imageSha256": "6a3f8ebb624e1a063ec551072c993f26385bbf1308b0fd7a582c42432c4681b1",
+        "captureDate": "2025-04-18",
+        "dateEvidence": "新华社2025-04-24摄影报道该图独立图注明确04月18日拍摄，署名新华社记者翁忻旸；不是依据页面上传日推定。",
+        "artist": "新华社记者翁忻旸",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "地面或遗址剖面边近地相机，具体相机AGL未测；没有无人机高度声明。",
+        "observation": "地面机位可辨大片草坡、小路、后景竹林和分开的“南 城 墙”大字立体标识。没有高耸古城墙，也不支持想象复建城门。",
+        "rights": "新华社及原权利人保留；只供事实观察，原像素不进入资产和贴图。",
+        "photoReviewDate": "2027-01-01"
+      },
+      {
+        "id": "liangzhu-xinhua-202504-13",
+        "title": "南城墙遗址剖面及石垫层",
+        "descriptionUrl": "https://www.xinhuanet.com/photo/20250424/4a0b3d84720348e7aa0923bd3912ad67/c.html?page=3",
+        "imageUrl": "https://www.xinhuanet.com/photo/20250424/4a0b3d84720348e7aa0923bd3912ad67/202504244a0b3d84720348e7aa0923bd3912ad67_2025042469bebacba83b4d44a5db5c97eefacc9f.jpg",
+        "localFile": "xinhua202504-13.jpg",
+        "imageSha256": "0d774257848881d2a1d5a5422319d27b3663c917390b96ced8705cb9152d0221",
+        "captureDate": "2025-04-18",
+        "dateEvidence": "新华社2025-04-24摄影报道该图独立图注明确04月18日拍摄，署名新华社记者翁忻旸；不是依据页面上传日推定。",
+        "artist": "新华社记者翁忻旸",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "地面或遗址剖面边近地相机，具体相机AGL未测；没有无人机高度声明。",
+        "observation": "近地俯看探坑，清晰可辨左右高阶状黄土剖面、左后方一列土台阶、坑底大块不规则石垫层和墙体黄土分层。人工保护设施和顶部完整屋盖未进入画面，不能据此刻完整保护棚。",
+        "rights": "新华社及原权利人保留；只供事实观察，原像素不进入资产和贴图。",
+        "photoReviewDate": "2027-01-01"
+      },
+      {
+        "id": "liangzhu-xinhua-202504-15",
+        "title": "南城墙遗址土样采集近景",
+        "descriptionUrl": "https://www.xinhuanet.com/photo/20250424/4a0b3d84720348e7aa0923bd3912ad67/c.html?page=3",
+        "imageUrl": "https://www.xinhuanet.com/photo/20250424/4a0b3d84720348e7aa0923bd3912ad67/202504244a0b3d84720348e7aa0923bd3912ad67_202504242b7ef72e3b7447d0b44d870946a57263.jpg",
+        "localFile": "xinhua202504-15.jpg",
+        "imageSha256": "9f2f982b6b6e5d3632170051d32518fec1dedc3b3d53f25885fb3bbbd1ed3dae",
+        "captureDate": "2025-04-18",
+        "dateEvidence": "新华社2025-04-24摄影报道该图独立图注明确04月18日拍摄，署名新华社记者翁忻旸；不是依据页面上传日推定。",
+        "artist": "新华社记者翁忻旸",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "地面或遗址剖面边近地相机，具体相机AGL未测；没有无人机高度声明。",
+        "observation": "人物与取土记录近景，仅可辅助证明当日南城墙现场采样，几乎不提供可建模的宏观结构。",
+        "rights": "新华社及原权利人保留；只供事实观察，原像素不进入资产和贴图。",
+        "photoReviewDate": "2027-01-01"
+      }
+    ],
+    "sourceFootprints": null,
+    "sourceFootprintMatchStatus": "known-site-point-only",
+    "assumptions": [
+      "新华社2025-04-18现场照片明确显示阶梯状黄土剖面、窄土台阶和不规则石垫层，本模型按这些可见结构制作，不添加未经证实的保护棚屋顶。",
+      "源节点是南城墙遗址位置，不是探坑边界；模型8.8×23.2m平面和约3.3m深度为人物比例近似，不能视作实测。",
+      "需要精确探坑足迹和城市地形开口后方能启用；当前reviewProposal禁用，避免在完整地面下埋模或凭半径删除邻近遗迹。",
+      "垫石分布、土阶数量与剖面纹理是依据观察的独立近似几何，并非逐石测绘，不计建筑精修率。"
+    ],
+    "nightLighting": {
+      "status": "pending-current-night-camera-evidence",
+      "signature": "未添加未经核实的灯带或自发光墙。"
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/node/5844138156",
+      "https://www.openstreetmap.org/relation/9757343",
+      "https://www.xinhuanet.com/photo/20250424/4a0b3d84720348e7aa0923bd3912ad67/c.html?page=3",
+      "https://www.xinhuanet.com/photo/20250424/4a0b3d84720348e7aa0923bd3912ad67/c.html?page=3",
+      "https://www.xinhuanet.com/photo/20250424/4a0b3d84720348e7aa0923bd3912ad67/c.html?page=3"
+    ],
+    "sourceFeatureIds": [
+      "node/5844138156",
+      "relation/9757343"
+    ],
+    "photoReviewedSha256": "880942019eaa114525d701e0b78b33ba0a617730ba73cbd0c656b5af5f10243f"
+  },
+  "modelArtifact": {
+    "file": "landmarks/liangzhu-south-wall-section.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/yuhang/landmarks/liangzhu-south-wall-section.glb",
+    "sha256": "880942019eaa114525d701e0b78b33ba0a617730ba73cbd0c656b5af5f10243f",
+    "vertices": 24344,
+    "triangles": 9792,
+    "primitives": 4,
+    "textures": 9,
+    "bytes": 902684,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
+      "mat_foliage_canopy_lush",
+      "mat_concrete_architectural"
+    ]
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/refine_yuhang_liangzhu_2027.py",
+    "source": "OpenStreetMap contributors via Geofabrik Zhejiang; public camera photographs used as factual references only",
+    "sourceTimestamp": "2026-12-31T21:24:20Z",
+    "sourcePbfSha256": "e92ababfd84cdf09911cd15ff931e6f47414ab2d9544db7f0954212e99abb227",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+    "sourceLicense": "ODbL-1.0"
+  },
+  "registrationProposal": {
+    "id": "liangzhu-south-wall-section",
+    "file": "landmarks/liangzhu-south-wall-section.glb",
+    "name": "良渚南城墙现存阶梯剖面及垫石（探坑范围待测）",
+    "nameEn": "良渚南城墙现存阶梯剖面及垫石（探坑范围待测）",
+    "category": "heritage",
+    "lon": 119.9868272,
+    "lat": 30.3852236,
+    "baseAltM": 7.333,
+    "heightM": 3.6,
+    "yawDeg": 0,
+    "scale": 1,
+    "replacesOsmIds": [],
+    "countsTowardBuildingCoverage": false,
+    "qualityTier": "procedural-footprint",
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/refine_yuhang_liangzhu_2027.py",
+    "license": "TheWorld-Reciprocal-1.0",
+    "placementStatus": "provisional-source-identity-match",
+    "sourceFeatureIds": [
+      "node/5844138156",
+      "relation/9757343"
+    ],
+    "activationStatus": "disabled-pending-exposure-footprint-and-terrain-cutout",
+    "requiresTerrainCutout": true
+  }
+}

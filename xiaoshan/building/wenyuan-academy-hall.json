@@ -71,20 +71,33 @@
         "reviewImageSha256": "b31585f0c97f1cae269c6d3adc71af32da0b8bf57fb00ddef06dadc4b7e3fb54",
         "reviewImageTransform": "本地审阅JPEG转换文件散列；源网页图片仅作视觉参考。"
       }
-    ]
+    ],
+    "materialRepair": {
+      "reviewDate": "2027-01-01",
+      "generator": "pipeline/repair_xiaoshan_civic_materials.py",
+      "replacements": [
+        {
+          "from": "charcoal-metal",
+          "to": "mat_metal_anodized_silver"
+        }
+      ],
+      "geometryPayloadSha256": "b97b8b0e3510142e2f2bf5ec5a1cd837973466806f29095bd863bb925873f593",
+      "geometryUnchanged": true,
+      "note": "临时材质改为全局共享PBR槽；建筑几何、照片核验状态和精修计数保持原分级。"
+    }
   },
   "modelArtifact": {
     "file": "landmarks/wenyuan-academy-hall.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/wenyuan-academy-hall.glb",
-    "sha256": "7e14d4c1ed8e92371778a579c4688693dbeb0c7b9859b475fdcb792c2fa1b41d",
-    "bytes": 1882260,
+    "sha256": "85b17047677b1739c027ecb132b88a4e5b18ddf4cf910147eef51190b057042f",
+    "bytes": 1882920,
     "vertices": 49327,
     "triangles": 24627,
     "primitives": 6,
     "materialSlots": [
       "mat_concrete_architectural",
       "mat_glass_clear_structural",
-      "charcoal-metal",
+      "mat_metal_anodized_silver",
       "mat_roof_clay_tile_jiangnan",
       "mat_wood_timber_traditional",
       "mat_concrete_architectural"
@@ -93,10 +106,10 @@
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/refine_xiaoshan_civic_landmarks.py",
+    "generator": "pipeline/repair_xiaoshan_civic_materials.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2027-01-01T02:00:00Z"
+    "verifiedAt": "2027-01-01T08:07:57Z"
   }
 }

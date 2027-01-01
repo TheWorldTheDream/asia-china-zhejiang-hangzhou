@@ -1,0 +1,136 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330110-hangzhou-west-station",
+  "slug": "hangzhou-west-station",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
+  "regionId": "asia/china/zhejiang/hangzhou/yuhang",
+  "adcode": "330110",
+  "name": "杭州西站",
+  "nameEn": "Hangzhou West Railway Station",
+  "category": "station",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 119.981885555,
+    "lat": 30.30083491,
+    "baseAltM": 7.4,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      1006124832,
+      1084433425
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "杭州西站",
+    "officialNameEn": "Hangzhou West Railway Station",
+    "floors": null,
+    "architecturalHeightM": 57.06,
+    "structuralSystem": "站房大跨钢屋盖与高架站台分层。高架路桥和站侧悬挑楼板独立支承。",
+    "keyFeaturesVerified": [
+      "白色双曲屋面在南北端抬起，东西两侧收腰，十字形采光顶沿云谷伸向站场。",
+      "光伏板沿弧形边缘分区，中央为无光伏区。菱形支承网、玻璃天窗与铝屋面分别成面。",
+      "两端檐下红色站名、悬挑雨篷、通高玻璃和下层出站口分层构造。"
+    ],
+    "modelAssumptions": [
+      "屋面与站场尺度按设计剖面、公开尺寸和轨道线复核。7540 块光伏组件的排布与接缝为近似表达。",
+      "桥面和落客层以站区统一标高为准，站外纵坡和墩位为可视化插值。预留站场未推断行车线路。",
+      "只表达可见外壳和贯通空间，不包含完整室内、信号系统或运营调度。"
+    ],
+    "nightLighting": {
+      "signature": "站名字为红色，十字天窗冷白，檐下灯暖白。屋面光伏及承重构件不自发光。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.archcollege.com/51704.html",
+      "https://www.hzzx.gov.cn/cshz/content/2022-09/16/content_8354807.htm",
+      "https://hznews.hangzhou.com.cn/chengshi/content/2021-06/30/content_7997985.htm",
+      "https://zjnews.zjol.com.cn/zjnews/hznews/202104/t20210404_22341877.shtml",
+      "https://zjnews.zjol.com.cn/zjnews/hznews/202309/t20230919_26234211.shtml"
+    ],
+    "siteRegistration": {
+      "sourceType": "osm",
+      "sourceIds": [
+        "way/1006124832",
+        "way/1084433425"
+      ],
+      "associatedParts": [
+        "relation/14434013",
+        "relation/14434014",
+        "way/1084383944",
+        "way/1084383945",
+        "way/1084433403"
+      ],
+      "alignment": "以站场两侧边线间的云谷定中心。只替换输入清单中存在的两个地上部分，保留地下站。"
+    },
+    "geographicAttribution": "© OpenStreetMap contributors, ODbL 1.0. https://www.openstreetmap.org/copyright",
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": true,
+    "photoReviewedSha256": "99be7aec20c3051675a5452fa20ba9422ae358f1b3f94f2ed50c724aaf03da7c",
+    "photoReferences": [
+      {
+        "sourceType": "camera-photo",
+        "viewType": "oblique-aerial",
+        "captureDate": "2025-06",
+        "dateEvidence": "杭州西站三周年展览的施炫森作品图注明记拍摄于 2025 年 6 月。",
+        "descriptionUrl": "https://apiv4.cst123.cn/cst/news/preview?id=1154787874063777792",
+        "imageUrl": "https://img-hbcst.oss-cn-hangzhou.aliyuncs.com/hbcst/20250922/202509221436096438.jpg?x-oss-process=image/resize,w_640",
+        "imageSha256": "5e67b940e226e2afbf12fedb7bf077227e0ce7a8a81f6b93795fb2cc73159edb",
+        "viewHeightEvidence": "作品介绍及视线可见车站整片屋面和远处地平线，未披露机型和高度。",
+        "observation": "檐口两翼起伏，明亮十字采光带与两侧深色光伏区可辨，股道分置。"
+      },
+      {
+        "sourceType": "camera-photo",
+        "viewType": "elevated",
+        "captureDate": "2026",
+        "dateEvidence": "与 2026 年 3 月实景图相比，首榀钢拱已成环。最迟在 2026 年 5 月 22 日公开，保守只记录年份。",
+        "descriptionUrl": "https://zzhz.zjol.com.cn/zjtd/ycbody/202605/t20260522_31678585.shtml",
+        "imageUrl": "https://meizi-zjol-1577-pub.zjol.com.cn/zjtd/ycbody/202605/2057753181982351376_1280px.png",
+        "imageSha256": "ded7daf133d3561c3fa2747d37e500c6f2ebd57fa330fcf57cb542bf441ae724",
+        "viewHeightEvidence": "从站北方向越过屋面看见塔楼，拍摄高度未披露。",
+        "observation": "从北侧看到站房前檐、檐下横向窗带与后方云门的相对高度。"
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/hangzhou-west-station.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/yuhang/landmarks/hangzhou-west-station.glb",
+    "sha256": "99be7aec20c3051675a5452fa20ba9422ae358f1b3f94f2ed50c724aaf03da7c",
+    "bytes": 5575832,
+    "vertices": 147277,
+    "triangles": 140176,
+    "primitives": 16,
+    "materialSlots": [
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_shell_ptfe_perforated",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/refine_yuhang_corridor_2027.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2027-01-01T13:07:12Z"
+  }
+}

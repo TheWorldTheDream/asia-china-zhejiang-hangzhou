@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330110-efc-us-centre-t5",
+  "slug": "efc-us-centre-t5",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
+  "regionId": "asia/china/zhejiang/hangzhou/yuhang",
+  "adcode": "330110",
+  "name": "欧美金融城 · 美国中心 T5",
+  "nameEn": "EFC US Centre T5",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 119.998328148,
+    "lat": 30.284214552,
+    "baseAltM": 5.0,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      641923473
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "欧美金融城 · 美国中心 T5",
+    "officialNameEn": "EFC US Centre T5",
+    "floors": 25,
+    "architecturalHeightM": 108.0,
+    "structuralSystem": "核心筒与周边柱支撑楼板，外覆分层玻璃和金属遮阳构件。",
+    "keyFeaturesVerified": [
+      "联创街一侧的美国中心矮座，横向布置，与 T4 由低层商业相接。设计资料高度 108 米。",
+      "楼冠有暖色竖向灯栅，顶部层间横向边带。完整转角形式由设计方的历史实景补充。"
+    ],
+    "modelAssumptions": [
+      "采用项目资料的 108 米，25 层按窗带和标准层高估计。近期视图仅见冠部局部，其他细部参考设计方历史照片。",
+      "设计方的早期照片与线图只作构造补充。转角半径、机电构件与分缝依照可见比例估算。"
+    ],
+    "nightLighting": {
+      "signature": "暖白楼冠、局部水平灯带和分组办公窗按照片层次表达。亮窗分布为固定种子示意，不采集租户信息。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.sidd.com.cn/kongjianyanjie/518.html",
+      "https://www.archina.com/index.php?a=show&g=works&id=12712&m=index",
+      "https://www.forcitis.com/en/case/s-f1fc53be-f7ce-435c-ad35-9e4418913848",
+      "https://www.credaward.com/project/245230/",
+      "https://mza-us.com/work/hangzhou-efc/",
+      "https://kknews.cc/zh-hk/design/jpk8ozl.html"
+    ],
+    "siteRegistration": {
+      "sourceType": "osm",
+      "sourceIds": [
+        "way/641923473"
+      ],
+      "axisDegrees": 15.57,
+      "alignment": "采用源建筑最小外接矩形的中心和长边方向，按项目分栋图辨认楼号。"
+    },
+    "geographicAttribution": "© OpenStreetMap contributors, ODbL 1.0. https://www.openstreetmap.org/copyright",
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": true,
+    "photoReviewedSha256": "29815b8ad23ad86dab15ab723aeb0b1fd5f841c2e65f2455421a57dc26088cb0",
+    "photoReferences": [
+      {
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "captureDate": "2025-03-22",
+        "dateEvidence": "《都市快报》记者陈中秋组图，原始 JPEG 的 Canon EOS 5D Mark IV EXIF DateTimeOriginal 为 2025:03:22 18:33:21。未使用网页时间或后期修改时间。",
+        "descriptionUrl": "https://www.dskb.cn/articles/2026-11-08/FMAXTGog1Gr",
+        "imageUrl": "https://hbjt-kbw.oss-cn-hangzhou.aliyuncs.com/front-upload/image/jpeg/1299c5b4-ea56-479a-800b-8d263bbea417.jpg",
+        "imageSha256": "155a28a4216823d8b51d842238138c8317f6c6df89fc3edb731a1927142c8443",
+        "viewHeightEvidence": "未来科技城学术交流中心草坪的地面机位，背景楼群位于帐篷或灯组后方。未标定相机高度。",
+        "observation": "画面左下边缘，T4 前方矮座的冠部竖灯、局部发光字和最上方两条横带可见，下方有遮挡。"
+      },
+      {
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "captureDate": "2025-03-23",
+        "dateEvidence": "《都市快报》记者陈中秋组图，原始 JPEG 的 Canon EOS 5D Mark IV EXIF DateTimeOriginal 为 2025:03:23 16:27:10。未使用网页时间或后期修改时间。",
+        "descriptionUrl": "https://www.dskb.cn/articles/2026-11-08/FMAXTGog1Gr",
+        "imageUrl": "https://hbjt-kbw.oss-cn-hangzhou.aliyuncs.com/front-upload/image/jpeg/1b1b1f74-db00-4d2c-89f9-3be169bdabe2.jpg",
+        "imageSha256": "40321745e495e16a59c4bfd3332bd1e623c492755bed6acb5971fe930e94ec54",
+        "viewHeightEvidence": "未来科技城学术交流中心草坪的地面机位，背景楼群位于帐篷或灯组后方。未标定相机高度。",
+        "observation": "与夜景交叉核对矮座顶部所在位置。远景被前方住房遮住，不用于细部分格测量。"
+      }
+    ],
+    "heightSource": "https://kknews.cc/zh-hk/design/jpk8ozl.html",
+    "heightStatus": "documented"
+  },
+  "modelArtifact": {
+    "file": "landmarks/efc-us-centre-t5.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/yuhang/landmarks/efc-us-centre-t5.glb",
+    "sha256": "29815b8ad23ad86dab15ab723aeb0b1fd5f841c2e65f2455421a57dc26088cb0",
+    "bytes": 1924916,
+    "vertices": 54497,
+    "triangles": 27220,
+    "primitives": 13,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/refine_yuhang_corridor_2027.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2027-01-01T13:07:12Z"
+  }
+}

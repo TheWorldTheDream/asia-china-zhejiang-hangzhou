@@ -1,10 +1,17 @@
 # Hangzhou 3D City Assets Submodule (`asia/china/zhejiang/hangzhou`)
 
-本仓库为 [TheWorld 主仓](https://github.com/TheWorldTheDream/TheWorldTheDream.github.io) 的杭州市（330100）独立三维资产子仓，覆盖萧山、滨江、上城与西湖已编译片区。
+本仓库为 [TheWorld 主仓](https://github.com/TheWorldTheDream/TheWorldTheDream.github.io) 的杭州市（330100）独立三维资产子仓，通过 [metro.json](metro.json) 统一加载地形、水系、交通和 51,337 个建筑轮廓。覆盖范围、精度和数据来源见 [杭州连续城区场景](metro/README.md)。
 
 [打开杭州连片地图](https://theworldthedream.github.io/viewer.html?region=asia/china/zhejiang/hangzhou&lod=high&theme=day&lang=zh)
 
-## 已发布区块与照片核验统计
+## 西站和欧美金融城
+
+- [杭州西站站房](https://theworldthedream.github.io/viewer.html?region=asia/china/zhejiang/hangzhou&lod=high&theme=day&landmark=hangzhou-west-station) · [云门](https://theworldthedream.github.io/viewer.html?region=asia/china/zhejiang/hangzhou&lod=high&theme=day&landmark=hangzhou-west-cloud-gate) · [南侧双塔](https://theworldthedream.github.io/viewer.html?region=asia/china/zhejiang/hangzhou&lod=high&theme=day&landmark=yunmen-centre-tower-a)
+- [欧美金融城](https://theworldthedream.github.io/viewer.html?region=asia/china/zhejiang/hangzhou&lod=high&theme=day&landmark=efc-british-centre-source-tower) · [景兴路连廊](https://theworldthedream.github.io/viewer.html?region=asia/china/zhejiang/hangzhou&lod=high&theme=day&landmark=efc-live-galleries) · [英国中心夜景](https://theworldthedream.github.io/viewer.html?region=asia/china/zhejiang/hangzhou&lod=high&theme=night&light=daily&landmark=efc-uk-centre-t2)
+
+云门中心 A、B 塔分别为 320 米和 300 米。四座塔楼基于带尺寸的总平面定位，位置存在米级偏差。欧美金融城包含英国中心双塔、美国中心两座楼、澳洲中心南楼和商业连廊。澳洲中心南楼高度为估算。详细资料见 [建筑档案](yuhang/building/README.md) 和 [高楼核验表](yuhang/building/tall-building-inventory.json)。
+
+## 统一场景中的模型和照片核验统计
 
 | 区块 | 有效建筑轮廓 | 独立登记模型 | 近期照片核验建筑 | 其他待核验模型 | 程序化增强模型 |
 |---|---:|---:|---:|---:|---:|
@@ -12,6 +19,9 @@
 | shangcheng | 6,348 | 121 | 0 | 40 | 81 |
 | xiaoshan | 3,912 | 1,242 | 14 | 19 | 1,207 |
 | xihu | 6,729 | 89 | 0 | 37 | 52 |
+| yuhang（制作中） | 7,895 | 34 | 12 | 0 | 18 |
+
+余杭的 16 个近期实拍核验模型中，12 栋计入独立建筑，4 组配套结构单列。10% 的精修目标需要 790 栋，详见 [精修计划](yuhang-refinement-plan.json)。良渚莫角山台地并入地形。其余良渚候选模型保留在源仓供复核，未登记为已完成建筑。
 
 萧山重点地标按真实位置、独立结构和近期照片复核；大莲花、小莲花迁入滨江真实区域；钱江三桥按2026年9月建设状态建模。各区水面按映射河岸、湖泊、局部水位和地形重新编译；实测数据和估算口径见 `manifest.json`。每区保留 `building/` SHA-256 档案、UE5/Unity 与 OGC 3D Tiles 清单。
 
@@ -24,6 +34,6 @@
 
 模型的机场标高、标线、灯位及部分建筑细部为有来源的可视化估算。
 
-## 开源许可
+## 署名与许可
 
-三维地理与建筑资产遵循 **ODbL 1.0 / CC BY 4.0** 开放可商用许可；引用的主仓 `/materials/` 22 套通用 PBR 材质遵循 **CC0 1.0**。
+地理数据来自 [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，遵循 ODbL 1.0。各模型的作者、来源及许可见对应建筑档案。项目及共享材质的许可说明见 [TheWorld 主仓](https://github.com/TheWorldTheDream/TheWorldTheDream.github.io/blob/main/LICENSE)。

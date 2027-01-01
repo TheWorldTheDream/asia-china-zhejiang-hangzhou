@@ -217,14 +217,14 @@
       "description": "实测中心多瓣平面和四座辅楼；中央低层绿玻穹顶及水平白色条带，辅楼平顶挑檐。人民广场位于河对岸。",
       "descriptionEn": "Mapped central lobed office and four adjoining wings; shallow glazed green dome, white horizontal spandrels and projecting roof caps.",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/refine_xiaoshan_civic_landmarks.py",
+      "generator": "pipeline/repair_xiaoshan_civic_materials.py",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 32560,
         "triangles": 16208,
         "primitives": 5,
-        "bytes": 1243372,
-        "textures": 7
+        "textures": 10,
+        "bytes": 1244024
       },
       "qualityTier": "provisional",
       "countsTowardBuildingCoverage": true,
@@ -461,14 +461,14 @@
       "description": "横跨两个真实独立足迹：深褐色蚀刻铜板船形陈列厅、架空深色底层及低矮圆形遗址保护厅。",
       "descriptionEn": "Two traced footprints: patinated copper-clad boat-shaped exhibition hall with raised dark undercroft, and shallow convex roof over the round excavation hall.",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/refine_xiaoshan_civic_landmarks.py",
+      "generator": "pipeline/repair_xiaoshan_civic_materials.py",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 24664,
         "triangles": 12308,
         "primitives": 5,
-        "bytes": 944240,
-        "textures": 10
+        "textures": 10,
+        "bytes": 944396
       },
       "audit": {
         "officialName": "跨湖桥遗址博物馆（八千年中华第一舟主题馆）",
@@ -1836,14 +1836,14 @@
       "description": "实测不规则教学楼组团，白墙深色屋面、内院与中央中式文渊阁，端部宽檐塔楼。",
       "descriptionEn": "Mapped irregular academic ensemble, white exterior and charcoal roofs, courtyard and Chinese-style central library, roofed corner pavilions.",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/refine_xiaoshan_civic_landmarks.py",
+      "generator": "pipeline/repair_xiaoshan_civic_materials.py",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 49327,
         "triangles": 24627,
         "primitives": 6,
-        "bytes": 1882260,
-        "textures": 10
+        "textures": 13,
+        "bytes": 1882920
       },
       "audit": {
         "officialName": "杭州学军中学附属文渊中学主礼堂与钟楼",
@@ -2516,14 +2516,14 @@
       "description": "独立剧院与北侧文化中心。剧院具有连续波浪形浅灰金属屋面、剧场后部高起舞台塔、临广场玻璃门厅及宽阶。",
       "descriptionEn": "Separate theatre and northern cultural center. Theatre’s continuous undulating silver roof, tall fly tower, glazed foyer and broad steps.",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/refine_xiaoshan_civic_landmarks.py",
+      "generator": "pipeline/repair_xiaoshan_civic_materials.py",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 24675,
         "triangles": 12331,
         "primitives": 5,
-        "bytes": 944932,
-        "textures": 10
+        "textures": 10,
+        "bytes": 945096
       },
       "audit": {
         "officialName": "杭州市萧山剧院与萧山文化中心（图书馆/文化馆艺术综合体）",
@@ -2580,14 +2580,14 @@
       "description": "依据单个实测建筑轮廓保守表达的展馆体量，具体外立面待实景核对。",
       "descriptionEn": "Provisional museum mass on its single mapped footprint; facade and roof await exterior evidence.",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/refine_xiaoshan_civic_landmarks.py",
+      "generator": "pipeline/repair_xiaoshan_civic_materials.py",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 3510,
         "triangles": 1754,
         "primitives": 3,
-        "bytes": 138068,
-        "textures": 7
+        "textures": 10,
+        "bytes": 138720
       },
       "audit": {
         "officialName": "湘湖南宋官窑艺术馆与越王城山麓宋韵文化阁群",
@@ -3066,14 +3066,14 @@
       "description": "独立椭圆主馆金属网壳、中心浅凹采光屋盖；矩形训练馆三角格网立面和锯齿状玻璃屋顶。",
       "descriptionEn": "Elliptic main arena with segmented metallic ring and central glazed roof; separate rectangular training hall with triangular lattice and sawtooth skylights.",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/refine_xiaoshan_civic_landmarks.py",
+      "generator": "pipeline/repair_xiaoshan_civic_materials.py",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
         "vertices": 45230,
         "triangles": 21588,
         "primitives": 5,
-        "bytes": 1713760,
-        "textures": 10
+        "textures": 10,
+        "bytes": 1713928
       },
       "audit": {
         "officialName": "杭州萧山瓜沥文化体育中心",

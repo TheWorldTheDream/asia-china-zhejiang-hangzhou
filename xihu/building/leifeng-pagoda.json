@@ -24,56 +24,213 @@
     "officialName": "雷峰塔“雷峰夕照”",
     "officialNameEn": "Leifeng Pagoda on Sunset Hill (71.7m)",
     "architect": "清华大学建筑学院郭黛姮团队（宋代营造法式铜塔与遗址保护罩原型考证）",
-    "structuralHeightM": 67.4,
-    "architecturalHeightM": 71.7,
-    "floors": 17,
-    "structuralSystem": "夕照山巅 71.7m 五层八面宋式铜瓦飞檐宝塔，底部设玻璃与花岗岩遗址保护罩大厅（内置千年残塔砖芯）、汉白玉须弥座、鎏金九重相轮天宫塔刹与暮色暖金泛光。",
+    "structuralHeightM": 55.579,
+    "architecturalHeightM": 71.679,
+    "floors": 5,
+    "structuralSystem": "现代钢结构承托铜饰五层八面楼阁式塔；八角遗址保护台基与塔身、塔刹分开，塔身设平座和腰檐。",
     "keyFeaturesVerified": [
-      "夕照山巅 71.7m 五层八面宋式铜瓦飞檐宝塔，底部设玻璃与花岗岩遗址保护罩大厅（内置千年残塔砖芯）、汉白玉须弥座、鎏金九重相轮天宫塔刹与暮色暖金泛光。",
-      "WGS84 实测地理锚定 (120.144980E, 30.233876N, baseAltM=40.13m) 与四模式夜景泛光材质体系"
+      "近期实拍可辨认的五层八面楼阁式外观、轻微收分的上部塔径与加宽底层屋檐。",
+      "2025年9月近地实拍中的红铜立柱、灰白墙面及平座栏板、深灰铜瓦和飞檐翼角。",
+      "近期实拍可辨金色塔刹、相轮与至屋角的细拉线。"
     ],
     "nightLighting": {
-      "signature": "古建飞檐暖金宫灯与洗墙泛光 / 现代场馆与总部天际轮廓 LED 及内透幕墙",
+      "signature": "近期夜景缺乏核验；本模型未附加虚构整栋灯带或发光墙。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
-      ]
+      ],
+      "status": "pending-current-night-photographs"
     },
     "referenceSources": [
-      "OpenStreetMap & Copernicus DEM Verified Coordinates (120.144980E, 30.233876N)",
-      "清华大学建筑学院郭黛姮团队（宋代营造法式铜塔与遗址保护罩原型考证）"
+      "https://commons.wikimedia.org/wiki/File:20250310_Leifeng_Ta.jpg",
+      "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E6%B9%96_%E4%BB%B0%E6%9C%9B%E9%9B%B7%E5%B3%B0%E5%A1%94_01.jpg",
+      "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E6%B9%96_%E4%BB%B0%E6%9C%9B%E9%9B%B7%E5%B3%B0%E5%A1%94_02.jpg",
+      "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E6%B9%96_%E4%BB%B0%E6%9C%9B%E9%9B%B7%E5%B3%B0%E5%A1%94_03.jpg",
+      "https://commons.wikimedia.org/wiki/File:Leifeng_Pagoda_20250505.jpg",
+      "https://commons.wikimedia.org/wiki/File:Leifeng_Pagoda_and_boat.jpg",
+      "https://commons.wikimedia.org/wiki/File:Leifeng_Pagoda_DJI_0592_(2).jpg",
+      "https://www.hlhbsc.org/spot_detail.aspx?city=11&spot=1030",
+      "https://www.zgs.org.tw/ebook/book17-1/book17-1.pdf"
     ],
-    "photoReferences": [],
-    "recentPhotoVerified": false
+    "photoReferences": [
+      {
+        "title": "File:20250310 Leifeng Ta.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:20250310_Leifeng_Ta.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/20250310_Leifeng_Ta.jpg",
+        "captureDate": "2025-03-10",
+        "captureTime": "2025-03-10 13:40:16",
+        "dateEvidence": "Commons文件页作者记录及EXIF DateTimeOriginal一致；DateTimeOriginal=2025-03-10 13:40:16，与2026年上传时间区分。",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "山下游步道/入口台阶外部仰拍；实际相机高度未公布，未核验≤100m AGL。GPSAltitude为0或缺失，不能视为真实海拔或离地高度。",
+        "observation": "从南侧登塔石阶中轴仰拍，五层八面重檐塔身可辨；台阶两侧石质栏杆与中央自动扶梯可见。低位仰视存在透视压缩，不能量取各层宽高；基座近地立面部分被山坡及入口遮挡。",
+        "license": "CC BY-SA 4.0",
+        "author": "Yumeto",
+        "visualInspectionDate": "2027-01-01",
+        "modelUse": "建筑形态事实参考，原始照片和像素不进入模型/仓库；夜景与遮挡部位不能据此认证。",
+        "reviewPreviewSha256": "8034f24bb21908a6d6fe04874ea4a0b60f165c680205aedd5f3fe39c76a47a5c",
+        "commonsOriginalSha1": "94b5b8dd14ee48d271ba538836f83099abeb454b",
+        "originalDownloaded": false
+      },
+      {
+        "title": "File:西湖 仰望雷峰塔 01.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E6%B9%96_%E4%BB%B0%E6%9C%9B%E9%9B%B7%E5%B3%B0%E5%A1%94_01.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/%E8%A5%BF%E6%B9%96_%E4%BB%B0%E6%9C%9B%E9%9B%B7%E5%B3%B0%E5%A1%94_01.jpg",
+        "captureDate": "2025-09-19",
+        "captureTime": "2025-09-19 13:11:30",
+        "dateEvidence": "Commons文件页作者记录及EXIF DateTimeOriginal一致；DateTimeOriginal=2025-09-19 13:11:30，与2026年上传时间区分。",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "山下游步道/入口台阶外部仰拍；实际相机高度未公布，未核验≤100m AGL。GPSAltitude为0或缺失，不能视为真实海拔或离地高度。",
+        "observation": "从山下外部相机仰拍，上部三层露明层、平座栏板和腰檐可辨；红铜柱、浅灰墙面、深色铜瓦及上翘翼角相互分明；屋顶塔刹为金色相轮、细杆和拉线。下两层与基座被树木遮挡。",
+        "license": "CC BY-SA 4.0",
+        "author": "Liuxingy",
+        "visualInspectionDate": "2027-01-01",
+        "modelUse": "建筑形态事实参考，原始照片和像素不进入模型/仓库；夜景与遮挡部位不能据此认证。",
+        "reviewPreviewSha256": "353a4af551e4b4c26644b479c8e35092381fa59a7de5254ebcc9f8ada471df9d",
+        "commonsOriginalSha1": "29ae0fa6b916dc6488fcf31b6229f5798fbb8416",
+        "originalDownloaded": false
+      },
+      {
+        "title": "File:西湖 仰望雷峰塔 02.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E6%B9%96_%E4%BB%B0%E6%9C%9B%E9%9B%B7%E5%B3%B0%E5%A1%94_02.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/%E8%A5%BF%E6%B9%96_%E4%BB%B0%E6%9C%9B%E9%9B%B7%E5%B3%B0%E5%A1%94_02.jpg",
+        "captureDate": "2025-09-19",
+        "captureTime": "2025-09-19 13:09:35",
+        "dateEvidence": "Commons文件页作者记录及EXIF DateTimeOriginal一致；DateTimeOriginal=2025-09-19 13:09:35，与2026年上传时间区分。",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "山下游步道/入口台阶外部仰拍；实际相机高度未公布，未核验≤100m AGL。GPSAltitude为0或缺失，不能视为真实海拔或离地高度。",
+        "observation": "山下仰拍显示上部塔檐基本等宽并逐层轻微收分，不能用强烈锥形缩窄代替；可见白灰墙面红铜框柱、灰色平座栏板及密集深色瓦垄。下部遮挡未核验。",
+        "license": "CC BY-SA 4.0",
+        "author": "Liuxingy",
+        "visualInspectionDate": "2027-01-01",
+        "modelUse": "建筑形态事实参考，原始照片和像素不进入模型/仓库；夜景与遮挡部位不能据此认证。",
+        "reviewPreviewSha256": "3b619e64ab10357dbef2d5f174cb78205d3ebb9b8d457b2bae8001be86e24865",
+        "commonsOriginalSha1": "3a04721152b2a7e00aa38e31c1154ceea84ecc5f",
+        "originalDownloaded": false
+      },
+      {
+        "title": "File:西湖 仰望雷峰塔 03.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E6%B9%96_%E4%BB%B0%E6%9C%9B%E9%9B%B7%E5%B3%B0%E5%A1%94_03.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/%E8%A5%BF%E6%B9%96_%E4%BB%B0%E6%9C%9B%E9%9B%B7%E5%B3%B0%E5%A1%94_03.jpg",
+        "captureDate": "2025-09-19",
+        "captureTime": "2025-09-19 13:10:43",
+        "dateEvidence": "Commons文件页作者记录及EXIF DateTimeOriginal一致；DateTimeOriginal=2025-09-19 13:10:43，与2026年上传时间区分。",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "山下游步道/入口台阶外部仰拍；实际相机高度未公布，未核验≤100m AGL。GPSAltitude为0或缺失，不能视为真实海拔或离地高度。",
+        "observation": "与02略有变化的外部仰视机位：上三层铜柱、灰白墙面、环绕栏板、上下两道檐/平座及金色塔刹拉线可辨。细部尺寸、栏杆花纹、下部基座及夜景尚不能从本图认证。",
+        "license": "CC BY-SA 4.0",
+        "author": "Liuxingy",
+        "visualInspectionDate": "2027-01-01",
+        "modelUse": "建筑形态事实参考，原始照片和像素不进入模型/仓库；夜景与遮挡部位不能据此认证。",
+        "reviewPreviewSha256": "266711e53f62dd01008ae73404443d85b129cae7e6af02d1b2ce49e314d54321",
+        "commonsOriginalSha1": "bdb6c580a10b5b8d3d3674a8bfe75455aa0a3e9a",
+        "originalDownloaded": false
+      },
+      {
+        "title": "Leifeng Pagoda 20250505.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Leifeng_Pagoda_20250505.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Leifeng_Pagoda_20250505.jpg",
+        "captureDate": "2025-05-05",
+        "dateEvidence": "Wikimedia作者给出的实际拍摄日期与文件页EXIF DateTimeOriginal一致，未采用上传日期。",
+        "author": "Suicasmo",
+        "license": "CC0-1.0",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "隔湖外部相机视角；实际离地高度未知，照片海拔不是AGL。",
+        "observation": "隔湖北侧实拍，塔刹拉线、暗色铜瓦、平座及上部三层可辨；树木遮挡基座与低层。",
+        "imageSha256": "2fb9ef09e538b2a016183a9b5b7f173ed77ccb8c0bd77d027f59ccc0471098d8",
+        "visualInspectionDate": "2027-01-01",
+        "usage": "只提取建筑事实，不将照片像素嵌入或随模型发布。"
+      },
+      {
+        "title": "Leifeng Pagoda and boat.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Leifeng_Pagoda_and_boat.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Leifeng_Pagoda_and_boat.jpg",
+        "captureDate": "2025-07-06",
+        "dateEvidence": "Wikimedia作者给出的实际拍摄日期与文件页EXIF DateTimeOriginal一致，未采用上传日期。",
+        "author": "Takashishin",
+        "license": "CC-BY-4.0",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "隔湖外部相机视角；实际离地高度未知，照片海拔不是AGL。",
+        "observation": "西湖岸边隔湖拍摄，夕照山地形与塔身关系、五层塔整体轮廓可辨；低层及台基被林冠遮挡。",
+        "imageSha256": "5676b3137b4d4c9a6c3d7060c76ec801253b2fa6d8bba7f7446add0ca86491c8",
+        "visualInspectionDate": "2027-01-01",
+        "usage": "只提取建筑事实，不将照片像素嵌入或随模型发布。"
+      }
+    ],
+    "recentPhotoVerified": false,
+    "floorCountNote": "塔身五个露明层；台基上下两层及暗层另列，取消旧档按高度推算的17层。",
+    "historicalPhotoReferences": [
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Leifeng_Pagoda_DJI_0592_(2).jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Leifeng_Pagoda_DJI_0592_%282%29.jpg",
+        "captureDate": "2019-11-17",
+        "dateEvidence": "Commons作者记录与EXIF DateTimeOriginal均2019-11-17 15:56:42；不在2027年验收前两年窗口，仅历史参考。",
+        "sourceType": "camera-photo",
+        "viewType": "drone",
+        "viewHeightEvidence": "DJI FC220航拍；EXIF GPSAltitude=88.725m是海拔字段，未给离地高AGL，不能认证≤100m AGL。",
+        "observation": "历史斜俯视显示基座为八角白石宽平台及白石栏杆，竖墙小横向八角/椭圆窗；南侧前伸阶梯/三孔门式入口，东侧窄扶梯；并非方形大玻璃幕墙。2027年的基座外观仍需近期实拍复核。",
+        "author": "David290",
+        "license": "CC BY-SA 4.0",
+        "commonsOriginalSha1": "f79c3e1d2355fa077555cc8c6d2516d6f6cb31a6",
+        "reviewPreviewSha256": "f8869298d132523b66c6a416c901d10637e53902724d3415209f61d15e30c7b3",
+        "visualInspectionDate": "2027-01-01"
+      }
+    ],
+    "photoReviewDate": "2027-01-01",
+    "photoReviewedSha256": "c11eafe676b7cd59e47529b80ddc0a7b86125843854935c78af1be12e9ca597e",
+    "reviewStatus": "partial-exterior-reviewed-base-pending",
+    "modelAssumptions": [
+      "全高71.679m；台基9.7m、塔刹16.1m采用公布尺寸，塔身屋面分层、截面及细部尺寸由照片比例估计，未经现场测量。",
+      "新模型修正旧有方形大玻璃台基、逐层强烈收窄及满面自发光；八角白石基座与小窗仅有2019年历史外景支持，现状与入口几何尚待近期实拍。",
+      "正面入口、南侧接入台阶与自动扶梯未在本模型内完整重建；不以简单台基替代真实进出塔交通组织。",
+      "立柱、栏杆、窗框、瓦垄、斗拱仅表达已见构件类别；数量、孔洞花纹和铜件截面未经实测。",
+      "沿用登记源足迹way/229726934与已有地形高度；精确方位角、台基局部地形仍须源足迹实测复核。",
+      "两张隔湖照片与四张近期近地照片仅支持可见部位；不宣称已完整核验近期基座与夜景，暂不计入新增地区近期精修配额。"
+    ],
+    "outstandingResearch": [
+      "近期外部全基座及入口照片，确认全部八角台基、小窗、台阶和扶梯现状。",
+      "有拍摄日期的夜景近照和照明布置资料。",
+      "详细层高、屋面与塔刹构件尺寸及方位测量。"
+    ],
+    "heightEvidence": [
+      {
+        "url": "https://www.hlhbsc.org/spot_detail.aspx?city=11&spot=1030",
+        "claim": "海峡两岸旅游交流协会列新塔总高71.679m。"
+      },
+      {
+        "url": "https://www.zgs.org.tw/ebook/book17-1/book17-1.pdf",
+        "claim": "佛塔篇雷峰塔专节列台基9.7m、塔身45.809m、塔刹16.1m；公布分项相加与总高有7厘米差异，本模型固定总高及塔刹高，以55.579m为刹基。"
+      }
+    ]
   },
   "modelArtifact": {
     "file": "landmarks/leifeng-pagoda.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xihu/landmarks/leifeng-pagoda.glb",
-    "sha256": "500feeb49a9c14faef0d8d41d16373de2a2bef7f0841ddd0af8d673b7ea842f3",
-    "bytes": 757252,
-    "vertices": 17226,
-    "triangles": 15975,
-    "primitives": 11,
+    "sha256": "c11eafe676b7cd59e47529b80ddc0a7b86125843854935c78af1be12e9ca597e",
+    "bytes": 5582396,
+    "vertices": 138159,
+    "triangles": 96024,
+    "primitives": 6,
     "materialSlots": [
-      "mat_facade_office_stone",
+      "mat_stone_travertine_warm",
       "mat_concrete_architectural",
-      "mat_granite_paving_plaza",
-      "mat_facade_brick_academic",
       "mat_glass_clear_structural",
       "mat_metal_champagne_bronze",
-      "mat_steel_structural_dark",
-      "mat_wood_timber_traditional",
-      "foliage_camphor_canopy",
-      "mat_led_accent_secondary",
-      "palace_luminaire_warm"
+      "mat_metal_champagne_bronze",
+      "mat_metal_champagne_bronze"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
+    "generator": "pipeline/refine_xihu_leifeng_2027.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",

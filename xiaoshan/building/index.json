@@ -4,7 +4,7 @@
   "adcode": "330109",
   "name": "杭州市萧山区（钱江世纪城 · 萧山国际机场 · 亚运村 · 湘湖 · 全域）",
   "nameEn": "Xiaoshan District, Hangzhou (Century City · Xiaoshan Int'l Airport · Asian Games Village · Xianghu)",
-  "updatedAt": "2027-01-01T02:38:23Z",
+  "updatedAt": "2027-01-01T08:07:57Z",
   "summary": {
     "heroLandmarksCount": 16,
     "registeredLandmarksCount": 1242,
@@ -98,8 +98,8 @@
       "lat": 30.18626,
       "heightM": 21.1,
       "triangles": 16208,
-      "bytes": 1243372,
-      "sha256": "f76504193e36b433f3c07866296a56ed5abe923b74c8cef3bcc22152bc2dcdf4",
+      "bytes": 1244024,
+      "sha256": "68a0f41b0cb05a37347d3b1b46c53109fd255bf7696019b1b8f2b00a73908468",
       "nightModes": [
         "daily"
       ],
@@ -184,8 +184,8 @@
       "lat": 30.14445,
       "heightM": 14.01,
       "triangles": 12308,
-      "bytes": 944240,
-      "sha256": "263ab5f0175dd2684d055a6b01c7e5a37fd1a89b86efc4b9e32f6a5c0427c8a3",
+      "bytes": 944396,
+      "sha256": "f526a4572ec4945faefa0dd949cc45af02109df6c1ea67245839f9165b9d6882",
       "nightModes": [
         "daily"
       ],
@@ -431,8 +431,8 @@
       "lat": 30.221479,
       "heightM": 28.7,
       "triangles": 24627,
-      "bytes": 1882260,
-      "sha256": "7e14d4c1ed8e92371778a579c4688693dbeb0c7b9859b475fdcb792c2fa1b41d",
+      "bytes": 1882920,
+      "sha256": "85b17047677b1739c027ecb132b88a4e5b18ddf4cf910147eef51190b057042f",
       "nightModes": [
         "daily"
       ],
@@ -497,8 +497,8 @@
       "lat": 30.18675,
       "heightM": 27.85,
       "triangles": 12331,
-      "bytes": 944932,
-      "sha256": "de3933c15559051147a52ab2135a1cd6249949409dc475008faf4224ac334513",
+      "bytes": 945096,
+      "sha256": "ed6e4dbbbdf766ca41a142681aaa3daa157657bdde6770a1ca5caee4ac61942d",
       "nightModes": [
         "daily"
       ],
@@ -517,8 +517,8 @@
       "lat": 30.143511,
       "heightM": 8.9,
       "triangles": 1754,
-      "bytes": 138068,
-      "sha256": "5bb9b6ae3cd9555cb656a87cbef9b67e00d57b0f1a7cf31334aac654afe1e47e",
+      "bytes": 138720,
+      "sha256": "b5ccc1ba23a6646139a9ad03ffb37baa85319a8b989f28af4b877d4548a0f3bd",
       "nightModes": [
         "daily"
       ],
@@ -583,8 +583,8 @@
       "lat": 30.19062,
       "heightM": 28.02,
       "triangles": 21588,
-      "bytes": 1713760,
-      "sha256": "25687b54e901f6ca61a963d6b53d7896e7ba33a60c38e7b2392dd91d2279ccf8",
+      "bytes": 1713928,
+      "sha256": "ee107976d74bfe93fdda668edd7476d4081c2c60ad72bb7a21b9635fb125ddfc",
       "nightModes": [
         "daily"
       ],

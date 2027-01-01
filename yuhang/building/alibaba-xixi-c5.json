@@ -1,0 +1,210 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330110-alibaba-xixi-c5",
+  "slug": "alibaba-xixi-c5",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
+  "regionId": "asia/china/zhejiang/hangzhou/yuhang",
+  "adcode": "330110",
+  "name": "阿里巴巴西溪园区 C5 办公楼",
+  "nameEn": "Alibaba Xixi Campus C5 Office",
+  "category": "office",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.0161196280894,
+    "lat": 30.284868517337348,
+    "baseAltM": 5.113,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      "relation/18754983"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "阿里巴巴西溪园区 C5 办公楼",
+    "architect": "株式会社日本设计（Nihon Sekkei）",
+    "architecturalHeightM": 80.0,
+    "structuralHeightM": 78.6,
+    "floors": 15,
+    "heightEvidence": {
+      "url": "https://www.nihonsekkei.co.jp/wp-content/uploads/2026/02/GLOBAL-PROJECT-REPORT2026_JPN-CHS.pdf",
+      "pages": "49–50 (printed)",
+      "projectMaximumHeightM": 80,
+      "projectFloorCount": 15,
+      "scope": "Architect project envelope; independent floor/roof elevations have not been surveyed."
+    },
+    "structuralSystem": "围绕中央园林的独立矩形框架办公楼，银白竖梃与深色玻璃幕墙，中心采光中庭和公共环廊。",
+    "keyFeaturesVerified": [
+      "2025-11-01斜视相机图中可逐栋辨认C1–C6六栋矩形围合关系及银白竖梃/深玻璃外壳。",
+      "使用本栋真实OSM关系外轮廓与中庭孔洞，未把一个园区拆成虚构楼栋。",
+      "屋顶长条光伏、维护框架、设备区域和前方低层环廊为真实可见特征。",
+      "建筑坐标和主轴来自独立源轮廓，几何自身按ENU烘焙，不再额外旋转。"
+    ],
+    "modelAssumptions": [
+      "80m、15F为建筑设计方发布的总部项目统一上限口径；各独立楼的实测屋面标高仍待逐栋工程资料核实，不用该值证明所有楼层净高。",
+      "幕墙开间、0.45m玻璃退进、层间梁与机房尺寸按可见构件比例近似；未测量的机电系统与室内办公空间不建模。",
+      "地面入口与下部立面部分受公共平台、植被遮挡，当前模型保留简洁源体量，不能宣称首层施工详图已逐件复原。",
+      "2024-09-27的摄影仅作历史交叉参考，不计入近期照片。现阶段明确为procedural工作模型，待逐栋高度和完整首层复核后才赋近期LoD3验收配额。"
+    ],
+    "nightLighting": {
+      "signature": "近期照片为日景，夜间真实灯位未核实；未增设灯光秀或夸张光冠。",
+      "supportedModes": [
+        "daily"
+      ]
+    },
+    "referenceSources": [
+      "https://www.nihonsekkei.co.jp/wp-content/uploads/2026/02/GLOBAL-PROJECT-REPORT2026_JPN-CHS.pdf",
+      "https://www.gooood.cn/landscape-design-of-alibaba-xixi-campus-park-c-by-aspect-studios.htm",
+      "https://www.openstreetmap.org/relation/18754983"
+    ],
+    "sourceGeometry": {
+      "type": "Feature",
+      "id": "building:relation/18754983",
+      "properties": {
+        "kind": "building",
+        "osm_type": "relation",
+        "osm_id": 18754983,
+        "building": "yes",
+        "layer": "2",
+        "name": "C5",
+        "centroidLon": 120.01612545,
+        "centroidLat": 30.284875575,
+        "sourceDistricts": [
+          "yuhang"
+        ],
+        "sourcePolygonPart": 0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.0154883,
+              30.2850771
+            ],
+            [
+              120.0157312,
+              30.2843986
+            ],
+            [
+              120.0167627,
+              30.284674
+            ],
+            [
+              120.0165196,
+              30.2853526
+            ],
+            [
+              120.0154883,
+              30.2850771
+            ]
+          ],
+          [
+            [
+              120.0157567,
+              30.2848894
+            ],
+            [
+              120.016494,
+              30.2850905
+            ],
+            [
+              120.0165521,
+              30.2849316
+            ],
+            [
+              120.0158148,
+              30.2847305
+            ],
+            [
+              120.0157567,
+              30.2848894
+            ]
+          ]
+        ]
+      }
+    },
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": false,
+    "photoReviewedSha256": "2d06da937864ba4e4a3fbaf310a45cbba1e91ef86b88843823e6e7e803288f41",
+    "modelVisualReview": {
+      "reviewDate": "2027-01-01",
+      "reviewedModelSha256": "2d06da937864ba4e4a3fbaf310a45cbba1e91ef86b88843823e6e7e803288f41",
+      "method": "Headless native GLTFLoader review: C1 facade close-up and all six offices at their source positions in a high oblique roof view. Both checked visually; no console errors after test-page favicon fix.",
+      "scope": "Geometric work model and material review; independent height and obscured ground-interface certification remain pending."
+    },
+    "photoReferences": [
+      {
+        "title": "Costfoto/NurPhoto #13110731 Alibaba Xixi Park in Hangzhou",
+        "descriptionUrl": "https://www.nurphoto.com/photo/13110731",
+        "imageUrl": "https://www.nurphoto.com/photo/13110731/picture/photo",
+        "captureDate": "2025-11-01",
+        "dateEvidence": "原始图库单张页面明确列 Date taken: 1 November 2025，并在照片说明写 on November 1, 2025；浏览器实际读取结果存 nurphoto-browser-metadata.txt。页面版权年份及 Related 图片列表日期不作为拍摄证据。",
+        "photographer": "Costfoto/NurPhoto (CFOTO)",
+        "observation": "斜视实拍可辨湖面、中央波浪屋面低层访客建筑，周边白色水平层板与深玻璃中层办公楼；背景过路后的矩形深玻璃楼群与西溪C区总体关系可见。",
+        "viewHeightEvidence": "真实高位/航拍外景，可见立面和地面景观；原图库未公布拍摄平台或相机AGL，不能证明≤100m。",
+        "sourceType": "camera-photo",
+        "viewType": "oblique-aerial",
+        "visualInspection": true,
+        "inspectedRepresentation": "Public 700×467 watermarked preview rendered in a headless browser, then screenshot of the photo element. Not a downloaded original image.",
+        "previewScreenshotSha256": "5bf880bdff263704c0bca1fb565896ed372eaa22a0595f6d9aecb3e244832bcd",
+        "license": "Rights managed; editorial use only, no commercial image license acquired. Public preview inspected solely for architectural facts; no image pixels may enter assets or distributed textures.",
+        "usage": "Factual architectural reference only; screenshot stays in ignored raw-sources."
+      },
+      {
+        "title": "Costfoto/NurPhoto #13110735 Alibaba Xixi Park in Hangzhou",
+        "descriptionUrl": "https://www.nurphoto.com/photo/13110735",
+        "imageUrl": "https://www.nurphoto.com/photo/13110735/picture/photo",
+        "captureDate": "2025-11-01",
+        "dateEvidence": "原始图库单张页面明确列 Date taken: 1 November 2025，并在照片说明写 on November 1, 2025；浏览器实际读取结果存 nurphoto-browser-metadata.txt。页面版权年份及 Related 图片列表日期不作为拍摄证据。",
+        "photographer": "Costfoto/NurPhoto (CFOTO)",
+        "observation": "清晰斜视C区六栋矩形深玻璃办公楼围合中央庭院，三维竖向银白窗梃、楼顶长条光伏/设备区、基座与前景白色环廊、侧面红色跑道可辨；中央弯月形景观水体可见。",
+        "viewHeightEvidence": "真实高位/航拍外景，可见立面和地面景观；原图库未公布拍摄平台或相机AGL，不能证明≤100m。",
+        "sourceType": "camera-photo",
+        "viewType": "oblique-aerial",
+        "visualInspection": true,
+        "inspectedRepresentation": "Public 700×467 watermarked preview rendered in a headless browser, then screenshot of the photo element. Not a downloaded original image.",
+        "previewScreenshotSha256": "d05696cf735b7e49ed31b11d5f8d5d732f7dc6f57b66fca84c04e496f56d815a",
+        "license": "Rights managed; editorial use only, no commercial image license acquired. Public preview inspected solely for architectural facts; no image pixels may enter assets or distributed textures.",
+        "usage": "Factual architectural reference only; screenshot stays in ignored raw-sources."
+      }
+    ],
+    "historicalPhotoReferences": [
+      {
+        "descriptionUrl": "https://www.gooood.cn/landscape-design-of-alibaba-xixi-campus-park-c-by-aspect-studios.htm",
+        "captureDate": "2024-09-27",
+        "dateEvidence": "原始JPEG EXIF DateTimeOriginal为2024:09:27；2025-07-16为Photoshop修改日，2025-08-13为发布日，均不能代替拍摄日。",
+        "observation": "清楚展示C区三维幕墙、光伏与屋面、中庭和公共环廊，用于历史结构交叉核对。",
+        "sourceType": "camera-photo",
+        "viewType": "oblique-aerial",
+        "viewHeightEvidence": "Hasselblad L2D-20c EXIF；GPS海拔非AGL，不能以此宣称低于100m无人机。"
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/alibaba-xixi-c5.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/yuhang/landmarks/alibaba-xixi-c5.glb",
+    "sha256": "2d06da937864ba4e4a3fbaf310a45cbba1e91ef86b88843823e6e7e803288f41",
+    "bytes": 6461092,
+    "vertices": 169806,
+    "triangles": 84854,
+    "primitives": 6,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/refine_yuhang_alibaba_2027.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2027-01-01T00:00:00Z"
+  }
+}

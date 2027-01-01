@@ -1,0 +1,267 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330110-cangqian-wanda-plaza",
+  "slug": "cangqian-wanda-plaza",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
+  "regionId": "asia/china/zhejiang/hangzhou/yuhang",
+  "adcode": "330110",
+  "name": "杭州仓前万达广场（原奥克斯广场）",
+  "nameEn": "Cangqian Wanda Plaza (formerly AUX Plaza)",
+  "category": "commercial",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 119.9934247550284,
+    "lat": 30.283644777989814,
+    "baseAltM": 5.37,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      1451294421,
+      643268748
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "杭州仓前万达广场（原奥克斯广场）",
+    "officialNameEn": "Cangqian Wanda Plaza (formerly AUX Plaza)",
+    "architect": "未可靠核实，不归给EFC的Foster+Partners",
+    "architecturalHeightM": 25.14,
+    "structuralHeightM": 24.5,
+    "floors": 5,
+    "floorCountNote": "塔楼OSM的50层标签与多个工程/运营来源59层冲突，采用59层；商业裙房地上5层，地下不外露。",
+    "structuralSystem": "两个真实相连商业足迹；高层塔身从所有商场楼层中挖去，不与塔楼相互穿模。",
+    "keyFeaturesVerified": [
+      "当前外景确有商场裙房、白色Y形支撑、三角网架长雨篷；具体位置与完整屋面仍待近照。",
+      "商业父足迹与独立塔楼的垂直所有权分开，未把住宅楼纳入万达模型。"
+    ],
+    "nightLighting": {
+      "mode": "daily",
+      "notes": "本轮无合格近期夜景证据；不模拟历史AUX“X”灯光秀，所有材质显式emissiveFactor=0，避免共享writer默认使整面发白。"
+    },
+    "referenceSources": [
+      {
+        "url": "https://m.linkshop.com/article/news/493807",
+        "claim": "2022年确认万达接管杭州奥克斯广场；此处与文一西路1888号原余杭万达是不同项目。"
+      },
+      {
+        "url": "https://m.fangkecn.com/news/show12524.html",
+        "claim": "杭州奥克斯广场于2022年12月更名杭州仓前万达广场；仓前商业建筑面积约6.29万平方米。"
+      },
+      {
+        "url": "https://www.guandian.cn/article/20260112/536836.html",
+        "claim": "2026-01-12奥克斯中心成交报道明确总59层；营销表述280米，不能覆盖施工建筑高度口径。"
+      },
+      {
+        "url": "https://ccsic.cscec.com/zjgg/hxgg31/qywh31/qykw31/201609/P020180105515081980457.pdf",
+        "claim": "中建钢构《视觉/SIGHT》2016项目记录余杭奥克斯建筑高度273.8米，超高层塔楼及商业裙房；历史工程尺寸资料，不作近期照片。"
+      },
+      {
+        "url": "https://www.vjshi.com/watch/37608983.html",
+        "claim": "素材页作者记273.9米、59层，与273.8m工程记录近似；创作时间2025并非原始影像拍摄日期，日期待核实，不作为近期照片证据。"
+      },
+      {
+        "url": "https://www.ihg.com.cn/crowneplaza/hotels/cn/zh/hangzhou/hghct/hoteldetail",
+        "claim": "IHG官方确认奥克斯时代未来之城5号楼、创景路与余杭塘路交会；邻仓前万达及EFC。"
+      }
+    ],
+    "photoReferences": [
+      {
+        "title": "File:Exit B3 of Chuangjing Rd. Station of Hangzhou Metro 20250125.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Exit_B3_of_Chuangjing_Rd._Station_of_Hangzhou_Metro_20250125.jpg",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Exit_B3_of_Chuangjing_Rd._Station_of_Hangzhou_Metro_20250125.jpg/1280px-Exit_B3_of_Chuangjing_Rd._Station_of_Hangzhou_Metro_20250125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "captureDate": "2025-01-25",
+        "dateEvidence": "Commons作者记录及EXIF DateTimeOriginal=2025-01-25 09:30:44，照片内站口LED屏同为2025-01-25，不采用上传日期。",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "visualInspectionDate": "2027-01-01",
+        "viewHeightEvidence": "站前步行地面外景；相机高度未公布，不能认证具体AGL。",
+        "observation": "创景路站B3口后可见仓前万达的现名标识、深蓝玻璃上层及浅色实际窗梃，确认购物中心身份及玻璃幕墙；不能认证全部屋面及另一侧雨篷点位。",
+        "author": "<a href=\"//commons.wikimedia.org/wiki/User:4084470_0.smil\" title=\"User:4084470 0.smil\">4084470 0.smil</a>",
+        "license": "CC-BY-4.0",
+        "imageSha256": "17608a9fdfa022bafaba73936e765d1a9f4f78605f438d0e1801de20a270a765",
+        "usage": "原照片仅用于建筑事实观察，不嵌入或随模型发布。"
+      }
+    ],
+    "unresolvedPhotoReferences": [
+      {
+        "reviewDate": "2027-01-01",
+        "descriptionUrl": "https://www.vjshi.com/watch/37608983.html",
+        "imageUrl": "https://pic.vjshi.com/2025-06-17/117bad5d1e4a4865aeb55c865ce56210/online/be05d31de36a47e7a3a7f8b769f17960.jpg?x-oss-process=style/w1440_h2880",
+        "title": "杭州未来科技城 万达广场 航拍 朱克翻滚",
+        "author": "此生必下一次小白的视频（光厂作者账号）",
+        "sourceType": "camera-photo",
+        "viewType": "drone",
+        "dateEvidence": "素材只声明创作时间2025、原创拍摄，未明确原始影像拍摄日/年；上传时间也不能替代拍摄时间，日期未核实，不用于近期认证。",
+        "dateEvidenceLimitations": "只能作真实外景形态参考；近期模型认证须另用明确拍摄日/年的记者照片或EXIF。",
+        "viewHeightEvidence": "标题注明航拍，标签为御4PRO；静态拼图有近楼飞行及高位斜视视角。相机离地高度未知，不能认证≤100m。",
+        "observation": "已于2027-01-01实际目视网页中四帧真实外景预览。左上显示奥克斯圆角高层顶部AUX白色字样、深青蓝玻璃和密竖梃及横向层间线；右上是贴近玻璃高塔的翻转机位；左下显示商场裙房前绿地、广场边多处白色树形/Y形入口支撑及雨篷；右下可见独立高楼围合广场、道路路口和近景三角格金属长条雨篷。看不到整座塔楼全高与全部商场屋顶，不能据此确认其隐蔽部分。",
+        "reviewedPreviewSha256": "e4b64636fe3d7dc518992ab1a72cb5dbecc4b38fb43e2fabb2fe3eb709ef755e",
+        "previewNaturalSize": [
+          1440,
+          810
+        ],
+        "reviewedScreenshotSize": [
+          752,
+          423
+        ],
+        "usage": "仅作真实建筑事实观察，版权归原作者；照片/预览像素不随资产分发，不进入GLB/材质。",
+        "creationYear": 2025,
+        "recentCaptureDateSupported": false,
+        "visualInspectionDate": "2027-01-01",
+        "imageSha256": "e4b64636fe3d7dc518992ab1a72cb5dbecc4b38fb43e2fabb2fe3eb709ef755e"
+      }
+    ],
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": false,
+    "photoReviewedSha256": "7fed2a3e8d891802332430305044318dfe6c818e6e5b22d91bcb2b196c548712",
+    "reviewStatus": "partial-exterior-photo-informed-procedural",
+    "modelAssumptions": [
+      "光厂2025为创作年而非实拍年，仅作日期待核实的形态参考；近期认证只采用明确2025春的记者实拍或2025-01-25 Commons EXIF。",
+      "所有源环来自2026-12-01杭州OSM公开源，坐标直接保留；塔楼在矩形包络内以7.5m圆角拟合实际可见曲面，未移动中心或改变朝向。",
+      "基础5.37m来自共享Terrarium推算裸地，垂直基准未核实，非测量高程；基础裙脚到局部-3m。",
+      "273.8m采用工程记录；商业五层总高和立面分格为照片比例/用途估计；层高、窗框截面和墙体厚度没有现场测量。",
+      "塔楼仅表达可见的保守平冠与浅屋面封口，不虚构屋顶HVAC、尖塔或缺乏证据的签名结构。",
+      "照片像素、商标图片、视频和音乐不进入任何GLB或贴图；AUX仅按可见事实用原创简单三维金属笔画表达。",
+      "商场Y形支撑的精确定位、首层入口与屋面设备缺乏全景，当前只是部分相机事实辅助的程序化工作版本。",
+      "商场不能计入近期实拍精修分子；待完整外景及屋面复审后再升级。"
+    ],
+    "outstandingResearch": [
+      "商场南/西正门、两处白色Y形雨篷的准确点位与尺寸。",
+      "完整屋面、与住宅/塔楼的裙房接缝实拍；各段准确层高。"
+    ],
+    "heightEvidence": [
+      {
+        "url": "https://m.linkshop.com/article/news/493807",
+        "claim": "2022年确认万达接管杭州奥克斯广场；此处与文一西路1888号原余杭万达是不同项目。"
+      },
+      {
+        "url": "https://m.fangkecn.com/news/show12524.html",
+        "claim": "杭州奥克斯广场于2022年12月更名杭州仓前万达广场；仓前商业建筑面积约6.29万平方米。"
+      }
+    ],
+    "footprintEvidence": {
+      "source": "OpenStreetMap contributors via Geofabrik Zhejiang, 2026-12-01",
+      "license": "ODbL-1.0",
+      "sourceIds": [
+        "way/1451294421",
+        "way/643268748"
+      ],
+      "ringsWgs84": {
+        "1451294421": [
+          [
+            119.992893,
+            30.2836811
+          ],
+          [
+            119.9929632,
+            30.2834008
+          ],
+          [
+            119.993133,
+            30.2828265
+          ],
+          [
+            119.9939807,
+            30.2830054
+          ],
+          [
+            119.9939514,
+            30.2831068
+          ],
+          [
+            119.9940897,
+            30.2831345
+          ],
+          [
+            119.9939663,
+            30.2835699
+          ],
+          [
+            119.9938912,
+            30.2835583
+          ],
+          [
+            119.9938109,
+            30.2838506
+          ],
+          [
+            119.9937601,
+            30.2838406
+          ]
+        ],
+        "643268748": [
+          [
+            119.9927518,
+            30.2841498
+          ],
+          [
+            119.992893,
+            30.2836811
+          ],
+          [
+            119.9937601,
+            30.2838406
+          ],
+          [
+            119.9938109,
+            30.2838506
+          ],
+          [
+            119.9938414,
+            30.2838566
+          ],
+          [
+            119.9937111,
+            30.2843532
+          ],
+          [
+            119.9935829,
+            30.2848192
+          ],
+          [
+            119.9934941,
+            30.2848117
+          ],
+          [
+            119.9935289,
+            30.2846761
+          ],
+          [
+            119.9934354,
+            30.2846537
+          ],
+          [
+            119.993526,
+            30.2843323
+          ]
+        ]
+      }
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/cangqian-wanda-plaza.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/yuhang/landmarks/cangqian-wanda-plaza.glb",
+    "sha256": "7fed2a3e8d891802332430305044318dfe6c818e6e5b22d91bcb2b196c548712",
+    "bytes": 3621640,
+    "vertices": 95068,
+    "triangles": 47482,
+    "primitives": 6,
+    "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_stone_travertine_warm",
+      "mat_metal_champagne_bronze",
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/refine_yuhang_wanda_2027.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2027-01-01"
+  }
+}

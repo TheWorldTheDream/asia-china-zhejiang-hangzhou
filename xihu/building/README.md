@@ -5,7 +5,7 @@
 ## 文件清单
 
 - [`index.json`](./index.json) — 本行政区已 3D 化建筑总索引
-- [`leifeng-pagoda.json`](./leifeng-pagoda.json) — **雷峰塔“雷峰夕照”**（71.7m · 15,975 tris · `legacy-unverified` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`leifeng-pagoda.json`](./leifeng-pagoda.json) — **雷峰塔“雷峰夕照”**（71.679m · 96,024 tris · `legacy-unverified` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`baochu-pagoda.json`](./baochu-pagoda.json) — **保俶塔“宝石流霞”**（45.3m · 10,044 tris · `legacy-unverified` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`broken-bridge-baidi.json`](./broken-bridge-baidi.json) — **断桥残雪与白堤御碑亭**（11.5m · 13,444 tris · `legacy-unverified` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`three-pools-mirroring-moon.json`](./three-pools-mirroring-moon.json) — **三潭印月（小瀛洲水院与三座石塔）**（14.0m · 16,819 tris · `legacy-unverified` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）

@@ -17,18 +17,18 @@
       "replacesOsmIds": [
         "229726934"
       ],
-      "heightM": 71.7,
-      "description": "夕照山巅 71.7m 五层八面宋式铜瓦飞檐宝塔，底部设玻璃与花岗岩遗址保护罩大厅（内置千年残塔砖芯）、汉白玉须弥座、鎏金九重相轮天宫塔刹与暮色暖金泛光。",
-      "descriptionEn": "71.7m 5-tier Song-dynasty octagonal bronze flying-eave pagoda atop Sunset Hill with glazed archaeological ruin museum podium, golden 9-ring Buddhist spire & warm evening floodlights.",
+      "heightM": 71.679,
+      "description": "根据实拍核对的五层八面铜塔，分列八角遗址保护台基、回廊栏杆、重檐及塔刹；未实测细部在档案中说明。",
+      "descriptionEn": "Five-storey octagonal copper-clad pagoda, with an octagonal protective podium, open galleries, double eaves and finial; measured and inferred details are distinguished in the dossier.",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/build_xihu_landmarks.py (LoD3 Bespoke Hero)",
+      "generator": "pipeline/refine_xihu_leifeng_2027.py",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
-        "vertices": 17226,
-        "triangles": 15975,
-        "primitives": 11,
-        "textures": 18,
-        "bytes": 757252
+        "vertices": 138159,
+        "triangles": 96024,
+        "primitives": 6,
+        "textures": 13,
+        "bytes": 5582396
       },
       "audit": {
         "officialName": "雷峰塔“雷峰夕照”",
@@ -55,7 +55,8 @@
           "OpenStreetMap & Copernicus DEM Verified Coordinates (120.144980E, 30.233876N)",
           "清华大学建筑学院郭黛姮团队（宋代营造法式铜塔与遗址保护罩原型考证）"
         ]
-      }
+      },
+      "floors": 5
     },
     {
       "id": "baochu-pagoda",

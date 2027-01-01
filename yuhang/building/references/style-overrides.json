@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "theworld.building-style-overrides/v1",
+  "regionId": "asia/china/zhejiang/hangzhou/yuhang",
+  "overrides": {
+    "1451294419": {
+      "osmId": "1451294419",
+      "name": "奥克斯杭州未来中心独立塔楼",
+      "heightM": 273.8,
+      "heightSource": "CSCEC steel structure project record; architectural height",
+      "reference": "https://ccsic.cscec.com/zjgg/hxgg31/qywh31/qykw31/201609/P020180105515081980457.pdf",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Correct the source 50-floor estimate using the independently cited 273.8m engineering height; preserve the same silhouette height across low/mid/high LOD. This is not a height assertion for any neighbouring tower."
+    },
+    "641923497": {
+      "osmId": "641923497",
+      "name": "欧美金融城 · 英国中心西座 T6",
+      "heightM": 220.0,
+      "heightSource": "Architectural project record",
+      "reference": "https://www.archina.com/index.php?a=show&g=works&id=12712&m=index",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "认证文件载明 West Tower T6，故保留旧西座入口。OSM 西座 232 米、47 层和北面 T6 名称与设计资料不符。"
+    },
+    "641923475": {
+      "osmId": "641923475",
+      "name": "欧美金融城 · 英国中心东座 T2",
+      "heightM": 220.0,
+      "heightSource": "Architectural project record",
+      "reference": "https://www.archina.com/index.php?a=show&g=works&id=12712&m=index",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "设计方将东侧 2 号楼与西侧 6 号楼列为同组。标准层按设计方对外尺寸复位，略大于 OSM 外接矩形。"
+    },
+    "641923474": {
+      "osmId": "641923474",
+      "name": "欧美金融城 · 美国中心 T4",
+      "heightM": 182.0,
+      "heightSource": "Architectural project record",
+      "reference": "https://mza-us.com/work/hangzhou-efc/",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "该南北向体块在 OSM 中名为 T6。按分栋图修正，采用 MZA 的 182 米和 42 层，报道常用 180 米。"
+    },
+    "641923473": {
+      "osmId": "641923473",
+      "name": "欧美金融城 · 美国中心 T5",
+      "heightM": 108.0,
+      "heightSource": "Architectural project record",
+      "reference": "https://kknews.cc/zh-hk/design/jpk8ozl.html",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "采用项目资料的 108 米，25 层按窗带和标准层高估计。近期视图仅见冠部局部，其他细部参考设计方历史照片。"
+    },
+    "1527147976": {
+      "osmId": "1527147976",
+      "name": "澳洲中心北楼",
+      "reference": "https://www.sidd.com.cn/kongjianyanjie/518.html",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "建筑分栋图及项目实景辅助选材，保留原轮廓和推算高度，不计近期实拍精模。"
+    },
+    "641923476": {
+      "osmId": "641923476",
+      "name": "EFC T3",
+      "reference": "https://www.sidd.com.cn/kongjianyanjie/518.html",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "建筑分栋图及项目实景辅助选材，保留原轮廓和推算高度，不计近期实拍精模。"
+    },
+    "641923484": {
+      "osmId": "641923484",
+      "name": "EFC T1",
+      "reference": "https://www.sidd.com.cn/kongjianyanjie/518.html",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "建筑分栋图及项目实景辅助选材，保留原轮廓和推算高度，不计近期实拍精模。"
+    }
+  }
+}

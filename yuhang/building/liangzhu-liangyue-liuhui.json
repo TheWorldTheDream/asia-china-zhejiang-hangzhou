@@ -1,0 +1,120 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330110-liangzhu-liangyue-liuhui",
+  "slug": "liangzhu-liangyue-liuhui",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
+  "regionId": "asia/china/zhejiang/hangzhou/yuhang",
+  "adcode": "330110",
+  "name": "良渚古城《良月流晖》主题雕塑（定位待复核）",
+  "nameEn": "Liangyue Liuhui Sculpture at Liangzhu Ruins",
+  "category": "sculpture",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 119.98265,
+    "lat": 30.38249,
+    "baseAltM": 6.22,
+    "yawDeg": 0,
+    "replacesOsmIds": [],
+    "placementStatus": "provisional-source-identity-match"
+  },
+  "countsTowardBuildingCoverage": false,
+  "architecturalAudit": {
+    "officialName": "良渚古城《良月流晖》主题雕塑（定位待复核）",
+    "architecturalHeightM": 20,
+    "heightStatus": "published-20m-total-height",
+    "floors": 0,
+    "structuralSystem": "现存《良月流晖》20m主题雕塑；玉琮柱、半月玉器、陶器圆盘和空隙火焰构架。",
+    "keyFeaturesVerified": [
+      "2026-10-19真实外景可辨中央高雕塑的浅色下段、半月形玉器、深铜色圆盘和向上空隙火焰。"
+    ],
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": false,
+    "photoReferences": [
+      {
+        "id": "liangzhu-entrance-xinhua-20261019",
+        "title": "良渚古城遗址公园访客中心入口广场外景",
+        "descriptionUrl": "https://app.xinhuanet.com/news/article.html?articleId=2026102087e2072bbaef44f9a35f87bfc0cda13d",
+        "originalImageUrl": "https://zj.news.cn/20261020/87e2072bbaef44f9a35f87bfc0cda13d/2026102087e2072bbaef44f9a35f87bfc0cda13d_20261020ad41a4e5260c49a9a2d86c50464a6a69.jpg",
+        "imageUrl": "https://cbgccdn.thecover.cn/@/catchimages/20261019/1792413790515091910.jpg-cgwapimg.jpg",
+        "mirrorDescriptionUrl": "https://cbgc.scol.com.cn/news/8072473",
+        "localFile": "xinhua-20261019-park-cbgc.jpg",
+        "captureDate": "2026-10-19",
+        "dateEvidence": "新华社2026-10-20良渚遗址发现90周年摄影报道，首图图注明确10月19日拍摄；同图在四川日报川观新闻2026-10-19晚报转载，亦注明当天拍摄及徐昱署名。不是据上传日期倒推。",
+        "artist": "新华社记者徐昱",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "行人视角的广场近地照片；未公布相机离地高度，不能认定无人机。",
+        "observation": "图片正面可辨访客中心入口两侧低矮黄土色围护、棕灰小坡瓦屋面、深色落地入口及连续竖向门框。中央现存高雕塑位于圆形花坛，前方为石铺广场；左侧入口通廊敞开。只见前立面，背侧和精确尺寸未测。",
+        "placementNote": "首图说明为公园，图片访客中心标识清楚；具体南访客入口地理位置须和OSM足迹及官方导览进一步交叉核对。",
+        "rights": "新华社及原权利人保留；仅事实研究，不随资产分发，不作纹理。",
+        "limits": [
+          "原站zj.news.cn图片请求返回504，实际目视的是四川日报新闻页面转载的同署名首图。",
+          "可支持入口现存外观，不支持远处莫角山台地或反山保护棚的整体几何。"
+        ],
+        "imageSha256": "4b1ed41ba94853a46311feb8316a67869a46edaa299855b717cfda76ccf6aff5",
+        "photoReviewDate": "2027-01-01"
+      }
+    ],
+    "sourceFootprints": null,
+    "sourceFootprintMatchStatus": "provisional",
+    "assumptions": [
+      "雕塑高度20m来自官方介绍；横向尺寸和背侧深度按2026前视照片近似，火焰分枝非逐构件测量。",
+      "雕塑暂以南入口足迹邻域为提议位置；须有地理证据后确认最终坐标，不按半径删除背景。",
+      "非建筑雕塑不计入建筑精修率。"
+    ],
+    "nightLighting": {
+      "status": "pending-current-night-camera-evidence",
+      "signature": "未添加未经核实的灯带或自发光墙。"
+    },
+    "referenceSources": [
+      "https://app.xinhuanet.com/news/article.html?articleId=2026102087e2072bbaef44f9a35f87bfc0cda13d",
+      "https://www.guoturen.com/guihua-329.html",
+      "https://www.lzsite.cn/wap/details.aspx?id=3250"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/liangzhu-liangyue-liuhui.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/yuhang/landmarks/liangzhu-liangyue-liuhui.glb",
+    "sha256": "0d9253529d753df525c490d24c47720595fe292484f3cb454c1c709f1e6057cc",
+    "vertices": 28972,
+    "triangles": 14486,
+    "primitives": 2,
+    "textures": 6,
+    "bytes": 1104448,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_metal_champagne_bronze"
+    ]
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/refine_yuhang_liangzhu_2027.py",
+    "source": "OpenStreetMap contributors via Geofabrik Zhejiang; public camera photographs used as factual references only",
+    "sourceTimestamp": "2026-12-31T21:24:20Z",
+    "sourcePbfSha256": "e92ababfd84cdf09911cd15ff931e6f47414ab2d9544db7f0954212e99abb227",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+    "sourceLicense": "ODbL-1.0"
+  },
+  "registrationProposal": {
+    "id": "liangzhu-liangyue-liuhui",
+    "file": "landmarks/liangzhu-liangyue-liuhui.glb",
+    "name": "良渚古城《良月流晖》主题雕塑（定位待复核）",
+    "nameEn": "Liangyue Liuhui Sculpture at Liangzhu Ruins",
+    "category": "sculpture",
+    "lon": 119.98265,
+    "lat": 30.38249,
+    "baseAltM": 6.22,
+    "heightM": 20,
+    "yawDeg": 0,
+    "scale": 1,
+    "replacesOsmIds": [],
+    "countsTowardBuildingCoverage": false,
+    "qualityTier": "procedural-footprint",
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/refine_yuhang_liangzhu_2027.py",
+    "license": "TheWorld-Reciprocal-1.0",
+    "placementStatus": "provisional-source-identity-match",
+    "activationStatus": "disabled-pending-placement-identity"
+  }
+}

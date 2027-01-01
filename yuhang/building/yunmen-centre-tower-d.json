@@ -1,0 +1,275 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330110-yunmen-centre-tower-d",
+  "slug": "yunmen-centre-tower-d",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
+  "regionId": "asia/china/zhejiang/hangzhou/yuhang",
+  "adcode": "330110",
+  "name": "云门中心 D 塔",
+  "nameEn": "Yunmen Centre D",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 119.984173335,
+    "lat": 30.298170205,
+    "baseAltM": 7.4,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0.25,
+    "replacesOsmIds": []
+  },
+  "architecturalAudit": {
+    "officialName": "云门中心 D 塔",
+    "officialNameEn": "Yunmen Centre D",
+    "floors": 49,
+    "architecturalHeightM": 213.0,
+    "structuralSystem": "裙楼水平叠板与主体幕墙分离。云门洞口形成连续曲面，侧塔的底层与平台分离。",
+    "keyFeaturesVerified": [
+      "东南侧 213 米塔，49 层。与东北侧 A 塔错开，侧翼外伸，中段明显收窄。",
+      "底层对接东侧商业平台，连续幕墙外设竖肋及设备层横带。"
+    ],
+    "modelAssumptions": [
+      "采用 2026 年施工照片，并参考 11 月披露的幕墙进度。塔冠为施工期表达，未展示吊机和临时安全网。",
+      "结构进深、竖框分缝、基座和塔冠构件截面为照片及总图推算。南广场仅绘制与主体相接的固定结构，未核实的绿化及店铺未补造。"
+    ],
+    "nightLighting": {
+      "signature": "按在建状态关闭塔身整面自发光，只保留已建站房及公共通道的局部照明。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://cdn.keyland.com.cn/news/75293.html",
+      "https://cdn.keyland.com.cn/news/73197.html",
+      "https://hznews.hangzhou.com.cn/chengshi/content/2026-11/20/content_9374216.htm",
+      "https://m.thepaper.cn/newsDetail_forward_33218716"
+    ],
+    "siteRegistration": {
+      "sourceType": "dimensioned-site-plan",
+      "sourcePartId": "YH-18-F09/D",
+      "sourceUrl": "https://cdn.keyland.com.cn/news/75293.html",
+      "osmLanduseParcel": "way/1070123397",
+      "sourceFootprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              119.984153601,
+              30.298395973
+            ],
+            [
+              119.984083839,
+              30.298391382
+            ],
+            [
+              119.984059837,
+              30.29839523
+            ],
+            [
+              119.983987824,
+              30.298453364
+            ],
+            [
+              119.983973165,
+              30.29845647
+            ],
+            [
+              119.983962963,
+              30.298452723
+            ],
+            [
+              119.983909377,
+              30.298402607
+            ],
+            [
+              119.983914062,
+              30.298387174
+            ],
+            [
+              119.983966459,
+              30.29835308
+            ],
+            [
+              119.983993445,
+              30.298324641
+            ],
+            [
+              119.984005103,
+              30.298293836
+            ],
+            [
+              119.98402843,
+              30.298026961
+            ],
+            [
+              119.984022148,
+              30.297995066
+            ],
+            [
+              119.983996291,
+              30.297962878
+            ],
+            [
+              119.983940033,
+              30.297911138
+            ],
+            [
+              119.983928014,
+              30.297888816
+            ],
+            [
+              119.983929452,
+              30.297872356
+            ],
+            [
+              119.983938624,
+              30.297861652
+            ],
+            [
+              119.983956521,
+              30.297859663
+            ],
+            [
+              119.984441644,
+              30.29789159
+            ],
+            [
+              119.984458991,
+              30.297895898
+            ],
+            [
+              119.984466197,
+              30.297907681
+            ],
+            [
+              119.984464759,
+              30.297924141
+            ],
+            [
+              119.984448997,
+              30.297944634
+            ],
+            [
+              119.984384389,
+              30.297988419
+            ],
+            [
+              119.984353234,
+              30.298016856
+            ],
+            [
+              119.984341479,
+              30.298047564
+            ],
+            [
+              119.984318153,
+              30.298314438
+            ],
+            [
+              119.984324324,
+              30.298346417
+            ],
+            [
+              119.984346058,
+              30.298378062
+            ],
+            [
+              119.984391929,
+              30.298418624
+            ],
+            [
+              119.984393878,
+              30.298434493
+            ],
+            [
+              119.984332195,
+              30.298477023
+            ],
+            [
+              119.984321458,
+              30.298479392
+            ],
+            [
+              119.984307507,
+              30.298474403
+            ],
+            [
+              119.984246422,
+              30.29840751
+            ],
+            [
+              119.984223363,
+              30.298400565
+            ],
+            [
+              119.984153601,
+              30.298395973
+            ]
+          ]
+        ]
+      },
+      "alignment": "按图上云门 180 × 60 米长宽定标，图纸比例约 5.34 像素/米。取云门北边及西站中轴配准，向东轴转角 4.34°。四塔只使用分栋轮廓，未挖去整宗地。",
+      "footprintAccuracy": "图纸量读与配准有米级误差，圆角及柱网非实测。"
+    },
+    "geographicAttribution": "© OpenStreetMap contributors, ODbL 1.0. https://www.openstreetmap.org/copyright",
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": true,
+    "photoReviewedSha256": "584071b908bc8c5e268d5a9e5f1e235f7ff8ff67ec6427dbfcf5107d027d9dbd",
+    "photoReferences": [
+      {
+        "sourceType": "camera-photo",
+        "viewType": "elevated",
+        "captureDate": "2026-03",
+        "dateEvidence": "杭州日报将标有四个塔号的照片明确标注为 2026 年 3 月实景图。",
+        "descriptionUrl": "https://apiv4.cst123.cn/cst/news/shareDetail?id=1218939312821764096",
+        "imageUrl": "https://img-hbcst.oss-cn-hangzhou.aliyuncs.com/hbcst/20260318/20260318150908396.jpg?x-oss-process=image/resize,w_640",
+        "imageSha256": "5e142b71cdda8fe3ff3e7208bb5effb751fa1e720195c55ab1c61152e98786d1",
+        "viewHeightEvidence": "正面可越过裙房看到各楼深度及塔冠，未披露机位高度。",
+        "observation": "最右侧 D 塔外侧宽，内侧收腰，下部与东裙房相接。"
+      },
+      {
+        "sourceType": "camera-photo",
+        "viewType": "elevated",
+        "captureDate": "2026-09-04",
+        "dateEvidence": "《都市快报》记者陈中秋组图，原始 JPEG 的 Canon EOS 5D Mark IV EXIF DateTimeOriginal 为 2026:09:04 15:01:07。未使用网页时间或后期修改时间。",
+        "descriptionUrl": "https://www.dskb.cn/articles/2026-11-08/FMAXTGog1Gr",
+        "imageUrl": "https://hbjt-kbw.oss-cn-hangzhou.aliyuncs.com/front-upload/image/jpeg/2d740c5a-d423-47d2-af32-1b85485d603a.jpg",
+        "imageSha256": "6897261251ba801aac8acfcbf8769db6dfeb856ead5e743e336a20d8df50d446",
+        "viewHeightEvidence": "记者说明从未来新湖中心高层俯拍，画面横跨住宅屋顶。相机离地高度未披露。",
+        "observation": "副塔角部细竖向分格和上部设备带可辨。"
+      }
+    ],
+    "heightSource": "https://hznews.hangzhou.com.cn/chengshi/content/2026-11/20/content_9374216.htm",
+    "heightStatus": "documented"
+  },
+  "modelArtifact": {
+    "file": "landmarks/yunmen-centre-tower-d.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/yuhang/landmarks/yunmen-centre-tower-d.glb",
+    "sha256": "584071b908bc8c5e268d5a9e5f1e235f7ff8ff67ec6427dbfcf5107d027d9dbd",
+    "bytes": 1005952,
+    "vertices": 25911,
+    "triangles": 27781,
+    "primitives": 7,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/refine_yuhang_corridor_2027.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2027-01-01T13:07:12Z"
+  }
+}

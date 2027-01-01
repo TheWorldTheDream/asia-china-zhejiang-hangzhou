@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "theworld.building-batch-provenance/v1",
+  "batchId": "cn-330110-osm-dsm-urban-buildings",
+  "tier": "LoD1+LoD2-Batch",
+  "regionId": "asia/china/zhejiang/hangzhou/yuhang",
+  "adcode": "330110",
+  "name": "杭州 · 余杭精修工作层 7,895 栋开源矢量三维化建筑群",
+  "nameEn": "Hangzhou Yuhang Landmark Work Layer 7,895 Open-Data 3D Buildings (LoD1 & LoD2)",
+  "bounds": [
+    119.6959767,
+    30.1957921,
+    120.1450447,
+    30.4974442
+  ],
+  "buildingCounts": {
+    "lod1Total": 7895,
+    "lod2WithLandmarkCutouts": 7861,
+    "landmarkCutoutsExcluded": 34,
+    "heightInferenceBreakdown": {
+      "osm": 523,
+      "dsm": 149,
+      "typology": 7218,
+      "reference": 5
+    },
+    "maxInferredHeightM": 320.0
+  },
+  "sourceLineage": [
+    {
+      "name": "OpenStreetMap contributors via Geofabrik Zhejiang",
+      "url": "https://download.geofabrik.de/asia/china/zhejiang/index.html",
+      "license": "ODbL-1.0",
+      "licenseUrl": "https://www.openstreetmap.org/copyright",
+      "notes": "© OpenStreetMap contributors. Geofabrik timestamp 2026-12-01T20:58:13Z. Full ten-extract union limited to the declared scene bounds; see metro/source-audit.json."
+    },
+    {
+      "name": "Mapzen Terrain Tiles on AWS Open Data (Terrarium z13)",
+      "url": "https://registry.opendata.aws/terrain-tiles/",
+      "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/{x}/{y}.png",
+      "license": "Public domain (USGS SRTM and GMTED2010, NOAA ETOPO1)",
+      "licenseUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "zoom": 13,
+      "tilePixelSpacingApproxM": 16.51,
+      "gridSize": [
+        1280,
+        960
+      ],
+      "gridSpacingApproxM": [
+        77.48,
+        84.3
+      ],
+      "verticalDatum": "Unverified for local tiles. No geoid or tide-datum transformation applied.",
+      "notes": "Global SRTM and GMTED2010 courtesy of USGS, ETOPO1 courtesy of NOAA. Source contributions vary by tile. Pixel spacing does not establish survey accuracy. Bilinear resampling at district cell centres and 3×3 outlier rejection. Input clipped to 0.4–950 m and rounded to 0.1 m. Ground estimated by smoothing, local low-percentile filtering, mapped water and bank constraints. Rendered terrain is an adaptive mesh. No surveyed building, bathymetry or tide heights inferred."
+    }
+  ],
+  "artifacts": {
+    "lod1": {
+      "file": "../metro/overlays/yuhang-low.glb",
+      "sha256": "b808441999f96fdc3622da00fff21f9ed939d29cbcda5e486aebfaf770e78338",
+      "bytes": 10016828,
+      "vertices": 236282,
+      "triangles": 127416,
+      "primitives": 16,
+      "materialSlots": [
+        "buildings_lod1_massing",
+        "landmark_proxy__hangzhou-west-station",
+        "landmark_proxy__hangzhou-west-station-approach",
+        "landmark_proxy__hangzhou-west-platforms",
+        "landmark_proxy__hangzhou-west-cloud-gate",
+        "landmark_proxy__yunmen-centre-tower-a",
+        "landmark_proxy__yunmen-centre-tower-b",
+        "landmark_proxy__yunmen-centre-tower-c",
+        "landmark_proxy__yunmen-centre-tower-d",
+        "landmark_proxy__yunmen-centre-terraces",
+        "landmark_proxy__efc-british-centre-source-tower",
+        "landmark_proxy__efc-uk-centre-t2",
+        "landmark_proxy__efc-australia-centre-t7",
+        "landmark_proxy__efc-us-centre-t4",
+        "landmark_proxy__efc-us-centre-t5",
+        "landmark_proxy__efc-live-galleries"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    },
+    "lod2": {
+      "file": "../metro/overlays/yuhang-mid.glb",
+      "sha256": "b86b6fd0528769890f863d899afa5dd582d8521535a58f2d6416077781d241c4",
+      "bytes": 30373516,
+      "vertices": 813816,
+      "triangles": 415310,
+      "primitives": 16,
+      "materialSlots": [
+        "mat_glass_curtain_sky",
+        "mat_glass_curtain_teal",
+        "mat_glass_curtain_gold",
+        "mat_glass_curtain_charcoal",
+        "mat_facade_office_stone",
+        "mat_facade_residential_balcony",
+        "mat_facade_residential_modern",
+        "mat_facade_residential_warm",
+        "mat_facade_brick_academic",
+        "mat_facade_industrial_metal",
+        "mat_facade_jiangnan_whitewall",
+        "mat_facade_retail_podium",
+        "mat_concrete_architectural",
+        "mat_roof_clay_tile_jiangnan",
+        "mat_metal_anodized_silver",
+        "mat_led_accent_secondary"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    }
+  },
+  "verifiedAt": "2027-01-01T13:20:55Z"
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "theworld.site-surface-seams/v1",
+  "method": "Read both actual serialized base-terrain LODs and the persistent site-surface TIN. Every base seam point is compared with the detailed triangle plane. Reject duplicate base terrain more than 3mm inside the cutout; preserve the 1mm 3D seam gate.",
+  "maximumAllowedGapM": 0.001,
+  "maximumGapM": 6.209175746457889e-05,
+  "checks": [
+    {
+      "site": "liangzhu-mojiaoshan-terrace",
+      "baseTerrain": "metro/r1c2/terrain/terrain-low.glb",
+      "lod": "low",
+      "boundarySamples": 329,
+      "maximumGapM": 6.209175746457889e-05,
+      "interiorDuplicateAreaM2": 0.0
+    },
+    {
+      "site": "liangzhu-mojiaoshan-terrace",
+      "baseTerrain": "metro/r1c2/terrain/terrain-mid.glb",
+      "lod": "mid",
+      "boundarySamples": 341,
+      "maximumGapM": 6.209175746457889e-05,
+      "interiorDuplicateAreaM2": 0.0
+    }
+  ]
+}

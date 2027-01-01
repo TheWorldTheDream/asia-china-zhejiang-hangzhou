@@ -1,0 +1,385 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330110-liangzhu-mojiaoshan-terrace",
+  "slug": "liangzhu-mojiaoshan-terrace",
+  "tier": "LoD2-ProceduralLandform",
+  "qualityStatus": "procedural",
+  "regionId": "asia/china/zhejiang/hangzhou/yuhang",
+  "adcode": "330110",
+  "name": "良渚莫角山现存宫殿台地（无古宫殿复原）",
+  "nameEn": "良渚莫角山现存宫殿台地（无古宫殿复原）",
+  "category": "heritage",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 119.98608247978008,
+    "lat": 30.395163273192253,
+    "baseAltM": 7.140472516624204,
+    "yawDeg": 0,
+    "replacesOsmIds": [],
+    "placementStatus": "source-boundary-verified"
+  },
+  "countsTowardBuildingCoverage": false,
+  "architecturalAudit": {
+    "officialName": "良渚莫角山现存宫殿台地（无古宫殿复原）",
+    "architecturalHeightM": 14.972260816492717,
+    "heightStatus": "source-derived-landform-and-explicit-photo-estimates",
+    "floors": 0,
+    "structuralSystem": "现存考古遗址地表与剖面；不存在的古代宫殿不重建。",
+    "keyFeaturesVerified": [
+      "近期实拍可辨现存遗址的地表展示、黄土剖面/垫石或台地现场；近期照片不被当作古代建筑存留。"
+    ],
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": false,
+    "photoReferences": [
+      {
+        "id": "liangzhu-zisu-camp-20260709",
+        "title": "2026良渚公众考古研学营现场拼图",
+        "descriptionUrl": "https://ydylxy.zisu.edu.cn/info/1051/4031.htm",
+        "imageUrl": "https://ydylxy.zisu.edu.cn/__local/0/74/AE/10E679EDB275EBD976ED8FC54F4_AD042FA1_20778A.png",
+        "localFile": "zisu2026-1.png",
+        "captureDate": "2026-07-09",
+        "dateEvidence": "浙江外国语学院2026-08-01当次研学营报道正文明确活动发生于2026-07-09；开篇同批图中的电子屏可见2026 07.09字样，四格现场图对应正文上午莫角山与反山参访。",
+        "artist": "浙江外国语学院国际学院报道，单图摄影者未署名",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "近地团体参访视角；相机AGL未公布。",
+        "observation": "右上近地图显示莫角山铜铸缩尺古城模型台与雨后铺地、远山地势；左下显示反山遗址保护棚内外开敞钢桁架、柱及土葬坑、栏杆；右下显示敞开廊棚的木台阶、深色立柱、檐下木椽和远处竖向木柱展示。",
+        "rights": "原版权方保留；仅事实研究，不随资产分发。",
+        "limits": [
+          "四格图尺寸有限，不能据此确定全栋保护棚屋顶、四侧立面与平面尺寸。",
+          "下排主要为檐下/内部结构视角，不能独自作为完整外部建筑考证。"
+        ],
+        "imageSha256": "73c50c7b4f06481e9a159fe1596b7ba68ead40b157425b8bd03fb6c27b2b71a1",
+        "photoReviewDate": "2027-01-01"
+      },
+      {
+        "id": "liangzhu-xinhua-202504-0",
+        "title": "莫角山古城铜铸模型台近景",
+        "descriptionUrl": "https://www.xinhuanet.com/photo/20250424/4a0b3d84720348e7aa0923bd3912ad67/c.html?page=3",
+        "imageUrl": "https://www.xinhuanet.com/photo/20250424/4a0b3d84720348e7aa0923bd3912ad67/202504244a0b3d84720348e7aa0923bd3912ad67_202504242bdba24eb68547b1b057f2d37d873a44.jpg",
+        "localFile": "xinhua202504-0.jpg",
+        "imageSha256": "ee24f20e397aab4d8766ae563c636400ae824793efd55f3f0807e53ce5aca46f",
+        "captureDate": "2025-04-23",
+        "dateEvidence": "新华社2025-04-24摄影报道该图独立图注明确04月23日拍摄，署名新华社记者江汉；不是依据页面上传日推定。",
+        "artist": "新华社记者江汉",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "地面或遗址剖面边近地相机，具体相机AGL未测；没有无人机高度声明。",
+        "observation": "游客身前可辨铜铸古城缩尺地貌/建筑模型与陆城门、城墙标牌，后方为木铺观景台和农田绿化。此为当前现场展示模型，不是古代宫殿实际存留。",
+        "rights": "新华社及原权利人保留；只供事实观察，原像素不进入资产和贴图。",
+        "photoReviewDate": "2027-01-01"
+      },
+      {
+        "id": "liangzhu-xinhua-202504-6",
+        "title": "世界遗产题名石墙及公园远景",
+        "descriptionUrl": "https://www.xinhuanet.com/photo/20250424/4a0b3d84720348e7aa0923bd3912ad67/c.html?page=3",
+        "imageUrl": "https://www.xinhuanet.com/photo/20250424/4a0b3d84720348e7aa0923bd3912ad67/202504244a0b3d84720348e7aa0923bd3912ad67_20250424434888e139284ab89f12e5887b0cc64e.jpg",
+        "localFile": "xinhua202504-6.jpg",
+        "imageSha256": "29f0dee7b6c392b4c241c1ef8d9a93d090723cad1f0c1338f541a8576b939fb1",
+        "captureDate": "2025-04-23",
+        "dateEvidence": "新华社2025-04-24摄影报道该图独立图注明确04月23日拍摄，署名新华社记者江汉；不是依据页面上传日推定。",
+        "artist": "新华社记者江汉",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "地面或遗址剖面边近地相机，具体相机AGL未测；没有无人机高度声明。",
+        "observation": "近地正面可辨浅色粗面花岗岩题名墙、UNESCO与世界遗产徽记；墙后游客站立，背景为树林与平缓地势。不支持城墙原构尺度。",
+        "rights": "新华社及原权利人保留；只供事实观察，原像素不进入资产和贴图。",
+        "photoReviewDate": "2027-01-01"
+      }
+    ],
+    "sourceFootprints": {
+      "type": "MultiPolygon",
+      "coordinates": [
+        [
+          [
+            [
+              119.9827054,
+              30.3932738
+            ],
+            [
+              119.9835536,
+              30.3931624
+            ],
+            [
+              119.9851892,
+              30.3931099
+            ],
+            [
+              119.9860352,
+              30.3931927
+            ],
+            [
+              119.9870645,
+              30.3931062
+            ],
+            [
+              119.9875567,
+              30.393168
+            ],
+            [
+              119.9892013,
+              30.3929837
+            ],
+            [
+              119.9892512,
+              30.3937583
+            ],
+            [
+              119.9893094,
+              30.395519
+            ],
+            [
+              119.9893427,
+              30.3970251
+            ],
+            [
+              119.989326,
+              30.3971005
+            ],
+            [
+              119.9892969,
+              30.3971327
+            ],
+            [
+              119.9891805,
+              30.3971722
+            ],
+            [
+              119.9884916,
+              30.3972129
+            ],
+            [
+              119.9855265,
+              30.3971799
+            ],
+            [
+              119.9842807,
+              30.3971661
+            ],
+            [
+              119.9833058,
+              30.3971966
+            ],
+            [
+              119.9832976,
+              30.397196
+            ],
+            [
+              119.9827476,
+              30.3971593
+            ],
+            [
+              119.9828046,
+              30.3965917
+            ],
+            [
+              119.9828592,
+              30.3963311
+            ],
+            [
+              119.9829262,
+              30.395084
+            ],
+            [
+              119.9828574,
+              30.3945514
+            ],
+            [
+              119.9827904,
+              30.3940323
+            ],
+            [
+              119.9827054,
+              30.3932738
+            ]
+          ]
+        ]
+      ]
+    },
+    "sourceFootprintMatchStatus": "known-source-boundary",
+    "assumptions": [
+      "台地平面直接取OSM relation9760777，不把historic=castle误作仍在世的宫殿建筑。",
+      "地表高程由Terrarium z13 DEM/共享ground估计，实际源像元约16m、城区重采样网格约77–85m；8m三角网只是插值和轮廓裁切，不是8m测量精度。",
+      "展示当前草覆土台；不发明宫殿屋顶、古城楼或无法实证的基址排布。近期近景不能完整核验台地各坡面，故仍为程序化地貌而非已认证精模。",
+      "叠加层含0.12m防闪烁偏移与2.5m向下裙边，启用前须核对城市地表和现有背景建筑的基础，不能宣称全部无穿插。"
+    ],
+    "nightLighting": {
+      "status": "pending-current-night-camera-evidence",
+      "signature": "未添加未经核实的灯带或自发光墙。"
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/relation/9760777",
+      "https://www.openstreetmap.org/node/5313114185",
+      "https://ydylxy.zisu.edu.cn/info/1051/4031.htm",
+      "https://www.xinhuanet.com/photo/20250424/4a0b3d84720348e7aa0923bd3912ad67/c.html?page=3",
+      "https://www.xinhuanet.com/photo/20250424/4a0b3d84720348e7aa0923bd3912ad67/c.html?page=3"
+    ],
+    "sourceFeatureIds": [
+      "relation/9760777",
+      "node/5313114185"
+    ],
+    "photoReviewedSha256": "4883ff43cdca9d76b4ec6f9e31de615b08b29e4eebed50272ed7dde01d5b6573"
+  },
+  "modelArtifact": {
+    "file": "landmarks/liangzhu-mojiaoshan-terrace.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/yuhang/landmarks/liangzhu-mojiaoshan-terrace.glb",
+    "sha256": "4883ff43cdca9d76b4ec6f9e31de615b08b29e4eebed50272ed7dde01d5b6573",
+    "vertices": 4773,
+    "triangles": 9085,
+    "primitives": 2,
+    "textures": 6,
+    "bytes": 265320,
+    "materialSlots": [
+      "mat_foliage_canopy_lush",
+      "mat_stone_travertine_warm"
+    ]
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/refine_yuhang_liangzhu_2027.py",
+    "source": "OpenStreetMap contributors via Geofabrik Zhejiang; public camera photographs used as factual references only",
+    "sourceTimestamp": "2026-12-31T21:24:20Z",
+    "sourcePbfSha256": "e92ababfd84cdf09911cd15ff931e6f47414ab2d9544db7f0954212e99abb227",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+    "sourceLicense": "ODbL-1.0"
+  },
+  "registrationProposal": {
+    "id": "liangzhu-mojiaoshan-terrace",
+    "file": "landmarks/liangzhu-mojiaoshan-terrace.glb",
+    "name": "良渚莫角山现存宫殿台地（无古宫殿复原）",
+    "nameEn": "良渚莫角山现存宫殿台地（无古宫殿复原）",
+    "category": "heritage",
+    "lon": 119.98608247978008,
+    "lat": 30.395163273192253,
+    "baseAltM": 7.140472516624204,
+    "heightM": 14.972260816492717,
+    "yawDeg": 0,
+    "scale": 1,
+    "replacesOsmIds": [],
+    "countsTowardBuildingCoverage": false,
+    "qualityTier": "procedural-footprint",
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/refine_yuhang_liangzhu_2027.py",
+    "license": "TheWorld-Reciprocal-1.0",
+    "placementStatus": "provisional-source-identity-match",
+    "sourceFeatureIds": [
+      "relation/9760777",
+      "node/5313114185"
+    ],
+    "activationStatus": "review-source-derived-terrain-overlay-before-activation",
+    "requiresTerrainCutout": true,
+    "terrainFootprint": {
+      "type": "MultiPolygon",
+      "coordinates": [
+        [
+          [
+            [
+              119.9827054,
+              30.3932738
+            ],
+            [
+              119.9835536,
+              30.3931624
+            ],
+            [
+              119.9851892,
+              30.3931099
+            ],
+            [
+              119.9860352,
+              30.3931927
+            ],
+            [
+              119.9870645,
+              30.3931062
+            ],
+            [
+              119.9875567,
+              30.393168
+            ],
+            [
+              119.9892013,
+              30.3929837
+            ],
+            [
+              119.9892512,
+              30.3937583
+            ],
+            [
+              119.9893094,
+              30.395519
+            ],
+            [
+              119.9893427,
+              30.3970251
+            ],
+            [
+              119.989326,
+              30.3971005
+            ],
+            [
+              119.9892969,
+              30.3971327
+            ],
+            [
+              119.9891805,
+              30.3971722
+            ],
+            [
+              119.9884916,
+              30.3972129
+            ],
+            [
+              119.9855265,
+              30.3971799
+            ],
+            [
+              119.9842807,
+              30.3971661
+            ],
+            [
+              119.9833058,
+              30.3971966
+            ],
+            [
+              119.9832976,
+              30.397196
+            ],
+            [
+              119.9827476,
+              30.3971593
+            ],
+            [
+              119.9828046,
+              30.3965917
+            ],
+            [
+              119.9828592,
+              30.3963311
+            ],
+            [
+              119.9829262,
+              30.395084
+            ],
+            [
+              119.9828574,
+              30.3945514
+            ],
+            [
+              119.9827904,
+              30.3940323
+            ],
+            [
+              119.9827054,
+              30.3932738
+            ]
+          ]
+        ]
+      ]
+    },
+    "terrainVerticalRangeM": [
+      4.640472516624204,
+      22.11273333311692
+    ]
+  }
+}
