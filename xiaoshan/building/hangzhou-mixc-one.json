@@ -52,7 +52,9 @@
         "dateEvidence": "Wikimedia Commons作者原创作品及描述中的实拍日期；2025组照片画面同时有原始日期时间水印。",
         "cameraHeightAGLM": null,
         "viewHeightEvidence": "街面或现场相机视角。没有精确相机离地高度记录，未宣称≤100m。",
-        "observation": "2025年1月18日：玻璃高层办公塔与低层商业基部同框、真实纵向金属框与灰白侧面结构。"
+        "observation": "2025年1月18日：玻璃高层办公塔与低层商业基部同框、真实纵向金属框与灰白侧面结构。",
+        "sourceType": "camera-photo",
+        "viewType": "ground"
       },
       {
         "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Xiaoshan_MIXC_02.jpg",
@@ -65,7 +67,9 @@
         "dateEvidence": "Wikimedia Commons作者原创作品及描述中的实拍日期；2025组照片画面同时有原始日期时间水印。",
         "cameraHeightAGLM": null,
         "viewHeightEvidence": "街面或现场相机视角。没有精确相机离地高度记录，未宣称≤100m。",
-        "observation": "2025年1月18日：弧形主入口石材金色围护、玻璃入口、附接办公高层。"
+        "observation": "2025年1月18日：弧形主入口石材金色围护、玻璃入口、附接办公高层。",
+        "sourceType": "camera-photo",
+        "viewType": "ground"
       },
       {
         "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Xiaoshan_MIXC_03.jpg",
@@ -78,7 +82,9 @@
         "dateEvidence": "Wikimedia Commons作者原创作品及描述中的实拍日期；2025组照片画面同时有原始日期时间水印。",
         "cameraHeightAGLM": null,
         "viewHeightEvidence": "街面或现场相机视角。没有精确相机离地高度记录，未宣称≤100m。",
-        "observation": "2025年1月18日：道路对面金色大块石材幕墙、宽长主体尺度。"
+        "observation": "2025年1月18日：道路对面金色大块石材幕墙、宽长主体尺度。",
+        "sourceType": "camera-photo",
+        "viewType": "ground"
       },
       {
         "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Xiaoshan_MIXC_06.jpg",
@@ -91,7 +97,9 @@
         "dateEvidence": "Wikimedia Commons作者原创作品及描述中的实拍日期；2025组照片画面同时有原始日期时间水印。",
         "cameraHeightAGLM": null,
         "viewHeightEvidence": "街面或现场相机视角。没有精确相机离地高度记录，未宣称≤100m。",
-        "observation": "2025年1月18日：街面完整宽长浅金墙体、广告位布局、楼上两座可辨的商务办公塔体。"
+        "observation": "2025年1月18日：街面完整宽长浅金墙体、广告位布局、楼上两座可辨的商务办公塔体。",
+        "sourceType": "camera-photo",
+        "viewType": "ground"
       }
     ],
     "historicalPhotoReferences": [],

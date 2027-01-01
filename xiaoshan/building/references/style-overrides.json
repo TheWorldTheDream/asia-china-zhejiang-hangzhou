@@ -14768,7 +14768,38 @@
       "openShelter": true,
       "archetype": "industrial_depot",
       "facadeMaterial": "mat_facade_industrial_metal",
-      "reference": "OSM building=roof. Open canopy over the original plan. Post spacing and panel depth are estimated."
+      "reference": "OSM roof above the eastern terminal road system. The estimate keeps the source roof, omitting perimeter posts within the road envelope. Width, deck altitude, vehicle clearance and post spacing are model assumptions.",
+      "clearanceRoads": [
+        {
+          "osmWay": "1160568083",
+          "source": "https://www.openstreetmap.org/way/1160568083",
+          "widthM": 12.8,
+          "heightM": 4.5,
+          "deckM": 16.1,
+          "coordinates": [
+            [
+              120.4306564,
+              30.2350141
+            ],
+            [
+              120.4316309,
+              30.2354525
+            ],
+            [
+              120.4321806,
+              30.2356998
+            ],
+            [
+              120.4323035,
+              30.2357551
+            ],
+            [
+              120.4323739,
+              30.2357903
+            ]
+          ]
+        }
+      ]
     },
     "1576772106": {
       "osmId": "1576772106",
@@ -14776,7 +14807,87 @@
       "openShelter": true,
       "archetype": "industrial_depot",
       "facadeMaterial": "mat_facade_industrial_metal",
-      "reference": "OSM building=roof. Open canopy over the original plan. Post spacing and panel depth are estimated."
+      "reference": "OSM roof above the eastern terminal road system. The estimate keeps the source roof, omitting perimeter posts within the road envelope. Width, deck altitude, vehicle clearance and post spacing are model assumptions.",
+      "clearanceRoads": [
+        {
+          "osmWay": "1160568083",
+          "source": "https://www.openstreetmap.org/way/1160568083",
+          "widthM": 12.8,
+          "heightM": 4.5,
+          "deckM": 16.1,
+          "coordinates": [
+            [
+              120.4324366,
+              30.2360801
+            ],
+            [
+              120.4321721,
+              30.2365291
+            ],
+            [
+              120.4318423,
+              30.2370891
+            ],
+            [
+              120.4315001,
+              30.2376701
+            ],
+            [
+              120.4311566,
+              30.2382532
+            ],
+            [
+              120.4308196,
+              30.2388254
+            ],
+            [
+              120.4305927,
+              30.2392105
+            ]
+          ]
+        },
+        {
+          "osmWay": "232127420",
+          "source": "https://www.openstreetmap.org/way/232127420",
+          "widthM": 10.8,
+          "heightM": 4.5,
+          "deckM": 16.1,
+          "coordinates": [
+            [
+              120.4325192,
+              30.2361895
+            ],
+            [
+              120.4324762,
+              30.2362708
+            ],
+            [
+              120.4322929,
+              30.2365821
+            ],
+            [
+              120.4319633,
+              30.2371419
+            ],
+            [
+              120.4316209,
+              30.2377235
+            ],
+            [
+              120.4312778,
+              30.2383062
+            ],
+            [
+              120.4309407,
+              30.2388786
+            ],
+            [
+              120.430743,
+              30.2392145
+            ]
+          ]
+        }
+      ]
     },
     "1587545709": {
       "osmId": "1587545709",

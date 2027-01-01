@@ -59,7 +59,9 @@
         "captureDateRange": [
           "2026-07-01",
           "2026-07-26"
-        ]
+        ],
+        "sourceType": "camera-photo",
+        "viewType": "external-camera"
       },
       {
         "title": "butterfly2026-1.jpg",
@@ -72,7 +74,9 @@
         "dateEvidence": "2026-06-24独家摄影报道，正文明确6月21日两馆同日比赛，首图为当日现场篮球看台。",
         "observation": "体育馆赛事看台、结构及灯光仍在投入使用；屋面室内总体与外观不能仅从图中推演。",
         "viewHeightEvidence": "室内赛事近景，AGL未测。",
-        "imageSha256": "993a52d4babfcb518e03e4995cb11ed82fd47c5a3d700cbd6f6066efece5b6ce"
+        "imageSha256": "993a52d4babfcb518e03e4995cb11ed82fd47c5a3d700cbd6f6066efece5b6ce",
+        "sourceType": "camera-photo",
+        "viewType": "interior"
       },
       {
         "title": "butterfly2026-2.jpg",
@@ -85,7 +89,9 @@
         "dateEvidence": "6月24日报道明确照片对应6月21日全国游泳冠军赛收官和同期篮球赛事。",
         "observation": "游泳馆比赛泳池和看台实际使用状态，以泳馆与体育馆双体独立使用互为佐证。",
         "viewHeightEvidence": "室内拍摄，AGL未测。",
-        "imageSha256": "951c2ca9f3bb1679801e37e781b9deb7ef5bc85dd0b32692fe372db039ffc892"
+        "imageSha256": "951c2ca9f3bb1679801e37e781b9deb7ef5bc85dd0b32692fe372db039ffc892",
+        "sourceType": "camera-photo",
+        "viewType": "interior"
       }
     ],
     "modelAssumptions": [

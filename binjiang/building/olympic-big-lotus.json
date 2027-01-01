@@ -98,7 +98,9 @@
         "captureDateRange": [
           "2026-07-01",
           "2026-07-26"
-        ]
+        ],
+        "sourceType": "camera-photo",
+        "viewType": "external-camera"
       }
     ],
     "modelAssumptions": [

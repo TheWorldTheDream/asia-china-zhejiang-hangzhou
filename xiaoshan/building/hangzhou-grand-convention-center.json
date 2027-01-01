@@ -45,7 +45,9 @@
         "captureDate": "2025-09-25",
         "dateEvidence": "新华社现场图第四帧明确注明拍摄于 9 月 25 日，画面为第四届全球数字贸易博览会入口。",
         "viewHeightEvidence": "地面或步行平台视角，未提供离地高度。",
-        "observation": "白色分叉撑、木色板条和透光玻璃组成入口顶棚。"
+        "observation": "白色分叉撑、木色板条和透光玻璃组成入口顶棚。",
+        "sourceType": "camera-photo",
+        "viewType": "ground"
       },
       {
         "descriptionUrl": "https://tidenews.com.cn/tmh_news.html?id=68d9e082adfd1a0001e72a7f",
@@ -55,7 +57,9 @@
         "captureDate": "2025-09-28",
         "dateEvidence": "原照片 EXIF 为 2025-09-28 13:44:10，画面保留第四届数贸会标识。",
         "viewHeightEvidence": "地面或步行平台视角，未提供离地高度。",
-        "observation": "灰蓝色竖向折板玻璃、浅色铺装和白色矩形入口框。"
+        "observation": "灰蓝色竖向折板玻璃、浅色铺装和白色矩形入口框。",
+        "sourceType": "camera-photo",
+        "viewType": "ground"
       }
     ],
     "photoReviewDate": "2027-01-01",

@@ -4,7 +4,7 @@
   "name": "杭州市",
   "nameEn": "Hangzhou, Zhejiang, China",
   "adcode": "330100",
-  "updatedAt": "2027-01-01T02:09:25.749Z",
+  "updatedAt": "2027-01-01T02:39:05.351205+00:00",
   "districts": [
     {
       "id": "asia/china/zhejiang/hangzhou/binjiang",
@@ -239,26 +239,28 @@
           "industrial_depot": 113,
           "commercial_mall": 16
         },
-        "maxBuildingHeightM": 310,
+        "maxBuildingHeightM": 310.0,
         "elevationRangeM": [
           -0.55,
           570.88
         ],
         "bytes": {
-          "terrainLow": 1444348,
-          "terrainMid": 6076712,
+          "terrainLow": 1446404,
+          "terrainMid": 5601508,
           "water": 2996752,
-          "roads": 6388908,
-          "buildingsLow": 6393608,
-          "buildingsMid": 11943680
+          "roads": 7381360,
+          "buildingsLow": 6337208,
+          "buildingsMid": 11901208,
+          "airfield": 1406088
         },
         "triangles": {
-          "terrainLow": 42147,
-          "terrainMid": 178110,
+          "terrainLow": 47895,
+          "terrainMid": 186136,
           "water": 64704,
-          "roads": 103926,
-          "buildingsLow": 67420,
-          "buildingsMid": 157073
+          "roads": 146958,
+          "buildingsLow": 66856,
+          "buildingsMid": 156509,
+          "airfield": 30941
         },
         "footprintDuplicatesResolved": 1,
         "recentPhotoVerifiedLandmarksCount": 16,

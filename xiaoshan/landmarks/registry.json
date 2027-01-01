@@ -169,7 +169,9 @@
             "captureDate": "2026-09",
             "dateEvidence": "施工单位 2026 年 9 月专题明确记载 9 月 18 日首件钢梁安装完成，配图仅见首节梁安装状态。无逐张日级时间，按当月施工阶段记录。",
             "viewHeightEvidence": "隔水近岸视角，离地高度无法确认。",
-            "observation": "红色门机横跨浅灰斜腹杆钢桁梁，下方桩架支撑栈桥，左侧有围堰和斜臂起重机。"
+            "observation": "红色门机横跨浅灰斜腹杆钢桁梁，下方桩架支撑栈桥，左侧有围堰和斜臂起重机。",
+            "sourceType": "camera-photo",
+            "viewType": "ground"
           }
         ],
         "photoReviewDate": "2027-01-01",
@@ -397,7 +399,9 @@
             "captureDate": "2026-05-15",
             "dateEvidence": "5 月 18 日报道明确说明 5 月 15 日举办主题活动，首图角标与师生活动名称相符。使用现场活动日。",
             "viewHeightEvidence": "近岸石栏杆边的地面视角，离地高度未知。",
-            "observation": "背景可见完整塔身轮廓、绿色玻璃、上密下疏的飞檐及尖细顶饰。低层展馆被遮挡。"
+            "observation": "背景可见完整塔身轮廓、绿色玻璃、上密下疏的飞檐及尖细顶饰。低层展馆被遮挡。",
+            "sourceType": "camera-photo",
+            "viewType": "ground"
           }
         ],
         "photoReviewDate": "2027-01-01",
@@ -561,7 +565,9 @@
             "captureDate": "2025-09-19",
             "dateEvidence": "Commons 文件原始拍摄时间 2025-09-19 10:10:18",
             "viewHeightEvidence": "图中可见飞机机翼及车站俯视全貌，离地高度未知，未确认低空。",
-            "observation": "自空中可见车站横向大厅、七排上盖和深浅交替的板带。"
+            "observation": "自空中可见车站横向大厅、七排上盖和深浅交替的板带。",
+            "sourceType": "camera-photo",
+            "viewType": "aircraft"
           },
           {
             "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E6%9D%AD%E5%B7%9E%E5%8D%97%E7%AB%99%E4%B9%8B%E8%88%AA%E6%8B%8D_02.jpg",
@@ -571,7 +577,9 @@
             "captureDate": "2025-09-19",
             "dateEvidence": "Commons 文件原始拍摄时间 2025-09-19 10:10:20",
             "viewHeightEvidence": "图中可见飞机机翼及车站俯视全貌，离地高度未知，未确认低空。",
-            "observation": "较远视角可辨四列与三列雨棚的端部错位及南北走向。"
+            "observation": "较远视角可辨四列与三列雨棚的端部错位及南北走向。",
+            "sourceType": "camera-photo",
+            "viewType": "aircraft"
           },
           {
             "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Hangzhounan_Railway_Station_West_Entrance_2F_20250720.jpg",
@@ -581,7 +589,9 @@
             "captureDate": "2025-07-20",
             "dateEvidence": "Commons 文件原始拍摄时间 2025-07-20 08:36:24",
             "viewHeightEvidence": "地面或步行平台视角，未提供离地高度。",
-            "observation": "西侧二层进站口上方为红色站名、细银框玻璃和通长横向导向板。"
+            "observation": "西侧二层进站口上方为红色站名、细银框玻璃和通长横向导向板。",
+            "sourceType": "camera-photo",
+            "viewType": "ground"
           },
           {
             "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Hangzhounan_Railway_Station_West_Entrance_1F_for_Shaoxing_Urban_Rail_Line_20250720.jpg",
@@ -591,7 +601,9 @@
             "captureDate": "2025-07-20",
             "dateEvidence": "Commons 文件原始拍摄时间 2025-07-20 08:34:28",
             "viewHeightEvidence": "地面或步行平台视角，未提供离地高度。",
-            "observation": "西侧首层进站口外为连续玻璃门及浅色钢柱。"
+            "observation": "西侧首层进站口外为连续玻璃门及浅色钢柱。",
+            "sourceType": "camera-photo",
+            "viewType": "ground"
           }
         ],
         "photoReviewDate": "2027-01-01",
@@ -852,7 +864,9 @@
             "dateEvidence": "2025-09-30潮新闻当日报道H07公园近期完成改造并首次亮相。选取文中明确标记“改造后”的现场画面，可据同期报道定位2025年9月；确切拍摄日未公布。",
             "cameraHeightAGLM": null,
             "viewHeightEvidence": "地面实景或高位视角。相机拍摄高度未公布，未证实≤100m AGL。",
-            "observation": "改造后图明确可见望朝中心近地段连续弯曲八根浅色巨柱和深蓝玻璃幕墙，与SOM真实外观对应。"
+            "observation": "改造后图明确可见望朝中心近地段连续弯曲八根浅色巨柱和深蓝玻璃幕墙，与SOM真实外观对应。",
+            "sourceType": "camera-photo",
+            "viewType": "external-camera"
           }
         ],
         "historicalPhotoReferences": [
@@ -1178,7 +1192,9 @@
             "dateEvidence": "2025-09-30潮新闻当日报道H07公园近期完成改造并首次亮相。选取文中明确标记“改造后”的现场画面，可据同期报道定位2025年9月；确切拍摄日未公布。",
             "cameraHeightAGLM": null,
             "viewHeightEvidence": "地面实景或高位视角。相机拍摄高度未公布，未证实≤100m AGL。",
-            "observation": "改造后照片上半部分显示博地两塔下部蓝青色玻璃立面、浅色竖向边框和连接地面商业裙房。"
+            "observation": "改造后照片上半部分显示博地两塔下部蓝青色玻璃立面、浅色竖向边框和连接地面商业裙房。",
+            "sourceType": "camera-photo",
+            "viewType": "external-camera"
           }
         ],
         "historicalPhotoReferences": [
@@ -1292,7 +1308,9 @@
             "dateEvidence": "Wikimedia Commons 文件页作者注明的实际拍摄日期，而非上传日期。",
             "cameraHeightAGLM": null,
             "viewHeightEvidence": "钱塘江隔岸城市全景，实际拍摄高度未公布。",
-            "observation": "环形泳馆后方真实两座深玻璃润奥商务中心塔楼，高低错落、近江低塔与远江高塔；实际城市天际线中塔冠呈平顶。"
+            "observation": "环形泳馆后方真实两座深玻璃润奥商务中心塔楼，高低错落、近江低塔与远江高塔；实际城市天际线中塔冠呈平顶。",
+            "sourceType": "camera-photo",
+            "viewType": "ground"
           },
           {
             "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Qianjiang_Century_City.jpg",
@@ -1304,7 +1322,9 @@
             "dateEvidence": "Wikimedia Commons 文件页作者注明的实际拍摄日期，而非上传日期。",
             "cameraHeightAGLM": null,
             "viewHeightEvidence": "Wikimedia 文件注明拍摄点30.243753,120.212181，朝向108.66°，跨江地面/栏岸视角，实际相机高度未公布。",
-            "observation": "杭州之门左侧、白色游泳馆后可见润奥高低塔，平顶与纵向银框清晰，且没有中上层横跨双塔桥。"
+            "observation": "杭州之门左侧、白色游泳馆后可见润奥高低塔，平顶与纵向银框清晰，且没有中上层横跨双塔桥。",
+            "sourceType": "camera-photo",
+            "viewType": "ground"
           }
         ],
         "historicalPhotoReferences": [
@@ -1531,7 +1551,9 @@
             "dateEvidence": "Wikimedia Commons作者原创作品及描述中的实拍日期；2025组照片画面同时有原始日期时间水印。",
             "cameraHeightAGLM": null,
             "viewHeightEvidence": "街面或现场相机视角。没有精确相机离地高度记录，未宣称≤100m。",
-            "observation": "2025年1月19日：圆润白色主门外壳、大幅浅灰斜线格、玻璃入口和蓝色屋顶玻璃。"
+            "observation": "2025年1月19日：圆润白色主门外壳、大幅浅灰斜线格、玻璃入口和蓝色屋顶玻璃。",
+            "sourceType": "camera-photo",
+            "viewType": "ground"
           },
           {
             "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Hangzhou_Olympic_Incity_07.jpg",
@@ -1544,7 +1566,9 @@
             "dateEvidence": "Wikimedia Commons作者原创作品及描述中的实拍日期；2025组照片画面同时有原始日期时间水印。",
             "cameraHeightAGLM": null,
             "viewHeightEvidence": "街面或现场相机视角。没有精确相机离地高度记录，未宣称≤100m。",
-            "observation": "2025年1月19日：东北/东向外立面斜向深色玻璃大开口，连续玻璃商业入口和弯曲白色幕墙。"
+            "observation": "2025年1月19日：东北/东向外立面斜向深色玻璃大开口，连续玻璃商业入口和弯曲白色幕墙。",
+            "sourceType": "camera-photo",
+            "viewType": "ground"
           },
           {
             "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Hangzhou_Olympic_Incity_10.jpg",
@@ -1557,7 +1581,9 @@
             "dateEvidence": "Wikimedia Commons作者原创作品及描述中的实拍日期；2025组照片画面同时有原始日期时间水印。",
             "cameraHeightAGLM": null,
             "viewHeightEvidence": "街面或现场相机视角。没有精确相机离地高度记录，未宣称≤100m。",
-            "observation": "2025年1月19日：多层弧形层叠商业侧墙、屋顶曲面玻璃采光小体量。"
+            "observation": "2025年1月19日：多层弧形层叠商业侧墙、屋顶曲面玻璃采光小体量。",
+            "sourceType": "camera-photo",
+            "viewType": "ground"
           },
           {
             "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Facade_of_Hangzhou_Aoti_InCity,_202607.jpg",
@@ -1570,7 +1596,9 @@
             "dateEvidence": "Wikimedia Commons作者原创作品及描述中的实拍日期；2025组照片画面同时有原始日期时间水印。",
             "cameraHeightAGLM": null,
             "viewHeightEvidence": "街面或现场相机视角。没有精确相机离地高度记录，未宣称≤100m。",
-            "observation": "2026年7月：一号门连片白色波形斜缝外壳、深色斜玻璃开口、蓝色顶缘、两层高透明门厅。"
+            "observation": "2026年7月：一号门连片白色波形斜缝外壳、深色斜玻璃开口、蓝色顶缘、两层高透明门厅。",
+            "sourceType": "camera-photo",
+            "viewType": "ground"
           },
           {
             "descriptionUrl": "https://commons.wikimedia.org/wiki/File:6F_of_Hangzhou_Aoti_InCity,_202606.jpg",
@@ -1583,7 +1611,9 @@
             "dateEvidence": "Wikimedia Commons作者原创作品及描述中的实拍日期；2025组照片画面同时有原始日期时间水印。",
             "cameraHeightAGLM": null,
             "viewHeightEvidence": "街面或现场相机视角。没有精确相机离地高度记录，未宣称≤100m。",
-            "observation": "2026年6月实景：从六层室内可见钢构双向玻璃采光顶与大尺度天窗。"
+            "observation": "2026年6月实景：从六层室内可见钢构双向玻璃采光顶与大尺度天窗。",
+            "sourceType": "camera-photo",
+            "viewType": "ground"
           }
         ],
         "historicalPhotoReferences": [],
@@ -2215,7 +2245,9 @@
             "dateEvidence": "Wikimedia Commons作者原创作品及描述中的实拍日期；2025组照片画面同时有原始日期时间水印。",
             "cameraHeightAGLM": null,
             "viewHeightEvidence": "街面或现场相机视角。没有精确相机离地高度记录，未宣称≤100m。",
-            "observation": "2025年1月18日：玻璃高层办公塔与低层商业基部同框、真实纵向金属框与灰白侧面结构。"
+            "observation": "2025年1月18日：玻璃高层办公塔与低层商业基部同框、真实纵向金属框与灰白侧面结构。",
+            "sourceType": "camera-photo",
+            "viewType": "ground"
           },
           {
             "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Xiaoshan_MIXC_02.jpg",
@@ -2228,7 +2260,9 @@
             "dateEvidence": "Wikimedia Commons作者原创作品及描述中的实拍日期；2025组照片画面同时有原始日期时间水印。",
             "cameraHeightAGLM": null,
             "viewHeightEvidence": "街面或现场相机视角。没有精确相机离地高度记录，未宣称≤100m。",
-            "observation": "2025年1月18日：弧形主入口石材金色围护、玻璃入口、附接办公高层。"
+            "observation": "2025年1月18日：弧形主入口石材金色围护、玻璃入口、附接办公高层。",
+            "sourceType": "camera-photo",
+            "viewType": "ground"
           },
           {
             "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Xiaoshan_MIXC_03.jpg",
@@ -2241,7 +2275,9 @@
             "dateEvidence": "Wikimedia Commons作者原创作品及描述中的实拍日期；2025组照片画面同时有原始日期时间水印。",
             "cameraHeightAGLM": null,
             "viewHeightEvidence": "街面或现场相机视角。没有精确相机离地高度记录，未宣称≤100m。",
-            "observation": "2025年1月18日：道路对面金色大块石材幕墙、宽长主体尺度。"
+            "observation": "2025年1月18日：道路对面金色大块石材幕墙、宽长主体尺度。",
+            "sourceType": "camera-photo",
+            "viewType": "ground"
           },
           {
             "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Xiaoshan_MIXC_06.jpg",
@@ -2254,7 +2290,9 @@
             "dateEvidence": "Wikimedia Commons作者原创作品及描述中的实拍日期；2025组照片画面同时有原始日期时间水印。",
             "cameraHeightAGLM": null,
             "viewHeightEvidence": "街面或现场相机视角。没有精确相机离地高度记录，未宣称≤100m。",
-            "observation": "2025年1月18日：街面完整宽长浅金墙体、广告位布局、楼上两座可辨的商务办公塔体。"
+            "observation": "2025年1月18日：街面完整宽长浅金墙体、广告位布局、楼上两座可辨的商务办公塔体。",
+            "sourceType": "camera-photo",
+            "viewType": "ground"
           }
         ],
         "historicalPhotoReferences": [],
@@ -2595,7 +2633,7 @@
       "file": "landmarks/xiaoshan-intl-airport.glb",
       "lon": 120.4275,
       "lat": 30.2375,
-      "baseAltM": 9.91,
+      "baseAltM": 6.7,
       "yawDeg": 0,
       "scale": 1.0,
       "cutoutRadiusM": 0,
@@ -2610,33 +2648,38 @@
         "1177045534"
       ],
       "heightM": 99.5,
-      "description": "四期航站楼实测轮廓、北三指廊玻璃登机桥、T4 花瓣状采光口和独立塔台。",
-      "descriptionEn": "Four terminal outlines with mapped concourses, flared T4 rooflights and a separately positioned tower.",
+      "description": "四座航站楼以连廊相接。T4 的菱形天窗和荷叶柱、旧楼波浪形屋盖、分层进出港步道及 84 条登机桥按实景与地图重建。",
+      "descriptionEn": "Four terminals with T4 diamond skylights and flared columns, undulating older concourses, separate arrival and departure levels, and 84 mapped jet bridges.",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/build_xiaoshan_hubs_2027.py",
+      "generator": "pipeline/build_xiaoshan_airport_2027.py",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
-        "vertices": 126125,
-        "triangles": 67726,
-        "primitives": 10,
-        "textures": 13,
-        "bytes": 4861804
+        "vertices": 204170,
+        "triangles": 111192,
+        "primitives": 12,
+        "textures": 10,
+        "bytes": 7882588
       },
       "audit": {
         "officialName": "杭州萧山国际机场航站楼群及塔台",
         "officialNameEn": "Hangzhou Xiaoshan International Airport, terminals and control tower",
-        "architect": "航站楼分期建设，设计团队未逐期核定",
+        "architect": "T4 由华东建筑设计研究院牵头设计。较早各期团队未逐一核定。",
         "architecturalHeightM": 99.5,
-        "structuralSystem": "T4 双曲屋盖及分叉柱头，航站楼玻璃幕墙、固定指廊和塔台核心筒。",
+        "structuralSystem": "T4 采用分叉钢柱支承大跨双向曲面空间网架，菱形天窗周边有封边桁架。旧航站楼为起伏的连续屋盖，外侧为玻璃幕墙。塔台采用独立筒身。",
         "keyFeaturesVerified": [
-          "T4 白色柱头在屋面下向外扩展，形成花瓣状天窗。北三指廊白色实体墙面与深色框架玻璃登机桥相接。",
-          "T3 到达层室外沿线为圆柱、深灰石材地坪和横梁下的玻璃侧墙。",
-          "T1 至 T4、连廊与塔台按八个 OSM 轮廓独立定位，模型坐标已按真北烘焙。"
+          "机场集团资料确认 T4 主楼与南北两道水平长廊、北侧三条指廊相连。主楼地上四层，局部五层，地下两层。",
+          "T4 室内 32 根、室外 8 根荷叶柱。主屋面中央较高、两端近檐口上翘，菱形天窗与白色外展柱头配合采光。2025 年和 2026 年出发厅照片均可见柱头与弧边采光口。",
+          "312 机位一侧的旧楼有两种尺度的波浪形檐线及杭州字样。322 至 324 机位一侧的玻璃幕墙有密集横竖分格，登机桥设有斜腹杆及伸缩段。",
+          "北三指廊有白色实体外壁、钢框玻璃登机桥和立柱支座。T3 到达层设圆柱、外露横梁和成排玻璃门。",
+          "八个 OSM 建筑轮廓确定四座航站楼、三段连廊与独立塔台的位置。84 条 OSM 登机桥轴线确定铰接点和机坪方向。"
         ],
         "modelAssumptions": [
-          "航站区模型复核范围限于近期照片可见的 T4 柱头、采光口和指廊及 T3 到达层。T1、T2 轮廓取自 OSM，未核实各阶段运营状态。",
-          "塔台高度沿用旧模型的 99.5 米估计。航站楼高程、屋面弧度、机位登机桥伸缩段及玻璃分格为近似。交通换乘中心及相邻酒店独立，不在本体上叠建。",
-          "三层独立屋盖由原始背景保留。1168236196 仅重建与该屋盖不相交的连廊部分。"
+          "机场跑道端点公开标高 6.70 米作为空侧共同基准。出发步道与道路层共用 T4 20.20 米、T1 和 T3 16.10 米的估计标高。连廊底板按下穿地面道路留空，净高与通道划分供场景模拟。",
+          "T4 屋盖以工程报道的约 44 米为高度参考，曲率和 45 个常规采光口及 1 个东侧采光口的排布为拟合。只模拟出发大厅上方结构，未建地下空间。旧楼拱跨、杭州字样的位置、低区门窗及挑檐尺度由照片估算。",
+          "2019 年浙江在线报道塔台工作区约 88 米，模型保留总高 99.5 米估计，顶部罩体与外立面比例暂未取得近期实测。T2 屋面细节和各期运营状态未逐一核实。",
+          "登机桥固定段沿航站轮廓或桥线建模，可动段按 OSM 转折方向缩短至机位中心线之前。转角、支座、廊桥宽度和收放状态均为近似。",
+          "T4 西侧 OSM 边线包含出发层挑檐，玻璃幕墙相对高架落客区内退。独立换乘中心和酒店保留在背景，1168236196 连廊剔除已由独立屋盖 1576772106 占用部分。",
+          "本次实景照片只支持以上可见部位，未取得带近期确切拍摄日期的全航站楼垂直航拍。工程文件用于核查设计事实，未据其早期资料认定现状。"
         ],
         "referenceSources": [
           "https://www.cscec.com/zgjz_new/xwzx_new/202209/3578274.html",
@@ -2648,7 +2691,16 @@
           "https://www.openstreetmap.org/way/775896972",
           "https://www.openstreetmap.org/way/1165474208",
           "https://www.openstreetmap.org/way/1168236196",
-          "https://www.openstreetmap.org/way/1177045534"
+          "https://www.openstreetmap.org/way/1177045534",
+          "https://zjairports.com/newNewsinfor.html?id=1922&type=4",
+          "https://www.hzairport.com/media/detail/id/5180.html",
+          "https://www.thepaper.cn/newsDetail_forward_20229663",
+          "https://bbs.co188.com/thread-10342923-1-1.html",
+          "https://www.hzxsairport.com/en/tender/detail/id/4743.html",
+          "https://www.hzairport.com/survey/capability.html",
+          "https://upload.wikimedia.org/wikipedia/commons/e/e6/ZSHC-1A.pdf",
+          "https://zjnews.zjol.com.cn/zjnews/hznews/201904/t20190411_9874712.shtml",
+          "https://download.geofabrik.de/asia/china/zhejiang/zhejiang-261231.osm.pbf"
         ],
         "photoReferences": [
           {
@@ -2659,7 +2711,9 @@
             "captureDate": "2026-04-25",
             "dateEvidence": "Wikimedia Commons 原始文件页所列拍摄时间 25 April 2026, 14:30:06",
             "viewHeightEvidence": "航站楼值机层室内，层高及相机离地高度未知。",
-            "observation": "T4 值机厅照片显示白色外展柱头与三角形圆角天窗，靠外墙为通高钢框玻璃。"
+            "observation": "T4 值机厅照片显示白色外展柱头与三角形圆角天窗，靠外墙为通高钢框玻璃。",
+            "sourceType": "camera-photo",
+            "viewType": "interior"
           },
           {
             "descriptionUrl": "https://commons.wikimedia.org/wiki/File:ANA_Boeing_787-9_at_the_North_Third_Concourse_of_Terminal_4,_Hangzhou_Xiaoshan_International_Airport.jpg",
@@ -2669,7 +2723,9 @@
             "captureDate": "2025-01-13",
             "dateEvidence": "Wikimedia Commons 原始文件页所列拍摄时间 13 January 2025",
             "viewHeightEvidence": "从候机区向外平视，离地高度未知。",
-            "observation": "T4 北三指廊可见玻璃登机桥、白色外墙及立柱支座。"
+            "observation": "T4 北三指廊可见玻璃登机桥、白色外墙及立柱支座。",
+            "sourceType": "camera-photo",
+            "viewType": "interior"
           },
           {
             "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E6%9D%AD%E5%B7%9E%E8%90%A7%E5%B1%B1%E6%9C%BA%E5%9C%BAT3%E8%88%AA%E7%AB%99%E6%A5%BC%E5%88%B0%E8%BE%BE%E5%B1%82%E6%88%B7%E5%A4%96%E7%A9%BA%E9%97%B4.jpg",
@@ -2679,13 +2735,87 @@
             "captureDate": "2025-09-19",
             "dateEvidence": "Wikimedia Commons 原始文件页所列拍摄时间 19 September 2025, 10:41:04",
             "viewHeightEvidence": "地面或步行平台视角，未提供离地高度。",
-            "observation": "T3 到达层室外有成排白色圆柱、玻璃墙和架空梁。"
+            "observation": "T3 到达层室外有成排白色圆柱、玻璃墙和架空梁。",
+            "sourceType": "camera-photo",
+            "viewType": "ground"
+          },
+          {
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/File:B-5383%E5%9C%A8%E6%9D%AD%E5%B7%9E%E8%90%A7%E5%B1%B1%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BA_02.jpg",
+            "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/B-5383%E5%9C%A8%E6%9D%AD%E5%B7%9E%E8%90%A7%E5%B1%B1%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BA_02.jpg",
+            "author": "Liuxingy",
+            "license": "CC BY-SA 4.0",
+            "sourceType": "camera-photo",
+            "viewType": "external-camera",
+            "captureDate": "2025-09-19",
+            "dateEvidence": "Wikimedia Commons 原文件页列出的拍摄时间为 19 September 2025, 10:30:36。",
+            "viewHeightEvidence": "朝机坪和航站楼取景，拍摄点高度与设备未知。",
+            "observation": "312 机位后可见连续起伏的小跨檐线、背后的大跨波形屋面与屋顶杭州字样，登机桥架在机坪上方。"
+          },
+          {
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/File:B-5383%E5%9C%A8%E6%9D%AD%E5%B7%9E%E8%90%A7%E5%B1%B1%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BA_01.jpg",
+            "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/B-5383%E5%9C%A8%E6%9D%AD%E5%B7%9E%E8%90%A7%E5%B1%B1%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BA_01.jpg",
+            "author": "Liuxingy",
+            "license": "CC BY-SA 4.0",
+            "sourceType": "camera-photo",
+            "viewType": "external-camera",
+            "captureDate": "2025-09-19",
+            "dateEvidence": "Wikimedia Commons 原文件页列出的拍摄时间为 19 September 2025, 10:30:38。",
+            "viewHeightEvidence": "朝机坪和航站楼取景，拍摄点高度与设备未知。",
+            "observation": "312 与 313 机位一带能辨认双层金属檐边、青色竖框玻璃、机坪层实体基座及封闭登机廊。"
+          },
+          {
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/File:China_United_Airlines_Boeing_737-89P_B-1471_at_HGH_20250613.jpg",
+            "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/China_United_Airlines_Boeing_737-89P_B-1471_at_HGH_20250613.jpg",
+            "author": "JULIANISME",
+            "license": "CC BY-SA 4.0",
+            "sourceType": "camera-photo",
+            "viewType": "external-camera",
+            "captureDate": "2025-06-13",
+            "dateEvidence": "Wikimedia Commons 原文件页列出的拍摄时间为 13 June 2025, 17:17:12。",
+            "viewHeightEvidence": "朝机坪和航站楼取景，拍摄点高度与设备未知。",
+            "observation": "323 和 324 机位附近的登机桥与浅色檐口相接，指廊端部向上拱起，玻璃墙面有连续水平分格。"
+          },
+          {
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shandong_Airlines_Boeing_737-85N_B-5649_at_HGH_20250613.jpg",
+            "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Shandong_Airlines_Boeing_737-85N_B-5649_at_HGH_20250613.jpg",
+            "author": "JULIANISME",
+            "license": "CC BY-SA 4.0",
+            "sourceType": "camera-photo",
+            "viewType": "external-camera",
+            "captureDate": "2025-06-13",
+            "dateEvidence": "Wikimedia Commons 原文件页列出的拍摄时间为 13 June 2025, 17:14:17。",
+            "viewHeightEvidence": "朝机坪和航站楼取景，拍摄点高度与设备未知。",
+            "observation": "323 与 324 机位可见高低两道玻璃廊桥、斜撑式腹杆、端头设备箱及折叠套筒。"
+          },
+          {
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Loong_Air_Airbus_A320-251N_B-307G_at_HGH_20250613.jpg",
+            "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Loong_Air_Airbus_A320-251N_B-307G_at_HGH_20250613.jpg",
+            "author": "JULIANISME",
+            "license": "CC BY-SA 4.0",
+            "sourceType": "camera-photo",
+            "viewType": "external-camera",
+            "captureDate": "2025-06-13",
+            "dateEvidence": "Wikimedia Commons 原文件页列出的拍摄时间为 13 June 2025, 17:30:38。",
+            "viewHeightEvidence": "朝机坪和航站楼取景，拍摄点高度与设备未知。",
+            "observation": "322 机位后是清晰的横向金属分带、深青色多格玻璃幕墙和浅色圆柱。"
+          },
+          {
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Hangzhou_Airport_Terminal_4_departures_(55111143192).jpg",
+            "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Hangzhou_Airport_Terminal_4_departures_%2855111143192%29.jpg",
+            "author": "Scott Edmunds",
+            "license": "CC BY 4.0",
+            "sourceType": "camera-photo",
+            "viewType": "interior",
+            "captureDate": "2025-10-27",
+            "dateEvidence": "Wikimedia Commons 原文件页列出的拍摄时间为 27 October 2025, 09:54:32。",
+            "viewHeightEvidence": "出发大厅室内，机位离地高度未知。",
+            "observation": "T4 国际出发区的白色柱头呈连续外展曲面，柱旁有圆角采光口，玻璃幕墙上缘靠近吊顶。"
           }
         ],
         "photoReviewDate": "2027-01-01",
         "recentPhotoVerified": true,
         "nightLighting": {
-          "signature": "出发层挑檐和指廊暖光、T4 采光口青色轮廓和塔台顶部信号光。照明为示意。",
+          "signature": "出发层雨棚、指廊与挑檐设暖光，T4 菱形天窗边缘设冷光，塔台顶部设信号灯。夜景配色为示意。",
           "supportedModes": [
             "daily",
             "asian_games",
@@ -2698,9 +2828,125 @@
             "mat_led_accent_primary",
             "mat_led_accent_secondary"
           ]
+        },
+        "photoReviewedSha256": "4166c723f39a2aeaa9962db26729705e85967ca7fe98433cc6e8fba3545dfcde",
+        "footprintSources": {
+          "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+          "archive": "https://download.geofabrik.de/asia/china/zhejiang/zhejiang-261231.osm.pbf",
+          "sha256": "e92ababfd84cdf09911cd15ff931e6f47414ab2d9544db7f0954212e99abb227",
+          "jetBridgeWays": [
+            1021978514,
+            1021978515,
+            1021978516,
+            1021978517,
+            1021978518,
+            1021978519,
+            1021978520,
+            1021978521,
+            1021978522,
+            1021978523,
+            1021978524,
+            1021978525,
+            1021978526,
+            1021978527,
+            1021978528,
+            1021978529,
+            1021978530,
+            1021978531,
+            1021978532,
+            1021978533,
+            1021978534,
+            1021978535,
+            1021978536,
+            1021978537,
+            1021978538,
+            1021978539,
+            1021978540,
+            1021978541,
+            1021978542,
+            1021978543,
+            1021978544,
+            1021978545,
+            1021978546,
+            1021978547,
+            1021978548,
+            1021978549,
+            1021978550,
+            1021978551,
+            1021978552,
+            1021978553,
+            1021978554,
+            1021978555,
+            1021978556,
+            1021978557,
+            1021978558,
+            1021978559,
+            1021978560,
+            1021978561,
+            1021978562,
+            1021978563,
+            1021978564,
+            1199021488,
+            1199021489,
+            1199021490,
+            1199021491,
+            1199021492,
+            1199021493,
+            1199021494,
+            1199021495,
+            1199021496,
+            1199021497,
+            1199021498,
+            1199021499,
+            1199021500,
+            1199021501,
+            1199021502,
+            1199021503,
+            1199021504,
+            1199021505,
+            1199021506,
+            1199021507,
+            1199021508,
+            1199021509,
+            1199021510,
+            1199021511,
+            1199021512,
+            1199021513,
+            1199021514,
+            1199021515,
+            1279431171,
+            1279431172,
+            1279431173,
+            1279431174,
+            1279431175
+          ],
+          "departureViaductWays": [
+            232127420,
+            776027490,
+            776027496,
+            1017536021,
+            1159627652,
+            1160568083,
+            1573934260
+          ],
+          "gradeRoadWays": [
+            232127419,
+            776027489,
+            776029685,
+            1110195494,
+            1110195495,
+            1110195496,
+            1110195497,
+            1159627663,
+            1159627664,
+            1159627665,
+            1160033924,
+            1160568081,
+            1186573114
+          ]
         }
       },
-      "extentRadiusM": 824,
+      "extentRadiusM": 845,
       "focusDistanceM": 1590,
       "focusPitchDeg": 38,
       "focusYawDeg": 215,
@@ -2759,7 +3005,9 @@
             "captureDate": "2025-09-25",
             "dateEvidence": "新华社现场图第四帧明确注明拍摄于 9 月 25 日，画面为第四届全球数字贸易博览会入口。",
             "viewHeightEvidence": "地面或步行平台视角，未提供离地高度。",
-            "observation": "白色分叉撑、木色板条和透光玻璃组成入口顶棚。"
+            "observation": "白色分叉撑、木色板条和透光玻璃组成入口顶棚。",
+            "sourceType": "camera-photo",
+            "viewType": "ground"
           },
           {
             "descriptionUrl": "https://tidenews.com.cn/tmh_news.html?id=68d9e082adfd1a0001e72a7f",
@@ -2769,7 +3017,9 @@
             "captureDate": "2025-09-28",
             "dateEvidence": "原照片 EXIF 为 2025-09-28 13:44:10，画面保留第四届数贸会标识。",
             "viewHeightEvidence": "地面或步行平台视角，未提供离地高度。",
-            "observation": "灰蓝色竖向折板玻璃、浅色铺装和白色矩形入口框。"
+            "observation": "灰蓝色竖向折板玻璃、浅色铺装和白色矩形入口框。",
+            "sourceType": "camera-photo",
+            "viewType": "ground"
           }
         ],
         "photoReviewDate": "2027-01-01",
@@ -2914,7 +3164,9 @@
             "dateEvidence": "2025-09-30潮新闻当日报道H07公园近期完成改造并首次亮相。选取文中明确标记“改造后”的现场画面，可据同期报道定位2025年9月；确切拍摄日未公布。",
             "cameraHeightAGLM": null,
             "viewHeightEvidence": "地面实景或高位视角。相机拍摄高度未公布，未证实≤100m AGL。",
-            "observation": "改造后下方近景中具有外侧浅色竖框的博地真实塔体与一侧望朝塔可辨；改造后对照证明该楼近期已建成外观。"
+            "observation": "改造后下方近景中具有外侧浅色竖框的博地真实塔体与一侧望朝塔可辨；改造后对照证明该楼近期已建成外观。",
+            "sourceType": "camera-photo",
+            "viewType": "external-camera"
           }
         ],
         "historicalPhotoReferences": [
@@ -4257,7 +4509,9 @@
             "dateEvidence": "2025-09-30潮新闻当日报道H07公园近期完成改造并首次亮相。选取文中明确标记“改造后”的现场画面，可据同期报道定位2025年9月；确切拍摄日未公布。",
             "cameraHeightAGLM": null,
             "viewHeightEvidence": "地面实景或高位视角。相机拍摄高度未公布，未证实≤100m AGL。",
-            "observation": "2025年9月改造后的实际街景中可见两个低楼通过下部玻璃裙房连接，独立地面塔体可辨。"
+            "observation": "2025年9月改造后的实际街景中可见两个低楼通过下部玻璃裙房连接，独立地面塔体可辨。",
+            "sourceType": "camera-photo",
+            "viewType": "external-camera"
           }
         ],
         "historicalPhotoReferences": [
@@ -55875,7 +56129,7 @@
     {
       "id": "hz-xs-refined-096-1067775585",
       "name": "杭州萧山机场收费站",
-      "nameEn": "Building 1067775585",
+      "nameEn": "Hangzhou Xiaoshan Airport Toll Station",
       "category": "procedural_building",
       "file": "landmarks/hz-xs-refined-096-1067775585.glb",
       "lon": 120.385756,
@@ -55887,66 +56141,108 @@
       "replacesOsmIds": [
         "1067775585"
       ],
-      "heightM": 42.5,
-      "description": "杭州萧山机场收费站按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
-      "descriptionEn": "Xiaoshan 30%+ district refinement LoD3 building (OSM way/1067775585, 7,909 m²).",
+      "heightM": 9.15,
+      "description": "按OSM收费站屋面轮廓与实际进出机场高速中心线生成开放式程序化罩棚，保留全幅车辆通道；未核实实际罩棚高度、结构与外观。",
+      "descriptionEn": "Open procedural toll canopy following the mapped footprint and preserving the entire actual inbound and outbound motorway corridors. Roof height, supports and appearance remain provisional.",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+      "generator": "pipeline/build_xiaoshan_toll_canopy.py",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州萧山机场收费站",
-        "officialNameEn": "Building 1067775585",
+        "officialNameEn": "Hangzhou Xiaoshan Airport Toll Station",
         "architect": "未核实",
-        "architecturalHeightM": 42.5,
+        "architecturalHeightM": 9.15,
+        "modelLocalTopM": 9.15,
         "sourceFootprints": [
           {
             "sourceId": "1067775585",
             "sourceUrl": "https://www.openstreetmap.org/way/1067775585",
-            "heightM": 42.5,
-            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
-            "baseAltM": 10.86,
-            "additionalSources": [],
+            "heightM": 9.15,
+            "heightSource": "Procedural canopy clearance envelope; architectural height is unmeasured. Underside is set 6 m above the highest provisional mapped approach-road elevation.",
+            "baseAltM": 10.88,
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/154103686",
+              "https://www.openstreetmap.org/way/154103654",
+              "https://www.openstreetmap.org/way/606764853",
+              "https://www.openstreetmap.org/way/154103693"
+            ],
             "originalHeightTag": null,
-            "sourceLevels": null
+            "sourceLevels": null,
+            "sourceTags": {
+              "kind": "building",
+              "osm_type": "way",
+              "osm_id": 1067775585,
+              "building": "yes",
+              "layer": "1",
+              "name": "杭州萧山机场收费站"
+            }
           }
         ],
-        "modelLocalTopM": 42.48,
-        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "structuralSystem": "Mapped layer=1 toll-station outline represented as an open procedural shelter with discontinuous supports. Actual roof structure is unverified.",
         "keyFeaturesVerified": [
-          "OSM way/1067775585 mapped exterior outline and any courtyard holes retained; height 42.50m.",
-          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 12/12). Individual facade, roof type, entrances, structure and lighting are unverified."
+          "OSM way/1067775585: named airport toll station, mapped building outline, layer=1, no height or floor-count tag.",
+          "Mapped S4 inbound and outbound motorway centerlines physically cross the footprint. Their source way IDs and original cutout are preserved.",
+          "Procedural full-roof model has no occupied wall or solid slab at roadway level. All support/cabin footprints avoid the complete road-width envelope and 1 m clearance margin."
         ],
         "photoReferences": [],
         "recentPhotoVerified": false,
+        "photoReviewDate": "2027-01-01",
         "referenceSources": [
-          "https://www.openstreetmap.org/way/1067775585"
+          "https://www.openstreetmap.org/way/1067775585",
+          "https://www.openstreetmap.org/way/154103686",
+          "https://www.openstreetmap.org/way/154103654",
+          "https://www.openstreetmap.org/way/606764853",
+          "https://www.openstreetmap.org/way/154103693"
         ],
-        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
+        "modelingNotes": "No qualifying current exterior photograph or survey is available. Flat canopy, columns, cabin locations, material colors and lighting are provisional functional context. The outward roof plan follows the complete OSM outline; the roof height is estimated for road passage. No detailed engineering identity is claimed.",
         "nightLighting": {
-          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
+          "signature": "Provisional low-emission underside fixtures, not surveyed.",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
+        },
+        "roadClearanceAudit": {
+          "roads": [
+            [
+              "154103686",
+              "154103654"
+            ],
+            [
+              "606764853",
+              "154103693"
+            ]
+          ],
+          "preservedRoadSurfaceWidthsM": [
+            13.8,
+            13.8
+          ],
+          "lateralMarginM": 1.0,
+          "maxApproachRoadAltitudeM": 13.214,
+          "roofUndersideAltitudeM": 19.28,
+          "minimumModeledClearanceM": 6.066,
+          "supports": 32,
+          "booths": 4,
+          "roadEnvelopeIntersections": 0
         }
       },
       "stats": {
-        "vertices": 1338,
-        "triangles": 662,
+        "vertices": 1278,
+        "triangles": 632,
         "primitives": 5,
-        "textures": 31,
-        "bytes": 58328
+        "textures": 10,
+        "bytes": 55788
       },
       "extentRadiusM": 131.47,
-      "triangles": 662,
-      "bytes": 58328,
+      "triangles": 632,
+      "bytes": 55788,
       "qualityTier": "procedural-footprint",
       "photoVerified": false,
       "focusDistanceM": 258.9,
       "sourceFootprintCount": 1,
-      "heightSource": "See individual sourceFootprints records in architecturalAudit."
+      "heightSource": "Procedural canopy clearance envelope; architectural height is unmeasured. Underside is set 6 m above the highest provisional mapped approach-road elevation."
     },
     {
       "id": "hz-xs-refined-097-1162336129",

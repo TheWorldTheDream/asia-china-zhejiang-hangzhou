@@ -47,7 +47,9 @@
         "captureDate": "2026-09",
         "dateEvidence": "施工单位 2026 年 9 月专题明确记载 9 月 18 日首件钢梁安装完成，配图仅见首节梁安装状态。无逐张日级时间，按当月施工阶段记录。",
         "viewHeightEvidence": "隔水近岸视角，离地高度无法确认。",
-        "observation": "红色门机横跨浅灰斜腹杆钢桁梁，下方桩架支撑栈桥，左侧有围堰和斜臂起重机。"
+        "observation": "红色门机横跨浅灰斜腹杆钢桁梁，下方桩架支撑栈桥，左侧有围堰和斜臂起重机。",
+        "sourceType": "camera-photo",
+        "viewType": "ground"
       }
     ],
     "photoReviewDate": "2027-01-01",

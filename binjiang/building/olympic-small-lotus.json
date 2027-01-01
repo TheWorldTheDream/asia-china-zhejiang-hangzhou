@@ -61,7 +61,9 @@
         "captureDateRange": [
           "2026-07-01",
           "2026-07-26"
-        ]
+        ],
+        "sourceType": "camera-photo",
+        "viewType": "external-camera"
       },
       {
         "title": "smallopen2026-0.jpg",
@@ -74,7 +76,9 @@
         "dateEvidence": "2026-09-29晚杭州网球公开赛男单决赛同期报道，2026-09-30上传，照片记录该晚闭幕比赛场景及封闭旋转屋面。",
         "observation": "从上层坐席看闭合的大面积八瓣螺旋网架屋面；环形球场灯带、中心蓝色硬地场、连续看台。",
         "viewHeightEvidence": "室内看台高位，AGL未测。",
-        "imageSha256": "3bce2b0d907d21e9bbe338b11b896ee5dfc8d9094dfead9c22ebe6b2b90aa0d9"
+        "imageSha256": "3bce2b0d907d21e9bbe338b11b896ee5dfc8d9094dfead9c22ebe6b2b90aa0d9",
+        "sourceType": "camera-photo",
+        "viewType": "interior"
       },
       {
         "title": "smallopen2025-2.jpg",
@@ -87,7 +91,9 @@
         "dateEvidence": "文字明确9月16日下午资格赛现场，同篇图片呈现该届赛事中央球场。",
         "observation": "场内蓝色硬地及下层蓝色、上层红色座椅；顶部大型网架与旋转屋面，确认内部色彩和结构。",
         "viewHeightEvidence": "室内看台视角，AGL未测。",
-        "imageSha256": "4c3f974d6e0f096f315c784c863d5319575d08b7cc61c60c6c695938a4c81088"
+        "imageSha256": "4c3f974d6e0f096f315c784c863d5319575d08b7cc61c60c6c695938a4c81088",
+        "sourceType": "camera-photo",
+        "viewType": "interior"
       }
     ],
     "modelAssumptions": [

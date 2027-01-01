@@ -50,7 +50,9 @@
         "captureDate": "2025-09-19",
         "dateEvidence": "Commons 文件原始拍摄时间 2025-09-19 10:10:18",
         "viewHeightEvidence": "图中可见飞机机翼及车站俯视全貌，离地高度未知，未确认低空。",
-        "observation": "自空中可见车站横向大厅、七排上盖和深浅交替的板带。"
+        "observation": "自空中可见车站横向大厅、七排上盖和深浅交替的板带。",
+        "sourceType": "camera-photo",
+        "viewType": "aircraft"
       },
       {
         "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E6%9D%AD%E5%B7%9E%E5%8D%97%E7%AB%99%E4%B9%8B%E8%88%AA%E6%8B%8D_02.jpg",
@@ -60,7 +62,9 @@
         "captureDate": "2025-09-19",
         "dateEvidence": "Commons 文件原始拍摄时间 2025-09-19 10:10:20",
         "viewHeightEvidence": "图中可见飞机机翼及车站俯视全貌，离地高度未知，未确认低空。",
-        "observation": "较远视角可辨四列与三列雨棚的端部错位及南北走向。"
+        "observation": "较远视角可辨四列与三列雨棚的端部错位及南北走向。",
+        "sourceType": "camera-photo",
+        "viewType": "aircraft"
       },
       {
         "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Hangzhounan_Railway_Station_West_Entrance_2F_20250720.jpg",
@@ -70,7 +74,9 @@
         "captureDate": "2025-07-20",
         "dateEvidence": "Commons 文件原始拍摄时间 2025-07-20 08:36:24",
         "viewHeightEvidence": "地面或步行平台视角，未提供离地高度。",
-        "observation": "西侧二层进站口上方为红色站名、细银框玻璃和通长横向导向板。"
+        "observation": "西侧二层进站口上方为红色站名、细银框玻璃和通长横向导向板。",
+        "sourceType": "camera-photo",
+        "viewType": "ground"
       },
       {
         "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Hangzhounan_Railway_Station_West_Entrance_1F_for_Shaoxing_Urban_Rail_Line_20250720.jpg",
@@ -80,7 +86,9 @@
         "captureDate": "2025-07-20",
         "dateEvidence": "Commons 文件原始拍摄时间 2025-07-20 08:34:28",
         "viewHeightEvidence": "地面或步行平台视角，未提供离地高度。",
-        "observation": "西侧首层进站口外为连续玻璃门及浅色钢柱。"
+        "observation": "西侧首层进站口外为连续玻璃门及浅色钢柱。",
+        "sourceType": "camera-photo",
+        "viewType": "ground"
       }
     ],
     "photoReviewDate": "2027-01-01",

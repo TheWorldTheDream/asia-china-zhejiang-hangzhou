@@ -59,7 +59,9 @@
         "dateEvidence": "新闻正文明确记者8月29日到博奥路与奔竞大道交叉口东南侧实地拍摄；每图分别注明潮新闻记者俞刘东摄，次日发布。",
         "observation": "花海后方双塔深蓝玻璃、连续竖向分格、柔和弧顶；相邻国博上盖楼体的波浪形金属屋面与深色玻璃横窗明确可见。",
         "viewHeightEvidence": "地面花海视角，拍摄机位高度未测。",
-        "imageSha256": "0a7c8d327f927cb223463b2818a14ed8a01e261cdcb5b5cb4234b19a0f81a60f"
+        "imageSha256": "0a7c8d327f927cb223463b2818a14ed8a01e261cdcb5b5cb4234b19a0f81a60f",
+        "sourceType": "camera-photo",
+        "viewType": "ground"
       },
       {
         "title": "sunflower2025-8.jpg",
@@ -72,7 +74,9 @@
         "dateEvidence": "采访正文明确2025-08-29实地，图片逐张署记者俞刘东。",
         "observation": "高位宽景同框定位双塔与国博一期多段长廊及上盖物业弧形高冠，确认各实体之间的空间关系与色调。",
         "viewHeightEvidence": "高位或地面远视，实际AGL未公布。",
-        "imageSha256": "5523379450745aed53111d25fc5d90540ae7cb82e9822e83b01059a419b4f67e"
+        "imageSha256": "5523379450745aed53111d25fc5d90540ae7cb82e9822e83b01059a419b4f67e",
+        "sourceType": "camera-photo",
+        "viewType": "external-camera"
       },
       {
         "title": "gate2026-actual-9.jpg",
@@ -89,7 +93,9 @@
         "captureDateRange": [
           "2026-05-01",
           "2026-05-29"
-        ]
+        ],
+        "sourceType": "camera-photo",
+        "viewType": "ground"
       },
       {
         "title": "gate2026-actual-3.jpg",
@@ -106,7 +112,9 @@
         "captureDateRange": [
           "2026-05-01",
           "2026-05-29"
-        ]
+        ],
+        "sourceType": "camera-photo",
+        "viewType": "ground"
       },
       {
         "title": "gate2026-actual-5.jpg",
@@ -123,7 +131,9 @@
         "captureDateRange": [
           "2026-05-01",
           "2026-05-29"
-        ]
+        ],
+        "sourceType": "camera-photo",
+        "viewType": "ground"
       }
     ],
     "modelAssumptions": [

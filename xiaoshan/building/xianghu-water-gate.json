@@ -52,7 +52,9 @@
         "viewHeightEvidence": "空中俯瞰，AGL未知。",
         "license": "公开可浏览，著作权归原作者；仅供参照，不复制照片到资产",
         "reviewImageSha256": "6e14613fca6645add4dfbae6c4fe1650da14e12319e7a875a79440bd6545161d",
-        "reviewImageTransform": "本地审阅JPEG转换文件散列；源网页图片仅作视觉参考。"
+        "reviewImageTransform": "本地审阅JPEG转换文件散列；源网页图片仅作视觉参考。",
+        "sourceType": "camera-photo",
+        "viewType": "oblique-aerial"
       }
     ],
     "photoReviewDate": "2027-01-01",

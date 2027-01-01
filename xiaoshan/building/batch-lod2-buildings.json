@@ -69,15 +69,21 @@
       "license": "CC-BY-4.0",
       "url": "https://github.com/theworld-3d/theworld",
       "notes": "Hangzhou Gate, Olympic Big Lotus, Xiaoshan Civic Center, Qiantang Bridge, Xianghu Water Hub."
+    },
+    {
+      "name": "OpenStreetMap contributors (HGH airfield)",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Two existing runway axes, taxiways, parking guides, apron outlines and road approaches. See airfield/network.json for grading assumptions, the 6.7 m local airport reference, sources and plans."
     }
   ],
   "artifacts": {
     "lod1": {
       "file": "buildings/low.glb",
-      "sha256": "6b52e9aa26038b59abfb16f0cb96d0f4fd740d7168ae5ea02f48bb0625db7fa7",
-      "bytes": 6393608,
-      "vertices": 126890,
-      "triangles": 67420,
+      "sha256": "da7fd6094c8301d80ab1f55a594d6e637f28bfbde5b91dacdb11d1baf7e5fc90",
+      "bytes": 6337208,
+      "vertices": 125762,
+      "triangles": 66856,
       "primitives": 1,
       "materialSlots": [
         "buildings_lod1_massing"
@@ -86,10 +92,10 @@
     },
     "lod2": {
       "file": "buildings/mid.glb",
-      "sha256": "887ac68143e3f317879ea1e736c181f789c1b80c583b551e96bf3c5a04a0bdab",
-      "bytes": 11943680,
-      "vertices": 308451,
-      "triangles": 157073,
+      "sha256": "467afa51f96d74bb65fcb49d3ce84ce062f8ca405429d5cc429f1c5cc434c10f",
+      "bytes": 11901208,
+      "vertices": 307323,
+      "triangles": 156509,
       "primitives": 20,
       "materialSlots": [
         "mat_glass_curtain_sky",
@@ -116,5 +122,5 @@
       "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
     }
   },
-  "verifiedAt": "2027-01-01T02:09:19Z"
+  "verifiedAt": "2027-01-01T02:38:23Z"
 }

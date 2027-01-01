@@ -49,7 +49,9 @@
         "dateEvidence": "Wikimedia Commons 文件页作者注明的实际拍摄日期，而非上传日期。",
         "cameraHeightAGLM": null,
         "viewHeightEvidence": "钱塘江隔岸城市全景，实际拍摄高度未公布。",
-        "observation": "环形泳馆后方真实两座深玻璃润奥商务中心塔楼，高低错落、近江低塔与远江高塔；实际城市天际线中塔冠呈平顶。"
+        "observation": "环形泳馆后方真实两座深玻璃润奥商务中心塔楼，高低错落、近江低塔与远江高塔；实际城市天际线中塔冠呈平顶。",
+        "sourceType": "camera-photo",
+        "viewType": "ground"
       },
       {
         "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Qianjiang_Century_City.jpg",
@@ -61,7 +63,9 @@
         "dateEvidence": "Wikimedia Commons 文件页作者注明的实际拍摄日期，而非上传日期。",
         "cameraHeightAGLM": null,
         "viewHeightEvidence": "Wikimedia 文件注明拍摄点30.243753,120.212181，朝向108.66°，跨江地面/栏岸视角，实际相机高度未公布。",
-        "observation": "杭州之门左侧、白色游泳馆后可见润奥高低塔，平顶与纵向银框清晰，且没有中上层横跨双塔桥。"
+        "observation": "杭州之门左侧、白色游泳馆后可见润奥高低塔，平顶与纵向银框清晰，且没有中上层横跨双塔桥。",
+        "sourceType": "camera-photo",
+        "viewType": "ground"
       }
     ],
     "historicalPhotoReferences": [

@@ -53,7 +53,9 @@
         "dateEvidence": "2025-09-30潮新闻当日报道H07公园近期完成改造并首次亮相。选取文中明确标记“改造后”的现场画面，可据同期报道定位2025年9月；确切拍摄日未公布。",
         "cameraHeightAGLM": null,
         "viewHeightEvidence": "地面实景或高位视角。相机拍摄高度未公布，未证实≤100m AGL。",
-        "observation": "改造后下方近景中具有外侧浅色竖框的博地真实塔体与一侧望朝塔可辨；改造后对照证明该楼近期已建成外观。"
+        "observation": "改造后下方近景中具有外侧浅色竖框的博地真实塔体与一侧望朝塔可辨；改造后对照证明该楼近期已建成外观。",
+        "sourceType": "camera-photo",
+        "viewType": "external-camera"
       }
     ],
     "historicalPhotoReferences": [

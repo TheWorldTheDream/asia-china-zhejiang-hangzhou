@@ -52,7 +52,9 @@
         "dateEvidence": "Wikimedia Commons作者原创作品及描述中的实拍日期；2025组照片画面同时有原始日期时间水印。",
         "cameraHeightAGLM": null,
         "viewHeightEvidence": "街面或现场相机视角。没有精确相机离地高度记录，未宣称≤100m。",
-        "observation": "2025年1月19日：圆润白色主门外壳、大幅浅灰斜线格、玻璃入口和蓝色屋顶玻璃。"
+        "observation": "2025年1月19日：圆润白色主门外壳、大幅浅灰斜线格、玻璃入口和蓝色屋顶玻璃。",
+        "sourceType": "camera-photo",
+        "viewType": "ground"
       },
       {
         "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Hangzhou_Olympic_Incity_07.jpg",
@@ -65,7 +67,9 @@
         "dateEvidence": "Wikimedia Commons作者原创作品及描述中的实拍日期；2025组照片画面同时有原始日期时间水印。",
         "cameraHeightAGLM": null,
         "viewHeightEvidence": "街面或现场相机视角。没有精确相机离地高度记录，未宣称≤100m。",
-        "observation": "2025年1月19日：东北/东向外立面斜向深色玻璃大开口，连续玻璃商业入口和弯曲白色幕墙。"
+        "observation": "2025年1月19日：东北/东向外立面斜向深色玻璃大开口，连续玻璃商业入口和弯曲白色幕墙。",
+        "sourceType": "camera-photo",
+        "viewType": "ground"
       },
       {
         "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Hangzhou_Olympic_Incity_10.jpg",
@@ -78,7 +82,9 @@
         "dateEvidence": "Wikimedia Commons作者原创作品及描述中的实拍日期；2025组照片画面同时有原始日期时间水印。",
         "cameraHeightAGLM": null,
         "viewHeightEvidence": "街面或现场相机视角。没有精确相机离地高度记录，未宣称≤100m。",
-        "observation": "2025年1月19日：多层弧形层叠商业侧墙、屋顶曲面玻璃采光小体量。"
+        "observation": "2025年1月19日：多层弧形层叠商业侧墙、屋顶曲面玻璃采光小体量。",
+        "sourceType": "camera-photo",
+        "viewType": "ground"
       },
       {
         "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Facade_of_Hangzhou_Aoti_InCity,_202607.jpg",
@@ -91,7 +97,9 @@
         "dateEvidence": "Wikimedia Commons作者原创作品及描述中的实拍日期；2025组照片画面同时有原始日期时间水印。",
         "cameraHeightAGLM": null,
         "viewHeightEvidence": "街面或现场相机视角。没有精确相机离地高度记录，未宣称≤100m。",
-        "observation": "2026年7月：一号门连片白色波形斜缝外壳、深色斜玻璃开口、蓝色顶缘、两层高透明门厅。"
+        "observation": "2026年7月：一号门连片白色波形斜缝外壳、深色斜玻璃开口、蓝色顶缘、两层高透明门厅。",
+        "sourceType": "camera-photo",
+        "viewType": "ground"
       },
       {
         "descriptionUrl": "https://commons.wikimedia.org/wiki/File:6F_of_Hangzhou_Aoti_InCity,_202606.jpg",
@@ -104,7 +112,9 @@
         "dateEvidence": "Wikimedia Commons作者原创作品及描述中的实拍日期；2025组照片画面同时有原始日期时间水印。",
         "cameraHeightAGLM": null,
         "viewHeightEvidence": "街面或现场相机视角。没有精确相机离地高度记录，未宣称≤100m。",
-        "observation": "2026年6月实景：从六层室内可见钢构双向玻璃采光顶与大尺度天窗。"
+        "observation": "2026年6月实景：从六层室内可见钢构双向玻璃采光顶与大尺度天窗。",
+        "sourceType": "camera-photo",
+        "viewType": "ground"
       }
     ],
     "historicalPhotoReferences": [],

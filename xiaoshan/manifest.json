@@ -1,6 +1,6 @@
 {
   "schemaVersion": "theworld.region/v1",
-  "buildId": "hydro-111d14fc608a",
+  "buildId": "airport-01c2d91fae94",
   "id": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
   "name": "杭州市萧山区（钱江世纪城 · 萧山国际机场 · 亚运村 · 湘湖 · 全域）",
@@ -36,7 +36,10 @@
       "mid": "buildings/mid.glb"
     },
     "landmarks": "landmarks/registry.json",
-    "buildingProvenance": "building/index.json"
+    "buildingProvenance": "building/index.json",
+    "airfield": "airfield/airfield.glb",
+    "airfieldNetwork": "airfield/network.json",
+    "roadNetwork": "roads/network.json"
   },
   "spawnPoints": {
     "overview": {
@@ -109,20 +112,22 @@
       570.88
     ],
     "bytes": {
-      "terrainLow": 1444348,
-      "terrainMid": 6076712,
+      "terrainLow": 1446404,
+      "terrainMid": 5601508,
       "water": 2996752,
-      "roads": 6388908,
-      "buildingsLow": 6393608,
-      "buildingsMid": 11943680
+      "roads": 7381360,
+      "buildingsLow": 6337208,
+      "buildingsMid": 11901208,
+      "airfield": 1406088
     },
     "triangles": {
-      "terrainLow": 42147,
-      "terrainMid": 178110,
+      "terrainLow": 47895,
+      "terrainMid": 186136,
       "water": 64704,
-      "roads": 103926,
-      "buildingsLow": 67420,
-      "buildingsMid": 157073
+      "roads": 146958,
+      "buildingsLow": 66856,
+      "buildingsMid": 156509,
+      "airfield": 30941
     },
     "footprintDuplicatesResolved": 1,
     "recentPhotoVerifiedLandmarksCount": 16,
@@ -176,6 +181,12 @@
       "license": "CC-BY-4.0",
       "url": "https://github.com/theworld-3d/theworld",
       "notes": "Hangzhou Gate, Olympic Big Lotus, Xiaoshan Civic Center, Qiantang Bridge, Xianghu Water Hub."
+    },
+    {
+      "name": "OpenStreetMap contributors (HGH airfield)",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Two existing runway axes, taxiways, parking guides, apron outlines and road approaches. See airfield/network.json for grading assumptions, the 6.7 m local airport reference, sources and plans."
     }
   ],
   "cbdBoxes": [
@@ -253,5 +264,27 @@
     "glassGain": 0.12,
     "facadeGain": 0.65,
     "roadGain": 0.45
+  },
+  "airportRoadModel": {
+    "nodes": 1011,
+    "edges": 1281,
+    "sourceWays": 611,
+    "renderedWays": 611,
+    "unrestrictedVehicleRoutes": 6,
+    "assetsSHA256": {
+      "ambient-paths.json": "9bef3761d6c9f92d3d0b7025ef02a16baaf9b3b693ab8011b7532b7959894f38",
+      "network.json": "b107c2ada15842aa2657a5362fcd07554d7a021ce34bcd86ed59fbfd7b9b210e",
+      "roads.glb": "f073e32a3c7388d732f28aba712494a17f818fa8190d42b0b41c38158c63e5fd"
+    },
+    "osmSource": "https://download.geofabrik.de/asia/china/zhejiang/zhejiang-261231.osm.pbf",
+    "osmSHA256": "e92ababfd84cdf09911cd15ff931e6f47414ab2d9544db7f0954212e99abb227",
+    "clearanceModel": "Visual approximation only. Geometry follows mapped one-way roads. Numerical heights describe this model.",
+    "maximumRouteGrade": 0.068,
+    "minTerminalRoadClearanceM": 5.46,
+    "referenceUrls": [
+      "https://www.hzairport.cn/easygo/guide.html",
+      "https://www.hzairport.com/notice/detail/id/32.html",
+      "https://hznews.hangzhou.com.cn/chengshi/content/2019-04/28/content_7184593.htm"
+    ]
   }
 }

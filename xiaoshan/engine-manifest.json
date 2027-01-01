@@ -33,7 +33,10 @@
       "mid": "buildings/mid.glb"
     },
     "landmarks": "landmarks/registry.json",
-    "buildingProvenance": "building/index.json"
+    "buildingProvenance": "building/index.json",
+    "airfield": "airfield/airfield.glb",
+    "airfieldNetwork": "airfield/network.json",
+    "roadNetwork": "roads/network.json"
   },
   "landmarks": [
     {
@@ -1539,12 +1542,12 @@
       "wgs84": {
         "lon": 120.4275,
         "lat": 30.2375,
-        "baseAltM": 9.91
+        "baseAltM": 6.7
       },
       "threejs": {
         "positionM": [
           6023.28,
-          9.91,
+          6.7,
           -13302.529
         ],
         "rotationYDeg": 0.0,
@@ -1558,12 +1561,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -6023.28,
-          9.91,
+          6.7,
           -13302.529
         ],
         "worldEnuPositionM": [
           6023.28,
-          9.91,
+          6.7,
           13302.529
         ],
         "rotationEulerDeg": [
@@ -1582,7 +1585,7 @@
         "locationCm": [
           1330252.86,
           602328.01,
-          991.0
+          670.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -46839,7 +46842,7 @@
     {
       "id": "hz-xs-refined-096-1067775585",
       "name": "杭州萧山机场收费站",
-      "nameEn": "Building 1067775585",
+      "nameEn": "Hangzhou Xiaoshan Airport Toll Station",
       "file": "landmarks/hz-xs-refined-096-1067775585.glb",
       "wgs84": {
         "lon": 120.385756,
