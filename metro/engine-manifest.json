@@ -1,7 +1,7 @@
 {
   "schemaVersion": "theworld.metro-engine-export/v1",
   "regionId": "asia/china/zhejiang/hangzhou",
-  "buildId": "metro-9c632f3763c7",
+  "buildId": "metro-3b44318a8e28",
   "name": "杭州市 · 连续城区",
   "nameEn": "Hangzhou Continuous Urban Scene",
   "wgs84Origin": {
@@ -6189,8 +6189,8 @@
       "id": "hz-tall-xiaoshan-004-581869904",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-004-581869904.glb",
-      "name": "左右世界2幢",
-      "nameEn": "Building 581869904",
+      "name": "振泽左右世界 2 幢",
+      "nameEn": "Zhenze Zuoyou World Tower 2",
       "wgs84": {
         "lon": 120.251193,
         "lat": 30.239657,
@@ -6202,10 +6202,10 @@
           11.9,
           -3841.932
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -6222,12 +6222,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -6239,13 +6239,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -7021,8 +7021,8 @@
       "id": "hz-tall-xiaoshan-017-581869902",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-017-581869902.glb",
-      "name": "望京",
-      "nameEn": "Building 581869902",
+      "name": "港丽望京商务中心",
+      "nameEn": "Gangli Wangjing Business Center",
       "wgs84": {
         "lon": 120.249485,
         "lat": 30.240452,
@@ -7034,10 +7034,10 @@
           11.18,
           -3930.063
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -7054,12 +7054,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -7071,13 +7071,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -11373,8 +11373,8 @@
       "id": "hz-tall-xiaoshan-086-581869903",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-086-581869903.glb",
-      "name": "萧山建筑 (581869903)",
-      "nameEn": "Building 581869903",
+      "name": "振泽左右世界 1 幢",
+      "nameEn": "Zhenze Zuoyou World Tower 1",
       "wgs84": {
         "lon": 120.250646,
         "lat": 30.239936,
@@ -11386,10 +11386,10 @@
           11.6,
           -3872.861
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -11406,12 +11406,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -11423,13 +11423,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -27885,8 +27885,8 @@
       "id": "hz-tall-xiaoshan-344-581869908",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-344-581869908.glb",
-      "name": "萧山建筑 (581869908)",
-      "nameEn": "Building 581869908",
+      "name": "归谷国际中心西北塔",
+      "nameEn": "ITC Guigu International Center NW",
       "wgs84": {
         "lon": 120.251237,
         "lat": 30.238517,
@@ -27898,10 +27898,10 @@
           13.28,
           -3715.557
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -27918,12 +27918,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -27935,13 +27935,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -27949,8 +27949,8 @@
       "id": "hz-tall-xiaoshan-345-581869909",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-345-581869909.glb",
-      "name": "宁成大厦",
-      "nameEn": "Building 581869909",
+      "name": "归谷国际中心东南塔（宁成大厦）",
+      "nameEn": "ITC Guigu International Center SE (Ningcheng Tower)",
       "wgs84": {
         "lon": 120.252084,
         "lat": 30.238079,
@@ -27962,10 +27962,10 @@
           13.81,
           -3667.002
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -27982,12 +27982,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -27999,13 +27999,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -45293,8 +45293,8 @@
       "id": "hz-xs-refined-016-605026704",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-xs-refined-016-605026704.glb",
-      "name": "ITC归谷国际中心·钱江印",
-      "nameEn": "Building 605026704",
+      "name": "归谷国际中心裙房（体量）",
+      "nameEn": "Guigu retail base (massing)",
       "wgs84": {
         "lon": 120.251647,
         "lat": 30.238268,
@@ -45306,10 +45306,10 @@
           13.56,
           -3687.954
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -45326,12 +45326,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -45343,13 +45343,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -84188,6 +84188,198 @@
           405375.58,
           580667.8,
           1130.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000013345489,
+          0.999117395519,
+          1
+        ]
+      }
+    },
+    {
+      "id": "dongfang-zhizun-nw",
+      "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
+      "file": "../xiaoshan/landmarks/dongfang-zhizun-nw.glb",
+      "name": "东方至尊国际中心西北楼",
+      "nameEn": "Dongfang Zhizun International Center NW",
+      "wgs84": {
+        "lon": 120.24989355,
+        "lat": 30.239079467,
+        "baseAltM": 12.22
+      },
+      "threejs": {
+        "positionM": [
+          6248.433,
+          12.22,
+          -3777.909
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -6248.433,
+          12.22,
+          -3777.909
+        ],
+        "worldEnuPositionM": [
+          6248.433,
+          12.22,
+          3777.909
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          377790.95,
+          624843.27,
+          1222.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000013345489,
+          0.999117395519,
+          1
+        ]
+      }
+    },
+    {
+      "id": "dongfang-zhizun-se",
+      "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
+      "file": "../xiaoshan/landmarks/dongfang-zhizun-se.glb",
+      "name": "东方至尊国际中心东南楼",
+      "nameEn": "Dongfang Zhizun International Center SE",
+      "wgs84": {
+        "lon": 120.250571483,
+        "lat": 30.238776467,
+        "baseAltM": 12.92
+      },
+      "threejs": {
+        "positionM": [
+          6313.709,
+          12.92,
+          -3744.32
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -6313.709,
+          12.92,
+          -3744.32
+        ],
+        "worldEnuPositionM": [
+          6313.709,
+          12.92,
+          3744.32
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          374432.01,
+          631370.91,
+          1292.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000013345489,
+          0.999117395519,
+          1
+        ]
+      }
+    },
+    {
+      "id": "dongfang-zhizun-base",
+      "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
+      "file": "../xiaoshan/landmarks/dongfang-zhizun-base.glb",
+      "name": "东方至尊国际中心连接裙房（体量）",
+      "nameEn": "Dongfang Zhizun link (massing)",
+      "wgs84": {
+        "lon": 120.250232517,
+        "lat": 30.238927967,
+        "baseAltM": 12.6
+      },
+      "threejs": {
+        "positionM": [
+          6281.071,
+          12.6,
+          -3761.115
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -6281.071,
+          12.6,
+          -3761.115
+        ],
+        "worldEnuPositionM": [
+          6281.071,
+          12.6,
+          3761.115
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          376111.48,
+          628107.09,
+          1260.0
         ],
         "rotationPYRDeg": [
           0,

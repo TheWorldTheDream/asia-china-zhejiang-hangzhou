@@ -1926,8 +1926,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-004-581869904",
-      "name": "左右世界2幢",
-      "nameEn": "Building 581869904",
+      "name": "振泽左右世界 2 幢",
+      "nameEn": "Zhenze Zuoyou World Tower 2",
       "file": "landmarks/hz-tall-xiaoshan-004-581869904.glb",
       "wgs84": {
         "lon": 120.251193,
@@ -2771,8 +2771,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-017-581869902",
-      "name": "望京",
-      "nameEn": "Building 581869902",
+      "name": "港丽望京商务中心",
+      "nameEn": "Gangli Wangjing Business Center",
       "file": "landmarks/hz-tall-xiaoshan-017-581869902.glb",
       "wgs84": {
         "lon": 120.249485,
@@ -7191,8 +7191,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-086-581869903",
-      "name": "萧山建筑 (581869903)",
-      "nameEn": "Building 581869903",
+      "name": "振泽左右世界 1 幢",
+      "nameEn": "Zhenze Zuoyou World Tower 1",
       "file": "landmarks/hz-tall-xiaoshan-086-581869903.glb",
       "wgs84": {
         "lon": 120.250646,
@@ -23961,8 +23961,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-344-581869908",
-      "name": "萧山建筑 (581869908)",
-      "nameEn": "Building 581869908",
+      "name": "归谷国际中心西北塔",
+      "nameEn": "ITC Guigu International Center NW",
       "file": "landmarks/hz-tall-xiaoshan-344-581869908.glb",
       "wgs84": {
         "lon": 120.251237,
@@ -24026,8 +24026,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-345-581869909",
-      "name": "宁成大厦",
-      "nameEn": "Building 581869909",
+      "name": "归谷国际中心东南塔（宁成大厦）",
+      "nameEn": "ITC Guigu International Center SE (Ningcheng Tower)",
       "file": "landmarks/hz-tall-xiaoshan-345-581869909.glb",
       "wgs84": {
         "lon": 120.252084,
@@ -41641,8 +41641,8 @@
     },
     {
       "id": "hz-xs-refined-016-605026704",
-      "name": "ITC归谷国际中心·钱江印",
-      "nameEn": "Building 605026704",
+      "name": "归谷国际中心裙房（体量）",
+      "nameEn": "Guigu retail base (massing)",
       "file": "landmarks/hz-xs-refined-016-605026704.glb",
       "wgs84": {
         "lon": 120.251647,
@@ -81146,6 +81146,201 @@
           1375346.22,
           -1153523.91,
           1130.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "dongfang-zhizun-nw",
+      "name": "东方至尊国际中心西北楼",
+      "nameEn": "Dongfang Zhizun International Center NW",
+      "file": "landmarks/dongfang-zhizun-nw.glb",
+      "wgs84": {
+        "lon": 120.24989355,
+        "lat": 30.239079467,
+        "baseAltM": 12.22
+      },
+      "threejs": {
+        "positionM": [
+          -11093.094,
+          12.22,
+          -13477.619
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          11093.094,
+          12.22,
+          -13477.619
+        ],
+        "worldEnuPositionM": [
+          -11093.094,
+          12.22,
+          13477.619
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1347761.95,
+          -1109309.42,
+          1222.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "dongfang-zhizun-se",
+      "name": "东方至尊国际中心东南楼",
+      "nameEn": "Dongfang Zhizun International Center SE",
+      "file": "landmarks/dongfang-zhizun-se.glb",
+      "wgs84": {
+        "lon": 120.250571483,
+        "lat": 30.238776467,
+        "baseAltM": 12.92
+      },
+      "threejs": {
+        "positionM": [
+          -11027.76,
+          12.92,
+          -13444.031
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          11027.76,
+          12.92,
+          -13444.031
+        ],
+        "worldEnuPositionM": [
+          -11027.76,
+          12.92,
+          13444.031
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1344403.06,
+          -1102776.01,
+          1292.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "dongfang-zhizun-base",
+      "name": "东方至尊国际中心连接裙房（体量）",
+      "nameEn": "Dongfang Zhizun link (massing)",
+      "file": "landmarks/dongfang-zhizun-base.glb",
+      "wgs84": {
+        "lon": 120.250232517,
+        "lat": 30.238927967,
+        "baseAltM": 12.6
+      },
+      "threejs": {
+        "positionM": [
+          -11060.427,
+          12.6,
+          -13460.825
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          11060.427,
+          12.6,
+          -13460.825
+        ],
+        "worldEnuPositionM": [
+          -11060.427,
+          12.6,
+          13460.825
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1346082.5,
+          -1106042.71,
+          1260.0
         ],
         "rotationPYRDeg": [
           0.0,

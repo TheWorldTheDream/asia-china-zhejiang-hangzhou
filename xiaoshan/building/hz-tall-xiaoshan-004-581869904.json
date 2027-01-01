@@ -2,75 +2,150 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-hz-tall-xiaoshan-004-581869904",
   "slug": "hz-tall-xiaoshan-004-581869904",
-  "tier": "LoD2-Enhanced",
-  "qualityStatus": "procedural",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "左右世界2幢",
-  "nameEn": "Building 581869904",
-  "category": "skyscraper",
+  "name": "振泽左右世界 2 幢",
+  "nameEn": "Zhenze Zuoyou World Tower 2",
+  "category": "commercial",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.251193,
     "lat": 30.239657,
     "baseAltM": 11.9,
-    "yawDeg": 0.0,
-    "cutoutRadiusM": 4.0,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
       "581869904"
     ]
   },
   "architecturalAudit": {
-    "officialName": "左右世界2幢",
-    "officialNameEn": "Building 581869904",
-    "architect": "未核实",
-    "architecturalHeightM": 200.0,
-    "sourceFootprints": [
-      {
-        "sourceId": "581869904",
-        "sourceUrl": "https://www.openstreetmap.org/way/581869904",
-        "heightM": 200.0,
-        "heightSource": "OSM height tag; individual architectural measurement pending.",
-        "baseAltM": 11.9,
-        "additionalSources": [],
-        "originalHeightTag": "200",
-        "sourceLevels": "39"
-      }
-    ],
-    "modelLocalTopM": 200.0,
-    "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+    "officialName": "振泽左右世界 2 幢",
+    "officialNameEn": "Zhenze Zuoyou World Tower 2",
+    "architect": null,
+    "architecturalHeightM": 149.55,
+    "modelMaximumY": 149.55,
+    "floors": 39,
+    "structuralSystem": "金属竖肋和玻璃围护。主体结构待核。",
     "keyFeaturesVerified": [
-      "OSM way/581869904 mapped exterior outline and any courtyard holes retained; height 200.00m.",
-      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/39). Individual facade, roof type, entrances, structure and lighting are unverified."
+      "楼宇介绍中逐栋说明 2 幢为 39 层、149.55 米。街区另有五层商业配套。",
+      "近方形屋顶内部可见圆形外环、中心方框和 H 标记，朝东南能看到发亮的字牌。"
     ],
-    "photoReferences": [],
-    "recentPhotoVerified": false,
     "referenceSources": [
+      "https://www.zzzzbgsj.cn/",
+      "https://www.gooood.cn/integrarted-renewal-of-yuelang-road-block-by-original-design.htm",
       "https://www.openstreetmap.org/way/581869904"
     ],
-    "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
+    "modelAssumptions": [
+      "同一网页概览另列 36 层，采用正文分栋数据。高塔的 39 层与地图楼层标签一致，远处楼顶视线比例也支持两塔的高度差。",
+      "两个塔楼保留原有轮廓和位置。街侧配套未独立绘入地图，根据同济总平、航拍和现场店铺推算各段轮廓，不额外计栋。",
+      "仅还原照片中可见的圆形平台和标线，不推断实际运营。字牌简化为字形，不含标志图案。"
+    ],
+    "recentPhotoVerified": true,
+    "photoReviewDate": "2027-01-01",
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Xiaoshan_Farm_CBD.jpg",
+        "dateEvidence": "Wikimedia Commons imageinfo.extmetadata.DateTimeOriginal: 2025-08-13 18:49:24",
+        "captureDate": "2025-08-13",
+        "author": "Takashishin / Wikimedia Commons (CC BY-SA 4.0)",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "萧山农场田埂地面视角，可见近处稻田及楼群相互遮挡。相机 AGL 未知。",
+        "sha256": "148bfe4473f98a8b82f3fbf603769cd81849e31f69f9693e98a95fefeb248ad3",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "望朝中心左边、萧山农商银行之后的塔楼露出狭长的亮色竖向肋。靠近东南面的顶部有四字发光标记。"
+      },
+      {
+        "descriptionUrl": "https://tidenews.com.cn/news.html?id=3626938",
+        "dateEvidence": "2026 年 11 月 27 日潮新闻原创走访，记者明确说明日前到场。采用该次现场街景，不采用文中另署设计机构的改造前后对照。画面可见已安装的月相环及同期施工状态。",
+        "captureDate": "2026-11",
+        "author": "潮新闻 印梦怡",
+        "captureInterval": [
+          "2026-11-01",
+          "2026-11-27"
+        ],
+        "imageId": "2126287575797583878_1280px.png",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "站在悬索月相环下沿街道望向西北，行人和树池位于前景，机高未标。",
+        "sha256": "b2e2db21b1e402a5207ffccb84e7372c4e772776cfce86708b88516a41f4d869",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "临月相环右侧近楼的立面有浅色竖板和蓝灰窄窗，低区柱间可见沿街店面。"
+      }
+    ],
+    "supplementaryReferences": [
+      {
+        "descriptionUrl": "https://m.thepaper.cn/newsDetail_forward_31939590",
+        "dateEvidence": "区融媒体 2025 年 11 月 11 日实景报道，图中可见点亮的投影、月相环或更新铺装。报道指年初启动，杭州日报 11 月 7 日记载改造历时数月。同济原作记录竣工月为 11 月。无法确定试灯首日，不按发稿日认定拍摄。",
+        "captureDate": "2025",
+        "author": "萧山发布，区融媒体中心、钱江世纪城分中心",
+        "captureInterval": [
+          "2025-02-01",
+          "2025-11-11"
+        ],
+        "imageId": "e94925f1-d5a5-4a34-bf8e-3670a8e84270.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "elevated",
+        "viewHeightEvidence": "从楼顶上方俯拍沿街屋顶与外墙的夜景照片，明显超过多数楼顶。未披露拍摄平台和实际高度。",
+        "sha256": "fcba49424a2ac353010771620867e3fb19fc8b31611d8e6c1941dc899e682dd8",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "自上往下看，北侧第二地块的高塔顶部有独立的 H 圆形平台，塔基外有较低的临街部分。"
+      }
+    ],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "581869904"
+      ],
+      "pivotWGS84": [
+        120.251193,
+        30.239657
+      ],
+      "baseAltM": 11.9,
+      "yawDeg": 0,
+      "method": "保留原 OSM 平面与城市轴向，按地区 DEM 定位。仅按已核对的源轮廓编号替换，不用半径挖去邻楼。"
+    },
+    "constructionStatus": "existing",
     "nightLighting": {
-      "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
+      "signature": "少量玻璃窗亮起，商业层保留暖色照明。屋面保留低亮度标记点。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
       ]
-    }
+    },
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze"
+    ],
+    "photoReviewedSha256": "df99398d07e7a04157f95c669ed2805fb8ebf252ccc46a035f5ec67747b6ee0d"
   },
   "modelArtifact": {
     "file": "landmarks/hz-tall-xiaoshan-004-581869904.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-tall-xiaoshan-004-581869904.glb",
-    "sha256": "eb52f30e1f154e51c33df74b979a37d8ab58fd7361a0926c2cc1f9890f1aee50",
-    "bytes": 60796,
-    "vertices": 1404,
-    "triangles": 700,
-    "primitives": 5,
+    "sha256": "df99398d07e7a04157f95c669ed2805fb8ebf252ccc46a035f5ec67747b6ee0d",
+    "bytes": 1984020,
+    "vertices": 52987,
+    "triangles": 44916,
+    "primitives": 14,
     "materialSlots": [
-      "mat_concrete_architectural",
       "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
       "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
       "mat_concrete_architectural",
       "mat_concrete_architectural"
     ],
@@ -78,10 +153,10 @@
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+    "generator": "pipeline/build_hangzhou_shixin.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2027-01-01T02:09:19Z"
+    "verifiedAt": "2027-01-01T18:45:26Z"
   }
 }

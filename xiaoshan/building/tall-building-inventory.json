@@ -216,7 +216,63 @@
       "reviewStatus": "verified-recent",
       "constructionStatus": "existing",
       "notes": "公开资料为约 100 米，非竣工测量。三栋按 29 层和相近的屋脊估高，原 120 米标签与楼宇资料冲突。"
+    },
+    {
+      "rank": 116,
+      "district": "xiaoshan",
+      "name": "归谷国际中心东南塔（宁成大厦）",
+      "heightM": 101,
+      "heightUrl": "https://www.guiguguoji.cn/",
+      "sourceIds": [
+        "way/581869909"
+      ],
+      "landmarkId": "hz-tall-xiaoshan-345-581869909",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按约 6.8 米首层、21 层标准层与屋面框架估算约 101 米。用农场向西照片中东南塔顶与相邻楼群的视高交叉核对，非实测竣工值。"
+    },
+    {
+      "rank": 117,
+      "district": "xiaoshan",
+      "name": "归谷国际中心西北塔",
+      "heightM": 101,
+      "heightUrl": "https://www.guiguguoji.cn/",
+      "sourceIds": [
+        "way/581869908"
+      ],
+      "landmarkId": "hz-tall-xiaoshan-344-581869908",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按约 6.8 米首层、21 层标准层与屋面框架估算约 101 米。用农场向西照片中东南塔顶与相邻楼群的视高交叉核对，非实测竣工值。"
+    },
+    {
+      "rank": 118,
+      "district": "xiaoshan",
+      "name": "振泽左右世界 2 幢",
+      "heightM": 149.55,
+      "heightUrl": "https://www.zzzzbgsj.cn/",
+      "sourceIds": [
+        "way/581869904"
+      ],
+      "landmarkId": "hz-tall-xiaoshan-004-581869904",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "同一网页概览另列 36 层，采用正文分栋数据。高塔的 39 层与地图楼层标签一致，远处楼顶视线比例也支持两塔的高度差。"
+    },
+    {
+      "rank": 119,
+      "district": "xiaoshan",
+      "name": "港丽望京商务中心",
+      "heightM": 150,
+      "heightUrl": "https://www.gangliwangjing.cn/",
+      "sourceIds": [
+        "way/581869902"
+      ],
+      "landmarkId": "hz-tall-xiaoshan-017-581869902",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "一条 OSM 轮廓同时包含两段高区和一道窄连接段。按原折点分开塔身，统一登记一次，未将项目 A、B、C 编号强行绑定到单一高区。"
     }
   ],
-  "count": 15
+  "count": 19
 }

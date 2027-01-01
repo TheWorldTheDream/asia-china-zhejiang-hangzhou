@@ -3,9 +3,9 @@
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "generatedAt": "2026-12-31T13:33:07Z",
   "summary": {
-    "totalOverrides": 1646,
+    "totalOverrides": 1647,
     "byArchetype": {
-      "modern_curtain_tower": 341,
+      "modern_curtain_tower": 342,
       "civic_arena_hub": 13,
       "jiangnan_heritage": 8,
       "residential_balcony_tower": 942,
@@ -2509,57 +2509,75 @@
     },
     "581869903": {
       "osmId": "581869903",
-      "name": "",
+      "name": "振泽左右世界 1 幢",
       "archetype": "modern_curtain_tower",
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 99.35,
+      "heightSource": "https://www.zzzzbgsj.cn/",
+      "reviewedLandmark": "hz-tall-xiaoshan-086-581869903"
     },
     "581869904": {
       "osmId": "581869904",
-      "name": "左右世界2幢",
+      "name": "振泽左右世界 2 幢",
       "archetype": "residential_balcony_tower",
       "facadeMaterial": "mat_facade_residential_balcony",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "parapet_penthouse",
-      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy",
+      "heightM": 149.55,
+      "heightSource": "https://www.zzzzbgsj.cn/",
+      "reviewedLandmark": "hz-tall-xiaoshan-004-581869904"
     },
     "581869906": {
       "osmId": "581869906",
-      "name": "",
+      "name": "东方至尊国际中心西北楼",
       "archetype": "modern_curtain_tower",
       "facadeMaterial": "mat_glass_curtain_teal",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "stepped_parapet",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 75,
+      "heightSource": "https://www.openstreetmap.org/way/581869906",
+      "reviewedLandmark": "dongfang-zhizun-nw"
     },
     "581869907": {
       "osmId": "581869907",
-      "name": "",
+      "name": "东方至尊国际中心东南楼",
       "archetype": "modern_curtain_tower",
       "facadeMaterial": "mat_glass_curtain_teal",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "stepped_parapet",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 75,
+      "heightSource": "https://www.openstreetmap.org/way/581869907",
+      "reviewedLandmark": "dongfang-zhizun-se"
     },
     "581869908": {
       "osmId": "581869908",
-      "name": "",
+      "name": "归谷国际中心西北塔",
       "archetype": "modern_curtain_tower",
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 101,
+      "heightSource": "https://www.guiguguoji.cn/",
+      "reviewedLandmark": "hz-tall-xiaoshan-344-581869908"
     },
     "581869909": {
       "osmId": "581869909",
-      "name": "宁成大厦",
+      "name": "归谷国际中心东南塔（宁成大厦）",
       "archetype": "modern_curtain_tower",
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 101,
+      "heightSource": "https://www.guiguguoji.cn/",
+      "reviewedLandmark": "hz-tall-xiaoshan-345-581869909"
     },
     "581872066": {
       "osmId": "581872066",
@@ -3160,22 +3178,28 @@
     },
     "605026703": {
       "osmId": "605026703",
-      "name": "",
+      "name": "东方至尊国际中心连接裙房（体量）",
       "archetype": "modern_curtain_tower",
       "facadeMaterial": "mat_glass_curtain_teal",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "stepped_parapet",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 13.6,
+      "heightSource": "https://www.gooood.cn/integrarted-renewal-of-yuelang-road-block-by-original-design.htm",
+      "supportingPart": "dongfang-zhizun-base"
     },
     "605026704": {
       "osmId": "605026704",
-      "name": "ITC归谷国际中心·钱江印",
+      "name": "归谷国际中心裙房（体量）",
       "archetype": "commercial_mall",
       "facadeMaterial": "mat_facade_office_stone",
       "podiumMaterial": "mat_facade_retail_podium",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "skylight_atrium",
-      "rationale": "Urban shopping mall -> full-perimeter retail storefront arcade + stone/glass upper levels"
+      "rationale": "Urban shopping mall -> full-perimeter retail storefront arcade + stone/glass upper levels",
+      "heightM": 14.8,
+      "heightSource": "https://www.guiguguoji.cn/",
+      "supportingPart": "hz-xs-refined-016-605026704"
     },
     "605314795": {
       "osmId": "605314795",
@@ -15059,6 +15083,14 @@
       "heightM": 18,
       "heightSource": "https://www.shanshuishidai.cn/",
       "supportingPart": "hz-mega-xiaoshan-184-581811454"
+    },
+    "581869902": {
+      "osmId": "581869902",
+      "archetype": "modern_curtain_tower",
+      "name": "港丽望京商务中心",
+      "heightM": 150,
+      "heightSource": "https://www.gangliwangjing.cn/",
+      "reviewedLandmark": "hz-tall-xiaoshan-017-581869902"
     }
   }
 }

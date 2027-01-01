@@ -76,7 +76,7 @@
     "sceneHighRiseSourceCandidates": 842,
     "outsideSceneHighRiseSourceCandidates": 0,
     "sceneCandidatesWithoutRegisteredReplacement": 234,
-    "sceneCandidatesWithReportedRecentAsset": 23,
+    "sceneCandidatesWithReportedRecentAsset": 28,
     "sceneCandidateAdministrativeMemberships": {
       "330102": 122,
       "330105": 1,
@@ -121,16 +121,16 @@
     },
     "registrationQualityCounts": {
       "legacy-unverified": 114,
-      "procedural": 1431,
-      "verified-recent": 54
+      "procedural": 1427,
+      "verified-recent": 61
     },
-    "reportedRecentPhotoVerifiedBuildingAssets": 47,
+    "reportedRecentPhotoVerifiedBuildingAssets": 54,
     "sharedRegistrationsNeedingTowerPartReview": 42,
-    "currentTaskConfirmedVerifiedIndependent100mTowers": 26,
+    "currentTaskConfirmedVerifiedIndependent100mTowers": 30,
     "confirmedTowersOutsideOsmHeightScreen": 14,
     "sceneCompiledFootprints": 51337,
     "newDetailedSceneMinimumRecentBuildingsAt5Percent": 2567,
-    "reportedRecentBuildingAssetsToSceneFootprintsPct": 0.091552,
+    "reportedRecentBuildingAssetsToSceneFootprintsPct": 0.105187,
     "newDetailedReleaseEligibility": "pending-refinement-and-evidence"
   },
   "detailedStoragePatchCoverage": [
@@ -175,9 +175,9 @@
         30.285
       ],
       "compiledFootprints": 3912,
-      "registeredAssets": 1248,
-      "reportedRecentBuildingAssets": 30,
-      "reportedRecentBuildingCoveragePct": 0.766871,
+      "registeredAssets": 1251,
+      "reportedRecentBuildingAssets": 37,
+      "reportedRecentBuildingCoveragePct": 0.945808,
       "targetRecentBuildingsAt5Percent": 196,
       "showcaseTargetAt30Percent": 1174,
       "scopeNote": "Compatibility storage/detailed patch, not a separate city production or navigation unit. Registered assets need independent physical-building review before strict tower counts."
@@ -10383,26 +10383,28 @@
       "sourceMinimumHeightTag": null,
       "sourceLayer": null,
       "sourceLocation": null,
-      "independentArchitecturalHeightStatus": "pending-source-and-physical-tower-verification",
-      "physicalTowerAndPodiumStatus": "pending-review-do-not-merge-by-overlap-alone",
+      "independentArchitecturalHeightStatus": "confirmed-height-citation-and-independent-recent-model",
+      "physicalTowerAndPodiumStatus": "reviewed-independent-building-in-current-task-inventory",
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-017-581869902",
-          "name": "望京",
+          "name": "港丽望京商务中心",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-017-581869902.glb",
-          "reportedQualityStatus": "procedural",
-          "reportedRecentPhotoVerified": false,
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 180.0,
-          "tallBuildingRank": null,
-          "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 180.0,
-          "reportedTriangles": 748,
+          "modelHeightM": 150,
+          "tallBuildingRank": 119,
+          "independentBuildingId": "hz-xs-581869902",
+          "recordedArchitecturalHeightM": 150,
+          "reportedTriangles": 128376,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-017-581869902.json"
         }
       ],
-      "numericReplacementIdMatchRequiresTypeReview": true,
-      "countsAsVerifiedIndependent100mTower": false
+      "numericReplacementIdMatchRequiresTypeReview": false,
+      "countsAsVerifiedIndependent100mTower": true,
+      "verifiedArchitecturalHeightM": 150,
+      "heightCitation": "https://www.gangliwangjing.cn/"
     },
     {
       "sourceId": "w581869903",
@@ -10439,16 +10441,16 @@
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-086-581869903",
-          "name": "萧山建筑 (581869903)",
+          "name": "振泽左右世界 1 幢",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-086-581869903.glb",
-          "reportedQualityStatus": "procedural",
-          "reportedRecentPhotoVerified": false,
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 165.0,
+          "modelHeightM": 99.35,
           "tallBuildingRank": null,
           "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 165.0,
-          "reportedTriangles": 700,
+          "recordedArchitecturalHeightM": 99.35,
+          "reportedTriangles": 41772,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-086-581869903.json"
         }
       ],
@@ -10485,26 +10487,28 @@
       "sourceMinimumHeightTag": null,
       "sourceLayer": null,
       "sourceLocation": null,
-      "independentArchitecturalHeightStatus": "pending-source-and-physical-tower-verification",
-      "physicalTowerAndPodiumStatus": "pending-review-do-not-merge-by-overlap-alone",
+      "independentArchitecturalHeightStatus": "confirmed-height-citation-and-independent-recent-model",
+      "physicalTowerAndPodiumStatus": "reviewed-independent-building-in-current-task-inventory",
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-004-581869904",
-          "name": "左右世界2幢",
+          "name": "振泽左右世界 2 幢",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-004-581869904.glb",
-          "reportedQualityStatus": "procedural",
-          "reportedRecentPhotoVerified": false,
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 200.0,
-          "tallBuildingRank": null,
-          "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 200.0,
-          "reportedTriangles": 700,
+          "modelHeightM": 149.55,
+          "tallBuildingRank": 118,
+          "independentBuildingId": "hz-xs-581869904",
+          "recordedArchitecturalHeightM": 149.55,
+          "reportedTriangles": 44916,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-004-581869904.json"
         }
       ],
-      "numericReplacementIdMatchRequiresTypeReview": true,
-      "countsAsVerifiedIndependent100mTower": false
+      "numericReplacementIdMatchRequiresTypeReview": false,
+      "countsAsVerifiedIndependent100mTower": true,
+      "verifiedArchitecturalHeightM": 149.55,
+      "heightCitation": "https://www.zzzzbgsj.cn/"
     },
     {
       "sourceId": "w581869908",
@@ -10536,26 +10540,28 @@
       "sourceMinimumHeightTag": null,
       "sourceLayer": null,
       "sourceLocation": null,
-      "independentArchitecturalHeightStatus": "pending-source-and-physical-tower-verification",
-      "physicalTowerAndPodiumStatus": "pending-review-do-not-merge-by-overlap-alone",
+      "independentArchitecturalHeightStatus": "confirmed-height-citation-and-independent-recent-model",
+      "physicalTowerAndPodiumStatus": "reviewed-independent-building-in-current-task-inventory",
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-344-581869908",
-          "name": "萧山建筑 (581869908)",
+          "name": "归谷国际中心西北塔",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-344-581869908.glb",
-          "reportedQualityStatus": "procedural",
-          "reportedRecentPhotoVerified": false,
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 120.0,
-          "tallBuildingRank": null,
-          "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 120.0,
-          "reportedTriangles": 628,
+          "modelHeightM": 101,
+          "tallBuildingRank": 117,
+          "independentBuildingId": "hz-xs-581869908",
+          "recordedArchitecturalHeightM": 101,
+          "reportedTriangles": 37670,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-344-581869908.json"
         }
       ],
-      "numericReplacementIdMatchRequiresTypeReview": true,
-      "countsAsVerifiedIndependent100mTower": false
+      "numericReplacementIdMatchRequiresTypeReview": false,
+      "countsAsVerifiedIndependent100mTower": true,
+      "verifiedArchitecturalHeightM": 101,
+      "heightCitation": "https://www.guiguguoji.cn/"
     },
     {
       "sourceId": "w581869909",
@@ -10587,26 +10593,28 @@
       "sourceMinimumHeightTag": null,
       "sourceLayer": null,
       "sourceLocation": null,
-      "independentArchitecturalHeightStatus": "pending-source-and-physical-tower-verification",
-      "physicalTowerAndPodiumStatus": "pending-review-do-not-merge-by-overlap-alone",
+      "independentArchitecturalHeightStatus": "confirmed-height-citation-and-independent-recent-model",
+      "physicalTowerAndPodiumStatus": "reviewed-independent-building-in-current-task-inventory",
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-345-581869909",
-          "name": "宁成大厦",
+          "name": "归谷国际中心东南塔（宁成大厦）",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-345-581869909.glb",
-          "reportedQualityStatus": "procedural",
-          "reportedRecentPhotoVerified": false,
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 120.0,
-          "tallBuildingRank": null,
-          "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 120.0,
-          "reportedTriangles": 628,
+          "modelHeightM": 101,
+          "tallBuildingRank": 116,
+          "independentBuildingId": "hz-xs-581869909",
+          "recordedArchitecturalHeightM": 101,
+          "reportedTriangles": 37702,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-345-581869909.json"
         }
       ],
-      "numericReplacementIdMatchRequiresTypeReview": true,
-      "countsAsVerifiedIndependent100mTower": false
+      "numericReplacementIdMatchRequiresTypeReview": false,
+      "countsAsVerifiedIndependent100mTower": true,
+      "verifiedArchitecturalHeightM": 101,
+      "heightCitation": "https://www.guiguguoji.cn/"
     },
     {
       "sourceId": "w581869910",

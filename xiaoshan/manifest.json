@@ -1,6 +1,6 @@
 {
   "schemaVersion": "theworld.region/v1",
-  "buildId": "shixin-fb34087a95aa",
+  "buildId": "shixin-c9526d0aa340",
   "id": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
   "name": "杭州市萧山区（钱江世纪城 · 萧山国际机场 · 亚运村 · 湘湖 · 全域）",
@@ -85,20 +85,20 @@
   },
   "stats": {
     "buildingsCount": 3912,
-    "buildingsMidCount": 2614,
-    "landmarkCutouts": 1298,
-    "landmarksCount": 1248,
-    "landmarkBuildingsCount": 1240,
+    "buildingsMidCount": 2611,
+    "landmarkCutouts": 1301,
+    "landmarksCount": 1251,
+    "landmarkBuildingsCount": 1241,
     "unmodeledOver100mCount": 0,
     "heightSources": {
-      "osm": 1505,
+      "osm": 1498,
       "dsm": 16,
-      "typology": 2338,
-      "reference": 53
+      "typology": 2336,
+      "reference": 62
     },
     "buildingArchetypes": {
       "residential_balcony_tower": 1280,
-      "modern_curtain_tower": 691,
+      "modern_curtain_tower": 688,
       "academic_campus": 265,
       "jiangnan_heritage": 126,
       "financial_gold_tower": 66,
@@ -117,7 +117,7 @@
       "water": 2996752,
       "roads": 7381360,
       "buildingsLow": 6337208,
-      "buildingsMid": 11855700,
+      "buildingsMid": 11830860,
       "airfield": 1406088
     },
     "triangles": {
@@ -126,14 +126,14 @@
       "water": 64704,
       "roads": 146958,
       "buildingsLow": 66856,
-      "buildingsMid": 155885,
+      "buildingsMid": 155543,
       "airfield": 30941
     },
     "footprintDuplicatesResolved": 1,
-    "recentPhotoVerifiedLandmarksCount": 33,
-    "recentPhotoVerifiedBuildingCount": 30,
+    "recentPhotoVerifiedLandmarksCount": 40,
+    "recentPhotoVerifiedBuildingCount": 37,
     "legacyPhotoAuditPendingCount": 18,
-    "proceduralLandmarksCount": 1197
+    "proceduralLandmarksCount": 1193
   },
   "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
   "attribution": [
