@@ -6,82 +6,104 @@
   "qualityStatus": "procedural",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "萧山建筑 (581848024)",
-  "nameEn": "Building 581848024",
-  "category": "skyscraper",
+  "name": "顺发和美家 2 幢",
+  "nameEn": "Shunfa Hemeijia, Building 2",
+  "category": "residential",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.259857,
     "lat": 30.231743,
     "baseAltM": 10.56,
-    "yawDeg": 0.0,
-    "cutoutRadiusM": 4.0,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
       "581848024"
     ]
   },
   "architecturalAudit": {
-    "officialName": "萧山建筑 (581848024)",
-    "officialNameEn": "Building 581848024",
-    "architect": "未核实",
-    "architecturalHeightM": 120.0,
-    "sourceFootprints": [
-      {
-        "sourceId": "581848024",
-        "sourceUrl": "https://www.openstreetmap.org/way/581848024",
-        "heightM": 120.0,
-        "heightSource": "OSM height tag; individual architectural measurement pending.",
-        "baseAltM": 10.56,
-        "additionalSources": [],
-        "originalHeightTag": "120",
-        "sourceLevels": null
-      }
-    ],
-    "modelLocalTopM": 120.0,
-    "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+    "officialName": "顺发和美家 2 幢",
+    "officialNameEn": "Shunfa Hemeijia, Building 2",
+    "architect": null,
+    "architecturalHeightM": 104.68,
+    "modelMaximumY": 104.68,
+    "floors": 36,
+    "structuralSystem": "板式高层，窗间墙、深窗洞、挑板，承重结构待核。",
     "keyFeaturesVerified": [
-      "OSM way/581848024 mapped exterior outline and any courtyard holes retained; height 120.00m.",
-      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/38). Individual facade, roof type, entrances, structure and lighting are unverified."
+      "项目资料为九幢板楼。2、3 幢为 36 层复式，8 幢为 34 层标准层住宅。"
     ],
-    "photoReferences": [],
-    "recentPhotoVerified": false,
     "referenceSources": [
+      "https://house.hangzhou.com.cn/lsxw/bbyw/content/2009-11/27/content_2929105.htm",
+      "https://www.kfw001.com/house/details/46.html",
+      "https://www.sohu.com/a/764705767_121106832",
+      "https://house.hangzhou.com.cn/20090629/ca1757972.htm",
+      "https://apiv4.cst123.cn/cst/news/shareDetail?id=1109144347359576064",
+      "https://www.openstreetmap.org/way/590040427",
       "https://www.openstreetmap.org/way/581848024"
     ],
-    "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
+    "modelAssumptions": [
+      "按 36 层估高约 104.68 米。杭州网明确记载此楼层数。首层约 3.82 米，复式每两层按约 5.6 米估计。另计屋顶约 2.86 米。无实测总高，接近百米，误差可能跨过百米线。",
+      "以项目总平面图核对 OSM 地块 590040427 内各栋的方位和相对位置。楼号沿用项目图编号。",
+      "铁路东侧的两幅近期照片均有严重遮挡，无法独立确认该楼的外墙细节。仅保留原始轮廓、简化窗带和估计高度，不计入精修。"
+    ],
+    "recentPhotoVerified": false,
+    "photoReviewDate": "2027-01-01",
+    "photoReferences": [],
+    "supplementaryReferences": [],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "581848024"
+      ],
+      "pivotWGS84": [
+        120.259857,
+        30.231743
+      ],
+      "baseAltM": 10.56,
+      "yawDeg": 0,
+      "method": "保留原 OSM 平面与城市轴向，按地区 DEM 定位。仅按已核对的源轮廓编号替换，不用半径挖去邻楼。",
+      "metroBaseAltM": 10.56,
+      "metroMethod": "城市模式按建筑中心在已有城市地形中模上的高程落地。分区模式沿用地区基准。"
+    },
+    "constructionStatus": "existing",
     "nightLighting": {
-      "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
+      "signature": "未核对该栋夜景，不单独配置灯光。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
       ]
-    }
+    },
+    "materialIds": [
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_stone_granite_plaza"
+    ],
+    "heightEstimated": true
   },
   "modelArtifact": {
     "file": "landmarks/hz-tall-xiaoshan-327-581848024.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-tall-xiaoshan-327-581848024.glb",
-    "sha256": "a09bddf5d8a303810e15ce87bf62d7f1242d82199801b2316281ed891f8af7fd",
-    "bytes": 60792,
-    "vertices": 1404,
-    "triangles": 700,
+    "sha256": "e992f077cb78cfde34b5b83f19ca0645904cc8d5a44902f7be1d3c87a924f4e4",
+    "bytes": 107904,
+    "vertices": 2861,
+    "triangles": 1428,
     "primitives": 5,
     "materialSlots": [
-      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
       "mat_metal_anodized_silver",
       "mat_glass_clear_structural",
-      "mat_concrete_architectural",
-      "mat_concrete_architectural"
+      "mat_stone_granite_plaza"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+    "generator": "pipeline/build_hangzhou_shixin.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2027-01-01T02:09:19Z"
+    "verifiedAt": "2027-01-01T22:42:19Z"
   }
 }

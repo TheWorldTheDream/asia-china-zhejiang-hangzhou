@@ -469,7 +469,143 @@
       "reviewStatus": "verified-recent",
       "constructionStatus": "existing",
       "notes": "按建设资料记载的高度和层数建模，未经竣工测量。低区转角收分、各层层高、幕墙分缝及侧面文字尺寸为近似。"
+    },
+    {
+      "rank": 134,
+      "district": "xiaoshan",
+      "name": "顺发江南丽锦 · 沿街南楼",
+      "heightM": 101.19,
+      "heightUrl": "https://m.kan3721.com/show-321.html",
+      "sourceIds": [
+        "way/581848012"
+      ],
+      "landmarkId": "jiangnan-lijin-12",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按约 33 层估高 101.19 米。小区资料列有 24、29、30、33 层。用窗带周期和楼顶透视分配层数，首层约 4.18 米、标准层约 2.95 米，屋顶局部高约 2.61 米。没有实测建筑高度，误差可达数米，百米临界值待核。",
+      "heightEstimated": true
+    },
+    {
+      "rank": 135,
+      "district": "xiaoshan",
+      "name": "顺发江南丽锦 · 中庭北侧",
+      "heightM": 101.19,
+      "heightUrl": "https://m.kan3721.com/show-321.html",
+      "sourceIds": [
+        "way/581848013"
+      ],
+      "landmarkId": "jiangnan-lijin-13",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按约 33 层估高 101.19 米。小区资料列有 24、29、30、33 层。用窗带周期和楼顶透视分配层数，首层约 4.18 米、标准层约 2.95 米，屋顶局部高约 2.61 米。没有实测建筑高度，误差可达数米，百米临界值待核。",
+      "heightEstimated": true
+    },
+    {
+      "rank": 136,
+      "district": "xiaoshan",
+      "name": "顺发江南丽锦 · 沿街北楼",
+      "heightM": 101.19,
+      "heightUrl": "https://m.kan3721.com/show-321.html",
+      "sourceIds": [
+        "way/581848017"
+      ],
+      "landmarkId": "jiangnan-lijin-17",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按约 33 层估高 101.19 米。小区资料列有 24、29、30、33 层。用窗带周期和楼顶透视分配层数，首层约 4.18 米、标准层约 2.95 米，屋顶局部高约 2.61 米。没有实测建筑高度，误差可达数米，百米临界值待核。",
+      "heightEstimated": true
+    },
+    {
+      "rank": 137,
+      "district": "xiaoshan",
+      "name": "顺发和美家 4 幢",
+      "heightM": 104.68,
+      "heightUrl": "https://house.hangzhou.com.cn/lsxw/bbyw/content/2009-11/27/content_2929105.htm",
+      "sourceIds": [
+        "way/581848018"
+      ],
+      "landmarkId": "hz-tall-xiaoshan-321-581848018",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按 36 层估高约 104.68 米。层数暂按同类复式住宅与可见屋顶的相对高度推算。首层约 3.82 米，复式每两层按约 5.6 米估计。另计屋顶约 2.86 米。无实测总高，接近百米，误差可能跨过百米线。",
+      "heightEstimated": true
+    },
+    {
+      "rank": 138,
+      "district": "xiaoshan",
+      "name": "顺发和美家 8 幢",
+      "heightM": 103.04,
+      "heightUrl": "https://house.hangzhou.com.cn/lsxw/bbyw/content/2009-11/27/content_2929105.htm",
+      "sourceIds": [
+        "way/581848020"
+      ],
+      "landmarkId": "hz-tall-xiaoshan-323-581848020",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按 34 层估高约 103.04 米。杭州网明确记载此楼层数。首层约 3.82 米，平层约 2.92 米。另计屋顶约 2.86 米。无实测总高，接近百米，误差可能跨过百米线。",
+      "heightEstimated": true
+    },
+    {
+      "rank": 139,
+      "district": "xiaoshan",
+      "name": "顺发和美家 3 幢",
+      "heightM": 104.68,
+      "heightUrl": "https://house.hangzhou.com.cn/lsxw/bbyw/content/2009-11/27/content_2929105.htm",
+      "sourceIds": [
+        "way/581848021"
+      ],
+      "landmarkId": "hz-tall-xiaoshan-324-581848021",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按 36 层估高约 104.68 米。杭州网明确记载此楼层数。首层约 3.82 米，复式每两层按约 5.6 米估计。另计屋顶约 2.86 米。无实测总高，接近百米，误差可能跨过百米线。",
+      "heightEstimated": true
+    },
+    {
+      "rank": 140,
+      "district": "xiaoshan",
+      "name": "顺发和美家 6 幢",
+      "heightM": 104.68,
+      "heightUrl": "https://house.hangzhou.com.cn/lsxw/bbyw/content/2009-11/27/content_2929105.htm",
+      "sourceIds": [
+        "way/581848022"
+      ],
+      "landmarkId": "hz-tall-xiaoshan-325-581848022",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按 36 层估高约 104.68 米。层数暂按同类复式住宅与可见屋顶的相对高度推算。首层约 3.82 米，复式每两层按约 5.6 米估计。另计屋顶约 2.86 米。无实测总高，接近百米，误差可能跨过百米线。",
+      "heightEstimated": true
+    },
+    {
+      "rank": 141,
+      "district": "xiaoshan",
+      "name": "顺发和美家 7 幢",
+      "heightM": 104.68,
+      "heightUrl": "https://house.hangzhou.com.cn/lsxw/bbyw/content/2009-11/27/content_2929105.htm",
+      "sourceIds": [
+        "way/581848023"
+      ],
+      "landmarkId": "hz-tall-xiaoshan-326-581848023",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按 36 层估高约 104.68 米。层数暂按同类复式住宅与可见屋顶的相对高度推算。首层约 3.82 米，复式每两层按约 5.6 米估计。另计屋顶约 2.86 米。无实测总高，接近百米，误差可能跨过百米线。",
+      "heightEstimated": true
+    },
+    {
+      "rank": 142,
+      "district": "xiaoshan",
+      "name": "顺发和美家 1 幢",
+      "heightM": 104.68,
+      "heightUrl": "https://house.hangzhou.com.cn/lsxw/bbyw/content/2009-11/27/content_2929105.htm",
+      "sourceIds": [
+        "way/581848026",
+        "way/581848027"
+      ],
+      "landmarkId": "hz-tall-xiaoshan-329-581848026",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按 36 层估高约 104.68 米。层数暂按同类复式住宅与可见屋顶的相对高度推算。首层约 3.82 米，复式每两层按约 5.6 米估计。另计屋顶约 2.86 米。无实测总高，接近百米，误差可能跨过百米线。",
+      "heightEstimated": true
     }
   ],
-  "count": 33
+  "count": 42
 }

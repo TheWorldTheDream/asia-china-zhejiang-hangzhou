@@ -22401,8 +22401,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-321-581848018",
-      "name": "萧山建筑 (581848018)",
-      "nameEn": "Building 581848018",
+      "name": "顺发和美家 4 幢",
+      "nameEn": "Shunfa Hemeijia, Building 4",
       "file": "landmarks/hz-tall-xiaoshan-321-581848018.glb",
       "wgs84": {
         "lon": 120.2612,
@@ -22466,8 +22466,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-322-581848019",
-      "name": "萧山建筑 (581848019)",
-      "nameEn": "Building 581848019",
+      "name": "顺发和美家 5 幢",
+      "nameEn": "Shunfa Hemeijia, Building 5",
       "file": "landmarks/hz-tall-xiaoshan-322-581848019.glb",
       "wgs84": {
         "lon": 120.260418,
@@ -22531,8 +22531,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-323-581848020",
-      "name": "萧山建筑 (581848020)",
-      "nameEn": "Building 581848020",
+      "name": "顺发和美家 8 幢",
+      "nameEn": "Shunfa Hemeijia, Building 8",
       "file": "landmarks/hz-tall-xiaoshan-323-581848020.glb",
       "wgs84": {
         "lon": 120.259684,
@@ -22596,8 +22596,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-324-581848021",
-      "name": "萧山建筑 (581848021)",
-      "nameEn": "Building 581848021",
+      "name": "顺发和美家 3 幢",
+      "nameEn": "Shunfa Hemeijia, Building 3",
       "file": "landmarks/hz-tall-xiaoshan-324-581848021.glb",
       "wgs84": {
         "lon": 120.26062,
@@ -22661,8 +22661,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-325-581848022",
-      "name": "萧山建筑 (581848022)",
-      "nameEn": "Building 581848022",
+      "name": "顺发和美家 6 幢",
+      "nameEn": "Shunfa Hemeijia, Building 6",
       "file": "landmarks/hz-tall-xiaoshan-325-581848022.glb",
       "wgs84": {
         "lon": 120.259711,
@@ -22726,8 +22726,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-326-581848023",
-      "name": "萧山建筑 (581848023)",
-      "nameEn": "Building 581848023",
+      "name": "顺发和美家 7 幢",
+      "nameEn": "Shunfa Hemeijia, Building 7",
       "file": "landmarks/hz-tall-xiaoshan-326-581848023.glb",
       "wgs84": {
         "lon": 120.259002,
@@ -22791,8 +22791,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-327-581848024",
-      "name": "萧山建筑 (581848024)",
-      "nameEn": "Building 581848024",
+      "name": "顺发和美家 2 幢",
+      "nameEn": "Shunfa Hemeijia, Building 2",
       "file": "landmarks/hz-tall-xiaoshan-327-581848024.glb",
       "wgs84": {
         "lon": 120.259857,
@@ -22856,8 +22856,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-328-581848025",
-      "name": "萧山建筑 (581848025)",
-      "nameEn": "Building 581848025",
+      "name": "顺发和美家 9 幢",
+      "nameEn": "Shunfa Hemeijia, Building 9",
       "file": "landmarks/hz-tall-xiaoshan-328-581848025.glb",
       "wgs84": {
         "lon": 120.258225,
@@ -22921,8 +22921,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-329-581848026",
-      "name": "萧山建筑 (581848026)",
-      "nameEn": "Building 581848026",
+      "name": "顺发和美家 1 幢",
+      "nameEn": "Shunfa Hemeijia, Building 1",
       "file": "landmarks/hz-tall-xiaoshan-329-581848026.glb",
       "wgs84": {
         "lon": 120.25937,
@@ -22971,71 +22971,6 @@
           1271954.53,
           -1017982.52,
           1080.0
-        ],
-        "rotationPYRDeg": [
-          0.0,
-          -0.0,
-          0.0
-        ],
-        "scale": [
-          1.0,
-          1.0,
-          1.0
-        ]
-      }
-    },
-    {
-      "id": "hz-tall-xiaoshan-330-581848027",
-      "name": "萧山建筑 (581848027)",
-      "nameEn": "Building 581848027",
-      "file": "landmarks/hz-tall-xiaoshan-330-581848027.glb",
-      "wgs84": {
-        "lon": 120.258774,
-        "lat": 30.232016,
-        "baseAltM": 10.12
-      },
-      "threejs": {
-        "positionM": [
-          -10237.263,
-          10.12,
-          -12694.603
-        ],
-        "rotationYDeg": 0.0,
-        "scale": [
-          1.0,
-          1.0,
-          1.0
-        ]
-      },
-      "unity": {
-        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
-        "positionM": [
-          10237.263,
-          10.12,
-          -12694.603
-        ],
-        "worldEnuPositionM": [
-          -10237.263,
-          10.12,
-          12694.603
-        ],
-        "rotationEulerDeg": [
-          0.0,
-          -0.0,
-          0.0
-        ],
-        "scale": [
-          1.0,
-          1.0,
-          1.0
-        ]
-      },
-      "unreal": {
-        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
-        "locationCm": [
-          1269460.3,
-          -1023726.32,
-          1012.0
         ],
         "rotationPYRDeg": [
           0.0,
@@ -82121,6 +82056,461 @@
           611240.81,
           -996513.1,
           665.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "jiangnan-lijin-10",
+      "name": "顺发江南丽锦 · 南排中段",
+      "nameEn": "Jiangnan Lijin · Middle south row",
+      "file": "landmarks/jiangnan-lijin-10.glb",
+      "wgs84": {
+        "lon": 120.261124275,
+        "lat": 30.229403525,
+        "baseAltM": 10.25
+      },
+      "threejs": {
+        "positionM": [
+          -10010.761,
+          10.25,
+          -12404.999
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          10010.761,
+          10.25,
+          -12404.999
+        ],
+        "worldEnuPositionM": [
+          -10010.761,
+          10.25,
+          12404.999
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1240499.87,
+          -1001076.14,
+          1025.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "jiangnan-lijin-11",
+      "name": "顺发江南丽锦 · 南排东段",
+      "nameEn": "Jiangnan Lijin · Inner east row",
+      "file": "landmarks/jiangnan-lijin-11.glb",
+      "wgs84": {
+        "lon": 120.2616169,
+        "lat": 30.229767775,
+        "baseAltM": 10.17
+      },
+      "threejs": {
+        "positionM": [
+          -9963.286,
+          10.17,
+          -12445.377
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          9963.286,
+          10.17,
+          -12445.377
+        ],
+        "worldEnuPositionM": [
+          -9963.286,
+          10.17,
+          12445.377
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1244537.74,
+          -996328.59,
+          1017.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "jiangnan-lijin-12",
+      "name": "顺发江南丽锦 · 沿街南楼",
+      "nameEn": "Jiangnan Lijin · South street frontage",
+      "file": "landmarks/jiangnan-lijin-12.glb",
+      "wgs84": {
+        "lon": 120.2621085,
+        "lat": 30.230133275,
+        "baseAltM": 10.23
+      },
+      "threejs": {
+        "positionM": [
+          -9915.909,
+          10.23,
+          -12485.895
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          9915.909,
+          10.23,
+          -12485.895
+        ],
+        "worldEnuPositionM": [
+          -9915.909,
+          10.23,
+          12485.895
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1248589.47,
+          -991590.92,
+          1023.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "jiangnan-lijin-13",
+      "name": "顺发江南丽锦 · 中庭北侧",
+      "nameEn": "Jiangnan Lijin · North of the court",
+      "file": "landmarks/jiangnan-lijin-13.glb",
+      "wgs84": {
+        "lon": 120.2610268,
+        "lat": 30.230109925,
+        "baseAltM": 10.31
+      },
+      "threejs": {
+        "positionM": [
+          -10020.155,
+          10.31,
+          -12483.306
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          10020.155,
+          10.31,
+          -12483.306
+        ],
+        "worldEnuPositionM": [
+          -10020.155,
+          10.31,
+          12483.306
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1248330.62,
+          -1002015.53,
+          1031.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "jiangnan-lijin-14",
+      "name": "顺发江南丽锦 · 中庭西侧",
+      "nameEn": "Jiangnan Lijin · West of the court",
+      "file": "landmarks/jiangnan-lijin-14.glb",
+      "wgs84": {
+        "lon": 120.260614275,
+        "lat": 30.229783475,
+        "baseAltM": 10.43
+      },
+      "threejs": {
+        "positionM": [
+          -10059.911,
+          10.43,
+          -12447.118
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          10059.911,
+          10.43,
+          -12447.118
+        ],
+        "worldEnuPositionM": [
+          -10059.911,
+          10.43,
+          12447.118
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1244711.78,
+          -1005991.14,
+          1043.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "jiangnan-lijin-16",
+      "name": "顺发江南丽锦 · 南端",
+      "nameEn": "Jiangnan Lijin · Southern end",
+      "file": "landmarks/jiangnan-lijin-16.glb",
+      "wgs84": {
+        "lon": 120.26058,
+        "lat": 30.229003225,
+        "baseAltM": 10.42
+      },
+      "threejs": {
+        "positionM": [
+          -10063.215,
+          10.42,
+          -12360.624
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          10063.215,
+          10.42,
+          -12360.624
+        ],
+        "worldEnuPositionM": [
+          -10063.215,
+          10.42,
+          12360.624
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1236062.37,
+          -1006321.45,
+          1042.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "jiangnan-lijin-17",
+      "name": "顺发江南丽锦 · 沿街北楼",
+      "nameEn": "Jiangnan Lijin · North street frontage",
+      "file": "landmarks/jiangnan-lijin-17.glb",
+      "wgs84": {
+        "lon": 120.261726175,
+        "lat": 30.230595325,
+        "baseAltM": 10.22
+      },
+      "threejs": {
+        "positionM": [
+          -9952.755,
+          10.22,
+          -12537.115
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          9952.755,
+          10.22,
+          -12537.115
+        ],
+        "worldEnuPositionM": [
+          -9952.755,
+          10.22,
+          12537.115
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1253711.5,
+          -995275.48,
+          1022.0
         ],
         "rotationPYRDeg": [
           0.0,

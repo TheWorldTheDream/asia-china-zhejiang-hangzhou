@@ -1,0 +1,189 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330109-jiangnan-lijin-11",
+  "slug": "jiangnan-lijin-11",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
+  "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
+  "adcode": "330109",
+  "name": "顺发江南丽锦 · 南排东段",
+  "nameEn": "Jiangnan Lijin · Inner east row",
+  "category": "residential",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.2616169,
+    "lat": 30.229767775,
+    "baseAltM": 10.17,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      "581848011"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "顺发江南丽锦 · 南排东段",
+    "officialNameEn": "Jiangnan Lijin · Inner east row",
+    "architect": null,
+    "architecturalHeightM": 89.39,
+    "modelMaximumY": 89.39,
+    "floors": 29,
+    "structuralSystem": "金属板外墙、隔层挑板和凹入的玻璃栏杆，内部承重结构未核实。",
+    "keyFeaturesVerified": [
+      "杭州网交付报道记录八幢高层住宅、外墙铝板干挂，住宅平面位于 OSM 地块 590040426。",
+      "较窄的高楼压住左侧相邻楼的北半面。可见挑檐、窗间竖向分格和向右突出的服务墙。",
+      "小区实景可见隔层出挑的小阳台、角部转折窗和分成两翼的背面。"
+    ],
+    "referenceSources": [
+      "https://m.kan3721.com/show-321.html",
+      "https://hznews.hangzhou.com.cn/chengshi/content/2014-12/04/content_5553606_2.htm",
+      "https://apiv4.cst123.cn/cst/news/shareDetail?id=1109144347359576064",
+      "https://www.openstreetmap.org/way/590040426",
+      "https://www.openstreetmap.org/way/581848011"
+    ],
+    "modelAssumptions": [
+      "按约 29 层估高 89.39 米。小区资料列有 24、29、30、33 层。用窗带周期和楼顶透视分配层数，首层约 4.18 米、标准层约 2.95 米，屋顶局部高约 2.61 米。没有实测建筑高度，误差可达数米，百米临界值待核。",
+      "以李忠拍摄的 1599 × 1066 原图 202505191543213605.jpg 为主，从左上角计像素。使用原片相机位置和 70 毫米等效焦距，以瑰郦双塔、博亚和博地 C 及前排屋顶校正朝向。横向投影约有十余像素误差。高架铁路以下的细节和背面按同一小区的其他实景近似。",
+      "楼名后缀只描述相对位置，不作为门牌号。屋面仅按外轮廓保留短墙和檐架，不推断设备布置。"
+    ],
+    "recentPhotoVerified": true,
+    "photoReviewDate": "2027-01-01",
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://apiv4.cst123.cn/cst/news/shareDetail?id=1109144347359576064",
+        "dateEvidence": "原图 EXIF DateTimeOriginal 为 2025:05:19 10:25:13，报道正文明确记录 5 月 19 日世纪田园小麦开镰。",
+        "captureDate": "2025-05-19",
+        "author": "李忠 / 杭州新闻",
+        "imageId": "202505191543213605.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "drone",
+        "viewHeightEvidence": "报道原图的 DJI XMP 显示相对起飞点 9.7 米，画面可见田间机械和高架铁路。未测得各楼处的离地高度。",
+        "sha256": "dfde1a26d0e29a02f9589294020f4a870e2cfd60152ed5fb2b8456ddae594169",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "端面约在横向第 476 像素。较窄的高楼压住左侧相邻楼的北半面。可见挑檐、窗间竖向分格和向右突出的服务墙。"
+      },
+      {
+        "descriptionUrl": "https://apiv4.cst123.cn/cst/news/shareDetail?id=1109144347359576064",
+        "dateEvidence": "原图 EXIF DateTimeOriginal 为 2025:05:19 10:32:23，报道正文明确记录 5 月 19 日世纪田园小麦开镰。",
+        "captureDate": "2025-05-19",
+        "author": "李忠 / 杭州新闻",
+        "imageId": "202505191543223849.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "drone",
+        "viewHeightEvidence": "报道原图的 DJI XMP 显示相对起飞点 11.1 米，画面可见田间机械和高架铁路。未测得各楼处的离地高度。",
+        "sha256": "f9b237f2102ef2cc477fc8fb245a9f3ecbfd6bf2844b4d854a0225172743d637",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "窄楼顶高于左侧露出的半个端面，低于右侧轮廓再高一级的近楼。"
+      }
+    ],
+    "supplementaryReferences": [
+      {
+        "descriptionUrl": "https://hz.5i5j.com/sold/90378577.html",
+        "dateEvidence": "拍摄日未核实。作为历史构造对照，不证明近期状态。",
+        "captureDate": "",
+        "author": "江南丽锦二手房_江南丽锦 4室 2厅 2",
+        "imageId": "81eb4ba2-3967-4d5c-be4b-16561c5b9be5.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "从树下仰看东面小阳台和凹入窗。",
+        "sha256": "424b47d8ca5137e085978ea44a92668fa33c707ff426e32868644d3f98de8f87",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "历史实景。短面中央的小阳台隔层出现，两侧为横向窗、窄窗及深色百叶。角部有两面玻璃。"
+      },
+      {
+        "descriptionUrl": "https://m.fang.com/xiaoqu/strategy/hz/2011054798.html",
+        "dateEvidence": "拍摄日未核实。作为历史构造对照，不证明近期状态。",
+        "captureDate": "",
+        "author": "2026杭州顺发江南丽锦小区",
+        "imageId": "21df58df-092f-4761-8219-721ad4333c49.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "围墙边仰视凸出的楼梯墙和两侧阳台。",
+        "sha256": "920d7ac68240c57f8b8ac1cfb290f499c7bd926cfe6bda97d41f720dfa932f3d",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "小区街角的凸墙上有成对细横缝，旁边是分开的凹槽、窗扇和低层商铺。"
+      },
+      {
+        "descriptionUrl": "https://home.hangzhouhomes.com/index/index/hotdetail?id=101&lang=cn",
+        "dateEvidence": "拍摄日未核实。作为历史构造对照，不证明近期状态。",
+        "captureDate": "",
+        "author": "江南丽锦 · 萧山区 杭州热门楼盘 ",
+        "imageId": "50f2793035ba7dde50bb146c7530d19d.webp",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "从小区入口看门后两列住宅。",
+        "sha256": "527300ceb06d176c2d38a9068fab9888b9e93332c80b89db34e89c9f9aa346ba",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "从入口看，长面有明亮的竖向金属分格，窗下压着深色横向百叶。"
+      }
+    ],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "581848011"
+      ],
+      "pivotWGS84": [
+        120.2616169,
+        30.229767775
+      ],
+      "baseAltM": 10.17,
+      "yawDeg": 0,
+      "method": "保留原 OSM 平面与城市轴向，按地区 DEM 定位。仅按已核对的源轮廓编号替换，不用半径挖去邻楼。",
+      "metroBaseAltM": 10.49,
+      "metroMethod": "城市模式按建筑中心在已有城市地形中模上的高程落地。分区模式沿用地区基准。"
+    },
+    "constructionStatus": "existing",
+    "nightLighting": {
+      "signature": "不同住户独立亮灯，入口有暖色檐灯。照明为模拟，未核实实际开灯时序。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm"
+    ],
+    "heightEstimated": true,
+    "photoReviewedSha256": "758dc5a8863e6a69e40549c0e5d12a2888e98809464165462a547ed3f83f530c"
+  },
+  "modelArtifact": {
+    "file": "landmarks/jiangnan-lijin-11.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/jiangnan-lijin-11.glb",
+    "sha256": "758dc5a8863e6a69e40549c0e5d12a2888e98809464165462a547ed3f83f530c",
+    "bytes": 3132472,
+    "vertices": 87430,
+    "triangles": 52468,
+    "primitives": 14,
+    "materialSlots": [
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_metal_champagne_bronze",
+      "mat_metal_anodized_silver"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_hangzhou_shixin.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2027-01-01T22:27:13Z"
+  }
+}

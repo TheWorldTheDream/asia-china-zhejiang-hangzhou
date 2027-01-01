@@ -55,8 +55,8 @@
     "footprints": 235,
     "candidates": 131,
     "supplementalModels": 3,
-    "currentModels": 43,
-    "pendingCandidateParts": 80,
+    "currentModels": 53,
+    "pendingCandidateParts": 69,
     "sourceHeightUnknown": 87
   },
   "footprints": [
@@ -1312,11 +1312,11 @@
       "name": null,
       "sourceHeightM": 120.0,
       "sourceFloors": null,
-      "modelHeightM": 120.0,
+      "modelHeightM": 104.68,
       "landmarkId": "hz-tall-xiaoshan-329-581848026",
-      "modelName": "萧山建筑 (581848026)",
+      "modelName": "顺发和美家 1 幢",
       "candidate": true,
-      "status": "model"
+      "status": "current"
     },
     {
       "sourceId": "way/581848027",
@@ -1329,11 +1329,11 @@
       "name": null,
       "sourceHeightM": 120.0,
       "sourceFloors": null,
-      "modelHeightM": 120.0,
-      "landmarkId": "hz-tall-xiaoshan-330-581848027",
-      "modelName": "萧山建筑 (581848027)",
+      "modelHeightM": 104.68,
+      "landmarkId": "hz-tall-xiaoshan-329-581848026",
+      "modelName": "顺发和美家 1 幢",
       "candidate": true,
-      "status": "model"
+      "status": "current"
     },
     {
       "sourceId": "way/581848024",
@@ -1346,9 +1346,9 @@
       "name": null,
       "sourceHeightM": 120.0,
       "sourceFloors": null,
-      "modelHeightM": 120.0,
+      "modelHeightM": 104.68,
       "landmarkId": "hz-tall-xiaoshan-327-581848024",
-      "modelName": "萧山建筑 (581848024)",
+      "modelName": "顺发和美家 2 幢",
       "candidate": true,
       "status": "model"
     },
@@ -1363,11 +1363,11 @@
       "name": null,
       "sourceHeightM": 120.0,
       "sourceFloors": null,
-      "modelHeightM": 120.0,
+      "modelHeightM": 104.68,
       "landmarkId": "hz-tall-xiaoshan-324-581848021",
-      "modelName": "萧山建筑 (581848021)",
+      "modelName": "顺发和美家 3 幢",
       "candidate": true,
-      "status": "model"
+      "status": "current"
     },
     {
       "sourceId": "way/581848025",
@@ -1380,9 +1380,9 @@
       "name": null,
       "sourceHeightM": 120.0,
       "sourceFloors": null,
-      "modelHeightM": 120.0,
+      "modelHeightM": 104.68,
       "landmarkId": "hz-tall-xiaoshan-328-581848025",
-      "modelName": "萧山建筑 (581848025)",
+      "modelName": "顺发和美家 9 幢",
       "candidate": true,
       "status": "model"
     },
@@ -1397,11 +1397,11 @@
       "name": null,
       "sourceHeightM": 120.0,
       "sourceFloors": null,
-      "modelHeightM": 120.0,
+      "modelHeightM": 104.68,
       "landmarkId": "hz-tall-xiaoshan-321-581848018",
-      "modelName": "萧山建筑 (581848018)",
+      "modelName": "顺发和美家 4 幢",
       "candidate": true,
-      "status": "model"
+      "status": "current"
     },
     {
       "sourceId": "way/581848020",
@@ -1414,11 +1414,11 @@
       "name": null,
       "sourceHeightM": 120.0,
       "sourceFloors": null,
-      "modelHeightM": 120.0,
+      "modelHeightM": 103.04,
       "landmarkId": "hz-tall-xiaoshan-323-581848020",
-      "modelName": "萧山建筑 (581848020)",
+      "modelName": "顺发和美家 8 幢",
       "candidate": true,
-      "status": "model"
+      "status": "current"
     },
     {
       "sourceId": "way/581848017",
@@ -1431,11 +1431,11 @@
       "name": null,
       "sourceHeightM": 96.0,
       "sourceFloors": null,
-      "modelHeightM": null,
-      "landmarkId": null,
-      "modelName": null,
+      "modelHeightM": 101.19,
+      "landmarkId": "jiangnan-lijin-17",
+      "modelName": "顺发江南丽锦 · 沿街北楼",
       "candidate": true,
-      "status": "source"
+      "status": "current"
     },
     {
       "sourceId": "way/581848019",
@@ -1448,9 +1448,9 @@
       "name": null,
       "sourceHeightM": 120.0,
       "sourceFloors": null,
-      "modelHeightM": 120.0,
+      "modelHeightM": 104.68,
       "landmarkId": "hz-tall-xiaoshan-322-581848019",
-      "modelName": "萧山建筑 (581848019)",
+      "modelName": "顺发和美家 5 幢",
       "candidate": true,
       "status": "model"
     },
@@ -1465,11 +1465,11 @@
       "name": null,
       "sourceHeightM": 96.0,
       "sourceFloors": null,
-      "modelHeightM": null,
-      "landmarkId": null,
-      "modelName": null,
+      "modelHeightM": 101.19,
+      "landmarkId": "jiangnan-lijin-12",
+      "modelName": "顺发江南丽锦 · 沿街南楼",
       "candidate": true,
-      "status": "source"
+      "status": "current"
     },
     {
       "sourceId": "way/581848013",
@@ -1482,11 +1482,11 @@
       "name": null,
       "sourceHeightM": 96.0,
       "sourceFloors": null,
-      "modelHeightM": null,
-      "landmarkId": null,
-      "modelName": null,
+      "modelHeightM": 101.19,
+      "landmarkId": "jiangnan-lijin-13",
+      "modelName": "顺发江南丽锦 · 中庭北侧",
       "candidate": true,
-      "status": "source"
+      "status": "current"
     },
     {
       "sourceId": "way/581848014",
@@ -1499,11 +1499,11 @@
       "name": null,
       "sourceHeightM": 96.0,
       "sourceFloors": null,
-      "modelHeightM": null,
-      "landmarkId": null,
-      "modelName": null,
+      "modelHeightM": 92.34,
+      "landmarkId": "jiangnan-lijin-14",
+      "modelName": "顺发江南丽锦 · 中庭西侧",
       "candidate": true,
-      "status": "source"
+      "status": "current"
     },
     {
       "sourceId": "way/581848011",
@@ -1516,11 +1516,11 @@
       "name": null,
       "sourceHeightM": 96.0,
       "sourceFloors": null,
-      "modelHeightM": null,
-      "landmarkId": null,
-      "modelName": null,
+      "modelHeightM": 89.39,
+      "landmarkId": "jiangnan-lijin-11",
+      "modelName": "顺发江南丽锦 · 南排东段",
       "candidate": true,
-      "status": "source"
+      "status": "current"
     },
     {
       "sourceId": "way/581848010",
@@ -1533,11 +1533,11 @@
       "name": null,
       "sourceHeightM": 96.0,
       "sourceFloors": null,
-      "modelHeightM": null,
-      "landmarkId": null,
-      "modelName": null,
+      "modelHeightM": 89.39,
+      "landmarkId": "jiangnan-lijin-10",
+      "modelName": "顺发江南丽锦 · 南排中段",
       "candidate": true,
-      "status": "source"
+      "status": "current"
     },
     {
       "sourceId": "way/581848045",

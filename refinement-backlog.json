@@ -76,7 +76,7 @@
     "sceneHighRiseSourceCandidates": 842,
     "outsideSceneHighRiseSourceCandidates": 0,
     "sceneCandidatesWithoutRegisteredReplacement": 234,
-    "sceneCandidatesWithReportedRecentAsset": 36,
+    "sceneCandidatesWithReportedRecentAsset": 43,
     "sceneCandidateAdministrativeMemberships": {
       "330102": 122,
       "330105": 1,
@@ -121,16 +121,16 @@
     },
     "registrationQualityCounts": {
       "legacy-unverified": 112,
-      "procedural": 1424,
-      "verified-recent": 78
+      "procedural": 1417,
+      "verified-recent": 91
     },
-    "reportedRecentPhotoVerifiedBuildingAssets": 71,
-    "sharedRegistrationsNeedingTowerPartReview": 41,
-    "currentTaskConfirmedVerifiedIndependent100mTowers": 44,
-    "confirmedTowersOutsideOsmHeightScreen": 20,
+    "reportedRecentPhotoVerifiedBuildingAssets": 84,
+    "sharedRegistrationsNeedingTowerPartReview": 42,
+    "currentTaskConfirmedVerifiedIndependent100mTowers": 53,
+    "confirmedTowersOutsideOsmHeightScreen": 23,
     "sceneCompiledFootprints": 51337,
     "newDetailedSceneMinimumRecentBuildingsAt5Percent": 2567,
-    "reportedRecentBuildingAssetsToSceneFootprintsPct": 0.138302,
+    "reportedRecentBuildingAssetsToSceneFootprintsPct": 0.163625,
     "newDetailedReleaseEligibility": "pending-refinement-and-evidence"
   },
   "detailedStoragePatchCoverage": [
@@ -175,9 +175,9 @@
         30.285
       ],
       "compiledFootprints": 3912,
-      "registeredAssets": 1263,
-      "reportedRecentBuildingAssets": 54,
-      "reportedRecentBuildingCoveragePct": 1.380368,
+      "registeredAssets": 1269,
+      "reportedRecentBuildingAssets": 67,
+      "reportedRecentBuildingCoveragePct": 1.712679,
       "targetRecentBuildingsAt5Percent": 196,
       "showcaseTargetAt30Percent": 1174,
       "scopeNote": "Compatibility storage/detailed patch, not a separate city production or navigation unit. Registered assets need independent physical-building review before strict tower counts."
@@ -1043,6 +1043,14 @@
       "candidateSourceIds": [
         "604681796",
         "604681815"
+      ],
+      "reviewStatus": "review-tower-parts-versus-shared-podium-before-counting"
+    },
+    {
+      "landmarkId": "hz-tall-xiaoshan-329-581848026",
+      "candidateSourceIds": [
+        "581848026",
+        "581848027"
       ],
       "reviewStatus": "review-tower-parts-versus-shared-podium-before-counting"
     }
@@ -7690,26 +7698,28 @@
       "sourceMinimumHeightTag": null,
       "sourceLayer": null,
       "sourceLocation": null,
-      "independentArchitecturalHeightStatus": "pending-source-and-physical-tower-verification",
-      "physicalTowerAndPodiumStatus": "pending-review-do-not-merge-by-overlap-alone",
+      "independentArchitecturalHeightStatus": "confirmed-height-citation-and-independent-recent-model",
+      "physicalTowerAndPodiumStatus": "reviewed-independent-building-in-current-task-inventory",
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-321-581848018",
-          "name": "萧山建筑 (581848018)",
+          "name": "顺发和美家 4 幢",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-321-581848018.glb",
-          "reportedQualityStatus": "procedural",
-          "reportedRecentPhotoVerified": false,
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 120.0,
-          "tallBuildingRank": null,
-          "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 120.0,
-          "reportedTriangles": 700,
+          "modelHeightM": 104.68,
+          "tallBuildingRank": 137,
+          "independentBuildingId": "hz-xs-581848018",
+          "recordedArchitecturalHeightM": 104.68,
+          "reportedTriangles": 71360,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-321-581848018.json"
         }
       ],
-      "numericReplacementIdMatchRequiresTypeReview": true,
-      "countsAsVerifiedIndependent100mTower": false
+      "numericReplacementIdMatchRequiresTypeReview": false,
+      "countsAsVerifiedIndependent100mTower": true,
+      "verifiedArchitecturalHeightM": 104.68,
+      "heightCitation": "https://house.hangzhou.com.cn/lsxw/bbyw/content/2009-11/27/content_2929105.htm"
     },
     {
       "sourceId": "w581848019",
@@ -7746,16 +7756,16 @@
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-322-581848019",
-          "name": "萧山建筑 (581848019)",
+          "name": "顺发和美家 5 幢",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-322-581848019.glb",
           "reportedQualityStatus": "procedural",
           "reportedRecentPhotoVerified": false,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 120.0,
+          "modelHeightM": 104.68,
           "tallBuildingRank": null,
           "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 120.0,
-          "reportedTriangles": 700,
+          "recordedArchitecturalHeightM": 104.68,
+          "reportedTriangles": 1404,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-322-581848019.json"
         }
       ],
@@ -7792,26 +7802,28 @@
       "sourceMinimumHeightTag": null,
       "sourceLayer": null,
       "sourceLocation": null,
-      "independentArchitecturalHeightStatus": "pending-source-and-physical-tower-verification",
-      "physicalTowerAndPodiumStatus": "pending-review-do-not-merge-by-overlap-alone",
+      "independentArchitecturalHeightStatus": "confirmed-height-citation-and-independent-recent-model",
+      "physicalTowerAndPodiumStatus": "reviewed-independent-building-in-current-task-inventory",
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-323-581848020",
-          "name": "萧山建筑 (581848020)",
+          "name": "顺发和美家 8 幢",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-323-581848020.glb",
-          "reportedQualityStatus": "procedural",
-          "reportedRecentPhotoVerified": false,
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 120.0,
-          "tallBuildingRank": null,
-          "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 120.0,
-          "reportedTriangles": 700,
+          "modelHeightM": 103.04,
+          "tallBuildingRank": 138,
+          "independentBuildingId": "hz-xs-581848020",
+          "recordedArchitecturalHeightM": 103.04,
+          "reportedTriangles": 64260,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-323-581848020.json"
         }
       ],
-      "numericReplacementIdMatchRequiresTypeReview": true,
-      "countsAsVerifiedIndependent100mTower": false
+      "numericReplacementIdMatchRequiresTypeReview": false,
+      "countsAsVerifiedIndependent100mTower": true,
+      "verifiedArchitecturalHeightM": 103.04,
+      "heightCitation": "https://house.hangzhou.com.cn/lsxw/bbyw/content/2009-11/27/content_2929105.htm"
     },
     {
       "sourceId": "w581848021",
@@ -7843,26 +7855,28 @@
       "sourceMinimumHeightTag": null,
       "sourceLayer": null,
       "sourceLocation": null,
-      "independentArchitecturalHeightStatus": "pending-source-and-physical-tower-verification",
-      "physicalTowerAndPodiumStatus": "pending-review-do-not-merge-by-overlap-alone",
+      "independentArchitecturalHeightStatus": "confirmed-height-citation-and-independent-recent-model",
+      "physicalTowerAndPodiumStatus": "reviewed-independent-building-in-current-task-inventory",
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-324-581848021",
-          "name": "萧山建筑 (581848021)",
+          "name": "顺发和美家 3 幢",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-324-581848021.glb",
-          "reportedQualityStatus": "procedural",
-          "reportedRecentPhotoVerified": false,
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 120.0,
-          "tallBuildingRank": null,
-          "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 120.0,
-          "reportedTriangles": 700,
+          "modelHeightM": 104.68,
+          "tallBuildingRank": 139,
+          "independentBuildingId": "hz-xs-581848021",
+          "recordedArchitecturalHeightM": 104.68,
+          "reportedTriangles": 71396,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-324-581848021.json"
         }
       ],
-      "numericReplacementIdMatchRequiresTypeReview": true,
-      "countsAsVerifiedIndependent100mTower": false
+      "numericReplacementIdMatchRequiresTypeReview": false,
+      "countsAsVerifiedIndependent100mTower": true,
+      "verifiedArchitecturalHeightM": 104.68,
+      "heightCitation": "https://house.hangzhou.com.cn/lsxw/bbyw/content/2009-11/27/content_2929105.htm"
     },
     {
       "sourceId": "w581848022",
@@ -7894,26 +7908,28 @@
       "sourceMinimumHeightTag": null,
       "sourceLayer": null,
       "sourceLocation": null,
-      "independentArchitecturalHeightStatus": "pending-source-and-physical-tower-verification",
-      "physicalTowerAndPodiumStatus": "pending-review-do-not-merge-by-overlap-alone",
+      "independentArchitecturalHeightStatus": "confirmed-height-citation-and-independent-recent-model",
+      "physicalTowerAndPodiumStatus": "reviewed-independent-building-in-current-task-inventory",
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-325-581848022",
-          "name": "萧山建筑 (581848022)",
+          "name": "顺发和美家 6 幢",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-325-581848022.glb",
-          "reportedQualityStatus": "procedural",
-          "reportedRecentPhotoVerified": false,
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 120.0,
-          "tallBuildingRank": null,
-          "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 120.0,
-          "reportedTriangles": 700,
+          "modelHeightM": 104.68,
+          "tallBuildingRank": 140,
+          "independentBuildingId": "hz-xs-581848022",
+          "recordedArchitecturalHeightM": 104.68,
+          "reportedTriangles": 71020,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-325-581848022.json"
         }
       ],
-      "numericReplacementIdMatchRequiresTypeReview": true,
-      "countsAsVerifiedIndependent100mTower": false
+      "numericReplacementIdMatchRequiresTypeReview": false,
+      "countsAsVerifiedIndependent100mTower": true,
+      "verifiedArchitecturalHeightM": 104.68,
+      "heightCitation": "https://house.hangzhou.com.cn/lsxw/bbyw/content/2009-11/27/content_2929105.htm"
     },
     {
       "sourceId": "w581848023",
@@ -7945,26 +7961,28 @@
       "sourceMinimumHeightTag": null,
       "sourceLayer": null,
       "sourceLocation": null,
-      "independentArchitecturalHeightStatus": "pending-source-and-physical-tower-verification",
-      "physicalTowerAndPodiumStatus": "pending-review-do-not-merge-by-overlap-alone",
+      "independentArchitecturalHeightStatus": "confirmed-height-citation-and-independent-recent-model",
+      "physicalTowerAndPodiumStatus": "reviewed-independent-building-in-current-task-inventory",
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-326-581848023",
-          "name": "萧山建筑 (581848023)",
+          "name": "顺发和美家 7 幢",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-326-581848023.glb",
-          "reportedQualityStatus": "procedural",
-          "reportedRecentPhotoVerified": false,
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 120.0,
-          "tallBuildingRank": null,
-          "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 120.0,
-          "reportedTriangles": 700,
+          "modelHeightM": 104.68,
+          "tallBuildingRank": 141,
+          "independentBuildingId": "hz-xs-581848023",
+          "recordedArchitecturalHeightM": 104.68,
+          "reportedTriangles": 71212,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-326-581848023.json"
         }
       ],
-      "numericReplacementIdMatchRequiresTypeReview": true,
-      "countsAsVerifiedIndependent100mTower": false
+      "numericReplacementIdMatchRequiresTypeReview": false,
+      "countsAsVerifiedIndependent100mTower": true,
+      "verifiedArchitecturalHeightM": 104.68,
+      "heightCitation": "https://house.hangzhou.com.cn/lsxw/bbyw/content/2009-11/27/content_2929105.htm"
     },
     {
       "sourceId": "w581848024",
@@ -8001,16 +8019,16 @@
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-327-581848024",
-          "name": "萧山建筑 (581848024)",
+          "name": "顺发和美家 2 幢",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-327-581848024.glb",
           "reportedQualityStatus": "procedural",
           "reportedRecentPhotoVerified": false,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 120.0,
+          "modelHeightM": 104.68,
           "tallBuildingRank": null,
           "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 120.0,
-          "reportedTriangles": 700,
+          "recordedArchitecturalHeightM": 104.68,
+          "reportedTriangles": 1428,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-327-581848024.json"
         }
       ],
@@ -8052,16 +8070,16 @@
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-328-581848025",
-          "name": "萧山建筑 (581848025)",
+          "name": "顺发和美家 9 幢",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-328-581848025.glb",
           "reportedQualityStatus": "procedural",
           "reportedRecentPhotoVerified": false,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 120.0,
+          "modelHeightM": 104.68,
           "tallBuildingRank": null,
           "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 120.0,
-          "reportedTriangles": 700,
+          "recordedArchitecturalHeightM": 104.68,
+          "reportedTriangles": 1524,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-328-581848025.json"
         }
       ],
@@ -8098,26 +8116,28 @@
       "sourceMinimumHeightTag": null,
       "sourceLayer": null,
       "sourceLocation": null,
-      "independentArchitecturalHeightStatus": "pending-source-and-physical-tower-verification",
-      "physicalTowerAndPodiumStatus": "pending-review-do-not-merge-by-overlap-alone",
+      "independentArchitecturalHeightStatus": "confirmed-height-citation-and-independent-recent-model",
+      "physicalTowerAndPodiumStatus": "reviewed-independent-building-in-current-task-inventory",
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-329-581848026",
-          "name": "萧山建筑 (581848026)",
+          "name": "顺发和美家 1 幢",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-329-581848026.glb",
-          "reportedQualityStatus": "procedural",
-          "reportedRecentPhotoVerified": false,
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 120.0,
-          "tallBuildingRank": null,
-          "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 120.0,
-          "reportedTriangles": 700,
+          "modelHeightM": 104.68,
+          "tallBuildingRank": 142,
+          "independentBuildingId": "hz-xs-581848026",
+          "recordedArchitecturalHeightM": 104.68,
+          "reportedTriangles": 135724,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-329-581848026.json"
         }
       ],
-      "numericReplacementIdMatchRequiresTypeReview": true,
-      "countsAsVerifiedIndependent100mTower": false
+      "numericReplacementIdMatchRequiresTypeReview": false,
+      "countsAsVerifiedIndependent100mTower": true,
+      "verifiedArchitecturalHeightM": 104.68,
+      "heightCitation": "https://house.hangzhou.com.cn/lsxw/bbyw/content/2009-11/27/content_2929105.htm"
     },
     {
       "sourceId": "w581848027",
@@ -8149,26 +8169,28 @@
       "sourceMinimumHeightTag": null,
       "sourceLayer": null,
       "sourceLocation": null,
-      "independentArchitecturalHeightStatus": "pending-source-and-physical-tower-verification",
-      "physicalTowerAndPodiumStatus": "pending-review-do-not-merge-by-overlap-alone",
+      "independentArchitecturalHeightStatus": "confirmed-height-citation-and-independent-recent-model",
+      "physicalTowerAndPodiumStatus": "reviewed-independent-building-in-current-task-inventory",
       "registrationMatches": [
         {
-          "id": "hz-tall-xiaoshan-330-581848027",
-          "name": "萧山建筑 (581848027)",
-          "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-330-581848027.glb",
-          "reportedQualityStatus": "procedural",
-          "reportedRecentPhotoVerified": false,
+          "id": "hz-tall-xiaoshan-329-581848026",
+          "name": "顺发和美家 1 幢",
+          "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-329-581848026.glb",
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 120.0,
-          "tallBuildingRank": null,
-          "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 120.0,
-          "reportedTriangles": 676,
-          "dossier": "xiaoshan/building/hz-tall-xiaoshan-330-581848027.json"
+          "modelHeightM": 104.68,
+          "tallBuildingRank": 142,
+          "independentBuildingId": "hz-xs-581848026",
+          "recordedArchitecturalHeightM": 104.68,
+          "reportedTriangles": 135724,
+          "dossier": "xiaoshan/building/hz-tall-xiaoshan-329-581848026.json"
         }
       ],
-      "numericReplacementIdMatchRequiresTypeReview": true,
-      "countsAsVerifiedIndependent100mTower": false
+      "numericReplacementIdMatchRequiresTypeReview": false,
+      "countsAsVerifiedIndependent100mTower": true,
+      "verifiedArchitecturalHeightM": 104.68,
+      "heightCitation": "https://house.hangzhou.com.cn/lsxw/bbyw/content/2009-11/27/content_2929105.htm"
     },
     {
       "sourceId": "w581848028",
@@ -40724,6 +40746,54 @@
       "reviewStatus": "verified-recent",
       "constructionStatus": "existing",
       "notes": "按建设资料记载的高度和层数建模，未经竣工测量。低区转角收分、各层层高、幕墙分缝及侧面文字尺寸为近似。",
+      "screeningReason": "osm-height-and-levels-below-screening-threshold-or-missing"
+    },
+    {
+      "rank": 134,
+      "district": "xiaoshan",
+      "name": "顺发江南丽锦 · 沿街南楼",
+      "heightM": 101.19,
+      "heightUrl": "https://m.kan3721.com/show-321.html",
+      "sourceIds": [
+        "way/581848012"
+      ],
+      "landmarkId": "jiangnan-lijin-12",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按约 33 层估高 101.19 米。小区资料列有 24、29、30、33 层。用窗带周期和楼顶透视分配层数，首层约 4.18 米、标准层约 2.95 米，屋顶局部高约 2.61 米。没有实测建筑高度，误差可达数米，百米临界值待核。",
+      "heightEstimated": true,
+      "screeningReason": "osm-height-and-levels-below-screening-threshold-or-missing"
+    },
+    {
+      "rank": 135,
+      "district": "xiaoshan",
+      "name": "顺发江南丽锦 · 中庭北侧",
+      "heightM": 101.19,
+      "heightUrl": "https://m.kan3721.com/show-321.html",
+      "sourceIds": [
+        "way/581848013"
+      ],
+      "landmarkId": "jiangnan-lijin-13",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按约 33 层估高 101.19 米。小区资料列有 24、29、30、33 层。用窗带周期和楼顶透视分配层数，首层约 4.18 米、标准层约 2.95 米，屋顶局部高约 2.61 米。没有实测建筑高度，误差可达数米，百米临界值待核。",
+      "heightEstimated": true,
+      "screeningReason": "osm-height-and-levels-below-screening-threshold-or-missing"
+    },
+    {
+      "rank": 136,
+      "district": "xiaoshan",
+      "name": "顺发江南丽锦 · 沿街北楼",
+      "heightM": 101.19,
+      "heightUrl": "https://m.kan3721.com/show-321.html",
+      "sourceIds": [
+        "way/581848017"
+      ],
+      "landmarkId": "jiangnan-lijin-17",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按约 33 层估高 101.19 米。小区资料列有 24、29、30、33 层。用窗带周期和楼顶透视分配层数，首层约 4.18 米、标准层约 2.95 米，屋顶局部高约 2.61 米。没有实测建筑高度，误差可达数米，百米临界值待核。",
+      "heightEstimated": true,
       "screeningReason": "osm-height-and-levels-below-screening-threshold-or-missing"
     },
     {

@@ -4,7 +4,7 @@
   "name": "杭州市",
   "nameEn": "Hangzhou, Zhejiang, China",
   "adcode": "330100",
-  "updatedAt": "2027-01-01T22:00:50.813Z",
+  "updatedAt": "2027-01-01T22:44:53.881Z",
   "districts": [
     {
       "id": "asia/china/zhejiang/hangzhou/binjiang",
@@ -218,23 +218,23 @@
       ],
       "stats": {
         "buildingsCount": 3912,
-        "buildingsMidCount": 2603,
-        "landmarkCutouts": 1309,
-        "landmarksCount": 1263,
-        "landmarkBuildingsCount": 1247,
+        "buildingsMidCount": 2596,
+        "landmarkCutouts": 1316,
+        "landmarksCount": 1269,
+        "landmarkBuildingsCount": 1253,
         "unmodeledOver100mCount": 0,
         "heightSources": {
-          "osm": 1490,
+          "osm": 1473,
           "dsm": 16,
           "typology": 2324,
-          "reference": 82
+          "reference": 99
         },
         "buildingArchetypes": {
-          "residential_balcony_tower": 1277,
+          "residential_balcony_tower": 1270,
           "modern_curtain_tower": 684,
           "academic_campus": 265,
           "jiangnan_heritage": 126,
-          "landmark": 8,
+          "landmark": 10,
           "financial_gold_tower": 66,
           "tech_headquarters": 56,
           "industrial_depot": 113,
@@ -250,8 +250,8 @@
           "terrainMid": 5601508,
           "water": 2996752,
           "roads": 7381360,
-          "buildingsLow": 6435256,
-          "buildingsMid": 11773060,
+          "buildingsLow": 6509556,
+          "buildingsMid": 11728372,
           "airfield": 1406088
         },
         "triangles": {
@@ -259,17 +259,17 @@
           "terrainMid": 186136,
           "water": 64704,
           "roads": 146958,
-          "buildingsLow": 67906,
-          "buildingsMid": 154753,
+          "buildingsLow": 68640,
+          "buildingsMid": 154165,
           "airfield": 30941
         },
         "footprintDuplicatesResolved": 1,
-        "recentPhotoVerifiedLandmarksCount": 57,
-        "recentPhotoVerifiedBuildingCount": 54,
+        "recentPhotoVerifiedLandmarksCount": 70,
+        "recentPhotoVerifiedBuildingCount": 67,
         "legacyPhotoAuditPendingCount": 16,
-        "proceduralLandmarksCount": 1190,
-        "silhouetteSourceCount": 8,
-        "landmarkSilhouettes": 10
+        "proceduralLandmarksCount": 1183,
+        "silhouetteSourceCount": 10,
+        "landmarkSilhouettes": 11
       },
       "tags": [
         "threejs",

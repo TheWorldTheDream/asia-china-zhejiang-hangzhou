@@ -14,13 +14,13 @@
   ],
   "buildingCounts": {
     "lod1Total": 3912,
-    "lod2WithLandmarkCutouts": 2603,
-    "landmarkCutoutsExcluded": 1309,
+    "lod2WithLandmarkCutouts": 2596,
+    "landmarkCutoutsExcluded": 1316,
     "heightInferenceBreakdown": {
-      "osm": 1490,
+      "osm": 1473,
       "dsm": 16,
       "typology": 2324,
-      "reference": 82
+      "reference": 99
     },
     "maxInferredHeightM": 310.0
   },
@@ -80,13 +80,14 @@
   "artifacts": {
     "lod1": {
       "file": "buildings/low.glb",
-      "sha256": "07e034cb310a9efd20f943ca1ab7d968efb99bcd16ebb1f0e5959c118364b103",
-      "bytes": 6435256,
-      "vertices": 127463,
-      "triangles": 67906,
-      "primitives": 11,
+      "sha256": "fdfdc6d5ffb97c38c7f6846cc3682f46b3a61d98dabc0cef5640f9ccc0c3ec11",
+      "bytes": 6509556,
+      "vertices": 128927,
+      "triangles": 68640,
+      "primitives": 12,
       "materialSlots": [
         "buildings_lod1_massing",
+        "landmark_proxy__hz-tall-xiaoshan-329-581848026",
         "landmark_proxy__hz-xs-refined-416-605026697",
         "landmark_proxy__tailong-bank-base",
         "landmark_proxy__hz-xs-refined-406-605026698",
@@ -102,10 +103,10 @@
     },
     "lod2": {
       "file": "buildings/mid.glb",
-      "sha256": "fd2909ef7a86d478e7c26a2e0684290d26d8bc9c08d0c8dddf807b54bc024c37",
-      "bytes": 11773060,
-      "vertices": 303977,
-      "triangles": 154753,
+      "sha256": "94c4a50c310c7aa3023b27ff8c9317a6ddf3a6d9a7b7652169c81921980190ab",
+      "bytes": 11728372,
+      "vertices": 302801,
+      "triangles": 154165,
       "primitives": 20,
       "materialSlots": [
         "mat_glass_curtain_sky",
@@ -132,5 +133,5 @@
       "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
     }
   },
-  "verifiedAt": "2027-01-01T22:00:20Z"
+  "verifiedAt": "2027-01-01T22:42:19Z"
 }

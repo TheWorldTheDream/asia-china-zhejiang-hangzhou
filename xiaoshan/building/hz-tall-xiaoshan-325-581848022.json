@@ -2,86 +2,204 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-hz-tall-xiaoshan-325-581848022",
   "slug": "hz-tall-xiaoshan-325-581848022",
-  "tier": "LoD2-Enhanced",
-  "qualityStatus": "procedural",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "萧山建筑 (581848022)",
-  "nameEn": "Building 581848022",
-  "category": "skyscraper",
+  "name": "顺发和美家 6 幢",
+  "nameEn": "Shunfa Hemeijia, Building 6",
+  "category": "residential",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.259711,
     "lat": 30.23014,
     "baseAltM": 10.44,
-    "yawDeg": 0.0,
-    "cutoutRadiusM": 4.0,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
       "581848022"
     ]
   },
   "architecturalAudit": {
-    "officialName": "萧山建筑 (581848022)",
-    "officialNameEn": "Building 581848022",
-    "architect": "未核实",
-    "architecturalHeightM": 120.0,
-    "sourceFootprints": [
-      {
-        "sourceId": "581848022",
-        "sourceUrl": "https://www.openstreetmap.org/way/581848022",
-        "heightM": 120.0,
-        "heightSource": "OSM height tag; individual architectural measurement pending.",
-        "baseAltM": 10.44,
-        "additionalSources": [],
-        "originalHeightTag": "120",
-        "sourceLevels": null
-      }
-    ],
-    "modelLocalTopM": 120.0,
-    "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+    "officialName": "顺发和美家 6 幢",
+    "officialNameEn": "Shunfa Hemeijia, Building 6",
+    "architect": null,
+    "architecturalHeightM": 104.68,
+    "modelMaximumY": 104.68,
+    "floors": 36,
+    "structuralSystem": "板式高层，窗间墙、深窗洞、挑板，承重结构待核。",
     "keyFeaturesVerified": [
-      "OSM way/581848022 mapped exterior outline and any courtyard holes retained; height 120.00m.",
-      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/38). Individual facade, roof type, entrances, structure and lighting are unverified."
+      "项目资料为九幢板楼。2、3 幢为 36 层复式，8 幢为 34 层标准层住宅。",
+      "在两幢深灰色住宅之间露出浅色东端和一小段南墙，约第 510 至 540 像素。屋顶边横平，南侧低一点，窗在凹墙里上下成列。"
     ],
-    "photoReferences": [],
-    "recentPhotoVerified": false,
     "referenceSources": [
+      "https://house.hangzhou.com.cn/lsxw/bbyw/content/2009-11/27/content_2929105.htm",
+      "https://www.kfw001.com/house/details/46.html",
+      "https://www.sohu.com/a/764705767_121106832",
+      "https://house.hangzhou.com.cn/20090629/ca1757972.htm",
+      "https://apiv4.cst123.cn/cst/news/shareDetail?id=1109144347359576064",
+      "https://www.openstreetmap.org/way/590040427",
       "https://www.openstreetmap.org/way/581848022"
     ],
-    "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
+    "modelAssumptions": [
+      "按 36 层估高约 104.68 米。层数暂按同类复式住宅与可见屋顶的相对高度推算。首层约 3.82 米，复式每两层按约 5.6 米估计。另计屋顶约 2.86 米。无实测总高，接近百米，误差可能跨过百米线。",
+      "以项目总平面图核对 OSM 地块 590040427 内各栋的方位和相对位置。楼号沿用项目图编号。",
+      "以李忠拍摄的 1599 × 1066 原图 202505191543213605.jpg 为主，从左上角计像素。使用原片相机位置和 70 毫米等效焦距，以瑰郦双塔、博亚和博地 C 及前排屋顶校正朝向。横向投影约有十余像素误差。高架铁路以下的细节和背面按同一小区的其他实景近似。",
+      "按小区近景估算窗扇、浅色窗间墙及凹廊尺寸。背面和首层细部参考同小区实景，未逐户核实。",
+      "前楼遮挡了较多立面。近期照片仅可核对东端轮廓和部分窗带，其余面按同项目的典型复式开间近似。"
+    ],
+    "recentPhotoVerified": true,
+    "photoReviewDate": "2027-01-01",
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://apiv4.cst123.cn/cst/news/shareDetail?id=1109144347359576064",
+        "dateEvidence": "原图 EXIF DateTimeOriginal 为 2025:05:19 10:25:13，报道正文明确记录 5 月 19 日世纪田园小麦开镰。",
+        "captureDate": "2025-05-19",
+        "author": "李忠 / 杭州新闻",
+        "imageId": "202505191543213605.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "drone",
+        "viewHeightEvidence": "报道原图的 DJI XMP 显示相对起飞点 9.7 米，画面可见田间机械和高架铁路。未测得各楼处的离地高度。",
+        "sha256": "dfde1a26d0e29a02f9589294020f4a870e2cfd60152ed5fb2b8456ddae594169",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "在两幢深灰色住宅之间露出浅色东端和一小段南墙，约第 510 至 540 像素。屋顶边横平，南侧低一点，窗在凹墙里上下成列。"
+      },
+      {
+        "descriptionUrl": "https://apiv4.cst123.cn/cst/news/shareDetail?id=1109144347359576064",
+        "dateEvidence": "原图 EXIF DateTimeOriginal 为 2025:05:19 10:32:23，报道正文明确记录 5 月 19 日世纪田园小麦开镰。",
+        "captureDate": "2025-05-19",
+        "author": "李忠 / 杭州新闻",
+        "imageId": "202505191543223849.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "drone",
+        "viewHeightEvidence": "报道原图的 DJI XMP 显示相对起飞点 11.1 米，画面可见田间机械和高架铁路。未测得各楼处的离地高度。",
+        "sha256": "f9b237f2102ef2cc477fc8fb245a9f3ecbfd6bf2844b4d854a0225172743d637",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "靠前一排灰色楼中间露出的一段浅墙约在第 935 至 955 像素。可辨窗带一侧垂直实墙与另一侧的宽挑檐。"
+      }
+    ],
+    "supplementaryReferences": [
+      {
+        "descriptionUrl": "https://hangzhouhomes.com/index/index/hotdetail?id=277&lang=cn",
+        "dateEvidence": "拍摄日未核实。作为历史构造对照，不证明近期状态。",
+        "captureDate": "",
+        "author": "顺发和美家 · 萧山区 杭州热门楼盘 ",
+        "imageId": "c6bb350514d22b2f6be7014061794574.webp",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "从行道树下仰看开间、上下连续的玻璃和端墙。",
+        "sha256": "f5941ee684053028ce11c95e129f8baf48bf59558b8d186f3c6573b5ca4902fe",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "小区历史近照。浅色宽墙分开两组深窗，窗头有短百叶，细框成对重复。"
+      },
+      {
+        "descriptionUrl": "https://hangzhou.anjuke.com/prop/view/S4757901776710659",
+        "dateEvidence": "拍摄日未核实。作为历史构造对照，不证明近期状态。",
+        "captureDate": "",
+        "author": "钱江世纪城和美家4室2厅",
+        "imageId": "360x312c.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "从底层商铺旁看上部的玻璃和立墙。",
+        "sha256": "f2eeecf2e0a48722a2ad459d8526666420fcf936dce35be3a5519e7e8a6de579",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "临街商铺后面的浅墙从低层通到高层，上下窗间有深色横带。"
+      },
+      {
+        "descriptionUrl": "https://m.fang.com/esf/hz/8_1004206246.html",
+        "dateEvidence": "历史照片。文件路径日期不能确认拍摄日，仅用于对照住宅窗间墙和窗下的凹口。",
+        "captureDate": "",
+        "author": "房天下实景相册",
+        "imageId": "400958544600.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "低处仰拍，看到窄竖肋、宽凸墙和隔层入深。可见高度未注明。",
+        "sha256": "d1ba7b969410f846fccffbd5b4bf67b4ad7259c2fedb215925d00711b40d0202",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "院落里的住宅立面分为两种通高竖肋，宽窗旁边是内退的窄深槽。"
+      },
+      {
+        "descriptionUrl": "https://m.fang.com/xiaoqu/strategy/hz/2010649184.html",
+        "dateEvidence": "未注明拍摄日期，图片存储路径含 2013 年，仅供核对小区内侧的竖向分格和背面转角。",
+        "captureDate": "",
+        "author": "房天下和美家小区资料",
+        "imageId": "wKgFqVKUOEqIKCITAAH2CqZVs8UAAOgIgFz8s0AAfYi940.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "从小区水景一侧平视，两侧高层围合，未注明相机离地高度。",
+        "sha256": "84fc1661eab701cac3e865fb89dd358516277d7407d5dac5c0b96fbedb7f79ff",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "小区水景边可见浅色凸墙、背面的窄窗和不同进深的窗带。"
+      }
+    ],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "581848022"
+      ],
+      "pivotWGS84": [
+        120.259711,
+        30.23014
+      ],
+      "baseAltM": 10.44,
+      "yawDeg": 0,
+      "method": "保留原 OSM 平面与城市轴向，按地区 DEM 定位。仅按已核对的源轮廓编号替换，不用半径挖去邻楼。",
+      "metroBaseAltM": 10.43,
+      "metroMethod": "城市模式按建筑中心在已有城市地形中模上的高程落地。分区模式沿用地区基准。"
+    },
+    "constructionStatus": "existing",
     "nightLighting": {
-      "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
+      "signature": "住宅窗组暖光，非实测亮灯。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
       ]
-    }
+    },
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm"
+    ],
+    "heightEstimated": true,
+    "photoReviewedSha256": "f5a3dc5f7d192b451805ae1fd756acb507c916de7e3c3ca5a43ea3bcd6568925"
   },
   "modelArtifact": {
     "file": "landmarks/hz-tall-xiaoshan-325-581848022.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-tall-xiaoshan-325-581848022.glb",
-    "sha256": "885886fef6562f820a7cf16b661a6ac7f3185fc4db82bffbb649574841cf07e3",
-    "bytes": 60776,
-    "vertices": 1404,
-    "triangles": 700,
-    "primitives": 5,
+    "sha256": "f5a3dc5f7d192b451805ae1fd756acb507c916de7e3c3ca5a43ea3bcd6568925",
+    "bytes": 3965224,
+    "vertices": 109973,
+    "triangles": 71020,
+    "primitives": 14,
     "materialSlots": [
-      "mat_concrete_architectural",
       "mat_metal_anodized_silver",
-      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
       "mat_concrete_architectural",
-      "mat_concrete_architectural"
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_metal_champagne_bronze",
+      "mat_metal_anodized_silver"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+    "generator": "pipeline/build_hangzhou_shixin.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2027-01-01T02:09:19Z"
+    "verifiedAt": "2027-01-01T22:42:19Z"
   }
 }
