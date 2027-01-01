@@ -5,7 +5,7 @@
   "name": "杭州市 · 连续城区",
   "nameEn": "Hangzhou Continuous Urban Scene",
   "description": "统一加载余杭、萧山、西湖及相邻城区的真实 OSM 建筑、地形、路网和水系。此范围为声明矩形内的连续城区，不代表整个杭州市行政域。",
-  "buildId": "metro-37d9bc98653a",
+  "buildId": "metro-ee2fbc5a230d",
   "contextColourEncoding": "normalized-rgba8",
   "origin": {
     "lon": 120.185,
@@ -143,10 +143,28 @@
         "mid": "../metro/districts/binjiang-mid.glb"
       },
       "stats": {
-        "buildingsCount": 3995,
+        "buildingsCount": 4011,
         "buildingsMidCount": 3806,
-        "landmarkCutouts": 189
-      }
+        "landmarkCutouts": 205
+      },
+      "crossBoundaryParts": [
+        "way/626826708",
+        "way/626826717",
+        "way/626826727",
+        "way/626826729",
+        "way/626826730",
+        "way/626832632",
+        "way/626832634",
+        "way/626832640",
+        "way/626832648",
+        "way/626832656",
+        "way/626832664",
+        "way/626832665",
+        "way/626832666",
+        "way/626832667",
+        "way/626832669",
+        "way/626832671"
+      ]
     },
     "shangcheng": {
       "buildings": {
@@ -4013,7 +4031,7 @@
       "stats": {
         "inputFootprints": 6117,
         "buildingsCount": 6117,
-        "contextBuildingsCount": 645,
+        "contextBuildingsCount": 629,
         "roadSegments": 8227,
         "heightSources": {
           "osm": 1694,
@@ -4024,7 +4042,7 @@
         "maxBuildingHeightM": 310.0,
         "triangles": {
           "low": 102567,
-          "mid": 10101,
+          "mid": 9677,
           "roads": 145264,
           "water": 3905
         }
@@ -5236,14 +5254,14 @@
   ],
   "stats": {
     "buildingsCount": 51337,
-    "contextBuildingsCount": 22458,
+    "contextBuildingsCount": 22442,
     "inputFootprints": 51337,
-    "districtFootprints": 28879,
+    "districtFootprints": 28895,
     "districtDuplicatesRemoved": 0,
     "districtBuildingsMidCount": 27043,
     "landmarksCount": 1593,
     "landmarkBuildingsCount": 1582,
-    "landmarkCutouts": 1836,
+    "landmarkCutouts": 1852,
     "recentPhotoVerifiedBuildingCount": 31,
     "recentPhotoVerifiedLandmarksCount": 37,
     "legacyPhotoAuditPendingCount": 115,
@@ -5256,8 +5274,8 @@
       "reference": 48
     },
     "cityBuildingLandmarkRatio": 0.0006038529715409938,
-    "detailedBuildingLandmarkRatio": 0.001073444371342498,
+    "detailedBuildingLandmarkRatio": 0.0010728499740439523,
     "maxBuildingHeightM": 320.0,
-    "contextBytes": 532149864
+    "contextBytes": 532152408
   }
 }

@@ -3,8 +3,8 @@
   "method": "FLOAT RGB to core glTF normalized RGBA8, alpha 255. All non-colour buffer views and mesh topology are asserted byte-identical; no geometry or footprint is removed.",
   "maximumAllowedLinearColorError": 0.00196078431372549,
   "maximumLinearColorError": 0.0019607828236093694,
-  "inputBytes": 605934324,
-  "outputBytes": 530320596,
+  "inputBytes": 605936868,
+  "outputBytes": 530323140,
   "bytesSaved": 75613728,
   "artifacts": {
     "metro/districts/binjiang-low.glb": {
@@ -13,7 +13,7 @@
         {
           "accessor": 3,
           "bufferView": 3,
-          "vertices": 159130,
+          "vertices": 159890,
           "maximumLinearColorError": 0.0019607723927965726
         }
       ],
@@ -22,30 +22,30 @@
       "unchangedNonColourPayloads": [
         {
           "bufferView": 0,
-          "bytes": 1909560,
-          "sha256": "ec99c3319bf5efde344d7080ddc4438078a2f3990d68570165392ab81e9ab3ac"
+          "bytes": 1918680,
+          "sha256": "38b49bcb0c32678d4470b5c5699cac08ea47b8b76a7163ffb58d7fb3d7235514"
         },
         {
           "bufferView": 1,
-          "bytes": 1909560,
-          "sha256": "0c95034dfe34a4d9c0bb38b8dbb6b539cd2a4513269a7b661a0dab1e77a6d058"
+          "bytes": 1918680,
+          "sha256": "88892932a4d3de1f5ab86524f14317845462859da7047bc4ecc56d8ceae6b719"
         },
         {
           "bufferView": 2,
-          "bytes": 1273040,
-          "sha256": "62b948cccb8d8edbace074aa86cd4edc8010786aae51101d0f4b568968090336"
+          "bytes": 1279120,
+          "sha256": "04eef05c0b997cfbee25cb7e88f9f82b3792870ee6d9fcf69620141fd46751e7"
         },
         {
           "bufferView": 4,
-          "bytes": 1049856,
-          "sha256": "e370d5835c657ab6da70c88c2c2dfd82b97498b31f02d7a4c3f4b80334dfcd8b"
+          "bytes": 1054944,
+          "sha256": "269c50c95a6c8631d6f1ea19004c088ef2ae6f29f930398ad754993a2d7452af"
         }
       ],
-      "inputSha256": "c002dbdf498d15f5501aa2596c0e0ec62b5ec955e412f7664dab2ebe2defabbb",
-      "outputSha256": "ce5f20f4397de93ab2d8c367cddab3494f429a7c7a4fe4964871c59dceacc8cd",
-      "inputBytes": 8052988,
-      "outputBytes": 6779964,
-      "bytesSaved": 1273024
+      "inputSha256": "7435211d898a4d515833e8e639249eb27ef67acad3c055f23dfec02fd96cd9ab",
+      "outputSha256": "e9b82671aebe25a874b263a62b2b4db36e9f0235a9bca1fb84cf5a1aed3e14cb",
+      "inputBytes": 8091516,
+      "outputBytes": 6812412,
+      "bytesSaved": 1279104
     },
     "metro/districts/binjiang-mid.glb": {
       "status": "no-vertex-colours",
@@ -6083,7 +6083,7 @@
         {
           "accessor": 3,
           "bufferView": 3,
-          "vertices": 18985,
+          "vertices": 18225,
           "maximumLinearColorError": 0.0019607723927965726
         }
       ],
@@ -6092,30 +6092,30 @@
       "unchangedNonColourPayloads": [
         {
           "bufferView": 0,
-          "bytes": 227820,
-          "sha256": "81f22faeb283302d657d46c529310a8171ab69cb01f189baea256039c6277ebd"
+          "bytes": 218700,
+          "sha256": "1416df5450cff158bf06af0baf4b568fd7807fa3947b859a7c49c690e625be99"
         },
         {
           "bufferView": 1,
-          "bytes": 227820,
-          "sha256": "b5c1d765e3b36ab8d409815eb9ce30465102fd27cad46d782c3ebc6ec87d7f64"
+          "bytes": 218700,
+          "sha256": "ca79069b4fb55c31e29bc627b40bea832f9ad261e97adc6533323e7ec7326576"
         },
         {
           "bufferView": 2,
-          "bytes": 151880,
-          "sha256": "a483dc7300f6acb36a14a8040ef308490c76f784bb2bed7e585a88bed91330e0"
+          "bytes": 145800,
+          "sha256": "7b5d5fe3ad3a3096ffaa1be97b103242cbe4d36c8946a5a4bd4a882a6e7b0130"
         },
         {
           "bufferView": 4,
-          "bytes": 60606,
-          "sha256": "3e033c8720c3409199a28bb6e76b945f3ea7c6a76285fa95a1805b84613c79ce"
+          "bytes": 58062,
+          "sha256": "8bde486ee6576b6437e26811d277bbbb6d0e4dfc2e1be23dc27d36bae00d6e59"
         }
       ],
-      "inputSha256": "faa306a3cca55739e3d50c840cf708880957a8654840aa5d5386476a8644262e",
-      "outputSha256": "49959d5f15294d2e6fe69b6bc3d3cac16168a79e4c9a0b00f08e0eb7cc34a0ef",
-      "inputBytes": 897344,
-      "outputBytes": 745480,
-      "bytesSaved": 151864
+      "inputSha256": "4144914d5ebe12502abc35809d973aab68e262a1fac33edbfa38e5cdfede73c0",
+      "outputSha256": "3a610cf084830c1a757b8afc5de1459dffa56996a166fcb59591d18d13acea74",
+      "inputBytes": 861360,
+      "outputBytes": 715576,
+      "bytesSaved": 145784
     },
     "metro/r2c4/roads/roads.glb": {
       "status": "converted",

@@ -738,10 +738,28 @@
         "mid": "../metro/districts/binjiang-mid.glb"
       },
       "stats": {
-        "buildingsCount": 3995,
+        "buildingsCount": 4011,
         "buildingsMidCount": 3806,
-        "landmarkCutouts": 189
-      }
+        "landmarkCutouts": 205
+      },
+      "crossBoundaryParts": [
+        "way/626826708",
+        "way/626826717",
+        "way/626826727",
+        "way/626826729",
+        "way/626826730",
+        "way/626832632",
+        "way/626832634",
+        "way/626832640",
+        "way/626832648",
+        "way/626832656",
+        "way/626832664",
+        "way/626832665",
+        "way/626832666",
+        "way/626832667",
+        "way/626832669",
+        "way/626832671"
+      ]
     },
     "shangcheng": {
       "buildings": {
@@ -3752,14 +3770,14 @@
   ],
   "stats": {
     "buildingsCount": 51337,
-    "contextBuildingsCount": 22458,
+    "contextBuildingsCount": 22442,
     "inputFootprints": 51337,
-    "districtFootprints": 28879,
+    "districtFootprints": 28895,
     "districtDuplicatesRemoved": 0,
     "districtBuildingsMidCount": 27043,
     "landmarksCount": 1593,
     "landmarkBuildingsCount": 1582,
-    "landmarkCutouts": 1836,
+    "landmarkCutouts": 1852,
     "recentPhotoVerifiedBuildingCount": 31,
     "recentPhotoVerifiedLandmarksCount": 37,
     "legacyPhotoAuditPendingCount": 115,
@@ -3768,8 +3786,8 @@
   },
   "artifacts": {
     "metro/districts/binjiang-low.glb": {
-      "bytes": 6779964,
-      "sha256": "ce5f20f4397de93ab2d8c367cddab3494f429a7c7a4fe4964871c59dceacc8cd"
+      "bytes": 6812412,
+      "sha256": "e9b82671aebe25a874b263a62b2b4db36e9f0235a9bca1fb84cf5a1aed3e14cb"
     },
     "metro/districts/binjiang-mid.glb": {
       "bytes": 19345400,
@@ -4220,8 +4238,8 @@
       "sha256": "4d639c9785af096734b3a96d495e7f2f17e86528f9b901a7de8b8dde19efd775"
     },
     "metro/r2c4/buildings/mid.glb": {
-      "bytes": 745480,
-      "sha256": "49959d5f15294d2e6fe69b6bc3d3cac16168a79e4c9a0b00f08e0eb7cc34a0ef"
+      "bytes": 715576,
+      "sha256": "3a610cf084830c1a757b8afc5de1459dffa56996a166fcb59591d18d13acea74"
     },
     "metro/r2c4/roads/roads.glb": {
       "bytes": 7309260,
@@ -4794,6 +4812,6 @@
   },
   "contextEncodingAudit": {
     "file": "metro/context-color-encoding.json",
-    "sha256": "b5c637669ecd30c687f1a0236e791defb21dff4148c047ac2f4b925ad5466228"
+    "sha256": "e8fc85543f391be48ee8f8aee4c6d29a30e734c7b1bee3e825731ce98ca47504"
   }
 }

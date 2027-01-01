@@ -64,49 +64,104 @@
     "officialNameEn": "Hangzhou Olympic Sports Center (Big Lotus)",
     "architect": "NBBJ / CCDI 悉地国际",
     "architecturalHeightM": 59.4,
-    "modelMaximumY": 59.485,
+    "modelMaximumY": 59.4,
     "floors": 6,
-    "structuralSystem": "空间管桁架罩棚、28+27交错膜面花瓣，六层环形看台。",
+    "structuralSystem": "空间管桁架罩棚，28片大花瓣与27片小花瓣。三层看台与六层建筑空间分开建模。",
     "keyFeaturesVerified": [
-      "2026年同期高位图可见白色夜景大花瓣及中央开敞椭圆内场。",
-      "正式建筑高度59.4m、80800座、六层地上，钢罩棚公开设计尺寸南北333m、东西285m；源边界约330m×276m。",
-      "28片大花瓣和27片小花瓣的真实数量，管桁架及金属边缝独立网格。"
+      "近期现场照片可辨认白色下收主瓣、灰色夹瓣、浅色石铺广场和深色架空入口。",
+      "建筑高度59.4米，80800座，地上六层。钢罩棚公开设计尺寸南北333米、东西285米，OSM主体轮廓约330米×276米。",
+      "28片大花瓣和27片小花瓣，管桁架及金属边缝独立建模。北侧二、三层看台朝钱塘江方向留出约40至60米的开口。",
+      "2026年莲奥杯现场可见红色跑道、蓝色与玫红色分区座位、层间走道和端部悬屏。"
     ],
     "referenceSources": [
       "https://www.hzzx.gov.cn/cshz/content/2022-04/06/content_8219229.htm",
       "https://hznews.hangzhou.com.cn/chengshi/content/2018-09/28/content_7074778.htm",
       "https://www.archina.com/index.php?a=show&g=works&id=3484&m=index",
-      "https://www.bjatzxjq.com/index.html?hide_welcome=1",
+      "https://www.nbbj.cn/work/hangzhou-olympic-sports-center/",
+      "https://dfty.cc/news_page-511.html",
       "https://www.openstreetmap.org/relation/8718531",
+      "https://hznews.hangzhou.com.cn/chengshi/content/2025-03/26/content_8959879_0.htm",
+      "https://www.dskb.cn/articles/2025-06-15/mkrGJAY7sV6",
+      "https://tidenews.com.cn/news.html?id=3596132",
       "https://photo.zjol.com.cn/rd/202607/t20260726_31809476.shtml"
     ],
     "photoReviewDate": "2027-01-01",
     "recentPhotoVerified": true,
     "photoReferences": [
       {
-        "title": "lotus2026-actual-0.jpg",
-        "descriptionUrl": "https://photo.zjol.com.cn/rd/202607/t20260726_31809476.shtml",
-        "imageUrl": "https://meizi-zjol-1577-pub.zjol.com.cn/rd/202607/2081220220323414016_1280px.jpg",
-        "artistHtml": "记者 董旭明 摄",
+        "title": "lotus-review-4-3.jpg",
+        "descriptionUrl": "https://hznews.hangzhou.com.cn/chengshi/content/2025-03/26/content_8959879_0.htm",
+        "imageUrl": "https://hznews.hangzhou.com.cn/chengshi/content/2025-03/26/69db9c08-fae1-4c85-8592-b304110a20e9.jpg",
+        "artistHtml": "都市快报 记者 夏阳",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
         "license": "原版权方保留；公开照片仅供建筑事实核对，不随资产分发。",
         "usage": "独立实图核查，无图像像素进入模型、贴图或分发资产。",
-        "captureDate": "2026-07",
-        "dateEvidence": "浙江在线摄影报道刊发于2026-07-26，配图由记者董旭明摄、与本月新获评4A级景区的新闻场景同期，照片上传路径为202607。照片不含EXIF，未公布具体拍摄日。",
-        "observation": "高位黄昏同帧清楚看到大莲花外圈宽大白色花瓣、开敞椭圆内场和白色泛光；小莲花近景封闭旋转屋面形成八瓣中心螺旋；化蝶双馆位于画面右后景。",
-        "viewHeightEvidence": "高位俯瞰，未公布相机离地高度或飞行参数。",
-        "imageSha256": "26664633e56bfce3b7373e5aafac54efcd01860f3816838909b210c14f001cae",
-        "captureDateRange": [
-          "2026-07-01",
-          "2026-07-26"
-        ],
+        "captureDate": "2025-03-25",
+        "dateEvidence": "次日赛事报道记录中国对澳大利亚的世预赛当日。图中身穿中国队球衣的球迷在主体育场入口外集结，与正文赛事及到场场景相符。",
+        "observation": "广场浅灰铺装按板块分缝，球迷后方可见金属瓣尖向下收拢，入口玻璃退入两瓣之间，瓣顶嵌灰色次瓣。",
+        "viewHeightEvidence": "广场人群中平视，未提供机位高度。",
+        "imageSha256": "6cf07f84d7757f7a097a9dc4ac6b3c106bacd773749e1573c32fd03f5c0503e9"
+      },
+      {
+        "title": "lotus-review-0-8.jpg",
+        "descriptionUrl": "https://www.dskb.cn/articles/2025-06-15/mkrGJAY7sV6",
+        "imageUrl": "https://hbjt-kbw.oss-cn-hangzhou.aliyuncs.com/front-upload/image/jpeg/d8532bb4-50aa-4b91-ab98-664aa23ca425.jpg?4073*2707&x-oss-process=style/tb_720",
+        "artistHtml": "橙柿互动·都市快报 记者殷佩琴，未列单图摄影者",
         "sourceType": "camera-photo",
-        "viewType": "external-camera"
+        "viewType": "ground",
+        "license": "原版权方保留；公开照片仅供建筑事实核对，不随资产分发。",
+        "usage": "独立实图核查，无图像像素进入模型、贴图或分发资产。",
+        "captureDate": "2025-06-15",
+        "dateEvidence": "文中注明6月15日桥上·小布嘉年华和下午绕圈赛路线。照片前景为当届围挡、湿地面及经过的骑行队员。",
+        "observation": "从场馆群外侧看主体育场，宽白瓣上缘起伏较缓，邻瓣之间上部为深灰色收尖嵌片，下部为通透开口。",
+        "viewHeightEvidence": "地面赛道旁拍摄，离地高度未公布。",
+        "imageSha256": "7c657d90e94e39ac8c8274ae33c7075f22e763bcdc2c884b82ab61e35e548474"
+      },
+      {
+        "title": "lotus-review-10-3.jpg",
+        "descriptionUrl": "https://tidenews.com.cn/news.html?id=3596132",
+        "imageUrl": "https://meizi-chao-pub.8531.cn/2114323697027108868_1280px.jpg?width=1280&height=719",
+        "artistHtml": "潮新闻，图源赛事组委会",
+        "sourceType": "camera-photo",
+        "viewType": "interior",
+        "license": "原版权方保留；公开照片仅供建筑事实核对，不随资产分发。",
+        "usage": "独立实图核查，无图像像素进入模型、贴图或分发资产。",
+        "captureDate": "2026-10",
+        "dateEvidence": "照片中的莲奥杯赛事围挡和正在弯道比赛的运动员与报道所列10月24日至25日公开赛一致。组委会未区分两天的单张照片。",
+        "observation": "红色环形跑道，蓝色分区座椅中混有玫红色，层间分设走道。向江一端的上两层看台留有开口，露出背后钢桁架。",
+        "viewHeightEvidence": "内场跑道边，具体高度未公布。",
+        "imageSha256": "9fa577468ba49291f56c97908627365b3d757f8d7093bc7ddc6e6f57c624fe62",
+        "captureDateRange": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      },
+      {
+        "title": "lotus-review-10-1.jpg",
+        "descriptionUrl": "https://tidenews.com.cn/news.html?id=3596132",
+        "imageUrl": "https://meizi-chao-pub.8531.cn/2114323697027108864_1280px.jpg?width=1280&height=853",
+        "artistHtml": "潮新闻，图源赛事组委会",
+        "sourceType": "camera-photo",
+        "viewType": "interior",
+        "license": "原版权方保留；公开照片仅供建筑事实核对，不随资产分发。",
+        "usage": "独立实图核查，无图像像素进入模型、贴图或分发资产。",
+        "captureDate": "2026-10",
+        "dateEvidence": "报道所列10月24日至25日公开赛起跑现场，图中可辨别莲奥杯赛事标志、起跑器、道次牌和参赛选手。",
+        "observation": "三层看台向内收阶，浅灰色交通梯分隔座席区，悬挂屏位于端部上层看台以上，屋面下方可见钢腹杆。",
+        "viewHeightEvidence": "内场起跑线旁，具体高度未公布。",
+        "imageSha256": "ecc4154017ca6a77ac14c7c48a8c51dd738cd16fee014198fd167509096e15d4",
+        "captureDateRange": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
       }
     ],
     "modelAssumptions": [
-      "原萧山旧模型坐标错约146m；真实主体归滨江，原始体育场源关系及39个内部瓣形部件统一替换，避免重复。",
-      "外围PTFE花瓣上缘和管架位置据结构说明和高位照片拟合，实际网格节点未逐条测量。看台排数和分色的具体位置近似。",
-      "夜景泛光与节目为根据近期白色灯光照片模拟。"
+      "保留体育场原始坐标和朝向，一并替换主关系和39个部件。北侧16个部件超出旧区块裁剪范围，按同一来源、编号和轮廓包含关系归入城市版滨江分块。",
+      "照片和设计资料限定屋盖轮廓、开口和相对层次。金属板缝、桁架节点、石材分缝、平台高度、楼梯方位和数量按比例近似，未逐项测绘。",
+      "跑道和球场取标准平面尺寸。座席用分区台阶表达，颜色和排数近似，屏幕未还原赛事画面。外围步行连桥、商业街和滨水绿化未纳入体育场模型。",
+      "高位暮景报道仅辅助核对平台和白色泛光关系，未据其推断摄制日期。灯具位置和控制程序为近似。"
     ],
     "coordinateAudit": {
       "sourceDistrict": "binjiang",
@@ -161,7 +216,7 @@
       "method": "真实OSM平面按本地ENU米制直接转换，各模型世界轴向烘焙于网格；地面来自当前区DEM，基础向下覆盖。"
     },
     "nightLighting": {
-      "signature": "白色泛光流线与窄边轮廓。",
+      "signature": "白色泛光、内环轮廓及暖色平台沿口照明。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -174,24 +229,26 @@
       "mat_concrete_architectural",
       "mat_glass_clear_structural",
       "mat_led_accent_primary",
+      "mat_led_accent_secondary",
       "mat_metal_anodized_silver",
       "mat_shell_ptfe_perforated",
       "mat_steel_structural_dark",
       "mat_stone_granite_plaza",
       "olympic_running_track",
-      "olympic_seating_rows"
+      "olympic_seating_rows",
+      "olympic_track_apron"
     ],
-    "capacitySeats": 80800,
-    "photoReviewedSha256": "d34af584abc0f018c860175246ef4b9cf2234eade6345e47027dc625f9743e09"
+    "photoReviewedSha256": "a49eeae4183de29bd6cf3a8ab5bc8986735afd17912ab5baf0eb3470bb5f9933",
+    "capacitySeats": 80800
   },
   "modelArtifact": {
     "file": "landmarks/olympic-big-lotus.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/binjiang/landmarks/olympic-big-lotus.glb",
-    "sha256": "d34af584abc0f018c860175246ef4b9cf2234eade6345e47027dc625f9743e09",
-    "bytes": 5872284,
-    "vertices": 142180,
-    "triangles": 94654,
-    "primitives": 10,
+    "sha256": "a49eeae4183de29bd6cf3a8ab5bc8986735afd17912ab5baf0eb3470bb5f9933",
+    "bytes": 6410912,
+    "vertices": 164405,
+    "triangles": 127368,
+    "primitives": 13,
     "materialSlots": [
       "mat_stone_granite_plaza",
       "mat_concrete_architectural",
@@ -200,9 +257,12 @@
       "mat_steel_structural_dark",
       "mat_glass_clear_structural",
       "mat_led_accent_primary",
-      "olympic_seating_rows",
+      "mat_led_accent_secondary",
       "olympic_running_track",
-      "fifa_soccer_pitch"
+      "fifa_soccer_pitch",
+      "olympic_track_apron",
+      "olympic_seating_rows",
+      "mat_metal_anodized_silver"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },

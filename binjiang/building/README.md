@@ -107,7 +107,7 @@
 - [`hz-mega-binjiang-029-1468678384.json`](./hz-mega-binjiang-029-1468678384.json) — **滨江建筑 (1468678384)**（39.6m · 750 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-mega-binjiang-030-1119515729.json`](./hz-mega-binjiang-030-1119515729.json) — **浦沿街道办事处**（45.7m · 412 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-mega-binjiang-031-1119515743.json`](./hz-mega-binjiang-031-1119515743.json) — **杭州市滨江区行政复议局**（28.7m · 1,100 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`olympic-big-lotus.json`](./olympic-big-lotus.json) — **杭州奥体中心“大莲花”**（59.4m · 94,654 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`olympic-big-lotus.json`](./olympic-big-lotus.json) — **杭州奥体中心“大莲花”**（59.4m · 127,368 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`olympic-small-lotus.json`](./olympic-small-lotus.json) — **奥体网球中心“小莲花”**（37.96m · 58,754 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`batch-lod2-buildings.json`](./batch-lod2-buildings.json) — 本区块 3,995 栋 OSM+DSM 批量三维化建筑溯源档案
 

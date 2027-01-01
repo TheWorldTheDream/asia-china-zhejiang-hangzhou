@@ -7276,17 +7276,17 @@
         "626832682"
       ],
       "heightM": 59.4,
-      "description": "真实滨江体育场轮廓和方向，28+27片相间空间花瓣、开放椭圆田径场、立体管桁架、紫蓝看台和白色泛光。",
-      "descriptionEn": "Surveyed Binjiang stadium, 28 large and 27 small shell petals, tubular ribs, open athletics bowl and white perimeter light.",
+      "description": "杭州奥体中心体育场，28片主瓣与27片次瓣围合开放式屋盖。架空环廊下设玻璃入口，宽阶梯通往石铺平台。三层看台环绕田径场，北侧上两层向钱塘江打开。",
+      "descriptionEn": "Hangzhou Olympic Stadium with a 55-panel canopy, stepped stone concourse, recessed entrance arcade, oval track and three seating tiers opening north towards the river.",
       "author": "TheWorld Contributors",
       "generator": "pipeline/build_hangzhou_hero_2027.py",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
-        "sha256": "d34af584abc0f018c860175246ef4b9cf2234eade6345e47027dc625f9743e09",
-        "bytes": 5872284,
-        "vertices": 142180,
-        "triangles": 94654,
-        "primitives": 10,
+        "sha256": "a49eeae4183de29bd6cf3a8ab5bc8986735afd17912ab5baf0eb3470bb5f9933",
+        "bytes": 6410912,
+        "vertices": 164405,
+        "triangles": 127368,
+        "primitives": 13,
         "materialSlots": [
           "mat_stone_granite_plaza",
           "mat_concrete_architectural",
@@ -7295,17 +7295,20 @@
           "mat_steel_structural_dark",
           "mat_glass_clear_structural",
           "mat_led_accent_primary",
-          "olympic_seating_rows",
+          "mat_led_accent_secondary",
           "olympic_running_track",
-          "fifa_soccer_pitch"
+          "fifa_soccer_pitch",
+          "olympic_track_apron",
+          "olympic_seating_rows",
+          "mat_metal_anodized_silver"
         ],
         "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
       },
-      "extentRadiusM": 167.76,
+      "extentRadiusM": 189.86,
       "sourceDistrict": "binjiang",
       "focusYawDeg": 135,
-      "focusPitchDeg": 27,
-      "focusDistanceM": 560,
+      "focusPitchDeg": 30,
+      "focusDistanceM": 530,
       "qualityTier": "photo-reviewed"
     },
     {
