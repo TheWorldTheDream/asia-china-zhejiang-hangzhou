@@ -2,7 +2,7 @@
   "asset": {
     "version": "1.1",
     "generator": "TheWorld Hangzhou Metro",
-    "tilesetVersion": "metro-355b3a1f227f"
+    "tilesetVersion": "metro-5521fd975611"
   },
   "geometricError": 1200,
   "root": {
@@ -7366,18 +7366,18 @@
       {
         "boundingVolume": {
           "box": [
-            0.50076,
-            -1.34351,
-            106.91019,
-            82.56028,
+            0.64273,
+            -1.07056,
+            107.71,
+            84.34456,
             0.0,
             0.0,
             0.0,
-            73.32006,
+            74.98877,
             0.0,
             0.0,
             0.0,
-            111.23052
+            110.39
           ]
         },
         "transform": [
@@ -57161,6 +57161,86 @@
         "geometricError": 0,
         "content": {
           "uri": "../xiaoshan/landmarks/zhaolonghui-d-park.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            -2.5548,
+            1.93428,
+            55.95,
+            50.63411,
+            0.0,
+            0.0,
+            0.0,
+            18.99826,
+            0.0,
+            0.0,
+            0.0,
+            58.65
+          ]
+        },
+        "transform": [
+          0.999117395519,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.000013345489,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          7290.377,
+          -2447.739,
+          9.6,
+          1.0
+        ],
+        "geometricError": 0,
+        "content": {
+          "uri": "../xiaoshan/landmarks/lvdu-world-trade-west.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            -14.91274,
+            18.60297,
+            55.95,
+            46.30634,
+            0.0,
+            0.0,
+            0.0,
+            50.12894,
+            0.0,
+            0.0,
+            0.0,
+            58.65
+          ]
+        },
+        "transform": [
+          0.999117395519,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.000013345489,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          7374.194,
+          -2532.497,
+          9.54,
+          1.0
+        ],
+        "geometricError": 0,
+        "content": {
+          "uri": "../xiaoshan/landmarks/lvdu-world-trade-east.glb"
         }
       },
       {

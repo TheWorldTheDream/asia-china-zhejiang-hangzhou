@@ -1,6 +1,6 @@
 # `asia/china/zhejiang/hangzhou/xiaoshan/building/` — 本行政区已 3D 化建筑物溯源与质量考证台账
 
-本目录随行政区块 `asia/china/zhejiang/hangzhou/xiaoshan`（行政区划代码 `330109`）自包含分发。已登记资产 1254 个，其中近期照片核验 47 个、历史待核验 17 个、程序化增强模型 1190 个。记录建筑原型资料、PBR 材质绑定、夜景灯效与 GLB SHA-256 校验摘要。
+本目录随行政区块 `asia/china/zhejiang/hangzhou/xiaoshan`（行政区划代码 `330109`）自包含分发。已登记资产 1256 个，其中近期照片核验 50 个、历史待核验 16 个、程序化增强模型 1190 个。记录建筑原型资料、PBR 材质绑定、夜景灯效与 GLB SHA-256 校验摘要。
 
 ## 文件清单
 
@@ -14,7 +14,7 @@
 - [`china-water-museum.json`](./china-water-museum.json) — **中国水利博物馆**（128.9m · 50,666 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`kuahuqiao-canoe-museum.json`](./kuahuqiao-canoe-museum.json) — **跨湖桥遗址博物馆**（14.01m · 12,308 tris · `legacy-unverified` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hangzhou-south-station.json`](./hangzhou-south-station.json) — **杭州南站站房与站台雨棚**（29.07m · 35,840 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`new-century-grand-hotel.json`](./new-century-grand-hotel.json) — **杭州开元名都大酒店（218m）**（218.0m · 95,186 tris · `legacy-unverified` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`new-century-grand-hotel.json`](./new-century-grand-hotel.json) — **杭州开元名都大酒店**（218.0m · 66,222 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hangzhou-paradise-wheel.json`](./hangzhou-paradise-wheel.json) — **杭州乐园幸福摩天轮（49米）**（49.12m · 8,676 tris · `legacy-unverified` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`wangchao-center.json`](./wangchao-center.json) — **望朝中心 · 极氪总部（280m）**（280.0m · 91,846 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`boya-times-center.json`](./boya-times-center.json) — **博亚时代中心**（223m · 112,590 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
@@ -1259,6 +1259,8 @@
 - [`nuode-wealth-center-nw.json`](./nuode-wealth-center-nw.json) — **诺德财富中心 B 座（希尔顿欢朋）**（52.4m · 2,128 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`nuode-wealth-podium.json`](./nuode-wealth-podium.json) — **诺德财富中心低区连接体**（13.5m · 872 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`zhaolonghui-d-park.json`](./zhaolonghui-d-park.json) — **朝龙汇 D+PARK 商业裙房**（22.95m · 37,354 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`lvdu-world-trade-west.json`](./lvdu-world-trade-west.json) — **绿都世贸广场西北楼**（114.5m · 57,856 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`lvdu-world-trade-east.json`](./lvdu-world-trade-east.json) — **绿都世贸广场东南楼**（114.5m · 55,390 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`batch-lod2-buildings.json`](./batch-lod2-buildings.json) — 本区块 3,912 栋 OSM+DSM 批量三维化建筑溯源档案
 
 全局规范详见仓库 [`docs/BUILDING_PROVENANCE.md`](../../../../../../docs/BUILDING_PROVENANCE.md)。

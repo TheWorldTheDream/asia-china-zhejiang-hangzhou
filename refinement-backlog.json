@@ -120,17 +120,17 @@
       "50.0": 1
     },
     "registrationQualityCounts": {
-      "legacy-unverified": 113,
+      "legacy-unverified": 112,
       "procedural": 1424,
-      "verified-recent": 68
+      "verified-recent": 71
     },
-    "reportedRecentPhotoVerifiedBuildingAssets": 61,
+    "reportedRecentPhotoVerifiedBuildingAssets": 64,
     "sharedRegistrationsNeedingTowerPartReview": 41,
-    "currentTaskConfirmedVerifiedIndependent100mTowers": 37,
-    "confirmedTowersOutsideOsmHeightScreen": 15,
+    "currentTaskConfirmedVerifiedIndependent100mTowers": 40,
+    "confirmedTowersOutsideOsmHeightScreen": 18,
     "sceneCompiledFootprints": 51337,
     "newDetailedSceneMinimumRecentBuildingsAt5Percent": 2567,
-    "reportedRecentBuildingAssetsToSceneFootprintsPct": 0.118823,
+    "reportedRecentBuildingAssetsToSceneFootprintsPct": 0.124666,
     "newDetailedReleaseEligibility": "pending-refinement-and-evidence"
   },
   "detailedStoragePatchCoverage": [
@@ -175,9 +175,9 @@
         30.285
       ],
       "compiledFootprints": 3912,
-      "registeredAssets": 1254,
-      "reportedRecentBuildingAssets": 44,
-      "reportedRecentBuildingCoveragePct": 1.124744,
+      "registeredAssets": 1256,
+      "reportedRecentBuildingAssets": 47,
+      "reportedRecentBuildingCoveragePct": 1.201431,
       "targetRecentBuildingsAt5Percent": 196,
       "showcaseTargetAt30Percent": 1174,
       "scopeNote": "Compatibility storage/detailed patch, not a separate city production or navigation unit. Registered assets need independent physical-building review before strict tower counts."
@@ -40644,6 +40644,52 @@
       "reviewStatus": "verified-recent",
       "constructionStatus": "existing",
       "notes": "两楼取相同 106.8 米的近似高度。按 28 层与标准层高交叉估算，对照稻田相机中相邻已知高度楼宇的视高，估算约 105 米、有数米误差。未取得竣工标高。",
+      "screeningReason": "osm-height-and-levels-below-screening-threshold-or-missing"
+    },
+    {
+      "rank": 127,
+      "district": "xiaoshan",
+      "name": "绿都世贸广场西北楼",
+      "heightM": 114.5,
+      "heightUrl": "https://m.sohu.com/a/753715594_121484367/",
+      "sourceIds": [
+        "way/1010851633"
+      ],
+      "landmarkId": "lvdu-world-trade-west",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "总高为估算。按三层临街商业约 15 米、上部可数窗带约 3.3 米一层、屋面约 98 米、钢构顶约 106 米，计细杆最高点约 114.5 米。未将房源标注的 3.8 米层高套用于住宅层。未查得竣工测量。",
+      "screeningReason": "osm-height-and-levels-below-screening-threshold-or-missing"
+    },
+    {
+      "rank": 128,
+      "district": "xiaoshan",
+      "name": "绿都世贸广场东南楼",
+      "heightM": 114.5,
+      "heightUrl": "https://m.sohu.com/a/753715594_121484367/",
+      "sourceIds": [
+        "way/1010851634",
+        "way/1010851635"
+      ],
+      "landmarkId": "lvdu-world-trade-east",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "总高为估算。按三层临街商业约 15 米、上部可数窗带约 3.3 米一层、屋面约 98 米、钢构顶约 106 米，计细杆最高点约 114.5 米。未将房源标注的 3.8 米层高套用于住宅层。未查得竣工测量。",
+      "screeningReason": "osm-height-and-levels-below-screening-threshold-or-missing"
+    },
+    {
+      "rank": 129,
+      "district": "xiaoshan",
+      "name": "杭州开元名都大酒店",
+      "heightM": 218.0,
+      "heightUrl": "https://www.azut.cn/news/shownews.php?id=394",
+      "sourceIds": [
+        "way/544319782"
+      ],
+      "landmarkId": "new-century-grand-hotel",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按设计院采用 218 米。原设计院公开介绍为地上 44 层，开业报道用 47 层。本档按 2026 年估价报告地上编号至 45 层记录。说明书另记 45 层与屋面之间的夹层改造。窗排按可见立面计数，未把夹层推算为另外两整层窗。",
       "screeningReason": "osm-height-and-levels-below-screening-threshold-or-missing"
     },
     {

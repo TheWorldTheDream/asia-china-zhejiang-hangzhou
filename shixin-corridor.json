@@ -23,7 +23,7 @@
     "市心中路": {
       "segments": 23,
       "footprints": 50,
-      "candidates": 7
+      "candidates": 10
     },
     "市心桥": {
       "segments": 2,
@@ -48,10 +48,10 @@
   },
   "summary": {
     "footprints": 235,
-    "candidates": 125,
-    "currentModels": 33,
-    "pendingCandidateParts": 83,
-    "sourceHeightUnknown": 96
+    "candidates": 128,
+    "currentModels": 36,
+    "pendingCandidateParts": 82,
+    "sourceHeightUnknown": 93
   },
   "footprints": [
     {
@@ -3499,11 +3499,11 @@
       "name": null,
       "sourceHeightM": null,
       "sourceFloors": null,
-      "modelHeightM": null,
-      "landmarkId": null,
-      "modelName": null,
-      "candidate": false,
-      "status": "height"
+      "modelHeightM": 114.5,
+      "landmarkId": "lvdu-world-trade-west",
+      "modelName": "绿都世贸广场西北楼",
+      "candidate": true,
+      "status": "current"
     },
     {
       "sourceId": "way/1010851632",
@@ -3533,11 +3533,11 @@
       "name": null,
       "sourceHeightM": null,
       "sourceFloors": null,
-      "modelHeightM": null,
-      "landmarkId": null,
-      "modelName": null,
-      "candidate": false,
-      "status": "height"
+      "modelHeightM": 114.5,
+      "landmarkId": "lvdu-world-trade-east",
+      "modelName": "绿都世贸广场东南楼",
+      "candidate": true,
+      "status": "current"
     },
     {
       "sourceId": "way/544319782",
@@ -3552,9 +3552,9 @@
       "sourceFloors": null,
       "modelHeightM": 218.0,
       "landmarkId": "new-century-grand-hotel",
-      "modelName": "杭州开元名都大酒店（218m）",
+      "modelName": "杭州开元名都大酒店",
       "candidate": true,
-      "status": "model"
+      "status": "current"
     },
     {
       "sourceId": "way/1010851634",
@@ -3567,11 +3567,11 @@
       "name": null,
       "sourceHeightM": null,
       "sourceFloors": null,
-      "modelHeightM": null,
-      "landmarkId": null,
-      "modelName": null,
-      "candidate": false,
-      "status": "height"
+      "modelHeightM": 114.5,
+      "landmarkId": "lvdu-world-trade-east",
+      "modelName": "绿都世贸广场东南楼",
+      "candidate": true,
+      "status": "current"
     },
     {
       "sourceId": "way/1010851630",

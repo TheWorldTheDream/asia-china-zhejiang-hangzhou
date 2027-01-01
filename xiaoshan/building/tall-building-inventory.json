@@ -370,7 +370,50 @@
       "reviewStatus": "verified-recent",
       "constructionStatus": "existing",
       "notes": "根据项目介绍采用两塔各约 150 米的设计高度。OSM 为 156 米，未取得竣工标高，屋面设备布置和停机坪未核实。"
+    },
+    {
+      "rank": 127,
+      "district": "xiaoshan",
+      "name": "绿都世贸广场西北楼",
+      "heightM": 114.5,
+      "heightUrl": "https://m.sohu.com/a/753715594_121484367/",
+      "sourceIds": [
+        "way/1010851633"
+      ],
+      "landmarkId": "lvdu-world-trade-west",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "总高为估算。按三层临街商业约 15 米、上部可数窗带约 3.3 米一层、屋面约 98 米、钢构顶约 106 米，计细杆最高点约 114.5 米。未将房源标注的 3.8 米层高套用于住宅层。未查得竣工测量。"
+    },
+    {
+      "rank": 128,
+      "district": "xiaoshan",
+      "name": "绿都世贸广场东南楼",
+      "heightM": 114.5,
+      "heightUrl": "https://m.sohu.com/a/753715594_121484367/",
+      "sourceIds": [
+        "way/1010851634",
+        "way/1010851635"
+      ],
+      "landmarkId": "lvdu-world-trade-east",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "总高为估算。按三层临街商业约 15 米、上部可数窗带约 3.3 米一层、屋面约 98 米、钢构顶约 106 米，计细杆最高点约 114.5 米。未将房源标注的 3.8 米层高套用于住宅层。未查得竣工测量。"
+    },
+    {
+      "rank": 129,
+      "district": "xiaoshan",
+      "name": "杭州开元名都大酒店",
+      "heightM": 218.0,
+      "heightUrl": "https://www.azut.cn/news/shownews.php?id=394",
+      "sourceIds": [
+        "way/544319782"
+      ],
+      "landmarkId": "new-century-grand-hotel",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按设计院采用 218 米。原设计院公开介绍为地上 44 层，开业报道用 47 层。本档按 2026 年估价报告地上编号至 45 层记录。说明书另记 45 层与屋面之间的夹层改造。窗排按可见立面计数，未把夹层推算为另外两整层窗。"
     }
   ],
-  "count": 26
+  "count": 29
 }

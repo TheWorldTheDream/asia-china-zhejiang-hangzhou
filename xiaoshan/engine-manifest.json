@@ -626,8 +626,8 @@
     },
     {
       "id": "new-century-grand-hotel",
-      "name": "杭州开元名都大酒店（218m）",
-      "nameEn": "New Century Grand Hotel Hangzhou (218m)",
+      "name": "杭州开元名都大酒店",
+      "nameEn": "New Century Grand Hotel Hangzhou",
       "file": "landmarks/new-century-grand-hotel.glb",
       "wgs84": {
         "lon": 120.26381680059187,
@@ -81536,6 +81536,136 @@
           1379467.02,
           -1210231.83,
           1198.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "lvdu-world-trade-west",
+      "name": "绿都世贸广场西北楼",
+      "nameEn": "Lüdu World Trade Plaza Northwest",
+      "file": "landmarks/lvdu-world-trade-west.glb",
+      "wgs84": {
+        "lon": 120.260714733,
+        "lat": 30.182919633,
+        "baseAltM": 9.6
+      },
+      "threejs": {
+        "positionM": [
+          -10050.23,
+          9.6,
+          -7252.054
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          10050.23,
+          9.6,
+          -7252.054
+        ],
+        "worldEnuPositionM": [
+          -10050.23,
+          9.6,
+          7252.054
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          725205.45,
+          -1005023.0,
+          960.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "lvdu-world-trade-east",
+      "name": "绿都世贸广场东南楼",
+      "nameEn": "Lüdu World Trade Plaza Southeast",
+      "file": "landmarks/lvdu-world-trade-east.glb",
+      "wgs84": {
+        "lon": 120.261585227,
+        "lat": 30.182155055,
+        "baseAltM": 9.54
+      },
+      "threejs": {
+        "positionM": [
+          -9966.338,
+          9.54,
+          -7167.298
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          9966.338,
+          9.54,
+          -7167.298
+        ],
+        "worldEnuPositionM": [
+          -9966.338,
+          9.54,
+          7167.298
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          716729.77,
+          -996633.83,
+          954.0
         ],
         "rotationPYRDeg": [
           0.0,

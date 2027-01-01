@@ -3,9 +3,9 @@
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "generatedAt": "2026-12-31T13:33:07Z",
   "summary": {
-    "totalOverrides": 1651,
+    "totalOverrides": 1654,
     "byArchetype": {
-      "modern_curtain_tower": 344,
+      "modern_curtain_tower": 346,
       "civic_arena_hub": 13,
       "jiangnan_heritage": 8,
       "residential_balcony_tower": 942,
@@ -13,7 +13,7 @@
       "financial_gold_tower": 17,
       "industrial_depot": 168,
       "tech_headquarters": 11,
-      "commercial_mall": 33
+      "commercial_mall": 34
     }
   },
   "overrides": {
@@ -536,14 +536,15 @@
     },
     "544319782": {
       "osmId": "544319782",
-      "name": "",
+      "name": "杭州开元名都大酒店",
       "archetype": "modern_curtain_tower",
       "facadeMaterial": "mat_glass_curtain_teal",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "stepped_parapet",
       "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
-      "heightM": 218,
-      "heightSource": "https://www.newcenturygrandhangzhou.cn/Contact.html"
+      "heightM": 218.0,
+      "heightSource": "https://www.azut.cn/news/shownews.php?id=394",
+      "reviewedLandmark": "new-century-grand-hotel"
     },
     "544319784": {
       "osmId": "544319784",
@@ -15136,6 +15137,30 @@
       "heightM": 22.95,
       "heightSource": "https://www.zlhui.cn/",
       "supportingPart": "zhaolonghui-d-park"
+    },
+    "1010851633": {
+      "osmId": "1010851633",
+      "archetype": "modern_curtain_tower",
+      "name": "绿都世贸广场西北楼",
+      "heightM": 114.5,
+      "heightSource": "https://m.sohu.com/a/753715594_121484367/",
+      "reviewedLandmark": "lvdu-world-trade-west"
+    },
+    "1010851634": {
+      "osmId": "1010851634",
+      "archetype": "modern_curtain_tower",
+      "name": "绿都世贸广场东南楼",
+      "heightM": 114.5,
+      "heightSource": "https://m.sohu.com/a/753715594_121484367/",
+      "reviewedLandmark": "lvdu-world-trade-east"
+    },
+    "1010851635": {
+      "osmId": "1010851635",
+      "archetype": "commercial_mall",
+      "name": "绿都世贸广场东南楼",
+      "heightM": 17.94,
+      "heightSource": "https://m.sohu.com/a/753715594_121484367/",
+      "reviewedLandmark": "lvdu-world-trade-east"
     }
   }
 }

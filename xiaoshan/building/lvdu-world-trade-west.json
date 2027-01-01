@@ -1,0 +1,172 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330109-lvdu-world-trade-west",
+  "slug": "lvdu-world-trade-west",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
+  "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
+  "adcode": "330109",
+  "name": "绿都世贸广场西北楼",
+  "nameEn": "Lüdu World Trade Plaza Northwest",
+  "category": "skyscraper",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.260714733,
+    "lat": 30.182919633,
+    "baseAltM": 9.6,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      "1010851633"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "绿都世贸广场西北楼",
+    "officialNameEn": "Lüdu World Trade Plaza Northwest",
+    "architect": null,
+    "architecturalHeightM": 114.5,
+    "modelMaximumY": 114.5,
+    "floors": 28,
+    "structuralSystem": "石材和玻璃围护，顶部可见金属构架。主体承重方式待结构文件核实。",
+    "keyFeaturesVerified": [
+      "楼宇资料记载地上 28 层。两座塔楼各有带圆弧转角的玻璃窗带和并排窄筒窗，面向同一处商业入口。",
+      "金城路一侧连接长翼，两处绿色竖向玻璃带上有通透的矩形顶框。",
+      "塔顶见两组带环形平台的竖筒，上部有钢格架横向相连。"
+    ],
+    "referenceSources": [
+      "https://m.sohu.com/a/753715594_121484367/",
+      "https://hz.jiwu.com/loupan/667019.html",
+      "https://m.thepaper.cn/newsDetail_forward_16118551",
+      "https://www.openstreetmap.org/way/1010851633"
+    ],
+    "modelAssumptions": [
+      "总高为估算。按三层临街商业约 15 米、上部可数窗带约 3.3 米一层、屋面约 98 米、钢构顶约 106 米，计细杆最高点约 114.5 米。未将房源标注的 3.8 米层高套用于住宅层。未查得竣工测量。",
+      "保留 OSM 连体轮廓，以路口方位区别各栋。双筒、塔后采光带、后侧分间及平台栏杆尺寸按广场和街面视角近似。外立面细节辅以历史照片，不能确认所有招牌如今仍在。",
+      "竖排楼名依入口石壁实际位置布置，西侧长翼的背立面用近似窗列。"
+    ],
+    "recentPhotoVerified": true,
+    "photoReviewDate": "2027-01-01",
+    "photoReferences": [
+      {
+        "imageId": "paper45_49-3.jpg",
+        "descriptionUrl": "https://xsrb.xsnet.cn/resfile/2026-02-15/08/xsrb2026021508.pdf#page=1",
+        "author": "《萧山日报》2026 年 2 月 15 日第 8 版《红梅迎新岁 萧然万象新》范方斌",
+        "captureDate": "2026",
+        "dateEvidence": "画面可读 2026、马年及“把福袋走”，与报道中春节前刚布置的人民广场南侧同名生肖花坛一致。按本次迎春布置至见报记录年度，不将报纸日期当拍摄日。",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "摄影者从花坛前平望布景，镜头上方同时可见两座塔楼的正面和底商，未推定机位海拔。",
+        "sha256": "81b0fb93be108b35e144e669aa3b34dd9182d536fcdaa97d1c85e711492f5ad4",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "右侧塔楼有浅石材竖带、金色的“世贸广场”字样和一对细筒窗。右边转角弯成连续窗带，后方长翼露出较低的矩形框。"
+      }
+    ],
+    "supplementaryReferences": [
+      {
+        "descriptionUrl": "https://m.thepaper.cn/newsDetail_forward_16118551",
+        "dateEvidence": "2022 年元旦或以前的照片，仅作历史参考。",
+        "captureDate": "",
+        "author": "萧山发布，2022 年元旦人民广场启用报道",
+        "imageId": "887.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "从人民广场喷泉附近的行人视角仰看塔楼和连体侧楼。",
+        "sha256": "a02bf048bf55f6bca2d110effd5d236a46e88fd6be31a7fac1033805f36ff195",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "从人民广场向南，两塔的临街立面接近直角排列，北面是带两处凸出窗带的长翼。"
+      },
+      {
+        "imageId": "paper45_34-2.jpg",
+        "descriptionUrl": "https://xsrb.xsnet.cn/resfile/2026-01-13/03/xsrb2026011303.pdf#page=1",
+        "author": "《萧山日报》2026 年 1 月 13 日第 3 版，蒋超、范方斌",
+        "captureDate": "",
+        "dateEvidence": "人民广场多次使用的全景，见报日期不足以确定拍摄时间，仅核对结构。",
+        "sourceType": "camera-photo",
+        "viewType": "elevated",
+        "viewHeightEvidence": "视线高于公园树冠，可见塔顶侧面，具体拍摄方式与高度不详。",
+        "sha256": "dc787735b178cc9ad5105b4174e211082d56ffdaff64b1b7ac701e666c28ed5d",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "开元名都以西的两翼，塔头有两组圆柱状构件和突出的平檐。镜头一侧的长翼可见外凸扇形窗和深槽。"
+      },
+      {
+        "descriptionUrl": "https://hz.jiwu.com/loupan/667019.html",
+        "dateEvidence": "外景图无原始拍摄日，路径指向 2019 年，仅作历史结构参考。",
+        "captureDate": "",
+        "author": "吉屋网 · 绿都世贸广场公寓相册",
+        "imageId": "367060_m.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "入口广场仰拍，门厅和车辆在近处。",
+        "sha256": "68727f21981692ed2e8bef06c205f6864e69ee8bcf9baa81415f27ba7f995526",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "主入口右侧石壁有绿都世贸广场六字，上方是格架及两支金属筒。"
+      }
+    ],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "1010851633"
+      ],
+      "pivotWGS84": [
+        120.260714733,
+        30.182919633
+      ],
+      "baseAltM": 9.6,
+      "yawDeg": 0,
+      "method": "保留原 OSM 平面与城市轴向，按地区 DEM 定位。仅按已核对的源轮廓编号替换，不用半径挖去邻楼。"
+    },
+    "constructionStatus": "existing",
+    "nightLighting": {
+      "signature": "低亮度分户窗灯与街面门厅照明。楼名字牌暖色，非实测灯光时序。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm"
+    ],
+    "photoReviewedSha256": "4a871c138a1c362e088fa8b2070410757ebfc45df6f033e25b65d4cc1742454a"
+  },
+  "modelArtifact": {
+    "file": "landmarks/lvdu-world-trade-west.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/lvdu-world-trade-west.glb",
+    "sha256": "4a871c138a1c362e088fa8b2070410757ebfc45df6f033e25b65d4cc1742454a",
+    "bytes": 3445532,
+    "vertices": 96184,
+    "triangles": 57856,
+    "primitives": 15,
+    "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_stone_granite_plaza",
+      "mat_metal_anodized_silver",
+      "mat_stone_travertine_warm",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_hangzhou_shixin.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2027-01-01T20:32:36Z"
+  }
+}
