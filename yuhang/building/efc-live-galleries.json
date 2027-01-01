@@ -31,7 +31,8 @@
     "keyFeaturesVerified": [
       "景兴路两侧商业体在首层断开，上层由直线门廊与弯曲的玻璃连廊接驳，桥下有两幅地面车道。",
       "西南角圆头白色悬挑和密排遮阳翼，东部内街、采光口、入口折板和跨街步行廊分开建模。",
-      "东南角商铺沿源轮廓斜交街道。按幕墙顾问的实景资料复原两层金属折板、底层橱窗与东面立体字牌。"
+      "东南角商铺沿源轮廓斜交街道。按幕墙顾问的实景资料复原两层金属折板、底层橱窗与东面立体字牌。",
+      "西北商场对应 way/1449306779 内塔身以外的街面。按历史实景建模双曲线轮廓、密排竖片和转角屏。"
     ],
     "modelAssumptions": [
       "连续商业关系包含上方连廊，不能从首层填满。各铺位、台阶及设备房为视觉推算，地面以下空间未开挖。",
@@ -68,7 +69,7 @@
     "geographicAttribution": "© OpenStreetMap contributors, ODbL 1.0. https://www.openstreetmap.org/copyright",
     "photoReviewDate": "2027-01-01",
     "recentPhotoVerified": true,
-    "photoReviewedSha256": "0a84e1be01c2af4d18d9e72e4b842635ea88fa0cee59c7bf97abcc2a8f8ea98e",
+    "photoReviewedSha256": "e509a45208dbb4fcd1fafe69d5d6941cead102f2547f1ae37a32c6506684659f",
     "photoReferences": [
       {
         "sourceType": "camera-photo",
@@ -92,16 +93,25 @@
         "viewHeightEvidence": "仓前街道活动现场地面视角，近景可见摊位、行人与商铺界面。无实测机位高度。",
         "observation": "外街近景可见商铺玻璃分缝、外挑玻璃雨篷和斜向支臂。仅辅助核对商业界面，不据此推定桥梁构造。"
       }
+    ],
+    "historicalReferences": [
+      {
+        "descriptionUrl": "https://www.credaward.com/project/245230/",
+        "imageUrl": "https://www.credaward.com/wp-content/uploads/2022/01/2189_FP749353_indesign.jpg",
+        "imageSha256": "e7b0f1d2186aae3de3f0d33a04f522081177ff04291c4b3b0a8e52c0ee5b8154",
+        "observation": "西北侧夜景照片。北端竖槽在冠部分叉；西立面底部约八层突出，转角商业竖片有波形蓝光。",
+        "dateEvidence": "早期项目资料。文件修改时间为 2020 年，实际拍摄日未知，仅作历史参考。"
+      }
     ]
   },
   "modelArtifact": {
     "file": "landmarks/efc-live-galleries.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/yuhang/landmarks/efc-live-galleries.glb",
-    "sha256": "0a84e1be01c2af4d18d9e72e4b842635ea88fa0cee59c7bf97abcc2a8f8ea98e",
-    "bytes": 3296560,
-    "vertices": 87999,
-    "triangles": 76674,
-    "primitives": 15,
+    "sha256": "e509a45208dbb4fcd1fafe69d5d6941cead102f2547f1ae37a32c6506684659f",
+    "bytes": 3724764,
+    "vertices": 98965,
+    "triangles": 89358,
+    "primitives": 16,
     "materialSlots": [
       "mat_stone_granite_plaza",
       "mat_glass_clear_structural",
@@ -117,6 +127,7 @@
       "mat_metal_anodized_silver",
       "mat_glass_clear_structural",
       "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
       "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
@@ -127,6 +138,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2027-01-01T13:57:54Z"
+    "verifiedAt": "2027-01-01T14:27:00Z"
   }
 }

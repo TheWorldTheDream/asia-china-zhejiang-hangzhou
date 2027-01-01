@@ -251,16 +251,16 @@
   "landmarkOverlays": {
     "yuhang": {
       "ownedSourceBuildingPolygonParts": 7895,
-      "registeredBuildingLandmarks": 31,
-      "recentPhotoVerifiedBuildings": 14,
+      "registeredBuildingLandmarks": 32,
+      "recentPhotoVerifiedBuildings": 15,
       "refinement": {
         "status": "in-progress",
         "incomplete": true,
         "targetRatio": 0.1,
         "denominatorBuildingPolygonParts": 7895,
         "targetVerifiedBuildings": 790,
-        "verifiedBuildings": 14,
-        "verifiedRatio": 0.001773274224192527,
+        "verifiedBuildings": 15,
+        "verifiedRatio": 0.0018999366687777073,
         "priority": "文一西路沿线天际线，以及用户指定的良渚遗址、原奥克斯万达、阿里巴巴西溪园区、天元中学。",
         "countingRule": "完整有效去重源建筑轮廓作分母，近期实拍验证的独立建筑作分子；园区分栋核查，非建筑遗址/构件不计建筑精修。",
         "tallBuildingInventory": "building/tall-building-inventory.json"
@@ -270,8 +270,8 @@
   },
   "refinement": {
     "recentPhotoVerifiedBuildingsInExistingOverlays": 16,
-    "recentPhotoVerifiedBuildingsIncludingLandmarkOverlays": 30,
-    "metropolitanContextRatio": 0.00058437,
+    "recentPhotoVerifiedBuildingsIncludingLandmarkOverlays": 31,
+    "metropolitanContextRatio": 0.00060385,
     "detailedRatiosAreReportedPerExistingOverlay": true,
     "newDetailedRegionPublished": false,
     "notes": "Procedural context and grandfathered registrations do not certify current photographs. New detailed coverage remains subject to the 5% release gate and all confirmed ≥100 m / representative-building requirements."
@@ -297,7 +297,7 @@
     "status": "passed",
     "renderedLowBuildingPolygonParts": 51337,
     "contextTiles": 48,
-    "metroBuildId": "metro-eafaf5eb0b02",
-    "metroManifestSha256": "74d5770b85088f21a7da9a1e6b8dfead417bb3fa5fe8738ece18b58c497ac6e3"
+    "metroBuildId": "metro-37d9bc98653a",
+    "metroManifestSha256": "636c6f391092d451594f5a7b3b7c66d3d4519a7b44799f11df1d0daf1e5d1ad3"
   }
 }

@@ -35,12 +35,12 @@
   },
   "stats": {
     "buildingsCount": 7895,
-    "buildingsMidCount": 7859,
-    "landmarkCutouts": 36,
-    "landmarksCount": 36,
-    "landmarkBuildingsCount": 31,
-    "recentPhotoVerifiedLandmarksCount": 18,
-    "recentPhotoVerifiedBuildingCount": 14,
+    "buildingsMidCount": 7858,
+    "landmarkCutouts": 37,
+    "landmarksCount": 37,
+    "landmarkBuildingsCount": 32,
+    "recentPhotoVerifiedLandmarksCount": 19,
+    "recentPhotoVerifiedBuildingCount": 15,
     "legacyPhotoAuditPendingCount": 0,
     "proceduralLandmarksCount": 18,
     "siteSurfacesCount": 1,
@@ -51,8 +51,8 @@
       "reference": 7
     },
     "maxBuildingHeightM": 320.0,
-    "silhouetteSourceCount": 20,
-    "landmarkSilhouettes": 17
+    "silhouetteSourceCount": 21,
+    "landmarkSilhouettes": 18
   },
   "refinement": {
     "status": "in-progress",
@@ -60,8 +60,8 @@
     "targetRatio": 0.1,
     "denominatorBuildingPolygonParts": 7895,
     "targetVerifiedBuildings": 790,
-    "verifiedBuildings": 14,
-    "verifiedRatio": 0.001773274224192527,
+    "verifiedBuildings": 15,
+    "verifiedRatio": 0.0018999366687777073,
     "priority": "文一西路沿线天际线，以及用户指定的良渚遗址、原奥克斯万达、阿里巴巴西溪园区、天元中学。",
     "countingRule": "完整有效去重源建筑轮廓作分母，近期实拍验证的独立建筑作分子；园区分栋核查，非建筑遗址/构件不计建筑精修。",
     "tallBuildingInventory": "building/tall-building-inventory.json"

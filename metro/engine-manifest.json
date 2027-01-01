@@ -1,7 +1,7 @@
 {
   "schemaVersion": "theworld.metro-engine-export/v1",
   "regionId": "asia/china/zhejiang/hangzhou",
-  "buildId": "metro-eafaf5eb0b02",
+  "buildId": "metro-37d9bc98653a",
   "name": "杭州市 · 连续城区",
   "nameEn": "Hangzhou Continuous Urban Scene",
   "wgs84Origin": {
@@ -4268,8 +4268,8 @@
         "targetRatio": 0.1,
         "denominatorBuildingPolygonParts": 7895,
         "targetVerifiedBuildings": 790,
-        "verifiedBuildings": 14,
-        "verifiedRatio": 0.001773274224192527,
+        "verifiedBuildings": 15,
+        "verifiedRatio": 0.0018999366687777073,
         "priority": "文一西路沿线天际线，以及用户指定的良渚遗址、原奥克斯万达、阿里巴巴西溪园区、天元中学。",
         "countingRule": "完整有效去重源建筑轮廓作分母，近期实拍验证的独立建筑作分子；园区分栋核查，非建筑遗址/构件不计建筑精修。",
         "tallBuildingInventory": "building/tall-building-inventory.json"
@@ -106310,6 +106310,72 @@
       "countsTowardBuildingCoverage": true,
       "tallBuildingRank": 11,
       "towerPartId": "way/641923476"
+    },
+    {
+      "id": "efc-australia-centre-t8",
+      "districtId": "asia/china/zhejiang/hangzhou/yuhang",
+      "file": "../yuhang/landmarks/efc-australia-centre-t8.glb",
+      "name": "欧美金融城 · 澳洲中心北楼 T8",
+      "nameEn": "EFC Australia Centre North T8",
+      "wgs84": {
+        "lon": 119.995673495,
+        "lat": 30.28351075,
+        "baseAltM": 5.0
+      },
+      "threejs": {
+        "positionM": [
+          -18229.761,
+          5.0,
+          -8703.379
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.001436754055,
+          1,
+          0.999978351505
+        ]
+      },
+      "unity": {
+        "positionM": [
+          18229.761,
+          5.0,
+          -8703.379
+        ],
+        "worldEnuPositionM": [
+          -18229.761,
+          5.0,
+          8703.379
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.001436754055,
+          1,
+          0.999978351505
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          870337.86,
+          -1822976.12,
+          500.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999978351505,
+          1.001436754055,
+          1
+        ]
+      },
+      "category": "tower",
+      "countsTowardBuildingCoverage": true
     }
   ],
   "provenance": "provenance.json",

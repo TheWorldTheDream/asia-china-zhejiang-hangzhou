@@ -14,8 +14,8 @@
   ],
   "buildingCounts": {
     "lod1Total": 7895,
-    "lod2WithLandmarkCutouts": 7859,
-    "landmarkCutoutsExcluded": 36,
+    "lod2WithLandmarkCutouts": 7858,
+    "landmarkCutoutsExcluded": 37,
     "heightInferenceBreakdown": {
       "osm": 521,
       "dsm": 149,
@@ -55,11 +55,11 @@
   "artifacts": {
     "lod1": {
       "file": "../metro/overlays/yuhang-low.glb",
-      "sha256": "e79ea692832599405c6f4712825cf2e674594854aff8b6b82052410b57c02298",
-      "bytes": 10046584,
-      "vertices": 236995,
-      "triangles": 127771,
-      "primitives": 18,
+      "sha256": "87b0bc17461a759b730c5b59f5aeb9e358dd4133632c70105f42a901b063f992",
+      "bytes": 10067416,
+      "vertices": 237503,
+      "triangles": 128025,
+      "primitives": 19,
       "materialSlots": [
         "buildings_lod1_massing",
         "landmark_proxy__hangzhou-west-station",
@@ -74,6 +74,7 @@
         "landmark_proxy__efc-british-centre-source-tower",
         "landmark_proxy__efc-uk-centre-t2",
         "landmark_proxy__efc-australia-centre-t7",
+        "landmark_proxy__efc-australia-centre-t8",
         "landmark_proxy__efc-us-centre-t4",
         "landmark_proxy__efc-us-centre-t5",
         "landmark_proxy__efc-wecan-t1",
@@ -84,10 +85,10 @@
     },
     "lod2": {
       "file": "../metro/overlays/yuhang-mid.glb",
-      "sha256": "a158df2e08688eb8db03aa662fb56c0271a069ba76f169a3e51983f4a80138b1",
-      "bytes": 30357164,
-      "vertices": 813354,
-      "triangles": 415070,
+      "sha256": "b27a50de5fd97f4cbd0320621ce3a12d9a194cfafad4db820f221b98780c8a16",
+      "bytes": 30351248,
+      "vertices": 813186,
+      "triangles": 414986,
       "primitives": 16,
       "materialSlots": [
         "mat_glass_curtain_sky",
@@ -110,5 +111,5 @@
       "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
     }
   },
-  "verifiedAt": "2027-01-01T13:58:29Z"
+  "verifiedAt": "2027-01-01T14:27:45Z"
 }

@@ -75,8 +75,8 @@
     "highRiseSourceCandidates": 842,
     "sceneHighRiseSourceCandidates": 842,
     "outsideSceneHighRiseSourceCandidates": 0,
-    "sceneCandidatesWithoutRegisteredReplacement": 235,
-    "sceneCandidatesWithReportedRecentAsset": 14,
+    "sceneCandidatesWithoutRegisteredReplacement": 234,
+    "sceneCandidatesWithReportedRecentAsset": 15,
     "sceneCandidateAdministrativeMemberships": {
       "330102": 122,
       "330105": 1,
@@ -122,15 +122,15 @@
     "registrationQualityCounts": {
       "legacy-unverified": 115,
       "procedural": 1441,
-      "verified-recent": 36
+      "verified-recent": 37
     },
-    "reportedRecentPhotoVerifiedBuildingAssets": 30,
+    "reportedRecentPhotoVerifiedBuildingAssets": 31,
     "sharedRegistrationsNeedingTowerPartReview": 42,
     "currentTaskConfirmedVerifiedIndependent100mTowers": 11,
     "confirmedTowersOutsideOsmHeightScreen": 7,
     "sceneCompiledFootprints": 51337,
     "newDetailedSceneMinimumRecentBuildingsAt5Percent": 2567,
-    "reportedRecentBuildingAssetsToSceneFootprintsPct": 0.058437,
+    "reportedRecentBuildingAssetsToSceneFootprintsPct": 0.060385,
     "newDetailedReleaseEligibility": "pending-refinement-and-evidence"
   },
   "detailedStoragePatchCoverage": [
@@ -302,6 +302,7 @@
       "identityMatchesAreProvisional": true,
       "registeredAssets": [
         "efc-australia-centre-t7",
+        "efc-australia-centre-t8",
         "efc-british-centre-source-tower",
         "efc-live-galleries",
         "efc-uk-centre-t2",
@@ -312,6 +313,7 @@
       ],
       "reportedVerifiedRecentAssets": [
         "efc-australia-centre-t7",
+        "efc-australia-centre-t8",
         "efc-british-centre-source-tower",
         "efc-live-galleries",
         "efc-uk-centre-t2",
@@ -342,7 +344,7 @@
           "recentExteriorPhotoEvidence": false
         }
       ],
-      "reviewNote": "英国中心东座 T2、西座 T6 各 220 米。美国中心 T4、T5 和万创国际两幢 100 米公寓 T1、T3 分别登记。澳洲中心 T7 高度为估算。T8 仍待近距离实拍核对。商业连廊另计。"
+      "reviewNote": "英国中心 T2、T6，万创国际 T1、T3，美国中心 T4、T5 和澳洲中心 T7、T8 分别登记。澳洲中心两栋楼的高度仍为估算。商业连廊另计。"
     },
     {
       "id": "liangzhu-museum",
@@ -2513,8 +2515,23 @@
       "sourceLocation": null,
       "independentArchitecturalHeightStatus": "pending-source-and-physical-tower-verification",
       "physicalTowerAndPodiumStatus": "pending-review-do-not-merge-by-overlap-alone",
-      "registrationMatches": [],
-      "numericReplacementIdMatchRequiresTypeReview": false,
+      "registrationMatches": [
+        {
+          "id": "efc-australia-centre-t8",
+          "name": "欧美金融城 · 澳洲中心北楼 T8",
+          "storagePath": "yuhang/landmarks/efc-australia-centre-t8.glb",
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
+          "countsTowardBuildingCoverage": true,
+          "modelHeightM": 150.0,
+          "tallBuildingRank": null,
+          "independentBuildingId": "osm-way-1527147976",
+          "recordedArchitecturalHeightM": 150.0,
+          "reportedTriangles": 46220,
+          "dossier": "yuhang/building/efc-australia-centre-t8.json"
+        }
+      ],
+      "numericReplacementIdMatchRequiresTypeReview": true,
       "countsAsVerifiedIndependent100mTower": false
     },
     {

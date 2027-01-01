@@ -1896,12 +1896,12 @@
       "qualityTier": "photo-reviewed",
       "countsTowardBuildingCoverage": false,
       "stats": {
-        "vertices": 87999,
-        "triangles": 76674,
-        "primitives": 15,
+        "vertices": 98965,
+        "triangles": 89358,
+        "primitives": 16,
         "textures": 16,
-        "bytes": 3296560,
-        "sha256": "0a84e1be01c2af4d18d9e72e4b842635ea88fa0cee59c7bf97abcc2a8f8ea98e"
+        "bytes": 3724764,
+        "sha256": "e509a45208dbb4fcd1fafe69d5d6941cead102f2547f1ae37a32c6506684659f"
       },
       "focusDistanceM": 170,
       "focusPitchDeg": 22,
@@ -1982,6 +1982,42 @@
       "independentBuildingId": "osm-way-641923476",
       "tallBuildingRank": 11,
       "towerPartId": "way/641923476"
+    },
+    {
+      "id": "efc-australia-centre-t8",
+      "name": "欧美金融城 · 澳洲中心北楼 T8",
+      "nameEn": "EFC Australia Centre North T8",
+      "category": "tower",
+      "file": "landmarks/efc-australia-centre-t8.glb",
+      "lon": 119.995673495,
+      "lat": 30.28351075,
+      "baseAltM": 5.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        1527147976
+      ],
+      "heightM": 150.0,
+      "floors": 33,
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/refine_yuhang_corridor_2027.py",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+      "qualityTier": "photo-reviewed",
+      "countsTowardBuildingCoverage": true,
+      "stats": {
+        "vertices": 90744,
+        "triangles": 46220,
+        "primitives": 16,
+        "textures": 13,
+        "bytes": 3202352,
+        "sha256": "0452263f58dda030813605b50c705088150bff08286b5db5e970c50a535e44b6"
+      },
+      "focusDistanceM": 267,
+      "focusPitchDeg": 19,
+      "focusYawDeg": 236,
+      "independentBuildingId": "osm-way-1527147976",
+      "heightEstimated": true
     }
   ]
 }

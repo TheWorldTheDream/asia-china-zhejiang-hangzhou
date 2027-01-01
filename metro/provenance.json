@@ -698,8 +698,8 @@
     "raster/dem.json": "69d9c301a87e640cb766a059a7ff96c16755f284a2a1ffe4355a2796d2f52b6d",
     "raster/ground.json": "289ec8534c5813909efd9816eb0d766c58416b110c44b4b548b281f99ec9a734",
     "raster/landcover.json": "6063742513acb49b75e57e853e28825d6a2930e6b1cb8f09d860991f2aa7ffbf",
-    "raster/ground-controlled.json": "9a4856c7e737ee2632c65e466b4e894ad1dc26c7ad7461037f629d751e437a8f",
-    "site-grades.json": "cb0faa3389e2e48ace82f919f85a40be25ac3778284894f4901ff098142beaf3",
+    "raster/ground-controlled.json": "df25f1a4a3b644bf7a27373fbd2c7d731e184815191ba1eee28a318dc584d552",
+    "site-grades.json": "07ef610093a7eafa8049faa6ae8f9d64ede295f5be269e957952cb635dc78e40",
     "hydraulic-surface.npz": "13ef56f2bc6e1376a072841cc86828a247a99cb9609af8b101df2078831771d6"
   },
   "method": "Union all source administrative extracts by typed OSM ID and complete polygon. Keep every valid above-ground footprint in the declared scene bounds. Assign existing detailed footprints exactly once, retain all others in context. Reuse one terrain raster and one hydraulic surface across tiles; preserve each original landmark registry and photo quality grade.",
@@ -793,12 +793,12 @@
       },
       "stats": {
         "buildingsCount": 7895,
-        "buildingsMidCount": 7859,
-        "landmarkCutouts": 36,
-        "landmarksCount": 36,
-        "landmarkBuildingsCount": 31,
-        "recentPhotoVerifiedLandmarksCount": 18,
-        "recentPhotoVerifiedBuildingCount": 14,
+        "buildingsMidCount": 7858,
+        "landmarkCutouts": 37,
+        "landmarksCount": 37,
+        "landmarkBuildingsCount": 32,
+        "recentPhotoVerifiedLandmarksCount": 19,
+        "recentPhotoVerifiedBuildingCount": 15,
         "legacyPhotoAuditPendingCount": 0,
         "proceduralLandmarksCount": 18,
         "siteSurfacesCount": 1,
@@ -809,8 +809,8 @@
           "reference": 7
         },
         "maxBuildingHeightM": 320.0,
-        "silhouetteSourceCount": 20,
-        "landmarkSilhouettes": 17
+        "silhouetteSourceCount": 21,
+        "landmarkSilhouettes": 18
       },
       "refinement": {
         "status": "in-progress",
@@ -818,8 +818,8 @@
         "targetRatio": 0.1,
         "denominatorBuildingPolygonParts": 7895,
         "targetVerifiedBuildings": 790,
-        "verifiedBuildings": 14,
-        "verifiedRatio": 0.001773274224192527,
+        "verifiedBuildings": 15,
+        "verifiedRatio": 0.0018999366687777073,
         "priority": "文一西路沿线天际线，以及用户指定的良渚遗址、原奥克斯万达、阿里巴巴西溪园区、天元中学。",
         "countingRule": "完整有效去重源建筑轮廓作分母，近期实拍验证的独立建筑作分子；园区分栋核查，非建筑遗址/构件不计建筑精修。",
         "tallBuildingInventory": "building/tall-building-inventory.json"
@@ -3756,12 +3756,12 @@
     "inputFootprints": 51337,
     "districtFootprints": 28879,
     "districtDuplicatesRemoved": 0,
-    "districtBuildingsMidCount": 27044,
-    "landmarksCount": 1592,
-    "landmarkBuildingsCount": 1581,
-    "landmarkCutouts": 1835,
-    "recentPhotoVerifiedBuildingCount": 30,
-    "recentPhotoVerifiedLandmarksCount": 36,
+    "districtBuildingsMidCount": 27043,
+    "landmarksCount": 1593,
+    "landmarkBuildingsCount": 1582,
+    "landmarkCutouts": 1836,
+    "recentPhotoVerifiedBuildingCount": 31,
+    "recentPhotoVerifiedLandmarksCount": 37,
     "legacyPhotoAuditPendingCount": 115,
     "proceduralLandmarksCount": 1441,
     "siteSurfacesCount": 1
@@ -3800,12 +3800,12 @@
       "sha256": "b75a75bf867dfce9b3fc0a086027f3aca5b2ad30ca3b4785cf6ab228e6d8b044"
     },
     "metro/overlays/yuhang-low.glb": {
-      "bytes": 10046584,
-      "sha256": "e79ea692832599405c6f4712825cf2e674594854aff8b6b82052410b57c02298"
+      "bytes": 10067416,
+      "sha256": "87b0bc17461a759b730c5b59f5aeb9e358dd4133632c70105f42a901b063f992"
     },
     "metro/overlays/yuhang-mid.glb": {
-      "bytes": 30357164,
-      "sha256": "a158df2e08688eb8db03aa662fb56c0271a069ba76f169a3e51983f4a80138b1"
+      "bytes": 30351248,
+      "sha256": "b27a50de5fd97f4cbd0320621ce3a12d9a194cfafad4db820f221b98780c8a16"
     },
     "metro/r0c0/buildings/low.glb": {
       "bytes": 5292,
@@ -4168,8 +4168,8 @@
       "sha256": "bf54a83688eddbe6826ea836e8fdc473432006e0488e47fdf03011500ec91b1c"
     },
     "metro/r2c2/buildings/low.glb": {
-      "bytes": 7331184,
-      "sha256": "9ceced0f5e98c9e4578b92874753e4f43f478537d6a7c3070ab8e23d08d12f30"
+      "bytes": 7352016,
+      "sha256": "5ace30d55b05bd5f789743cc7a26928fc2d97d012d412a65536ce1a75b12e55d"
     },
     "metro/r2c2/buildings/mid.glb": {
       "bytes": 957908,
@@ -4177,15 +4177,15 @@
     },
     "metro/r2c2/roads/roads.glb": {
       "bytes": 5778612,
-      "sha256": "679a9634e6ae6c2f8cbf0ecc7de1e3891460e14391fcb1c053d2aaeaa037dbd4"
+      "sha256": "8c12ec654842842921a070db2030c8fc51c6bfa53515f0f31ef67a5cefafceb1"
     },
     "metro/r2c2/terrain/terrain-low.glb": {
-      "bytes": 5331428,
-      "sha256": "6ec32165ffe06a2c4538ddf8abba1f8993f1bfdb669698dc6f59cff701f33117"
+      "bytes": 5331668,
+      "sha256": "4742ffa82410db21f7da34dc995b3801f0aa2882fb28a56e7733f67ddaceba7c"
     },
     "metro/r2c2/terrain/terrain-mid.glb": {
-      "bytes": 6949628,
-      "sha256": "db16cf662d25e4fc7b376bbc19dfd98ff1fece4b45580ea6ba3e2503ad56a958"
+      "bytes": 6949868,
+      "sha256": "e186031190ce4a31e6effee31ca8dead9c31bfdfd755b8201b537d91ab6f6c02"
     },
     "metro/r2c2/water/water.glb": {
       "bytes": 593528,
@@ -4790,10 +4790,10 @@
   },
   "foundationControls": {
     "file": "metro/site-grades.json",
-    "sha256": "cb0faa3389e2e48ace82f919f85a40be25ac3778284894f4901ff098142beaf3"
+    "sha256": "07ef610093a7eafa8049faa6ae8f9d64ede295f5be269e957952cb635dc78e40"
   },
   "contextEncodingAudit": {
     "file": "metro/context-color-encoding.json",
-    "sha256": "2a9bceab21ac1c9c6fc6dd2428340121d023c6b7223a6e30ef1f707da634a27e"
+    "sha256": "b5c637669ecd30c687f1a0236e791defb21dff4148c047ac2f4b925ad5466228"
   }
 }

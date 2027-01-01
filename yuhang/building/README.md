@@ -1,6 +1,6 @@
 # `asia/china/zhejiang/hangzhou/yuhang/building/` — 城市精修工作层建筑物溯源与质量考证台账
 
-本目录是统一城市场景内的精修工作层，尚未作为独立 ready 行政区发布。已登记资产 36 个，其中近期照片核验 18 个、历史待核验 0 个、程序化增强模型 18 个。记录建筑原型资料、PBR 材质绑定、夜景灯效与 GLB SHA-256 校验摘要。
+本目录是统一城市场景内的精修工作层，尚未作为独立 ready 行政区发布。已登记资产 37 个，其中近期照片核验 19 个、历史待核验 0 个、程序化增强模型 18 个。记录建筑原型资料、PBR 材质绑定、夜景灯效与 GLB SHA-256 校验摘要。
 
 ## 文件清单
 
@@ -38,9 +38,10 @@
 - [`efc-australia-centre-t7.json`](./efc-australia-centre-t7.json) — **欧美金融城 · 澳洲中心南楼 T7**（175.5m · 27,304 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)`）
 - [`efc-us-centre-t4.json`](./efc-us-centre-t4.json) — **欧美金融城 · 美国中心 T4**（182.0m · 49,080 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)`）
 - [`efc-us-centre-t5.json`](./efc-us-centre-t5.json) — **欧美金融城 · 美国中心 T5**（108.0m · 27,220 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)`）
-- [`efc-live-galleries.json`](./efc-live-galleries.json) — **欧美金融城 · 欧美广场与景兴路连廊**（21.56m · 76,674 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)`）
+- [`efc-live-galleries.json`](./efc-live-galleries.json) — **欧美金融城 · 欧美广场与景兴路连廊**（21.56m · 89,358 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)`）
 - [`efc-wecan-t1.json`](./efc-wecan-t1.json) — **欧美金融城 · 万创国际 T1**（100.0m · 51,184 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)`）
 - [`efc-wecan-t3.json`](./efc-wecan-t3.json) — **欧美金融城 · 万创国际 T3**（100.0m · 55,336 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)`）
+- [`efc-australia-centre-t8.json`](./efc-australia-centre-t8.json) — **欧美金融城 · 澳洲中心北楼 T8**（150.0m · 46,220 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)`）
 - [`batch-lod2-buildings.json`](./batch-lod2-buildings.json) — 本区块 7,895 栋 OSM+DSM 批量三维化建筑溯源档案
 
 全局规范详见仓库 [`docs/BUILDING_PROVENANCE.md`](../../../../../../docs/BUILDING_PROVENANCE.md)。

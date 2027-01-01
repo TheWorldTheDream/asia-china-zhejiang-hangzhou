@@ -4,13 +4,13 @@
   "adcode": "330110",
   "name": "杭州 · 余杭精修工作层",
   "nameEn": "Hangzhou Yuhang Landmark Work Layer",
-  "updatedAt": "2027-01-01T13:57:54Z",
+  "updatedAt": "2027-01-01T14:27:00Z",
   "summary": {
-    "heroLandmarksCount": 18,
-    "registeredLandmarksCount": 36,
-    "recentPhotoVerifiedBuildingCount": 14,
+    "heroLandmarksCount": 19,
+    "registeredLandmarksCount": 37,
+    "recentPhotoVerifiedBuildingCount": 15,
     "qualityCounts": {
-      "verified-recent": 18,
+      "verified-recent": 19,
       "legacy-unverified": 0,
       "procedural": 18
     },
@@ -742,9 +742,9 @@
       "lon": 119.997,
       "lat": 30.283,
       "heightM": 21.56,
-      "triangles": 76674,
-      "bytes": 3296560,
-      "sha256": "0a84e1be01c2af4d18d9e72e4b842635ea88fa0cee59c7bf97abcc2a8f8ea98e",
+      "triangles": 89358,
+      "bytes": 3724764,
+      "sha256": "e509a45208dbb4fcd1fafe69d5d6941cead102f2547f1ae37a32c6506684659f",
       "nightModes": [
         "daily",
         "asian_games",
@@ -799,6 +799,29 @@
       ],
       "recordFile": "building/efc-wecan-t3.json",
       "glbFile": "landmarks/efc-wecan-t3.glb",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-330110-efc-australia-centre-t8",
+      "slug": "efc-australia-centre-t8",
+      "tier": "LoD3-Hero",
+      "qualityStatus": "verified-recent",
+      "name": "欧美金融城 · 澳洲中心北楼 T8",
+      "nameEn": "EFC Australia Centre North T8",
+      "lon": 119.995673495,
+      "lat": 30.28351075,
+      "heightM": 150.0,
+      "triangles": 46220,
+      "bytes": 3202352,
+      "sha256": "0452263f58dda030813605b50c705088150bff08286b5db5e970c50a535e44b6",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/efc-australia-centre-t8.json",
+      "glbFile": "landmarks/efc-australia-centre-t8.glb",
       "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)"
     }
   ],

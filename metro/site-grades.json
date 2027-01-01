@@ -88941,6 +88941,41 @@
       "sourceIds": [
         641923476
       ]
+    },
+    {
+      "id": "efc-australia-centre-t8",
+      "district": "yuhang",
+      "baseAltM": 5.0,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              119.99547392831482,
+              30.283783023491388
+            ],
+            [
+              119.99560987763226,
+              30.283188515786314
+            ],
+            [
+              119.99587459305876,
+              30.283238989349634
+            ],
+            [
+              119.99573710019433,
+              30.283832970892146
+            ],
+            [
+              119.99547392831482,
+              30.283783023491388
+            ]
+          ]
+        ]
+      },
+      "sourceIds": [
+        1527147976
+      ]
     }
   ],
   "pending": [
@@ -89035,6 +89070,6 @@
       "reason": "No reviewed source replacement footprint; no radius-only terrain alteration"
     }
   ],
-  "changedRasterSamples": 10505,
+  "changedRasterSamples": 10507,
   "maximumCorrectionM": 37.139993896484384
 }

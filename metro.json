@@ -5,7 +5,7 @@
   "name": "杭州市 · 连续城区",
   "nameEn": "Hangzhou Continuous Urban Scene",
   "description": "统一加载余杭、萧山、西湖及相邻城区的真实 OSM 建筑、地形、路网和水系。此范围为声明矩形内的连续城区，不代表整个杭州市行政域。",
-  "buildId": "metro-eafaf5eb0b02",
+  "buildId": "metro-37d9bc98653a",
   "contextColourEncoding": "normalized-rgba8",
   "origin": {
     "lon": 120.185,
@@ -198,12 +198,12 @@
       },
       "stats": {
         "buildingsCount": 7895,
-        "buildingsMidCount": 7859,
-        "landmarkCutouts": 36,
-        "landmarksCount": 36,
-        "landmarkBuildingsCount": 31,
-        "recentPhotoVerifiedLandmarksCount": 18,
-        "recentPhotoVerifiedBuildingCount": 14,
+        "buildingsMidCount": 7858,
+        "landmarkCutouts": 37,
+        "landmarksCount": 37,
+        "landmarkBuildingsCount": 32,
+        "recentPhotoVerifiedLandmarksCount": 19,
+        "recentPhotoVerifiedBuildingCount": 15,
         "legacyPhotoAuditPendingCount": 0,
         "proceduralLandmarksCount": 18,
         "siteSurfacesCount": 1,
@@ -214,8 +214,8 @@
           "reference": 7
         },
         "maxBuildingHeightM": 320.0,
-        "silhouetteSourceCount": 20,
-        "landmarkSilhouettes": 17
+        "silhouetteSourceCount": 21,
+        "landmarkSilhouettes": 18
       },
       "refinement": {
         "status": "in-progress",
@@ -223,8 +223,8 @@
         "targetRatio": 0.1,
         "denominatorBuildingPolygonParts": 7895,
         "targetVerifiedBuildings": 790,
-        "verifiedBuildings": 14,
-        "verifiedRatio": 0.001773274224192527,
+        "verifiedBuildings": 15,
+        "verifiedRatio": 0.0018999366687777073,
         "priority": "文一西路沿线天际线，以及用户指定的良渚遗址、原奥克斯万达、阿里巴巴西溪园区、天元中学。",
         "countingRule": "完整有效去重源建筑轮廓作分母，近期实拍验证的独立建筑作分子；园区分栋核查，非建筑遗址/构件不计建筑精修。",
         "tallBuildingInventory": "building/tall-building-inventory.json"
@@ -3932,13 +3932,13 @@
         },
         "maxBuildingHeightM": 320.0,
         "triangles": {
-          "low": 93972,
+          "low": 94226,
           "mid": 13256,
           "roads": 114412,
           "water": 14759
         },
-        "silhouetteSourceCount": 20,
-        "landmarkSilhouettes": 17
+        "silhouetteSourceCount": 21,
+        "landmarkSilhouettes": 18
       }
     },
     {
@@ -5240,12 +5240,12 @@
     "inputFootprints": 51337,
     "districtFootprints": 28879,
     "districtDuplicatesRemoved": 0,
-    "districtBuildingsMidCount": 27044,
-    "landmarksCount": 1592,
-    "landmarkBuildingsCount": 1581,
-    "landmarkCutouts": 1835,
-    "recentPhotoVerifiedBuildingCount": 30,
-    "recentPhotoVerifiedLandmarksCount": 36,
+    "districtBuildingsMidCount": 27043,
+    "landmarksCount": 1593,
+    "landmarkBuildingsCount": 1582,
+    "landmarkCutouts": 1836,
+    "recentPhotoVerifiedBuildingCount": 31,
+    "recentPhotoVerifiedLandmarksCount": 37,
     "legacyPhotoAuditPendingCount": 115,
     "proceduralLandmarksCount": 1441,
     "siteSurfacesCount": 1,
@@ -5255,9 +5255,9 @@
       "typology": 46823,
       "reference": 48
     },
-    "cityBuildingLandmarkRatio": 0.0005843738434267682,
-    "detailedBuildingLandmarkRatio": 0.0010388171335572562,
+    "cityBuildingLandmarkRatio": 0.0006038529715409938,
+    "detailedBuildingLandmarkRatio": 0.001073444371342498,
     "maxBuildingHeightM": 320.0,
-    "contextBytes": 532113636
+    "contextBytes": 532149864
   }
 }

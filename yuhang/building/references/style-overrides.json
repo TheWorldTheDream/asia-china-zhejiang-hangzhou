@@ -57,15 +57,6 @@
       "roofMaterial": "mat_concrete_architectural",
       "rationale": "采用项目资料的 108 米，25 层按窗带和标准层高估计。近期视图仅见冠部局部，其他细部参考设计方历史照片。"
     },
-    "1527147976": {
-      "osmId": "1527147976",
-      "name": "澳洲中心北楼",
-      "reference": "https://www.sidd.com.cn/kongjianyanjie/518.html",
-      "archetype": "modern_curtain_tower",
-      "facadeMaterial": "mat_glass_curtain_sky",
-      "roofMaterial": "mat_concrete_architectural",
-      "rationale": "建筑分栋图及项目实景辅助选材，保留原轮廓和推算高度，不计近期实拍精模。"
-    },
     "641923476": {
       "osmId": "641923476",
       "name": "欧美金融城 · 万创国际 T3",

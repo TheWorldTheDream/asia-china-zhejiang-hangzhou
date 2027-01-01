@@ -30,10 +30,10 @@
     "fullYuhangUniqueTypedSourceBuildingIds": 7892,
     "requiredDistinctVerifiedBuildingsAt10Percent": 790,
     "conservativeSourceIdDenominatorTargetAt10Percent": 790,
-    "reportedRecentPhotoVerifiedBuildingAssets": 14,
+    "reportedRecentPhotoVerifiedBuildingAssets": 15,
     "ofWhichRegisteredByDimensionedSitePlan": 4,
-    "reportedVerifiedAssetsToSourcePolygonPartsRatio": 0.001773274,
-    "remainingDistinctVerifiedBuildings": 776,
+    "reportedVerifiedAssetsToSourcePolygonPartsRatio": 0.001899937,
+    "remainingDistinctVerifiedBuildings": 775,
     "targetMet": false,
     "reportedAssetsAreNotIndependentBuildingCertification": true,
     "status": "pending-distinct-building-evidence-and-refinement"
@@ -8146,6 +8146,15 @@
       "reportedRecentPhotoVerified": true,
       "countsTowardBuildingCoverage": true,
       "independentBuildingId": "osm-way-641923476"
+    },
+    {
+      "id": "efc-australia-centre-t8",
+      "name": "欧美金融城 · 澳洲中心北楼 T8",
+      "storagePath": "yuhang/landmarks/efc-australia-centre-t8.glb",
+      "reportedQualityStatus": "verified-recent",
+      "reportedRecentPhotoVerified": true,
+      "countsTowardBuildingCoverage": true,
+      "independentBuildingId": "osm-way-1527147976"
     }
   ],
   "priorityBuildingInventory": [
@@ -8320,6 +8329,47 @@
       "researchPriorityRank": 4
     },
     {
+      "sourceId": "way/1527147976",
+      "sourcePolygonPart": 0,
+      "sourceUrl": "https://www.openstreetmap.org/way/1527147976",
+      "name": null,
+      "centroid": [
+        119.995673875,
+        30.283510875
+      ],
+      "sourceDistricts": [
+        "yuhang"
+      ],
+      "distanceToMappedRoadM": 591.754,
+      "footprintAreaM2": 1563.75,
+      "buildingType": "yes",
+      "buildingPart": null,
+      "sourceHeightTag": null,
+      "sourceHeightM": null,
+      "sourceLevelsTag": "44",
+      "sourceLevels": 44.0,
+      "levelsHeightEstimateM": 140.8,
+      "assumedFloorHeightM": 3.2,
+      "is100mSourceCandidate": true,
+      "independentArchitecturalHeightStatus": "pending-physical-tower-and-height-verification",
+      "priorityBand": "skyline-1000m",
+      "userNamedSourceMatch": true,
+      "registrationMatches": [
+        {
+          "id": "efc-australia-centre-t8",
+          "name": "欧美金融城 · 澳洲中心北楼 T8",
+          "storagePath": "yuhang/landmarks/efc-australia-centre-t8.glb",
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
+          "countsTowardBuildingCoverage": true,
+          "independentBuildingId": "osm-way-1527147976"
+        }
+      ],
+      "sourceIdMatchDoesNotProveIndependentBuilding": true,
+      "numericReplacementIdMatchRequiresTypeReview": true,
+      "researchPriorityRank": 5
+    },
+    {
       "sourceId": "way/775708026",
       "sourcePolygonPart": 0,
       "sourceUrl": "https://www.openstreetmap.org/way/775708026",
@@ -8348,7 +8398,7 @@
       "registrationMatches": [],
       "sourceIdMatchDoesNotProveIndependentBuilding": true,
       "numericReplacementIdMatchRequiresTypeReview": false,
-      "researchPriorityRank": 5
+      "researchPriorityRank": 6
     },
     {
       "sourceId": "relation/20827685",
@@ -8388,7 +8438,7 @@
       ],
       "sourceIdMatchDoesNotProveIndependentBuilding": true,
       "numericReplacementIdMatchRequiresTypeReview": true,
-      "researchPriorityRank": 6
+      "researchPriorityRank": 7
     },
     {
       "sourceId": "way/1527147973",
@@ -8428,7 +8478,7 @@
       ],
       "sourceIdMatchDoesNotProveIndependentBuilding": true,
       "numericReplacementIdMatchRequiresTypeReview": true,
-      "researchPriorityRank": 7
+      "researchPriorityRank": 8
     },
     {
       "sourceId": "way/641923484",
@@ -8471,7 +8521,7 @@
       "numericReplacementIdMatchRequiresTypeReview": false,
       "verifiedArchitecturalHeightM": 100.0,
       "heightCitation": "https://kknews.cc/zh-hk/design/jpk8ozl.html",
-      "researchPriorityRank": 8
+      "researchPriorityRank": 9
     },
     {
       "sourceId": "way/641923476",
@@ -8514,7 +8564,7 @@
       "numericReplacementIdMatchRequiresTypeReview": false,
       "verifiedArchitecturalHeightM": 100.0,
       "heightCitation": "https://kknews.cc/zh-hk/design/jpk8ozl.html",
-      "researchPriorityRank": 9
+      "researchPriorityRank": 10
     },
     {
       "sourceId": "way/1449306779",
@@ -8554,7 +8604,7 @@
       ],
       "sourceIdMatchDoesNotProveIndependentBuilding": true,
       "numericReplacementIdMatchRequiresTypeReview": true,
-      "researchPriorityRank": 10
+      "researchPriorityRank": 11
     },
     {
       "sourceId": "way/641923473",
@@ -8597,7 +8647,7 @@
       "numericReplacementIdMatchRequiresTypeReview": false,
       "verifiedArchitecturalHeightM": 108.0,
       "heightCitation": "https://kknews.cc/zh-hk/design/jpk8ozl.html",
-      "researchPriorityRank": 11
+      "researchPriorityRank": 12
     },
     {
       "sourceId": "way/1070123393",
@@ -8638,7 +8688,7 @@
       ],
       "sourceIdMatchDoesNotProveIndependentBuilding": true,
       "numericReplacementIdMatchRequiresTypeReview": true,
-      "researchPriorityRank": 12
+      "researchPriorityRank": 13
     },
     {
       "sourceId": "way/1084433404",
@@ -8678,7 +8728,7 @@
       ],
       "sourceIdMatchDoesNotProveIndependentBuilding": true,
       "numericReplacementIdMatchRequiresTypeReview": true,
-      "researchPriorityRank": 13
+      "researchPriorityRank": 14
     },
     {
       "sourceId": "way/1084433419",
@@ -8718,7 +8768,7 @@
       ],
       "sourceIdMatchDoesNotProveIndependentBuilding": true,
       "numericReplacementIdMatchRequiresTypeReview": true,
-      "researchPriorityRank": 14
+      "researchPriorityRank": 15
     },
     {
       "sourceId": "way/1084433418",
@@ -8758,7 +8808,7 @@
       ],
       "sourceIdMatchDoesNotProveIndependentBuilding": true,
       "numericReplacementIdMatchRequiresTypeReview": true,
-      "researchPriorityRank": 15
+      "researchPriorityRank": 16
     },
     {
       "sourceId": "way/1084433417",
@@ -8798,7 +8848,7 @@
       ],
       "sourceIdMatchDoesNotProveIndependentBuilding": true,
       "numericReplacementIdMatchRequiresTypeReview": true,
-      "researchPriorityRank": 16
+      "researchPriorityRank": 17
     },
     {
       "sourceId": "way/1084433425",
@@ -8839,7 +8889,7 @@
       ],
       "sourceIdMatchDoesNotProveIndependentBuilding": true,
       "numericReplacementIdMatchRequiresTypeReview": true,
-      "researchPriorityRank": 17
+      "researchPriorityRank": 18
     },
     {
       "sourceId": "way/1006124832",
@@ -8880,7 +8930,7 @@
       ],
       "sourceIdMatchDoesNotProveIndependentBuilding": true,
       "numericReplacementIdMatchRequiresTypeReview": true,
-      "researchPriorityRank": 18
+      "researchPriorityRank": 19
     },
     {
       "sourceId": "way/1084433402",
@@ -8920,7 +8970,7 @@
       ],
       "sourceIdMatchDoesNotProveIndependentBuilding": true,
       "numericReplacementIdMatchRequiresTypeReview": true,
-      "researchPriorityRank": 19
+      "researchPriorityRank": 20
     },
     {
       "sourceId": "way/1084433406",
@@ -8960,7 +9010,7 @@
       ],
       "sourceIdMatchDoesNotProveIndependentBuilding": true,
       "numericReplacementIdMatchRequiresTypeReview": true,
-      "researchPriorityRank": 20
+      "researchPriorityRank": 21
     },
     {
       "sourceId": "way/1084433405",
@@ -9000,7 +9050,7 @@
       ],
       "sourceIdMatchDoesNotProveIndependentBuilding": true,
       "numericReplacementIdMatchRequiresTypeReview": true,
-      "researchPriorityRank": 21
+      "researchPriorityRank": 22
     },
     {
       "sourceId": "way/1219466145",
@@ -9031,7 +9081,7 @@
       "registrationMatches": [],
       "sourceIdMatchDoesNotProveIndependentBuilding": true,
       "numericReplacementIdMatchRequiresTypeReview": false,
-      "researchPriorityRank": 22
+      "researchPriorityRank": 23
     },
     {
       "sourceId": "way/865262812",
@@ -9062,7 +9112,7 @@
       "registrationMatches": [],
       "sourceIdMatchDoesNotProveIndependentBuilding": true,
       "numericReplacementIdMatchRequiresTypeReview": false,
-      "researchPriorityRank": 23
+      "researchPriorityRank": 24
     },
     {
       "sourceId": "way/641923482",
@@ -9093,7 +9143,7 @@
       "registrationMatches": [],
       "sourceIdMatchDoesNotProveIndependentBuilding": true,
       "numericReplacementIdMatchRequiresTypeReview": false,
-      "researchPriorityRank": 24
+      "researchPriorityRank": 25
     },
     {
       "sourceId": "way/641923483",
@@ -9124,7 +9174,7 @@
       "registrationMatches": [],
       "sourceIdMatchDoesNotProveIndependentBuilding": true,
       "numericReplacementIdMatchRequiresTypeReview": false,
-      "researchPriorityRank": 25
+      "researchPriorityRank": 26
     },
     {
       "sourceId": "way/641923480",
@@ -9155,7 +9205,7 @@
       "registrationMatches": [],
       "sourceIdMatchDoesNotProveIndependentBuilding": true,
       "numericReplacementIdMatchRequiresTypeReview": false,
-      "researchPriorityRank": 26
+      "researchPriorityRank": 27
     },
     {
       "sourceId": "way/641923478",
@@ -9186,7 +9236,7 @@
       "registrationMatches": [],
       "sourceIdMatchDoesNotProveIndependentBuilding": true,
       "numericReplacementIdMatchRequiresTypeReview": false,
-      "researchPriorityRank": 27
+      "researchPriorityRank": 28
     },
     {
       "sourceId": "way/1451294420",
@@ -9217,7 +9267,7 @@
       "registrationMatches": [],
       "sourceIdMatchDoesNotProveIndependentBuilding": true,
       "numericReplacementIdMatchRequiresTypeReview": false,
-      "researchPriorityRank": 28
+      "researchPriorityRank": 29
     },
     {
       "sourceId": "way/1451294419",
@@ -9260,37 +9310,6 @@
       "numericReplacementIdMatchRequiresTypeReview": false,
       "verifiedArchitecturalHeightM": 273.8,
       "heightCitation": "https://ccsic.cscec.com/zjgg/hxgg31/qywh31/qykw31/201609/P020180105515081980457.pdf",
-      "researchPriorityRank": 29
-    },
-    {
-      "sourceId": "way/1527147976",
-      "sourcePolygonPart": 0,
-      "sourceUrl": "https://www.openstreetmap.org/way/1527147976",
-      "name": null,
-      "centroid": [
-        119.995673875,
-        30.283510875
-      ],
-      "sourceDistricts": [
-        "yuhang"
-      ],
-      "distanceToMappedRoadM": 591.754,
-      "footprintAreaM2": 1563.75,
-      "buildingType": "yes",
-      "buildingPart": null,
-      "sourceHeightTag": null,
-      "sourceHeightM": null,
-      "sourceLevelsTag": "44",
-      "sourceLevels": 44.0,
-      "levelsHeightEstimateM": 140.8,
-      "assumedFloorHeightM": 3.2,
-      "is100mSourceCandidate": true,
-      "independentArchitecturalHeightStatus": "pending-physical-tower-and-height-verification",
-      "priorityBand": "skyline-1000m",
-      "userNamedSourceMatch": false,
-      "registrationMatches": [],
-      "sourceIdMatchDoesNotProveIndependentBuilding": true,
-      "numericReplacementIdMatchRequiresTypeReview": false,
       "researchPriorityRank": 30
     },
     {

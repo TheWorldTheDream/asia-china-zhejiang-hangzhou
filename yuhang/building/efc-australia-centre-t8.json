@@ -1,0 +1,208 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330110-efc-australia-centre-t8",
+  "slug": "efc-australia-centre-t8",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
+  "regionId": "asia/china/zhejiang/hangzhou/yuhang",
+  "adcode": "330110",
+  "name": "欧美金融城 · 澳洲中心北楼 T8",
+  "nameEn": "EFC Australia Centre North T8",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 119.995673495,
+    "lat": 30.28351075,
+    "baseAltM": 5.0,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      1527147976
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "欧美金融城 · 澳洲中心北楼 T8",
+    "officialNameEn": "EFC Australia Centre North T8",
+    "floors": 33,
+    "architecturalHeightM": 150.0,
+    "structuralSystem": "板式公寓，层间金属遮边及玻璃幕墙，北端金属包板下有外露支承。内部结构未经图纸证实。",
+    "keyFeaturesVerified": [
+      "澳洲中心北楼长边近南北向，垂直于南楼。面向创明路的西立面有银白层间压条、成对竖框和一列深色百叶。",
+      "北端金属屏底部架空，中央竖槽在楼顶分叉。西向低层挑出，衔接弧形商业裙房。北端和退台依据历史实景。"
+    ],
+    "modelAssumptions": [
+      "两份明确标注 T8 的房源资料均为 33 层，与实景窗带相符。OSM 记录 44 层，保留冲突。按 MZA 公寓项目说明估算约 150 米，未见直接标出 T8 竣工高度的图纸。",
+      "两次近期拍摄分别核实西侧窗格及百叶。北端、楼顶和基座以项目历史照片补足。东面和南面部分被遮挡，分格延续西面模数。出入口、设备、百叶深度和挑出尺寸为比例推算。"
+    ],
+    "nightLighting": {
+      "signature": "北端竖槽暖光，屋顶西侧有 EFC 字牌、暖色顶带和收边。仅据早期夜景表达，当前启用情况及亮窗分布未核实。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.sidd.com.cn/kongjianyanjie/518.html",
+      "https://www.archina.com/index.php?a=show&g=works&id=12712&m=index",
+      "https://www.forcitis.com/en/case/s-f1fc53be-f7ce-435c-ad35-9e4418913848",
+      "https://www.credaward.com/project/245230/",
+      "https://mza-us.com/work/hangzhou-efc/",
+      "https://kknews.cc/zh-hk/design/jpk8ozl.html",
+      "https://www.hangzhoueda.com/upfile/2022/06/20220621105906_208.pdf#page=5",
+      "https://zzhz.zjol.com.cn/gsdt/201904/t20190428_10014084.shtml",
+      "https://m.fang.com/esf/hz/8_1012618765.html?source_page=13",
+      "https://hz.zu.anjuke.com/fangyuan/4875683460361231"
+    ],
+    "siteRegistration": {
+      "sourceType": "osm",
+      "sourceIds": [
+        "way/1527147976"
+      ],
+      "axisDegrees": 11.359,
+      "alignment": "采用源建筑最小外接矩形的中心和长边方向，按项目分栋图辨认楼号。"
+    },
+    "geographicAttribution": "© OpenStreetMap contributors, ODbL 1.0. https://www.openstreetmap.org/copyright",
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": true,
+    "photoReviewedSha256": "0452263f58dda030813605b50c705088150bff08286b5db5e970c50a535e44b6",
+    "photoReferences": [
+      {
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "captureDate": "2025-01-25",
+        "dateEvidence": "华为 ELS-AN00，原图 EXIF DateTimeOriginal 为 2025-01-25 09:25:20。文件标题写 B1，画面门楣明确标有 B2，按站口标识和实地位置识别。",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Exit_B1_of_Chuangjing_Rd._Station_of_Hangzhou_Metro_20250125.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Exit_B1_of_Chuangjing_Rd._Station_of_Hangzhou_Metro_20250125.jpg",
+        "imageSha256": "977fe3ffe73e6721338c8dc85afb27c4ce3f31b9197921e7208673be9a510c66",
+        "author": "4084470 0.smil",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "viewHeightEvidence": "创景路站 B2 出入口前人行道地面机位。踏步及门楣完整入镜，机位高度未测量。",
+        "observation": "站口右上方近处的西面外墙，原图横坐标约 3290 至 4095 像素。可见分层银边、深色窗扇和竖框之间逐层重复的六片横向百叶。"
+      },
+      {
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "captureDate": "2025-11-04",
+        "dateEvidence": "三星 SM-G9980，原图 EXIF DateTimeOriginal 为 2025-11-04 00:00:00。采用作者给出的拍摄日，不推断具体时刻。站口 B2 与冬季图的门楣、窗格及两侧楼角相符。",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Exit_B2_of_Chuangjing_Road_Station,_202511.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Exit_B2_of_Chuangjing_Road_Station%2C_202511.jpg",
+        "imageSha256": "564029453cd00d314b7ff6ee7a7a110078592925a40f82db7fb20fb6c03ae059",
+        "author": "Benteds",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "viewHeightEvidence": "创景路站 B2 出入口前人行道地面机位。踏步及门楣完整入镜，机位高度未测量。",
+        "observation": "另一机位原图横坐标约 4040 像素起可辨同一西北角、开窗、浅色凸竖框和百叶。画面偏左的另一座楼冠属于后方楼栋。"
+      }
+    ],
+    "heightStatus": "inferred",
+    "heightSource": "https://kknews.cc/zh-hk/design/jpk8ozl.html",
+    "heightEstimateMethod": "MZA 列出一座 150 米及两座 100 米公寓。两座较低公寓在东侧，北楼按 33 层与约 4.4 米的窗带间距复核。未将估计高度列入确定排名。",
+    "photoMatch": {
+      "method": "以创景路站 B2 出入口朝向和门前距离估计机位。用后方办公楼西北角、西南角及 EXIF 等效焦距估算水平朝向，独立预测前方 T8 西北角。按等比缩放至 1280×960 的照片量读，横坐标原点在左。未校正镜头畸变与俯仰。控制点误差约 10 至 13 像素，只用于辨认，不能据此推断定位精度。",
+      "entrance": "way/1308123596",
+      "control": "way/1451294430",
+      "footprint": "way/1527147976",
+      "originWgs84": [
+        119.995258,
+        30.282472
+      ],
+      "metresPerDegree": [
+        96200,
+        110864
+      ],
+      "controlEastSouthM": [
+        [
+          48.27,
+          -264.34
+        ],
+        [
+          60.93,
+          -215.03
+        ]
+      ],
+      "northwestEastSouthM": [
+        21.94,
+        -144.58
+      ],
+      "views": [
+        {
+          "reference": "b2Winter",
+          "cameraEastSouthM": [
+            -134.5,
+            18.6
+          ],
+          "equivalentFocalLengthMm": 27,
+          "controlPx": [
+            834,
+            940
+          ],
+          "predictedPx": 1028.6,
+          "observedPx": 1028
+        },
+        {
+          "reference": "b2Autumn",
+          "cameraEastSouthM": [
+            -134.5,
+            18.0
+          ],
+          "equivalentFocalLengthMm": 24,
+          "controlPx": [
+            891,
+            993
+          ],
+          "predictedPx": 1076.5,
+          "observedPx": 1078
+        }
+      ],
+      "limitations": "两张照片的地理标签与实拍站口位置不一致，均以画面 B2 编号和站亭轮廓为准。"
+    },
+    "historicalReferences": [
+      {
+        "descriptionUrl": "https://www.credaward.com/project/245230/",
+        "imageUrl": "https://www.credaward.com/wp-content/uploads/2022/01/2189_FP749353_indesign.jpg",
+        "imageSha256": "e7b0f1d2186aae3de3f0d33a04f522081177ff04291c4b3b0a8e52c0ee5b8154",
+        "observation": "西北侧夜景照片。北端竖槽在冠部分叉；西立面底部约八层突出，转角商业竖片有波形蓝光。",
+        "dateEvidence": "早期项目资料。文件修改时间为 2020 年，实际拍摄日未知，仅作历史参考。"
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/efc-australia-centre-t8.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/yuhang/landmarks/efc-australia-centre-t8.glb",
+    "sha256": "0452263f58dda030813605b50c705088150bff08286b5db5e970c50a535e44b6",
+    "bytes": 3202352,
+    "vertices": 90744,
+    "triangles": 46220,
+    "primitives": 16,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_metal_champagne_bronze",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/refine_yuhang_corridor_2027.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2027-01-01T14:27:00Z"
+  }
+}

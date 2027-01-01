@@ -2,7 +2,7 @@
   "asset": {
     "version": "1.1",
     "generator": "TheWorld Hangzhou Metro",
-    "tilesetVersion": "metro-eafaf5eb0b02"
+    "tilesetVersion": "metro-37d9bc98653a"
   },
   "geometricError": 1200,
   "root": {
@@ -70566,10 +70566,10 @@
       {
         "boundingVolume": {
           "box": [
-            6.11318,
+            5.42146,
             32.00003,
-            9.41901,
-            202.70072,
+            9.40192,
+            203.39243,
             0.0,
             0.0,
             0.0,
@@ -70577,7 +70577,7 @@
             0.0,
             0.0,
             0.0,
-            12.23901
+            12.23192
           ]
         },
         "transform": [
@@ -70681,6 +70681,46 @@
         "geometricError": 0,
         "content": {
           "uri": "../yuhang/landmarks/efc-wecan-t3.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            -1.70636,
+            0.0638,
+            73.67114,
+            20.21412,
+            0.0,
+            0.0,
+            0.0,
+            34.69031,
+            0.0,
+            0.0,
+            0.0,
+            76.49114
+          ]
+        },
+        "transform": [
+          1.001436754055,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.999978351505,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          -18229.761,
+          8703.379,
+          5.0,
+          1.0
+        ],
+        "geometricError": 0,
+        "content": {
+          "uri": "../yuhang/landmarks/efc-australia-centre-t8.glb"
         }
       }
     ]
