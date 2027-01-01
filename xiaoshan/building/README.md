@@ -1,6 +1,6 @@
 # `asia/china/zhejiang/hangzhou/xiaoshan/building/` — 本行政区已 3D 化建筑物溯源与质量考证台账
 
-本目录随行政区块 `asia/china/zhejiang/hangzhou/xiaoshan`（行政区划代码 `330109`）自包含分发。已登记资产 1256 个，其中近期照片核验 50 个、历史待核验 16 个、程序化增强模型 1190 个。记录建筑原型资料、PBR 材质绑定、夜景灯效与 GLB SHA-256 校验摘要。
+本目录随行政区块 `asia/china/zhejiang/hangzhou/xiaoshan`（行政区划代码 `330109`）自包含分发。已登记资产 1260 个，其中近期照片核验 54 个、历史待核验 16 个、程序化增强模型 1190 个。记录建筑原型资料、PBR 材质绑定、夜景灯效与 GLB SHA-256 校验摘要。
 
 ## 文件清单
 
@@ -376,9 +376,9 @@
 - [`hz-tall-xiaoshan-345-581869909.json`](./hz-tall-xiaoshan-345-581869909.json) — **归谷国际中心东南塔（宁成大厦）**（101m · 37,702 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-346-604681800.json`](./hz-tall-xiaoshan-346-604681800.json) — **大象国际中心**（150m · 45,172 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-347-605026695.json`](./hz-tall-xiaoshan-347-605026695.json) — **世华大厦**（120.0m · 628 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`hz-tall-xiaoshan-348-605026699.json`](./hz-tall-xiaoshan-348-605026699.json) — **宝盛道谷酒店**（120.0m · 748 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`hz-tall-xiaoshan-349-605026701.json`](./hz-tall-xiaoshan-349-605026701.json) — **B**（120.0m · 776 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`hz-tall-xiaoshan-350-605026702.json`](./hz-tall-xiaoshan-350-605026702.json) — **A**（120.0m · 776 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`hz-tall-xiaoshan-348-605026699.json`](./hz-tall-xiaoshan-348-605026699.json) — **宝盛世纪中心商业裙房**（23m · 1,184 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`hz-tall-xiaoshan-349-605026701.json`](./hz-tall-xiaoshan-349-605026701.json) — **保亿中心 B 座**（180.0m · 73,874 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`hz-tall-xiaoshan-350-605026702.json`](./hz-tall-xiaoshan-350-605026702.json) — **保亿中心 A 座**（100.0m · 44,170 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-351-627139614.json`](./hz-tall-xiaoshan-351-627139614.json) — **萧山建筑 (627139614)**（120.0m · 908 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-352-627139615.json`](./hz-tall-xiaoshan-352-627139615.json) — **萧山建筑 (627139615)**（120.0m · 908 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-353-627953845.json`](./hz-tall-xiaoshan-353-627953845.json) — **萧山建筑 (627953845)**（120.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
@@ -1034,7 +1034,7 @@
 - [`hz-xs-refined-403-590043926.json`](./hz-xs-refined-403-590043926.json) — **A4**（21.1m · 778 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-xs-refined-404-1124413019.json`](./hz-xs-refined-404-1124413019.json) — **衙前村退役军人服务站**（23.7m · 332 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-xs-refined-405-1152602586.json`](./hz-xs-refined-405-1152602586.json) — **南阳社区居委会**（32.8m · 488 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`hz-xs-refined-406-605026698.json`](./hz-xs-refined-406-605026698.json) — **杭州宝盛山澜酒店有限公司**（27.4m · 340 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`hz-xs-refined-406-605026698.json`](./hz-xs-refined-406-605026698.json) — **宝盛世纪中心 A 座**（150m · 53,956 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-xs-refined-407-1111036264.json`](./hz-xs-refined-407-1111036264.json) — **中国农业银行(萧山城厢支行)**（36.0m · 380 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-xs-refined-408-1157371574.json`](./hz-xs-refined-408-1157371574.json) — **张潭村村委会**（35.0m · 372 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-xs-refined-409-1001055786.json`](./hz-xs-refined-409-1001055786.json) — **浙江国际影视中心**（16.0m · 316 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
@@ -1044,7 +1044,7 @@
 - [`hz-xs-refined-413-1120917316.json`](./hz-xs-refined-413-1120917316.json) — **国家电网(萧山闻堰供电营业厅)**（34.8m · 376 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-xs-refined-414-1021961130.json`](./hz-xs-refined-414-1021961130.json) — **萧山国际机场员工集体宿舍1号楼**（24.2m · 340 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-xs-refined-415-1111005334.json`](./hz-xs-refined-415-1111005334.json) — **杭州市萧山区商务局**（28.5m · 340 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`hz-xs-refined-416-605026697.json`](./hz-xs-refined-416-605026697.json) — **泰隆银行**（15.9m · 316 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`hz-xs-refined-416-605026697.json`](./hz-xs-refined-416-605026697.json) — **泰隆银行大厦**（197.65m · 40,536 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-xs-refined-417-1169779300.json`](./hz-xs-refined-417-1169779300.json) — **橙柿农贸市场**（23.3m · 428 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-xs-refined-418-1088976055.json`](./hz-xs-refined-418-1088976055.json) — **9号楼**（37.3m · 380 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-xs-refined-419-1088976056.json`](./hz-xs-refined-419-1088976056.json) — **8号楼**（29.0m · 364 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
@@ -1261,6 +1261,10 @@
 - [`zhaolonghui-d-park.json`](./zhaolonghui-d-park.json) — **朝龙汇 D+PARK 商业裙房**（22.95m · 37,354 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`lvdu-world-trade-west.json`](./lvdu-world-trade-west.json) — **绿都世贸广场西北楼**（114.5m · 57,856 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`lvdu-world-trade-east.json`](./lvdu-world-trade-east.json) — **绿都世贸广场东南楼**（114.5m · 55,390 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`boee-retail-north.json`](./boee-retail-north.json) — **保亿中心北侧商业翼**（13.95m · 1,108 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`boee-retail-south.json`](./boee-retail-south.json) — **保亿中心南侧商业翼**（13.95m · 784 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`blossom-century-b.json`](./blossom-century-b.json) — **宝盛世纪中心 B 座（体量）**（100m · 1,196 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`tailong-bank-base.json`](./tailong-bank-base.json) — **泰隆银行大厦裙房**（24.61m · 1,518 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`batch-lod2-buildings.json`](./batch-lod2-buildings.json) — 本区块 3,912 栋 OSM+DSM 批量三维化建筑溯源档案
 
 全局规范详见仓库 [`docs/BUILDING_PROVENANCE.md`](../../../../../../docs/BUILDING_PROVENANCE.md)。

@@ -18,7 +18,7 @@
     "市心北路": {
       "segments": 31,
       "footprints": 176,
-      "candidates": 118
+      "candidates": 121
     },
     "市心中路": {
       "segments": 23,
@@ -48,10 +48,10 @@
   },
   "summary": {
     "footprints": 235,
-    "candidates": 128,
-    "currentModels": 36,
-    "pendingCandidateParts": 82,
-    "sourceHeightUnknown": 93
+    "candidates": 131,
+    "currentModels": 40,
+    "pendingCandidateParts": 80,
+    "sourceHeightUnknown": 87
   },
   "footprints": [
     {
@@ -269,11 +269,11 @@
       "name": null,
       "sourceHeightM": null,
       "sourceFloors": null,
-      "modelHeightM": null,
-      "landmarkId": null,
-      "modelName": null,
+      "modelHeightM": 13.95,
+      "landmarkId": "boee-retail-north",
+      "modelName": "保亿中心北侧商业翼",
       "candidate": false,
-      "status": "height"
+      "status": "support"
     },
     {
       "sourceId": "way/1444652619",
@@ -303,11 +303,11 @@
       "name": "B",
       "sourceHeightM": 120.0,
       "sourceFloors": null,
-      "modelHeightM": 120.0,
+      "modelHeightM": 180.0,
       "landmarkId": "hz-tall-xiaoshan-349-605026701",
-      "modelName": "B",
+      "modelName": "保亿中心 B 座",
       "candidate": true,
-      "status": "model"
+      "status": "current"
     },
     {
       "sourceId": "way/605026702",
@@ -320,11 +320,11 @@
       "name": "A",
       "sourceHeightM": 120.0,
       "sourceFloors": null,
-      "modelHeightM": 120.0,
+      "modelHeightM": 100.0,
       "landmarkId": "hz-tall-xiaoshan-350-605026702",
-      "modelName": "A",
+      "modelName": "保亿中心 A 座",
       "candidate": true,
-      "status": "model"
+      "status": "current"
     },
     {
       "sourceId": "way/1444652623",
@@ -354,11 +354,11 @@
       "name": null,
       "sourceHeightM": null,
       "sourceFloors": null,
-      "modelHeightM": null,
-      "landmarkId": null,
-      "modelName": null,
+      "modelHeightM": 13.95,
+      "landmarkId": "boee-retail-south",
+      "modelName": "保亿中心南侧商业翼",
       "candidate": false,
-      "status": "height"
+      "status": "support"
     },
     {
       "sourceId": "way/605026698",
@@ -371,11 +371,11 @@
       "name": "杭州宝盛山澜酒店有限公司",
       "sourceHeightM": null,
       "sourceFloors": null,
-      "modelHeightM": 27.4,
+      "modelHeightM": 150,
       "landmarkId": "hz-xs-refined-406-605026698",
-      "modelName": "杭州宝盛山澜酒店有限公司",
-      "candidate": false,
-      "status": "height"
+      "modelName": "宝盛世纪中心 A 座",
+      "candidate": true,
+      "status": "current"
     },
     {
       "sourceId": "way/605026699",
@@ -388,11 +388,11 @@
       "name": "宝盛道谷酒店",
       "sourceHeightM": 120.0,
       "sourceFloors": null,
-      "modelHeightM": 120.0,
+      "modelHeightM": 23,
       "landmarkId": "hz-tall-xiaoshan-348-605026699",
-      "modelName": "宝盛道谷酒店",
+      "modelName": "宝盛世纪中心商业裙房",
       "candidate": true,
-      "status": "model"
+      "status": "support"
     },
     {
       "sourceId": "way/605026700",
@@ -405,11 +405,11 @@
       "name": null,
       "sourceHeightM": null,
       "sourceFloors": null,
-      "modelHeightM": null,
-      "landmarkId": null,
-      "modelName": null,
-      "candidate": false,
-      "status": "height"
+      "modelHeightM": 100,
+      "landmarkId": "blossom-century-b",
+      "modelName": "宝盛世纪中心 B 座（体量）",
+      "candidate": true,
+      "status": "model"
     },
     {
       "sourceId": "way/605026697",
@@ -422,11 +422,11 @@
       "name": "泰隆银行",
       "sourceHeightM": null,
       "sourceFloors": null,
-      "modelHeightM": 15.9,
+      "modelHeightM": 197.65,
       "landmarkId": "hz-xs-refined-416-605026697",
-      "modelName": "泰隆银行",
-      "candidate": false,
-      "status": "height"
+      "modelName": "泰隆银行大厦",
+      "candidate": true,
+      "status": "current"
     },
     {
       "sourceId": "way/581869902",
@@ -456,11 +456,11 @@
       "name": null,
       "sourceHeightM": null,
       "sourceFloors": null,
-      "modelHeightM": null,
-      "landmarkId": null,
-      "modelName": null,
+      "modelHeightM": 24.61,
+      "landmarkId": "tailong-bank-base",
+      "modelName": "泰隆银行大厦裙房",
       "candidate": false,
-      "status": "height"
+      "status": "support"
     },
     {
       "sourceId": "way/769660206",

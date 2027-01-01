@@ -76,7 +76,7 @@
     "sceneHighRiseSourceCandidates": 842,
     "outsideSceneHighRiseSourceCandidates": 0,
     "sceneCandidatesWithoutRegisteredReplacement": 234,
-    "sceneCandidatesWithReportedRecentAsset": 34,
+    "sceneCandidatesWithReportedRecentAsset": 36,
     "sceneCandidateAdministrativeMemberships": {
       "330102": 122,
       "330105": 1,
@@ -122,15 +122,15 @@
     "registrationQualityCounts": {
       "legacy-unverified": 112,
       "procedural": 1424,
-      "verified-recent": 71
+      "verified-recent": 75
     },
-    "reportedRecentPhotoVerifiedBuildingAssets": 64,
+    "reportedRecentPhotoVerifiedBuildingAssets": 68,
     "sharedRegistrationsNeedingTowerPartReview": 41,
-    "currentTaskConfirmedVerifiedIndependent100mTowers": 40,
-    "confirmedTowersOutsideOsmHeightScreen": 18,
+    "currentTaskConfirmedVerifiedIndependent100mTowers": 44,
+    "confirmedTowersOutsideOsmHeightScreen": 20,
     "sceneCompiledFootprints": 51337,
     "newDetailedSceneMinimumRecentBuildingsAt5Percent": 2567,
-    "reportedRecentBuildingAssetsToSceneFootprintsPct": 0.124666,
+    "reportedRecentBuildingAssetsToSceneFootprintsPct": 0.132458,
     "newDetailedReleaseEligibility": "pending-refinement-and-evidence"
   },
   "detailedStoragePatchCoverage": [
@@ -175,9 +175,9 @@
         30.285
       ],
       "compiledFootprints": 3912,
-      "registeredAssets": 1256,
-      "reportedRecentBuildingAssets": 47,
-      "reportedRecentBuildingCoveragePct": 1.201431,
+      "registeredAssets": 1260,
+      "reportedRecentBuildingAssets": 51,
+      "reportedRecentBuildingCoveragePct": 1.303681,
       "targetRecentBuildingsAt5Percent": 196,
       "showcaseTargetAt30Percent": 1174,
       "scopeNote": "Compatibility storage/detailed patch, not a separate city production or navigation unit. Registered assets need independent physical-building review before strict tower counts."
@@ -12237,16 +12237,16 @@
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-348-605026699",
-          "name": "宝盛道谷酒店",
+          "name": "宝盛世纪中心商业裙房",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-348-605026699.glb",
           "reportedQualityStatus": "procedural",
           "reportedRecentPhotoVerified": false,
-          "countsTowardBuildingCoverage": true,
-          "modelHeightM": 120.0,
+          "countsTowardBuildingCoverage": false,
+          "modelHeightM": 23,
           "tallBuildingRank": null,
           "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 120.0,
-          "reportedTriangles": 748,
+          "recordedArchitecturalHeightM": 23,
+          "reportedTriangles": 1184,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-348-605026699.json"
         }
       ],
@@ -12283,26 +12283,28 @@
       "sourceMinimumHeightTag": null,
       "sourceLayer": null,
       "sourceLocation": null,
-      "independentArchitecturalHeightStatus": "pending-source-and-physical-tower-verification",
-      "physicalTowerAndPodiumStatus": "pending-review-do-not-merge-by-overlap-alone",
+      "independentArchitecturalHeightStatus": "confirmed-height-citation-and-independent-recent-model",
+      "physicalTowerAndPodiumStatus": "reviewed-independent-building-in-current-task-inventory",
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-349-605026701",
-          "name": "B",
+          "name": "保亿中心 B 座",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-349-605026701.glb",
-          "reportedQualityStatus": "procedural",
-          "reportedRecentPhotoVerified": false,
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 120.0,
-          "tallBuildingRank": null,
-          "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 120.0,
-          "reportedTriangles": 776,
+          "modelHeightM": 180.0,
+          "tallBuildingRank": 130,
+          "independentBuildingId": "hz-xs-605026701",
+          "recordedArchitecturalHeightM": 180.0,
+          "reportedTriangles": 73874,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-349-605026701.json"
         }
       ],
-      "numericReplacementIdMatchRequiresTypeReview": true,
-      "countsAsVerifiedIndependent100mTower": false
+      "numericReplacementIdMatchRequiresTypeReview": false,
+      "countsAsVerifiedIndependent100mTower": true,
+      "verifiedArchitecturalHeightM": 180.0,
+      "heightCitation": "https://www.bao-yi.cn/index.html"
     },
     {
       "sourceId": "w605026702",
@@ -12334,26 +12336,28 @@
       "sourceMinimumHeightTag": null,
       "sourceLayer": null,
       "sourceLocation": null,
-      "independentArchitecturalHeightStatus": "pending-source-and-physical-tower-verification",
-      "physicalTowerAndPodiumStatus": "pending-review-do-not-merge-by-overlap-alone",
+      "independentArchitecturalHeightStatus": "confirmed-height-citation-and-independent-recent-model",
+      "physicalTowerAndPodiumStatus": "reviewed-independent-building-in-current-task-inventory",
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-350-605026702",
-          "name": "A",
+          "name": "保亿中心 A 座",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-350-605026702.glb",
-          "reportedQualityStatus": "procedural",
-          "reportedRecentPhotoVerified": false,
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 120.0,
-          "tallBuildingRank": null,
-          "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 120.0,
-          "reportedTriangles": 776,
+          "modelHeightM": 100.0,
+          "tallBuildingRank": 131,
+          "independentBuildingId": "hz-xs-605026702",
+          "recordedArchitecturalHeightM": 100.0,
+          "reportedTriangles": 44170,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-350-605026702.json"
         }
       ],
-      "numericReplacementIdMatchRequiresTypeReview": true,
-      "countsAsVerifiedIndependent100mTower": false
+      "numericReplacementIdMatchRequiresTypeReview": false,
+      "countsAsVerifiedIndependent100mTower": true,
+      "verifiedArchitecturalHeightM": 100.0,
+      "heightCitation": "https://www.bao-yi.cn/index.html"
     },
     {
       "sourceId": "w605335715",
@@ -40690,6 +40694,36 @@
       "reviewStatus": "verified-recent",
       "constructionStatus": "existing",
       "notes": "按设计院采用 218 米。原设计院公开介绍为地上 44 层，开业报道用 47 层。本档按 2026 年估价报告地上编号至 45 层记录。说明书另记 45 层与屋面之间的夹层改造。窗排按可见立面计数，未把夹层推算为另外两整层窗。",
+      "screeningReason": "osm-height-and-levels-below-screening-threshold-or-missing"
+    },
+    {
+      "rank": 132,
+      "district": "xiaoshan",
+      "name": "宝盛世纪中心 A 座",
+      "heightM": 150,
+      "heightUrl": "https://www.focus.cn/a/1040029998_121484367",
+      "sourceIds": [
+        "way/605026698"
+      ],
+      "landmarkId": "hz-xs-refined-406-605026698",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "选用分栋资料。原地图名称含酒店经营主体，轮廓本身位于高塔，按项目楼号命名。",
+      "screeningReason": "osm-height-and-levels-below-screening-threshold-or-missing"
+    },
+    {
+      "rank": 133,
+      "district": "xiaoshan",
+      "name": "泰隆银行大厦",
+      "heightM": 197.65,
+      "heightUrl": "https://zjrb.zjol.com.cn/html/2018-06/21/content_3145614.htm",
+      "sourceIds": [
+        "way/605026697"
+      ],
+      "landmarkId": "hz-xs-refined-416-605026697",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按建设资料记载的高度和层数建模，未经竣工测量。低区转角收分、各层层高、幕墙分缝及侧面文字尺寸为近似。",
       "screeningReason": "osm-height-and-levels-below-screening-threshold-or-missing"
     },
     {

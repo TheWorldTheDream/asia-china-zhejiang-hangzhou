@@ -413,7 +413,63 @@
       "reviewStatus": "verified-recent",
       "constructionStatus": "existing",
       "notes": "按设计院采用 218 米。原设计院公开介绍为地上 44 层，开业报道用 47 层。本档按 2026 年估价报告地上编号至 45 层记录。说明书另记 45 层与屋面之间的夹层改造。窗排按可见立面计数，未把夹层推算为另外两整层窗。"
+    },
+    {
+      "rank": 130,
+      "district": "xiaoshan",
+      "name": "保亿中心 B 座",
+      "heightM": 180.0,
+      "heightUrl": "https://www.bao-yi.cn/index.html",
+      "sourceIds": [
+        "way/605026701"
+      ],
+      "landmarkId": "hz-tall-xiaoshan-349-605026701",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "采用楼宇资料的建筑高度。没有竣工测绘，屋檐标高和冗余的近共线转折已按四翼校正。"
+    },
+    {
+      "rank": 131,
+      "district": "xiaoshan",
+      "name": "保亿中心 A 座",
+      "heightM": 100.0,
+      "heightUrl": "https://www.bao-yi.cn/index.html",
+      "sourceIds": [
+        "way/605026702"
+      ],
+      "landmarkId": "hz-tall-xiaoshan-350-605026702",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "采用楼宇资料的建筑高度。没有竣工测绘，屋檐标高和冗余的近共线转折已按四翼校正。"
+    },
+    {
+      "rank": 132,
+      "district": "xiaoshan",
+      "name": "宝盛世纪中心 A 座",
+      "heightM": 150,
+      "heightUrl": "https://www.focus.cn/a/1040029998_121484367",
+      "sourceIds": [
+        "way/605026698"
+      ],
+      "landmarkId": "hz-xs-refined-406-605026698",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "选用分栋资料。原地图名称含酒店经营主体，轮廓本身位于高塔，按项目楼号命名。"
+    },
+    {
+      "rank": 133,
+      "district": "xiaoshan",
+      "name": "泰隆银行大厦",
+      "heightM": 197.65,
+      "heightUrl": "https://zjrb.zjol.com.cn/html/2018-06/21/content_3145614.htm",
+      "sourceIds": [
+        "way/605026697"
+      ],
+      "landmarkId": "hz-xs-refined-416-605026697",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按建设资料记载的高度和层数建模，未经竣工测量。低区转角收分、各层层高、幕墙分缝及侧面文字尺寸为近似。"
     }
   ],
-  "count": 29
+  "count": 33
 }

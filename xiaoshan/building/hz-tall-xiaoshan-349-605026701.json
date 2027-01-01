@@ -2,86 +2,232 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-hz-tall-xiaoshan-349-605026701",
   "slug": "hz-tall-xiaoshan-349-605026701",
-  "tier": "LoD2-Enhanced",
-  "qualityStatus": "procedural",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "B",
-  "nameEn": "Building 605026701",
+  "name": "保亿中心 B 座",
+  "nameEn": "Boee Center Tower B",
   "category": "skyscraper",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.241216,
     "lat": 30.241376,
     "baseAltM": 11.89,
-    "yawDeg": 0.0,
-    "cutoutRadiusM": 4.0,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
       "605026701"
     ]
   },
   "architecturalAudit": {
-    "officialName": "B",
-    "officialNameEn": "Building 605026701",
-    "architect": "未核实",
-    "architecturalHeightM": 120.0,
-    "sourceFootprints": [
-      {
-        "sourceId": "605026701",
-        "sourceUrl": "https://www.openstreetmap.org/way/605026701",
-        "heightM": 120.0,
-        "heightSource": "OSM height tag; individual architectural measurement pending.",
-        "baseAltM": 11.88,
-        "additionalSources": [],
-        "originalHeightTag": "120",
-        "sourceLevels": null
-      }
-    ],
-    "modelLocalTopM": 119.99,
-    "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+    "officialName": "保亿中心 B 座",
+    "officialNameEn": "Boee Center Tower B",
+    "architect": "gmp（据项目介绍），HBA 负责室内公共区域",
+    "architecturalHeightM": 180.0,
+    "modelMaximumY": 180.0,
+    "floors": 43,
+    "structuralSystem": "框架结构，单元式幕墙，背栓石材及中空 Low-E 玻璃。",
     "keyFeaturesVerified": [
-      "OSM way/605026701 mapped exterior outline and any courtyard holes retained; height 120.00m.",
-      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 11/32). Individual facade, roof type, entrances, structure and lighting are unverified."
+      "楼宇资料列 B 座地上 43 层，建筑高度约 180 米。办公室标准层约 3.9 米，底部三层层高约 4.6 米，大堂净空约 12 米。",
+      "四个臂端错位，深色通风带与外凸端窗分开。上部以浅色石材竖线分隔玻璃，较窄的一面为双层一组的着重分格。",
+      "一期商业及另一座办公塔与主塔各有独立测绘轮廓。"
     ],
-    "photoReferences": [],
-    "recentPhotoVerified": false,
     "referenceSources": [
+      "https://www.bao-yi.cn/index.html",
+      "https://www.baoyizhongxin.cn/index.html",
+      "https://m.fang.com/esf/hz/3_265414031.html",
+      "https://ezhou.focus.cn/zixun/2c5c4dddb7b74b00.html",
+      "https://hangzhou.zjol.com.cn/202609/t20260912_31906341.shtml",
+      "https://hznews.hangzhou.com.cn/jingji/content/2025-08/14/content_9059910.htm",
       "https://www.openstreetmap.org/way/605026701"
     ],
-    "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
+    "modelAssumptions": [
+      "采用楼宇资料的建筑高度。没有竣工测绘，屋檐标高和冗余的近共线转折已按四翼校正。",
+      "江北视角取原图 4240 × 2832。以山水时代、博地 C、瑰郦及朝龙汇双塔等六处塔顶校准，参照点横向误差约 6 像素，纵向约 5 像素。远景只核对外廓、相对高度和可见分格。历史照片与未标拍摄日的近景用于补充细节，不能证明商户、招牌和灯光仍完全相同。",
+      "近照可见深石门套和旋转门。入口分格、灯带间距和设备百叶进深为估计。",
+      "架空连廊的确切落位、构造和标高不明，暂不跨接两座楼。"
+    ],
+    "recentPhotoVerified": true,
+    "photoReviewDate": "2027-01-01",
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:20250127%E4%BB%8E%E6%B1%9F%E5%8C%97%E8%A7%82%E7%9C%8B%E9%92%B1%E6%B1%9F%E4%B8%96%E7%BA%AA%E5%9F%8E.jpg",
+        "dateEvidence": "Wikimedia Commons imageinfo.extmetadata.DateTimeOriginal: 2025-01-27 17:40:35",
+        "captureDate": "2025-01-27",
+        "author": "MasaneMiyaPA / Wikimedia Commons (CC BY-SA 4.0)",
+        "sourceType": "camera-photo",
+        "viewType": "elevated",
+        "viewHeightEvidence": "从钱塘江北岸取景，可越过江面及前排小楼看到沿江楼顶。按山水时代、博地、瑰郦和朝龙汇轮廓拟合为高位视点，缺少相机海拔记录。",
+        "sha256": "9b03cd684e05fb674c18df21397f7404389bd50ed4289c29c4bee7e387d98aaf",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "位于朝龙汇北塔左后，约 x=1958–2010，y=1365 一带的浅色楼体。平直檐口向右分段，黑色凹槽与宽、窄两组浅石竖梃分开。"
+      },
+      {
+        "descriptionUrl": "https://hangzhou.zjol.com.cn/202609/t20260912_31906341.shtml",
+        "dateEvidence": "照片右侧同一处 SKP 在建塔楼已经高过近侧望京屋面，楼板有数十层。杭州网 2025 年 8 月 13 日路口实拍（EXIF 12:31:40，次日刊出）还在十余层，故这张照片更晚。管委会供图至迟已于 2026 年 9 月 12 日随文刊出。仅确定整个区间，未采用发稿日推定拍摄日。",
+        "captureDate": "2025-08-13/2026-09-12",
+        "author": "钱江世纪城管委会供图 / 浙江在线、潮新闻",
+        "captureInterval": [
+          "2025-08-13",
+          "2026-09-12"
+        ],
+        "imageId": "2098762696504459270_1280px.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "oblique-aerial",
+        "viewHeightEvidence": "镜头从市心北路以东斜视钱塘江，可俯看京港与翡郦屋面，未给出设备和离地高度。",
+        "sha256": "5f379e7450f0757416bb81906ec352fa20c91cc074a66901cee696c4ab9b46cd",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "captureBoundSources": [
+          "https://hznews.hangzhou.com.cn/jingji/content/2025-08/14/content_9059910.htm",
+          "https://hangzhou.zjol.com.cn/202609/t20260912_31906341.shtml"
+        ],
+        "observation": "望朝右后方可见高出白框屋顶的暗色长墙，转角深槽上方有红字，短翼高出相邻的较矮商业楼。"
+      }
+    ],
+    "supplementaryReferences": [
+      {
+        "descriptionUrl": "https://www.bao-yi.cn/index.html",
+        "dateEvidence": "现场照片未给可核实的拍摄日，限作辅助对照。",
+        "captureDate": "",
+        "author": "保亿中心楼宇资料",
+        "imageId": "1.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "由裙房外仰视，可见大堂上方通高立面。",
+        "sha256": "d2ac6f7a3f4be65c1acacfca5999ca3923de16d293418f7e4b345a0d415103e3",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "从两塔之间向上看，四翼之间有高而窄的凹口，整段百叶较外墙深。"
+      },
+      {
+        "descriptionUrl": "https://www.bao-yi.cn/index.html",
+        "dateEvidence": "现场照片未给可核实的拍摄日，限作辅助对照。",
+        "captureDate": "",
+        "author": "保亿中心楼宇资料",
+        "imageId": "2.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "石柱和转门前的行人视高，门前铺装在下方。",
+        "sha256": "cf18f41b0ffc9367db747e414caa9745f20f1a400487ad1a28437a9a03aa02b8",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "浅色大门框两侧是竖直石柱，门厅中间为玻璃旋转门。"
+      },
+      {
+        "descriptionUrl": "https://www.baoyizhongxin.cn/index.html",
+        "dateEvidence": "现场照片未给可核实的拍摄日，限作辅助对照。",
+        "captureDate": "",
+        "author": "保亿中心招商资料",
+        "imageId": "1.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "隔路取景，工地围挡及塔楼全高同框。",
+        "sha256": "85e0028c070657292073521e1453eb8fa41316610ba5f90eed347c12fcf76662",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "高低两座楼各有错动的竖向玻璃窄面，后退一侧竖肋更宽。"
+      },
+      {
+        "descriptionUrl": "https://m.fang.com/esf/hz/3_265414031.html",
+        "dateEvidence": "现场照片未给可核实的拍摄日，限作辅助对照。",
+        "captureDate": "",
+        "author": "房天下杭州写字楼房源",
+        "imageId": "1c272f3e-0cd4-4df3-9dac-db7a2666e103.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "沿人行道仰视，车道与底商外墙同框。",
+        "sha256": "4c4aa45e7a93e244f3c459e173c61e3ddb5d022531d123d663515467035f2f6a",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "西南来向可比对两楼翼端的横档和深槽、浅石材分格与底商开间。"
+      },
+      {
+        "descriptionUrl": "https://m.fang.com/esf/hz/3_265414031.html",
+        "dateEvidence": "现场照片未给可核实的拍摄日，限作辅助对照。",
+        "captureDate": "",
+        "author": "房天下杭州写字楼房源",
+        "imageId": "9a18d530-8daa-47bc-a263-09aaf29168e6.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "从院落步道朝向玻璃连廊，水池沿处于画面下方。",
+        "sha256": "0b82ff161c695afb50b83fcb60e70442c1910fa04da13e1937fd5fc63c264cc7",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "内侧面有深色通风竖槽，底商与塔楼隔着内院。"
+      },
+      {
+        "descriptionUrl": "https://ezhou.focus.cn/zixun/2c5c4dddb7b74b00.html",
+        "dateEvidence": "2022 年 4 月 28 日已刊出，拍摄日不明，留作历史对照。",
+        "captureDate": "",
+        "author": "鄂州楼市发布 / 搜狐焦点",
+        "imageId": "b84bbb3b-6db7-403a-aaf9-8cf5d8893c75.png",
+        "sourceType": "camera-photo",
+        "viewType": "oblique-aerial",
+        "viewHeightEvidence": "侧上方斜俯视，可见两侧低楼屋面及后排塔楼屋顶，拍摄高度不详。",
+        "sha256": "cc0a0a43a354d7735a068ac4a8480627ff015c05bc5f59256d99796fd52c59e9",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "高塔临街侧有红色字牌，双层端窗间可见亮檐。较矮塔在院落的另一头，前后均有低矮商业体。"
+      }
+    ],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "605026701"
+      ],
+      "pivotWGS84": [
+        120.241216,
+        30.241376
+      ],
+      "baseAltM": 11.89,
+      "yawDeg": 0,
+      "method": "保留原 OSM 平面与城市轴向，按地区 DEM 定位。仅按已核对的源轮廓编号替换，不用半径挖去邻楼。"
+    },
+    "constructionStatus": "existing",
     "nightLighting": {
-      "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
+      "signature": "部分办公窗和大堂暖光，窄端翼两层一道灯线，楼名字牌红色。时序非实测。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
       ]
-    }
+    },
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_stone_travertine_warm"
+    ],
+    "photoReviewedSha256": "69ca723164e137f103e978f08557010794a40b877c77e17b31638309700ea3e2"
   },
   "modelArtifact": {
     "file": "landmarks/hz-tall-xiaoshan-349-605026701.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-tall-xiaoshan-349-605026701.glb",
-    "sha256": "bad3e2f926f2f69ab2c873401c06c2d780c2837f92333e60b0f86817c38d0386",
-    "bytes": 67260,
-    "vertices": 1574,
-    "triangles": 776,
-    "primitives": 5,
+    "sha256": "69ca723164e137f103e978f08557010794a40b877c77e17b31638309700ea3e2",
+    "bytes": 5337548,
+    "vertices": 144500,
+    "triangles": 73874,
+    "primitives": 14,
     "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_stone_travertine_warm",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
       "mat_concrete_architectural",
       "mat_metal_anodized_silver",
-      "mat_glass_clear_structural",
-      "mat_concrete_architectural",
-      "mat_concrete_architectural"
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+    "generator": "pipeline/build_hangzhou_shixin.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2027-01-01T02:09:19Z"
+    "verifiedAt": "2027-01-01T21:17:50Z"
   }
 }

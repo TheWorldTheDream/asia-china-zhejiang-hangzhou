@@ -3,9 +3,9 @@
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "generatedAt": "2026-12-31T13:33:07Z",
   "summary": {
-    "totalOverrides": 1654,
+    "totalOverrides": 1663,
     "byArchetype": {
-      "modern_curtain_tower": 346,
+      "modern_curtain_tower": 351,
       "civic_arena_hub": 13,
       "jiangnan_heritage": 8,
       "residential_balcony_tower": 942,
@@ -13,7 +13,7 @@
       "financial_gold_tower": 17,
       "industrial_depot": 168,
       "tech_headquarters": 11,
-      "commercial_mall": 34
+      "commercial_mall": 38
     }
   },
   "overrides": {
@@ -15161,6 +15161,77 @@
       "heightM": 17.94,
       "heightSource": "https://m.sohu.com/a/753715594_121484367/",
       "reviewedLandmark": "lvdu-world-trade-east"
+    },
+    "605026701": {
+      "osmId": "605026701",
+      "archetype": "modern_curtain_tower",
+      "name": "保亿中心 B 座",
+      "heightM": 180.0,
+      "heightSource": "https://www.bao-yi.cn/index.html",
+      "reviewedLandmark": "hz-tall-xiaoshan-349-605026701"
+    },
+    "605026702": {
+      "osmId": "605026702",
+      "archetype": "modern_curtain_tower",
+      "name": "保亿中心 A 座",
+      "heightM": 100.0,
+      "heightSource": "https://www.bao-yi.cn/index.html",
+      "reviewedLandmark": "hz-tall-xiaoshan-350-605026702"
+    },
+    "1085498449": {
+      "osmId": "1085498449",
+      "archetype": "commercial_mall",
+      "name": "保亿中心北侧商业翼",
+      "heightM": 13.95,
+      "heightSource": "https://www.bao-yi.cn/index.html",
+      "supportingPart": "boee-retail-north"
+    },
+    "1085498448": {
+      "osmId": "1085498448",
+      "archetype": "commercial_mall",
+      "name": "保亿中心南侧商业翼",
+      "heightM": 13.95,
+      "heightSource": "https://www.bao-yi.cn/index.html",
+      "supportingPart": "boee-retail-south"
+    },
+    "605026698": {
+      "osmId": "605026698",
+      "archetype": "modern_curtain_tower",
+      "name": "宝盛世纪中心 A 座",
+      "heightM": 150,
+      "heightSource": "https://www.focus.cn/a/1040029998_121484367",
+      "reviewedLandmark": "hz-xs-refined-406-605026698"
+    },
+    "605026700": {
+      "osmId": "605026700",
+      "archetype": "modern_curtain_tower",
+      "name": "宝盛世纪中心 B 座（体量）",
+      "heightM": 100,
+      "heightSource": "https://www.focus.cn/a/1040029998_121484367"
+    },
+    "605026699": {
+      "osmId": "605026699",
+      "archetype": "commercial_mall",
+      "name": "宝盛世纪中心商业裙房",
+      "heightM": 23,
+      "heightSource": "https://www.focus.cn/a/1040029998_121484367",
+      "supportingPart": "hz-tall-xiaoshan-348-605026699"
+    },
+    "605026697": {
+      "osmId": "605026697",
+      "archetype": "modern_curtain_tower",
+      "name": "泰隆银行大厦",
+      "heightM": 197.65,
+      "heightSource": "https://zjrb.zjol.com.cn/html/2018-06/21/content_3145614.htm",
+      "reviewedLandmark": "hz-xs-refined-416-605026697"
+    },
+    "1019977194": {
+      "osmId": "1019977194",
+      "archetype": "commercial_mall",
+      "name": "泰隆银行大厦裙房",
+      "heightM": 24.61,
+      "heightSource": "https://zjrb.zjol.com.cn/html/2018-06/21/content_3145614.htm",
+      "supportingPart": "tailong-bank-base"
     }
   }
 }

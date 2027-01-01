@@ -24156,8 +24156,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-348-605026699",
-      "name": "宝盛道谷酒店",
-      "nameEn": "Building 605026699",
+      "name": "宝盛世纪中心商业裙房",
+      "nameEn": "Blossom Century Center Commercial Base",
       "file": "landmarks/hz-tall-xiaoshan-348-605026699.glb",
       "wgs84": {
         "lon": 120.242049,
@@ -24221,8 +24221,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-349-605026701",
-      "name": "B",
-      "nameEn": "Building 605026701",
+      "name": "保亿中心 B 座",
+      "nameEn": "Boee Center Tower B",
       "file": "landmarks/hz-tall-xiaoshan-349-605026701.glb",
       "wgs84": {
         "lon": 120.241216,
@@ -24286,8 +24286,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-350-605026702",
-      "name": "A",
-      "nameEn": "Building 605026702",
+      "name": "保亿中心 A 座",
+      "nameEn": "Boee Center Tower A",
       "file": "landmarks/hz-tall-xiaoshan-350-605026702.glb",
       "wgs84": {
         "lon": 120.240575,
@@ -66926,8 +66926,8 @@
     },
     {
       "id": "hz-xs-refined-406-605026698",
-      "name": "杭州宝盛山澜酒店有限公司",
-      "nameEn": "Building 605026698",
+      "name": "宝盛世纪中心 A 座",
+      "nameEn": "Blossom Century Center Tower A",
       "file": "landmarks/hz-xs-refined-406-605026698.glb",
       "wgs84": {
         "lon": 120.242351,
@@ -67576,8 +67576,8 @@
     },
     {
       "id": "hz-xs-refined-416-605026697",
-      "name": "泰隆银行",
-      "nameEn": "Building 605026697",
+      "name": "泰隆银行大厦",
+      "nameEn": "Tailong Bank Tower",
       "file": "landmarks/hz-xs-refined-416-605026697.glb",
       "wgs84": {
         "lon": 120.242939,
@@ -81666,6 +81666,266 @@
           716729.77,
           -996633.83,
           954.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "boee-retail-north",
+      "name": "保亿中心北侧商业翼",
+      "nameEn": "Boee Center North Retail Wing",
+      "file": "landmarks/boee-retail-north.glb",
+      "wgs84": {
+        "lon": 120.240674429,
+        "lat": 30.241583057,
+        "baseAltM": 12.1
+      },
+      "threejs": {
+        "positionM": [
+          -11981.564,
+          12.1,
+          -13755.153
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          11981.564,
+          12.1,
+          -13755.153
+        ],
+        "worldEnuPositionM": [
+          -11981.564,
+          12.1,
+          13755.153
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1375515.35,
+          -1198156.38,
+          1210.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "boee-retail-south",
+      "name": "保亿中心南侧商业翼",
+      "nameEn": "Boee Center South Retail Wing",
+      "file": "landmarks/boee-retail-south.glb",
+      "wgs84": {
+        "lon": 120.2409608,
+        "lat": 30.240999433,
+        "baseAltM": 11.66
+      },
+      "threejs": {
+        "positionM": [
+          -11953.966,
+          11.66,
+          -13690.456
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          11953.966,
+          11.66,
+          -13690.456
+        ],
+        "worldEnuPositionM": [
+          -11953.966,
+          11.66,
+          13690.456
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1369045.62,
+          -1195396.55,
+          1166.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "blossom-century-b",
+      "name": "宝盛世纪中心 B 座（体量）",
+      "nameEn": "Blossom Century Center Tower B (massing)",
+      "file": "landmarks/blossom-century-b.glb",
+      "wgs84": {
+        "lon": 120.24172205,
+        "lat": 30.24080395,
+        "baseAltM": 11.32
+      },
+      "threejs": {
+        "positionM": [
+          -11880.602,
+          11.32,
+          -13668.786
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          11880.602,
+          11.32,
+          -13668.786
+        ],
+        "worldEnuPositionM": [
+          -11880.602,
+          11.32,
+          13668.786
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1366878.6,
+          -1188060.2,
+          1132.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "tailong-bank-base",
+      "name": "泰隆银行大厦裙房",
+      "nameEn": "Tailong Bank Annex",
+      "file": "landmarks/tailong-bank-base.glb",
+      "wgs84": {
+        "lon": 120.242798637,
+        "lat": 30.240297375,
+        "baseAltM": 11.07
+      },
+      "threejs": {
+        "positionM": [
+          -11776.849,
+          11.07,
+          -13612.63
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          11776.849,
+          11.07,
+          -13612.63
+        ],
+        "worldEnuPositionM": [
+          -11776.849,
+          11.07,
+          13612.63
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1361262.99,
+          -1177684.86,
+          1107.0
         ],
         "rotationPYRDeg": [
           0.0,

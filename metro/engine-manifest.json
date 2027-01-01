@@ -1,7 +1,7 @@
 {
   "schemaVersion": "theworld.metro-engine-export/v1",
   "regionId": "asia/china/zhejiang/hangzhou",
-  "buildId": "metro-5521fd975611",
+  "buildId": "metro-d775d91faca3",
   "name": "杭州市 · 连续城区",
   "nameEn": "Hangzhou Continuous Urban Scene",
   "wgs84Origin": {
@@ -28077,8 +28077,8 @@
       "id": "hz-tall-xiaoshan-348-605026699",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-348-605026699.glb",
-      "name": "宝盛道谷酒店",
-      "nameEn": "Building 605026699",
+      "name": "宝盛世纪中心商业裙房",
+      "nameEn": "Blossom Century Center Commercial Base",
       "wgs84": {
         "lon": 120.242049,
         "lat": 30.240825,
@@ -28090,10 +28090,10 @@
           11.26,
           -3971.412
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -28110,12 +28110,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -28127,13 +28127,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -28141,8 +28141,8 @@
       "id": "hz-tall-xiaoshan-349-605026701",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-349-605026701.glb",
-      "name": "B",
-      "nameEn": "Building 605026701",
+      "name": "保亿中心 B 座",
+      "nameEn": "Boee Center Tower B",
       "wgs84": {
         "lon": 120.241216,
         "lat": 30.241376,
@@ -28154,10 +28154,10 @@
           11.89,
           -4032.494
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -28174,12 +28174,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -28191,13 +28191,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -28205,8 +28205,8 @@
       "id": "hz-tall-xiaoshan-350-605026702",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-350-605026702.glb",
-      "name": "A",
-      "nameEn": "Building 605026702",
+      "name": "保亿中心 A 座",
+      "nameEn": "Boee Center Tower A",
       "wgs84": {
         "lon": 120.240575,
         "lat": 30.241265,
@@ -28218,10 +28218,10 @@
           11.86,
           -4020.189
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -28238,12 +28238,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -28255,13 +28255,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -70189,8 +70189,8 @@
       "id": "hz-xs-refined-406-605026698",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-xs-refined-406-605026698.glb",
-      "name": "杭州宝盛山澜酒店有限公司",
-      "nameEn": "Building 605026698",
+      "name": "宝盛世纪中心 A 座",
+      "nameEn": "Blossom Century Center Tower A",
       "wgs84": {
         "lon": 120.242351,
         "lat": 30.2409,
@@ -70202,10 +70202,10 @@
           11.23,
           -3979.726
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -70222,12 +70222,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -70239,13 +70239,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -70829,8 +70829,8 @@
       "id": "hz-xs-refined-416-605026697",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-xs-refined-416-605026697.glb",
-      "name": "泰隆银行",
-      "nameEn": "Building 605026697",
+      "name": "泰隆银行大厦",
+      "nameEn": "Tailong Bank Tower",
       "wgs84": {
         "lon": 120.242939,
         "lat": 30.240527,
@@ -70842,10 +70842,10 @@
           11.2,
           -3938.377
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -70862,12 +70862,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -70879,13 +70879,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -84700,6 +84700,262 @@
           -253249.66,
           737419.41,
           954.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000013345489,
+          0.999117395519,
+          1
+        ]
+      }
+    },
+    {
+      "id": "boee-retail-north",
+      "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
+      "file": "../xiaoshan/landmarks/boee-retail-north.glb",
+      "name": "保亿中心北侧商业翼",
+      "nameEn": "Boee Center North Retail Wing",
+      "wgs84": {
+        "lon": 120.240674429,
+        "lat": 30.241583057,
+        "baseAltM": 12.1
+      },
+      "threejs": {
+        "positionM": [
+          5360.747,
+          12.1,
+          -4055.447
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -5360.747,
+          12.1,
+          -4055.447
+        ],
+        "worldEnuPositionM": [
+          5360.747,
+          12.1,
+          4055.447
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          405544.71,
+          536074.73,
+          1210.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000013345489,
+          0.999117395519,
+          1
+        ]
+      }
+    },
+    {
+      "id": "boee-retail-south",
+      "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
+      "file": "../xiaoshan/landmarks/boee-retail-south.glb",
+      "name": "保亿中心南侧商业翼",
+      "nameEn": "Boee Center South Retail Wing",
+      "wgs84": {
+        "lon": 120.2409608,
+        "lat": 30.240999433,
+        "baseAltM": 11.66
+      },
+      "threejs": {
+        "positionM": [
+          5388.321,
+          11.66,
+          -3990.749
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -5388.321,
+          11.66,
+          -3990.749
+        ],
+        "worldEnuPositionM": [
+          5388.321,
+          11.66,
+          3990.749
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          399074.9,
+          538832.12,
+          1166.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000013345489,
+          0.999117395519,
+          1
+        ]
+      }
+    },
+    {
+      "id": "blossom-century-b",
+      "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
+      "file": "../xiaoshan/landmarks/blossom-century-b.glb",
+      "name": "宝盛世纪中心 B 座（体量）",
+      "nameEn": "Blossom Century Center Tower B (massing)",
+      "wgs84": {
+        "lon": 120.24172205,
+        "lat": 30.24080395,
+        "baseAltM": 11.32
+      },
+      "threejs": {
+        "positionM": [
+          5461.62,
+          11.32,
+          -3969.079
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -5461.62,
+          11.32,
+          -3969.079
+        ],
+        "worldEnuPositionM": [
+          5461.62,
+          11.32,
+          3969.079
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          396907.85,
+          546162.0,
+          1132.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000013345489,
+          0.999117395519,
+          1
+        ]
+      }
+    },
+    {
+      "id": "tailong-bank-base",
+      "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
+      "file": "../xiaoshan/landmarks/tailong-bank-base.glb",
+      "name": "泰隆银行大厦裙房",
+      "nameEn": "Tailong Bank Annex",
+      "wgs84": {
+        "lon": 120.242798637,
+        "lat": 30.240297375,
+        "baseAltM": 11.07
+      },
+      "threejs": {
+        "positionM": [
+          5565.282,
+          11.07,
+          -3912.922
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -5565.282,
+          11.07,
+          -3912.922
+        ],
+        "worldEnuPositionM": [
+          5565.282,
+          11.07,
+          3912.922
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          391292.17,
+          556528.18,
+          1107.0
         ],
         "rotationPYRDeg": [
           0,

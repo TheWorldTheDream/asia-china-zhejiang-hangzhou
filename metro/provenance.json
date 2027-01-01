@@ -717,8 +717,8 @@
       },
       "stats": {
         "buildingsCount": 3912,
-        "buildingsMidCount": 2607,
-        "landmarkCutouts": 1305
+        "buildingsMidCount": 2603,
+        "landmarkCutouts": 1309
       }
     },
     "xihu": {
@@ -3774,12 +3774,12 @@
     "inputFootprints": 51337,
     "districtFootprints": 28895,
     "districtDuplicatesRemoved": 0,
-    "districtBuildingsMidCount": 27030,
-    "landmarksCount": 1607,
+    "districtBuildingsMidCount": 27026,
+    "landmarksCount": 1611,
     "landmarkBuildingsCount": 1588,
-    "landmarkCutouts": 1865,
-    "recentPhotoVerifiedBuildingCount": 64,
-    "recentPhotoVerifiedLandmarksCount": 71,
+    "landmarkCutouts": 1869,
+    "recentPhotoVerifiedBuildingCount": 68,
+    "recentPhotoVerifiedLandmarksCount": 75,
     "legacyPhotoAuditPendingCount": 112,
     "proceduralLandmarksCount": 1424,
     "siteSurfacesCount": 1
@@ -3802,12 +3802,12 @@
       "sha256": "580ebdb5edd7b4e14c04f76341fe3c03773b493f5e29679487a7e7efb1ad4036"
     },
     "metro/districts/xiaoshan-low.glb": {
-      "bytes": 5549316,
-      "sha256": "babaacacd414726f287772266c964a1ca794abbfa99bf0fd3f3647e451eb7fc1"
+      "bytes": 5566300,
+      "sha256": "a2a806c715b6c93f69bd122ca2afb7bd68ef906599a2f2c2e87f9ce3b0ff0661"
     },
     "metro/districts/xiaoshan-mid.glb": {
-      "bytes": 11255664,
-      "sha256": "1ca0a7453c03517fbfeae05aea8de7765c8f3898cab01ed03ca9090f0d620a59"
+      "bytes": 11230452,
+      "sha256": "7e87b4d776815368cd5e592281301f84c97a4330e10843722cf1440762aa37db"
     },
     "metro/districts/xihu-low.glb": {
       "bytes": 8440188,
@@ -4234,8 +4234,8 @@
       "sha256": "74f42f3e7a2779ec9829d49ea39bfcfe7c2d7afbfb052ca9fd0e2d3fd4d8e1ff"
     },
     "metro/r2c4/buildings/low.glb": {
-      "bytes": 8120288,
-      "sha256": "ffa821ec9ea33502f8b91eb50e89666100eec7191750e670165c6ad24711f471"
+      "bytes": 8138328,
+      "sha256": "99ba2f2bcb5ff41f6339d521a8e6f950a75b387398e4364fb1b819ca29125814"
     },
     "metro/r2c4/buildings/mid.glb": {
       "bytes": 715576,
@@ -4812,6 +4812,6 @@
   },
   "contextEncodingAudit": {
     "file": "metro/context-color-encoding.json",
-    "sha256": "3e65128cfadf70e681af05764853246ae8a50a6f5149c81c6abdb8059c40b42d"
+    "sha256": "6f3d25559cbfeb991ea4414a9d6df16ee32246fa8b860ff45c290f7750204698"
   }
 }
