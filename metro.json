@@ -5,7 +5,7 @@
   "name": "杭州市 · 连续城区",
   "nameEn": "Hangzhou Continuous Urban Scene",
   "description": "统一加载余杭、萧山、西湖及相邻城区的真实 OSM 建筑、地形、路网和水系。此范围为声明矩形内的连续城区，不代表整个杭州市行政域。",
-  "buildId": "metro-219cc43e2792",
+  "buildId": "metro-785fd9f48e21",
   "contextColourEncoding": "normalized-rgba8",
   "origin": {
     "lon": 120.185,
@@ -122,10 +122,10 @@
       },
       "stats": {
         "buildingsCount": 3912,
-        "buildingsMidCount": 2596,
-        "landmarkCutouts": 1316,
-        "silhouetteSourceCount": 10,
-        "landmarkSilhouettes": 11
+        "buildingsMidCount": 2595,
+        "landmarkCutouts": 1317,
+        "silhouetteSourceCount": 14,
+        "landmarkSilhouettes": 15
       }
     },
     "xihu": {
@@ -4036,20 +4036,20 @@
         "contextBuildingsCount": 629,
         "roadSegments": 8227,
         "heightSources": {
-          "osm": 1651,
+          "osm": 1648,
           "dsm": 14,
-          "typology": 4376,
-          "reference": 76
+          "typology": 4375,
+          "reference": 80
         },
         "maxBuildingHeightM": 310.0,
         "triangles": {
-          "low": 103615,
+          "low": 103783,
           "mid": 9677,
           "roads": 145264,
           "water": 3905
         },
-        "silhouetteSourceCount": 6,
-        "landmarkSilhouettes": 5
+        "silhouetteSourceCount": 10,
+        "landmarkSilhouettes": 9
       }
     },
     {
@@ -5264,24 +5264,24 @@
     "inputFootprints": 51337,
     "districtFootprints": 28895,
     "districtDuplicatesRemoved": 0,
-    "districtBuildingsMidCount": 27019,
-    "landmarksCount": 1620,
+    "districtBuildingsMidCount": 27018,
+    "landmarksCount": 1621,
     "landmarkBuildingsCount": 1597,
-    "landmarkCutouts": 1876,
-    "recentPhotoVerifiedBuildingCount": 84,
-    "recentPhotoVerifiedLandmarksCount": 91,
+    "landmarkCutouts": 1877,
+    "recentPhotoVerifiedBuildingCount": 87,
+    "recentPhotoVerifiedLandmarksCount": 94,
     "legacyPhotoAuditPendingCount": 112,
-    "proceduralLandmarksCount": 1417,
+    "proceduralLandmarksCount": 1415,
     "siteSurfacesCount": 1,
     "heightSources": {
-      "osm": 3578,
+      "osm": 3575,
       "dsm": 845,
-      "typology": 46800,
-      "reference": 114
+      "typology": 46799,
+      "reference": 118
     },
-    "cityBuildingLandmarkRatio": 0.001636246761594951,
-    "detailedBuildingLandmarkRatio": 0.002907077349022322,
+    "cityBuildingLandmarkRatio": 0.0016946841459376278,
+    "detailedBuildingLandmarkRatio": 0.003010901540058834,
     "maxBuildingHeightM": 320.0,
-    "contextBytes": 532256656
+    "contextBytes": 532277556
   }
 }

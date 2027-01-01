@@ -1,0 +1,122 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330109-ganghui-retail",
+  "slug": "ganghui-retail",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
+  "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
+  "adcode": "330109",
+  "name": "绿都港汇中心商业裙房",
+  "nameEn": "Grand Exchange Center retail podium",
+  "category": "commercial",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.263487937,
+    "lat": 30.223245425,
+    "baseAltM": 11.11,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      "605017675"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "绿都港汇中心商业裙房",
+    "officialNameEn": "Grand Exchange Center retail podium",
+    "architect": null,
+    "architecturalHeightM": 20.88,
+    "modelMaximumY": 20.894,
+    "floors": 4,
+    "structuralSystem": null,
+    "keyFeaturesVerified": [
+      "项目介绍记载一至四层为商业裙房。停车入口照片可见银灰分格、通长横窗和首层商铺入口。"
+    ],
+    "referenceSources": [
+      "https://www.ganghui-zhongxin.cn/",
+      "https://finance.sina.com.cn/roll/2018-07-28/doc-ihfxsxzf6084172.shtml",
+      "https://apiv4.cst123.cn/cst/news/shareDetail?id=1109144347359576064",
+      "https://www.openstreetmap.org/way/605017675"
+    ],
+    "modelAssumptions": [
+      "沿用商业轮廓，扣除相连两座塔楼的实际投影。层高及总高为估算值。近期全景里裙房下部被铁路挡住，入口按楼宇资料近似。仅作为配套，照片核验待补。"
+    ],
+    "recentPhotoVerified": false,
+    "photoReviewDate": "2027-01-01",
+    "photoReferences": [],
+    "supplementaryReferences": [
+      {
+        "descriptionUrl": "https://www.ganghui-zhongxin.cn/",
+        "dateEvidence": "未注明拍摄日。仅用于识别两道设备带、竖向玻璃肋及底商细部。",
+        "captureDate": "",
+        "author": "绿都港汇中心楼宇资料",
+        "imageId": "g2.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "在停车场入口人行道平视，画面可见裙房转角的多道玻璃窗和入口。",
+        "sha256": "5dd3682e8f240a6d8e20769dd0843fb2c1c79a476141d45d5aa1983ca006172b",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "入口旁一层后退，近处的上层有整面成排分隔细窗和银灰色实墙。"
+      }
+    ],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "605017675"
+      ],
+      "pivotWGS84": [
+        120.263487937,
+        30.223245425
+      ],
+      "baseAltM": 11.11,
+      "yawDeg": 0,
+      "method": "保留原 OSM 平面与城市轴向，按地区 DEM 定位。仅按已核对的源轮廓编号替换，不用半径挖去邻楼。"
+    },
+    "constructionStatus": "existing",
+    "nightLighting": {
+      "signature": "沿街灯光和店铺窗光为模拟。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_stone_granite_plaza"
+    ],
+    "heightEstimated": true
+  },
+  "modelArtifact": {
+    "file": "landmarks/ganghui-retail.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/ganghui-retail.glb",
+    "sha256": "f826c9528036d164649d512429404daff9110e0a86ade71a8af96834296303ca",
+    "bytes": 677732,
+    "vertices": 18672,
+    "triangles": 11020,
+    "primitives": 10,
+    "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
+      "mat_metal_anodized_silver"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_hangzhou_shixin.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2027-01-01T22:59:23Z"
+  }
+}

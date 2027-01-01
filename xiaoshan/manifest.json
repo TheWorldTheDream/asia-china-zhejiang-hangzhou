@@ -1,6 +1,6 @@
 {
   "schemaVersion": "theworld.region/v1",
-  "buildId": "shixin-b6da9c71ff0f",
+  "buildId": "shixin-03d8356c4e4e",
   "id": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
   "name": "杭州市萧山区（钱江世纪城 · 萧山国际机场 · 亚运村 · 湘湖 · 全域）",
@@ -85,23 +85,23 @@
   },
   "stats": {
     "buildingsCount": 3912,
-    "buildingsMidCount": 2596,
-    "landmarkCutouts": 1316,
-    "landmarksCount": 1269,
+    "buildingsMidCount": 2595,
+    "landmarkCutouts": 1317,
+    "landmarksCount": 1270,
     "landmarkBuildingsCount": 1253,
     "unmodeledOver100mCount": 0,
     "heightSources": {
-      "osm": 1473,
+      "osm": 1470,
       "dsm": 16,
-      "typology": 2324,
-      "reference": 99
+      "typology": 2323,
+      "reference": 103
     },
     "buildingArchetypes": {
       "residential_balcony_tower": 1270,
-      "modern_curtain_tower": 684,
+      "modern_curtain_tower": 683,
       "academic_campus": 265,
       "jiangnan_heritage": 126,
-      "landmark": 10,
+      "landmark": 14,
       "financial_gold_tower": 66,
       "tech_headquarters": 56,
       "industrial_depot": 113,
@@ -117,8 +117,8 @@
       "terrainMid": 5601508,
       "water": 2996752,
       "roads": 7381360,
-      "buildingsLow": 6509556,
-      "buildingsMid": 11728372,
+      "buildingsLow": 6527408,
+      "buildingsMid": 11720092,
       "airfield": 1406088
     },
     "triangles": {
@@ -126,17 +126,17 @@
       "terrainMid": 186136,
       "water": 64704,
       "roads": 146958,
-      "buildingsLow": 68640,
-      "buildingsMid": 154165,
+      "buildingsLow": 68808,
+      "buildingsMid": 154051,
       "airfield": 30941
     },
     "footprintDuplicatesResolved": 1,
-    "recentPhotoVerifiedLandmarksCount": 70,
-    "recentPhotoVerifiedBuildingCount": 67,
+    "recentPhotoVerifiedLandmarksCount": 73,
+    "recentPhotoVerifiedBuildingCount": 70,
     "legacyPhotoAuditPendingCount": 16,
-    "proceduralLandmarksCount": 1183,
-    "silhouetteSourceCount": 10,
-    "landmarkSilhouettes": 11
+    "proceduralLandmarksCount": 1181,
+    "silhouetteSourceCount": 14,
+    "landmarkSilhouettes": 15
   },
   "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
   "attribution": [

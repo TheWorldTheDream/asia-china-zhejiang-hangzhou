@@ -1822,12 +1822,15 @@
     },
     "581848042": {
       "osmId": "581848042",
-      "name": "闽商大厦",
+      "name": "亨德利闽商大厦",
       "archetype": "modern_curtain_tower",
       "facadeMaterial": "mat_glass_curtain_teal",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "stepped_parapet",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 100.0,
+      "heightSource": "https://www.sohu.com/a/166601577_675920",
+      "reviewedLandmark": "hz-xs-refined-069-581848042"
     },
     "581848048": {
       "osmId": "581848048",
@@ -3175,30 +3178,39 @@
     },
     "605017672": {
       "osmId": "605017672",
-      "name": "",
+      "name": "绿都港汇中心北塔",
       "archetype": "modern_curtain_tower",
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 175.8,
+      "heightSource": "https://finance.sina.com.cn/roll/2018-07-28/doc-ihfxsxzf6084172.shtml",
+      "reviewedLandmark": "hz-tall-xiaoshan-116-605017672"
     },
     "605017674": {
       "osmId": "605017674",
-      "name": "",
+      "name": "绿都港汇中心南塔",
       "archetype": "modern_curtain_tower",
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 175.8,
+      "heightSource": "https://finance.sina.com.cn/roll/2018-07-28/doc-ihfxsxzf6084172.shtml",
+      "reviewedLandmark": "hz-tall-xiaoshan-020-605017674"
     },
     "605017675": {
       "osmId": "605017675",
-      "name": "",
+      "name": "绿都港汇中心商业裙房",
       "archetype": "modern_curtain_tower",
       "facadeMaterial": "mat_glass_curtain_teal",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "stepped_parapet",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 20.88,
+      "heightSource": "https://www.ganghui-zhongxin.cn/",
+      "supportingPart": "ganghui-retail"
     },
     "605017677": {
       "osmId": "605017677",

@@ -2,86 +2,182 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-hz-xs-refined-069-581848042",
   "slug": "hz-xs-refined-069-581848042",
-  "tier": "LoD2-Enhanced",
-  "qualityStatus": "procedural",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "闽商大厦",
-  "nameEn": "Building 581848042",
-  "category": "procedural_building",
+  "name": "亨德利闽商大厦",
+  "nameEn": "Hengdeli Minshang Tower",
+  "category": "skyscraper",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.256429,
     "lat": 30.233637,
     "baseAltM": 11.33,
-    "yawDeg": 0.0,
-    "cutoutRadiusM": 4.0,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
       "581848042"
     ]
   },
   "architecturalAudit": {
-    "officialName": "闽商大厦",
-    "officialNameEn": "Building 581848042",
-    "architect": "未核实",
-    "architecturalHeightM": 60.0,
-    "sourceFootprints": [
-      {
-        "sourceId": "581848042",
-        "sourceUrl": "https://www.openstreetmap.org/way/581848042",
-        "heightM": 60.0,
-        "heightSource": "OSM height tag; individual architectural measurement pending.",
-        "baseAltM": 11.33,
-        "additionalSources": [],
-        "originalHeightTag": "60",
-        "sourceLevels": null
-      }
-    ],
-    "modelLocalTopM": 60.0,
-    "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+    "officialName": "亨德利闽商大厦",
+    "officialNameEn": "Hengdeli Minshang Tower",
+    "architect": null,
+    "architecturalHeightM": 100.0,
+    "modelMaximumY": 100.0,
+    "floors": 25,
+    "structuralSystem": "办公塔楼与两段沿院商业，玻璃幕墙和金属格架。主体受力体系待核。",
     "keyFeaturesVerified": [
-      "OSM way/581848042 mapped exterior outline and any courtyard holes retained; height 60.00m.",
-      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 18/18). Individual facade, roof type, entrances, structure and lighting are unverified."
+      "结顶记录和楼宇资料均载明地上 25 层、建筑高 100 米。原轮廓标注的 60 米偏低。",
+      "院内近照可见细窗框、深肋和中部开窗。入口玻璃门两边为暖色石材，天篷有外挑横梁及拉杆。",
+      "从稻田望去，塔顶仅有周边格架高过中部，短边接深色竖带。东面近旁另有较浅的双楼。"
     ],
-    "photoReferences": [],
-    "recentPhotoVerified": false,
     "referenceSources": [
+      "https://www.sohu.com/a/166601577_675920",
+      "https://www.minshangdasha.cn/index.html",
+      "https://apiv4.cst123.cn/cst/news/shareDetail?id=1109144347359576064",
+      "https://m.weibo.cn/2/detail/5362527375726571",
       "https://www.openstreetmap.org/way/581848042"
     ],
-    "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
+    "modelAssumptions": [
+      "原 OSM 四边形同时包住主楼、商铺和入口前的院子。保留原定位和北侧轴向，沿该轴估算主楼约 45 × 32 米。",
+      "以李忠拍摄的 1599 × 1066 原图 202505191543213605.jpg 为主，从左上角计像素。使用原片相机位置和 70 毫米等效焦距，以瑰郦双塔、博亚和博地 C 及前排屋顶校正朝向。横向投影约有十余像素误差。高架铁路以下的细节和背面按同一小区的其他实景近似。",
+      "第二机位按瑰郦双塔、博亚、博地、望朝和山水时代校准，区分前方浅色楼与后方的深色塔楼。",
+      "低层商业、设备间和院口无测绘尺寸。标牌按可读尾字和项目名称自绘，未复制标志，朝向与字距有误差。"
+    ],
+    "recentPhotoVerified": true,
+    "photoReviewDate": "2027-01-01",
+    "photoReferences": [
+      {
+        "imageId": "75b89cdbly1iirno8i67bj21hc0u0jyi.jpg",
+        "descriptionUrl": "https://m.weibo.cn/2/detail/5362527375726571",
+        "author": "张力视觉 / 杭州网",
+        "captureDate": "2025-08-13/2026-11-07",
+        "dateEvidence": "照片署名标有 ©2026，原帖描述水稻收割现场。远处望朝中心旁的 SKP 在建塔身已有数十层，远高于杭州网 2025 年 8 月 13 日路口实拍时的十余层。以该次实拍为保守下限，发布日为上限，不据水印推定具体日期。",
+        "sourceType": "camera-photo",
+        "viewType": "elevated",
+        "viewHeightEvidence": "收割机上方斜望城区，可见稻田上表面和高架桥侧缘。未给机型和飞行高度。",
+        "sha256": "4287a730ec7bae94dd27525a4948ff173c7f811483b402b2eccbfef3803ab75d",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "captureInterval": [
+          "2025-08-13",
+          "2026-11-07"
+        ],
+        "captureBoundSources": [
+          "https://hznews.hangzhou.com.cn/jingji/content/2025-08/14/content_9059910.htm",
+          "https://m.weibo.cn/2/detail/5362527375726571"
+        ],
+        "observation": "1920 × 1080 原图最左侧、瑰郦双塔以左约第 12 至 96 像素。横向压顶下可见透空段，深色窗间带隔开竖肋与玻璃面，较短的侧面伸向左侧。"
+      },
+      {
+        "descriptionUrl": "https://apiv4.cst123.cn/cst/news/shareDetail?id=1109144347359576064",
+        "dateEvidence": "原图 EXIF DateTimeOriginal 为 2025:05:19 10:25:13，报道正文明确记录 5 月 19 日世纪田园小麦开镰。",
+        "captureDate": "2025-05-19",
+        "author": "李忠 / 杭州新闻",
+        "imageId": "202505191543213605.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "drone",
+        "viewHeightEvidence": "报道原图的 DJI XMP 显示相对起飞点 9.7 米，画面可见田间机械和高架铁路。未测得各楼处的离地高度。",
+        "sha256": "dfde1a26d0e29a02f9589294020f4a870e2cfd60152ed5fb2b8456ddae594169",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "右侧瑰郦北塔左缘，第 1275 至 1308 像素。两道浅灰建筑轮廓后面露出深色建筑的上部，白字末字“利”可辨。仅据此核对方位和高区，不将前面两幢的浅色墙面算作闽商大厦。"
+      }
+    ],
+    "supplementaryReferences": [
+      {
+        "descriptionUrl": "https://www.minshangdasha.cn/index.html",
+        "dateEvidence": "塔吊位于西面的瑰郦工地，画面应早于交付，无法核实拍摄日期，仅辅助核对。",
+        "captureDate": "",
+        "author": "闽商大厦楼宇资料",
+        "imageId": "1.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "镜头从院内仰看屋顶。可见塔楼与东西两侧低层店铺的相对位置。",
+        "sha256": "f04926b5277e3e56bbf5b6df97d7d65689c2a68b03d1ff7dae0e163046c71716",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "仰视塔顶，右侧通高黑色竖梃与左侧密窗分区。底部商铺从塔楼右侧向镜头延伸。"
+      },
+      {
+        "descriptionUrl": "https://www.minshangdasha.cn/index.html",
+        "dateEvidence": "塔吊位于西面的瑰郦工地，画面应早于交付，无法核实拍摄日期，仅辅助核对。",
+        "captureDate": "",
+        "author": "闽商大厦楼宇资料",
+        "imageId": "2.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "人行地坪与玻璃门廊基本平齐，镜头略向上。",
+        "sha256": "ee09ef3fe86d0f2152ad5c8660983daa601057623b01be9d6180c4a6f305d2ef",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "入口有双侧竖向饰面、玻璃横雨篷和悬挂件。上部玻璃面略向前挑出。"
+      }
+    ],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "581848042"
+      ],
+      "pivotWGS84": [
+        120.256429,
+        30.233637
+      ],
+      "baseAltM": 11.33,
+      "yawDeg": 0,
+      "method": "保留原 OSM 平面与城市轴向，按地区 DEM 定位。仅按已核对的源轮廓编号替换，不用半径挖去邻楼。"
+    },
+    "constructionStatus": "existing",
     "nightLighting": {
-      "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
+      "signature": "模拟门厅照明、楼名和局部办公室亮灯。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
       ]
-    }
+    },
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm"
+    ],
+    "photoReviewedSha256": "42be784e9fe5eee86b3be751ad8961f7638c37c9a33851688e39b4b261e0eb1f"
   },
   "modelArtifact": {
     "file": "landmarks/hz-xs-refined-069-581848042.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-xs-refined-069-581848042.glb",
-    "sha256": "734e76ae44db6a5191b6d3af1fa17bb3b7e530dca4855036fb818be9b50a33ee",
-    "bytes": 43132,
-    "vertices": 940,
-    "triangles": 468,
-    "primitives": 5,
+    "sha256": "42be784e9fe5eee86b3be751ad8961f7638c37c9a33851688e39b4b261e0eb1f",
+    "bytes": 2516780,
+    "vertices": 68861,
+    "triangles": 48700,
+    "primitives": 15,
     "materialSlots": [
-      "mat_concrete_architectural",
-      "mat_metal_anodized_silver",
       "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
       "mat_concrete_architectural",
-      "mat_concrete_architectural"
+      "mat_concrete_architectural",
+      "mat_stone_travertine_warm",
+      "mat_stone_granite_plaza",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+    "generator": "pipeline/build_hangzhou_shixin.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2027-01-01T02:09:19Z"
+    "verifiedAt": "2027-01-01T23:13:04Z"
   }
 }

@@ -55,9 +55,9 @@
     "footprints": 235,
     "candidates": 131,
     "supplementalModels": 3,
-    "currentModels": 53,
-    "pendingCandidateParts": 69,
-    "sourceHeightUnknown": 87
+    "currentModels": 56,
+    "pendingCandidateParts": 66,
+    "sourceHeightUnknown": 86
   },
   "footprints": [
     {
@@ -1210,11 +1210,11 @@
       "name": "闽商大厦",
       "sourceHeightM": 60.0,
       "sourceFloors": null,
-      "modelHeightM": 60.0,
+      "modelHeightM": 100.0,
       "landmarkId": "hz-xs-refined-069-581848042",
-      "modelName": "闽商大厦",
+      "modelName": "亨德利闽商大厦",
       "candidate": true,
-      "status": "model"
+      "status": "current"
     },
     {
       "sourceId": "way/1089987749",
@@ -1635,11 +1635,11 @@
       "name": null,
       "sourceHeightM": 160.0,
       "sourceFloors": null,
-      "modelHeightM": 160.0,
+      "modelHeightM": 175.8,
       "landmarkId": "hz-tall-xiaoshan-116-605017672",
-      "modelName": "萧山建筑 (605017672)",
+      "modelName": "绿都港汇中心北塔",
       "candidate": true,
-      "status": "model"
+      "status": "current"
     },
     {
       "sourceId": "way/605017675",
@@ -1652,11 +1652,11 @@
       "name": null,
       "sourceHeightM": null,
       "sourceFloors": null,
-      "modelHeightM": null,
-      "landmarkId": null,
-      "modelName": null,
+      "modelHeightM": 20.88,
+      "landmarkId": "ganghui-retail",
+      "modelName": "绿都港汇中心商业裙房",
       "candidate": false,
-      "status": "height"
+      "status": "support"
     },
     {
       "sourceId": "way/605017677",
@@ -1686,11 +1686,11 @@
       "name": null,
       "sourceHeightM": 180.0,
       "sourceFloors": null,
-      "modelHeightM": 180.0,
+      "modelHeightM": 175.8,
       "landmarkId": "hz-tall-xiaoshan-020-605017674",
-      "modelName": "萧山建筑 (605017674)",
+      "modelName": "绿都港汇中心南塔",
       "candidate": true,
-      "status": "model"
+      "status": "current"
     },
     {
       "sourceId": "way/605017678",

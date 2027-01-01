@@ -4295,79 +4295,64 @@
     },
     {
       "id": "hz-tall-xiaoshan-020-605017674",
-      "name": "萧山建筑 (605017674)",
-      "nameEn": "Building 605017674",
+      "name": "绿都港汇中心南塔",
+      "nameEn": "Grand Exchange Center South",
       "category": "skyscraper",
       "file": "landmarks/hz-tall-xiaoshan-020-605017674.glb",
       "lon": 120.263341,
       "lat": 30.222939,
       "baseAltM": 11.18,
-      "yawDeg": 0.0,
-      "scale": 1.0,
-      "cutoutRadiusM": 4.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
       "replacesOsmIds": [
         "605017674"
       ],
-      "heightM": 180.0,
-      "description": "萧山建筑 (605017674)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
-      "descriptionEn": "Refined >100m Xiaoshan landmark (OSM way/605017674, 180m) with 3D facade articulation & night LED crown.",
+      "heightM": 175.8,
+      "description": "振宁路站北侧的玻璃塔楼。细竖肋贯穿三段玻璃外墙，深色百叶带在四面转折，顶端留有透空构架。",
+      "descriptionEn": "A glass tower at Zhenning Road with two inset louvred belts and an open frame around the roof.",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+      "generator": "pipeline/build_hangzhou_shixin.py",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
-      "audit": {
-        "officialName": "萧山建筑 (605017674)",
-        "officialNameEn": "Building 605017674",
-        "architect": "未核实",
-        "architecturalHeightM": 180.0,
-        "sourceFootprints": [
-          {
-            "sourceId": "605017674",
-            "sourceUrl": "https://www.openstreetmap.org/way/605017674",
-            "heightM": 180.0,
-            "heightSource": "OSM height tag; individual architectural measurement pending.",
-            "baseAltM": 11.18,
-            "additionalSources": [],
-            "originalHeightTag": "180",
-            "sourceLevels": null
-          }
-        ],
-        "modelLocalTopM": 180.0,
-        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
-        "keyFeaturesVerified": [
-          "OSM way/605017674 mapped exterior outline and any courtyard holes retained; height 180.00m.",
-          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/47). Individual facade, roof type, entrances, structure and lighting are unverified."
-        ],
-        "photoReferences": [],
-        "recentPhotoVerified": false,
-        "referenceSources": [
-          "https://www.openstreetmap.org/way/605017674"
-        ],
-        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
-        "nightLighting": {
-          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
-          "supportedModes": [
-            "daily",
-            "asian_games",
-            "golden_gala",
-            "cyber_pulse"
-          ]
-        }
-      },
       "stats": {
-        "vertices": 1404,
-        "triangles": 700,
-        "primitives": 5,
-        "textures": 31,
-        "bytes": 60772
+        "sha256": "63c45953ff8b0950b0cf2419f6c6d2d3b28b9b1199b0893513f05be2fa155a62",
+        "bytes": 1981848,
+        "vertices": 55570,
+        "triangles": 30778,
+        "primitives": 14,
+        "materialSlots": [
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_concrete_architectural",
+          "mat_stone_granite_plaza",
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
       },
-      "extentRadiusM": 28.27,
-      "triangles": 700,
-      "bytes": 60772,
-      "qualityTier": "procedural-footprint",
-      "photoVerified": false,
-      "focusDistanceM": 342.0,
+      "extentRadiusM": 30.0,
+      "triangles": 30778,
+      "bytes": 1981848,
+      "qualityTier": "photo-reviewed",
+      "photoVerified": true,
+      "focusDistanceM": 276,
       "sourceFootprintCount": 1,
-      "heightSource": "See individual sourceFootprints records in architecturalAudit."
+      "heightSource": "https://finance.sina.com.cn/roll/2018-07-28/doc-ihfxsxzf6084172.shtml",
+      "floors": 33,
+      "focusPitchDeg": 16,
+      "focusYawDeg": 224,
+      "countsTowardBuildingCoverage": true,
+      "constructionStatus": "existing",
+      "tallBuildingRank": 144,
+      "independentBuildingId": "hz-xs-605017674"
     },
     {
       "id": "hz-tall-xiaoshan-021-626860226",
@@ -11529,79 +11514,64 @@
     },
     {
       "id": "hz-tall-xiaoshan-116-605017672",
-      "name": "萧山建筑 (605017672)",
-      "nameEn": "Building 605017672",
+      "name": "绿都港汇中心北塔",
+      "nameEn": "Grand Exchange Center North",
       "category": "skyscraper",
       "file": "landmarks/hz-tall-xiaoshan-116-605017672.glb",
       "lon": 120.263628,
       "lat": 30.223565,
       "baseAltM": 11.1,
-      "yawDeg": 0.0,
-      "scale": 1.0,
-      "cutoutRadiusM": 4.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
       "replacesOsmIds": [
         "605017672"
       ],
-      "heightM": 160.0,
-      "description": "萧山建筑 (605017672)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
-      "descriptionEn": "Refined >100m Xiaoshan landmark (OSM way/605017672, 160m) with 3D facade articulation & night LED crown.",
+      "heightM": 175.8,
+      "description": "振宁路站北侧的玻璃塔楼。细竖肋贯穿三段玻璃外墙，深色百叶带在四面转折，顶端留有透空构架。",
+      "descriptionEn": "A glass tower at Zhenning Road with two inset louvred belts and an open frame around the roof.",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+      "generator": "pipeline/build_hangzhou_shixin.py",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
-      "audit": {
-        "officialName": "萧山建筑 (605017672)",
-        "officialNameEn": "Building 605017672",
-        "architect": "未核实",
-        "architecturalHeightM": 160.0,
-        "sourceFootprints": [
-          {
-            "sourceId": "605017672",
-            "sourceUrl": "https://www.openstreetmap.org/way/605017672",
-            "heightM": 160.0,
-            "heightSource": "OSM height tag; individual architectural measurement pending.",
-            "baseAltM": 11.1,
-            "additionalSources": [],
-            "originalHeightTag": "160",
-            "sourceLevels": null
-          }
-        ],
-        "modelLocalTopM": 160.0,
-        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
-        "keyFeaturesVerified": [
-          "OSM way/605017672 mapped exterior outline and any courtyard holes retained; height 160.00m.",
-          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/42). Individual facade, roof type, entrances, structure and lighting are unverified."
-        ],
-        "photoReferences": [],
-        "recentPhotoVerified": false,
-        "referenceSources": [
-          "https://www.openstreetmap.org/way/605017672"
-        ],
-        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
-        "nightLighting": {
-          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
-          "supportedModes": [
-            "daily",
-            "asian_games",
-            "golden_gala",
-            "cyber_pulse"
-          ]
-        }
-      },
       "stats": {
-        "vertices": 1404,
-        "triangles": 700,
-        "primitives": 5,
-        "textures": 31,
-        "bytes": 60772
+        "sha256": "6d89f02bc5c5563cc5e942413dc7a1a0a3f962dbb137848026103109690a78b9",
+        "bytes": 2135188,
+        "vertices": 59918,
+        "triangles": 33142,
+        "primitives": 14,
+        "materialSlots": [
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_concrete_architectural",
+          "mat_stone_granite_plaza",
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
       },
-      "extentRadiusM": 28.07,
-      "triangles": 700,
-      "bytes": 60772,
-      "qualityTier": "procedural-footprint",
-      "photoVerified": false,
-      "focusDistanceM": 304.0,
+      "extentRadiusM": 31.0,
+      "triangles": 33142,
+      "bytes": 2135188,
+      "qualityTier": "photo-reviewed",
+      "photoVerified": true,
+      "focusDistanceM": 276,
       "sourceFootprintCount": 1,
-      "heightSource": "See individual sourceFootprints records in architecturalAudit."
+      "heightSource": "https://finance.sina.com.cn/roll/2018-07-28/doc-ihfxsxzf6084172.shtml",
+      "floors": 33,
+      "focusPitchDeg": 16,
+      "focusYawDeg": 137,
+      "countsTowardBuildingCoverage": true,
+      "constructionStatus": "existing",
+      "tallBuildingRank": 143,
+      "independentBuildingId": "hz-xs-605017672"
     },
     {
       "id": "hz-tall-xiaoshan-117-626860232",
@@ -53223,79 +53193,65 @@
     },
     {
       "id": "hz-xs-refined-069-581848042",
-      "name": "闽商大厦",
-      "nameEn": "Building 581848042",
-      "category": "procedural_building",
+      "name": "亨德利闽商大厦",
+      "nameEn": "Hengdeli Minshang Tower",
+      "category": "skyscraper",
       "file": "landmarks/hz-xs-refined-069-581848042.glb",
       "lon": 120.256429,
       "lat": 30.233637,
       "baseAltM": 11.33,
-      "yawDeg": 0.0,
-      "scale": 1.0,
-      "cutoutRadiusM": 4.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
       "replacesOsmIds": [
         "581848042"
       ],
-      "heightM": 60.0,
-      "description": "闽商大厦按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
-      "descriptionEn": "Xiaoshan 30%+ district refinement LoD3 building (OSM way/581848042, 4,837 m²).",
+      "heightM": 100.0,
+      "description": "临利丰路的深色玻璃塔楼。院内一侧有两种宽度的竖梃，中间穿插一列可开启窗。",
+      "descriptionEn": "Recessed glass lobby, hanging canopy and flanking shop wings below an asymmetric finned office tower.",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+      "generator": "pipeline/build_hangzhou_shixin.py",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
-      "audit": {
-        "officialName": "闽商大厦",
-        "officialNameEn": "Building 581848042",
-        "architect": "未核实",
-        "architecturalHeightM": 60.0,
-        "sourceFootprints": [
-          {
-            "sourceId": "581848042",
-            "sourceUrl": "https://www.openstreetmap.org/way/581848042",
-            "heightM": 60.0,
-            "heightSource": "OSM height tag; individual architectural measurement pending.",
-            "baseAltM": 11.33,
-            "additionalSources": [],
-            "originalHeightTag": "60",
-            "sourceLevels": null
-          }
-        ],
-        "modelLocalTopM": 60.0,
-        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
-        "keyFeaturesVerified": [
-          "OSM way/581848042 mapped exterior outline and any courtyard holes retained; height 60.00m.",
-          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 18/18). Individual facade, roof type, entrances, structure and lighting are unverified."
-        ],
-        "photoReferences": [],
-        "recentPhotoVerified": false,
-        "referenceSources": [
-          "https://www.openstreetmap.org/way/581848042"
-        ],
-        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
-        "nightLighting": {
-          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
-          "supportedModes": [
-            "daily",
-            "asian_games",
-            "golden_gala",
-            "cyber_pulse"
-          ]
-        }
-      },
       "stats": {
-        "vertices": 940,
-        "triangles": 468,
-        "primitives": 5,
-        "textures": 31,
-        "bytes": 43132
+        "sha256": "42be784e9fe5eee86b3be751ad8961f7638c37c9a33851688e39b4b261e0eb1f",
+        "bytes": 2516780,
+        "vertices": 68861,
+        "triangles": 48700,
+        "primitives": 15,
+        "materialSlots": [
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_concrete_architectural",
+          "mat_concrete_architectural",
+          "mat_stone_travertine_warm",
+          "mat_stone_granite_plaza",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_champagne_bronze"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
       },
-      "extentRadiusM": 53.73,
-      "triangles": 468,
-      "bytes": 43132,
-      "qualityTier": "procedural-footprint",
-      "photoVerified": false,
-      "focusDistanceM": 140,
+      "extentRadiusM": 64.0,
+      "triangles": 48700,
+      "bytes": 2516780,
+      "qualityTier": "photo-reviewed",
+      "photoVerified": true,
+      "focusDistanceM": 108,
       "sourceFootprintCount": 1,
-      "heightSource": "See individual sourceFootprints records in architecturalAudit."
+      "heightSource": "https://www.sohu.com/a/166601577_675920",
+      "floors": 25,
+      "focusPitchDeg": 8,
+      "focusYawDeg": -32,
+      "countsTowardBuildingCoverage": true,
+      "constructionStatus": "existing",
+      "tallBuildingRank": 145,
+      "independentBuildingId": "hz-xs-581848042"
     },
     {
       "id": "hz-xs-refined-070-581814538",
@@ -96592,6 +96548,62 @@
       "independentBuildingId": "hz-xs-581848017",
       "heightEstimated": true,
       "metroBaseAltM": 10.51
+    },
+    {
+      "id": "ganghui-retail",
+      "name": "绿都港汇中心商业裙房",
+      "nameEn": "Grand Exchange Center retail podium",
+      "category": "commercial",
+      "file": "landmarks/ganghui-retail.glb",
+      "lon": 120.263487937,
+      "lat": 30.223245425,
+      "baseAltM": 11.11,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        "605017675"
+      ],
+      "heightM": 20.88,
+      "floors": 4,
+      "description": "四层商业裙房按原有边界扣去两座塔楼。首层内退，上部横向连续窗带在路口转折。",
+      "descriptionEn": "A four-storey retail wing wrapping the tower footprints with strip windows and a recessed arcade.",
+      "author": "TheWorld Contributors",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "generator": "pipeline/build_hangzhou_shixin.py",
+      "stats": {
+        "sha256": "f826c9528036d164649d512429404daff9110e0a86ade71a8af96834296303ca",
+        "bytes": 677732,
+        "vertices": 18672,
+        "triangles": 11020,
+        "primitives": 10,
+        "materialSlots": [
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_concrete_architectural",
+          "mat_stone_granite_plaza",
+          "mat_metal_anodized_silver"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      },
+      "extentRadiusM": 66.0,
+      "triangles": 11020,
+      "bytes": 677732,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 137,
+      "focusPitchDeg": 12,
+      "focusYawDeg": 106,
+      "sourceFootprintCount": 1,
+      "heightSource": "https://www.ganghui-zhongxin.cn/",
+      "countsTowardBuildingCoverage": false,
+      "constructionStatus": "existing",
+      "heightEstimated": true
     }
   ]
 }

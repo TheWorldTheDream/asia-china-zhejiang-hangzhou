@@ -1,7 +1,7 @@
 {
   "schemaVersion": "theworld.metro-engine-export/v1",
   "regionId": "asia/china/zhejiang/hangzhou",
-  "buildId": "metro-219cc43e2792",
+  "buildId": "metro-785fd9f48e21",
   "name": "杭州市 · 连续城区",
   "nameEn": "Hangzhou Continuous Urban Scene",
   "wgs84Origin": {
@@ -7085,8 +7085,8 @@
       "id": "hz-tall-xiaoshan-020-605017674",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-020-605017674.glb",
-      "name": "萧山建筑 (605017674)",
-      "nameEn": "Building 605017674",
+      "name": "绿都港汇中心南塔",
+      "nameEn": "Grand Exchange Center South",
       "wgs84": {
         "lon": 120.263341,
         "lat": 30.222939,
@@ -7098,10 +7098,10 @@
           11.18,
           -1988.644
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -7118,12 +7118,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -7135,13 +7135,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -13229,8 +13229,8 @@
       "id": "hz-tall-xiaoshan-116-605017672",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-116-605017672.glb",
-      "name": "萧山建筑 (605017672)",
-      "nameEn": "Building 605017672",
+      "name": "绿都港汇中心北塔",
+      "nameEn": "Grand Exchange Center North",
       "wgs84": {
         "lon": 120.263628,
         "lat": 30.223565,
@@ -13242,10 +13242,10 @@
           11.1,
           -2058.039
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -13262,12 +13262,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -13279,13 +13279,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -48557,8 +48557,8 @@
       "id": "hz-xs-refined-069-581848042",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-xs-refined-069-581848042.glb",
-      "name": "闽商大厦",
-      "nameEn": "Building 581848042",
+      "name": "亨德利闽商大厦",
+      "nameEn": "Hengdeli Minshang Tower",
       "wgs84": {
         "lon": 120.256429,
         "lat": 30.233637,
@@ -48570,10 +48570,10 @@
           11.33,
           -3174.58
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -48590,12 +48590,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -48607,13 +48607,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -85532,6 +85532,70 @@
           283739.24,
           738776.57,
           1022.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000013345489,
+          0.999117395519,
+          1
+        ]
+      }
+    },
+    {
+      "id": "ganghui-retail",
+      "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
+      "file": "../xiaoshan/landmarks/ganghui-retail.glb",
+      "name": "绿都港汇中心商业裙房",
+      "nameEn": "Grand Exchange Center retail podium",
+      "wgs84": {
+        "lon": 120.263487937,
+        "lat": 30.223245425,
+        "baseAltM": 11.11
+      },
+      "threejs": {
+        "positionM": [
+          7557.401,
+          11.11,
+          -2022.613
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -7557.401,
+          11.11,
+          -2022.613
+        ],
+        "worldEnuPositionM": [
+          7557.401,
+          11.11,
+          2022.613
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          202261.27,
+          755740.12,
+          1111.0
         ],
         "rotationPYRDeg": [
           0,

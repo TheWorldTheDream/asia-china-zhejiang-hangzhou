@@ -605,7 +605,49 @@
       "constructionStatus": "existing",
       "notes": "按 36 层估高约 104.68 米。层数暂按同类复式住宅与可见屋顶的相对高度推算。首层约 3.82 米，复式每两层按约 5.6 米估计。另计屋顶约 2.86 米。无实测总高，接近百米，误差可能跨过百米线。",
       "heightEstimated": true
+    },
+    {
+      "rank": 143,
+      "district": "xiaoshan",
+      "name": "绿都港汇中心北塔",
+      "heightM": 175.8,
+      "heightUrl": "https://finance.sina.com.cn/roll/2018-07-28/doc-ihfxsxzf6084172.shtml",
+      "sourceIds": [
+        "way/605017672"
+      ],
+      "landmarkId": "hz-tall-xiaoshan-116-605017672",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "公开报道引述的设计高度为 149.8 米，顶部构架及平台另计 26 米。两座都按 175.8 米完成外轮廓。层数字段为资料所列地上 33 层，顶部另见立面分格，无法从外部确认内部用途或实际使用层数。"
+    },
+    {
+      "rank": 144,
+      "district": "xiaoshan",
+      "name": "绿都港汇中心南塔",
+      "heightM": 175.8,
+      "heightUrl": "https://finance.sina.com.cn/roll/2018-07-28/doc-ihfxsxzf6084172.shtml",
+      "sourceIds": [
+        "way/605017674"
+      ],
+      "landmarkId": "hz-tall-xiaoshan-020-605017674",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "公开报道引述的设计高度为 149.8 米，顶部构架及平台另计 26 米。两座都按 175.8 米完成外轮廓。层数字段为资料所列地上 33 层，顶部另见立面分格，无法从外部确认内部用途或实际使用层数。"
+    },
+    {
+      "rank": 145,
+      "district": "xiaoshan",
+      "name": "亨德利闽商大厦",
+      "heightM": 100.0,
+      "heightUrl": "https://www.sohu.com/a/166601577_675920",
+      "sourceIds": [
+        "way/581848042"
+      ],
+      "landmarkId": "hz-xs-refined-069-581848042",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "原 OSM 四边形同时包住主楼、商铺和入口前的院子。保留原定位和北侧轴向，沿该轴估算主楼约 45 × 32 米。"
     }
   ],
-  "count": 42
+  "count": 45
 }

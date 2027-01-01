@@ -2836,8 +2836,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-020-605017674",
-      "name": "萧山建筑 (605017674)",
-      "nameEn": "Building 605017674",
+      "name": "绿都港汇中心南塔",
+      "nameEn": "Grand Exchange Center South",
       "file": "landmarks/hz-tall-xiaoshan-020-605017674.glb",
       "wgs84": {
         "lon": 120.263341,
@@ -9076,8 +9076,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-116-605017672",
-      "name": "萧山建筑 (605017672)",
-      "nameEn": "Building 605017672",
+      "name": "绿都港汇中心北塔",
+      "nameEn": "Grand Exchange Center North",
       "file": "landmarks/hz-tall-xiaoshan-116-605017672.glb",
       "wgs84": {
         "lon": 120.263628,
@@ -44956,8 +44956,8 @@
     },
     {
       "id": "hz-xs-refined-069-581848042",
-      "name": "闽商大厦",
-      "nameEn": "Building 581848042",
+      "name": "亨德利闽商大厦",
+      "nameEn": "Hengdeli Minshang Tower",
       "file": "landmarks/hz-xs-refined-069-581848042.glb",
       "wgs84": {
         "lon": 120.256429,
@@ -82511,6 +82511,71 @@
           1253711.5,
           -995275.48,
           1022.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "ganghui-retail",
+      "name": "绿都港汇中心商业裙房",
+      "nameEn": "Grand Exchange Center retail podium",
+      "file": "landmarks/ganghui-retail.glb",
+      "wgs84": {
+        "lon": 120.263487937,
+        "lat": 30.223245425,
+        "baseAltM": 11.11
+      },
+      "threejs": {
+        "positionM": [
+          -9782.969,
+          11.11,
+          -11722.346
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          9782.969,
+          11.11,
+          -11722.346
+        ],
+        "worldEnuPositionM": [
+          -9782.969,
+          11.11,
+          11722.346
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1172234.62,
+          -978296.94,
+          1111.0
         ],
         "rotationPYRDeg": [
           0.0,
