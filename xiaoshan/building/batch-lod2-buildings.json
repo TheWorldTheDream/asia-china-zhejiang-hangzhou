@@ -17,10 +17,10 @@
     "lod2WithLandmarkCutouts": 2614,
     "landmarkCutoutsExcluded": 1298,
     "heightInferenceBreakdown": {
-      "osm": 1513,
+      "osm": 1505,
       "dsm": 16,
-      "typology": 2340,
-      "reference": 43
+      "typology": 2338,
+      "reference": 53
     },
     "maxInferredHeightM": 310.0
   },
@@ -80,7 +80,7 @@
   "artifacts": {
     "lod1": {
       "file": "buildings/low.glb",
-      "sha256": "504928767f1d21b6476cd7f76f652746df80763db760552fdc4aa30b4136c6f0",
+      "sha256": "d3554c9bfef5712d57b5e4cf94dbad897df23546ea558a2c1727331e05f70b6a",
       "bytes": 6337208,
       "vertices": 125762,
       "triangles": 66856,
@@ -122,5 +122,5 @@
       "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
     }
   },
-  "verifiedAt": "2027-01-01T17:33:25Z"
+  "verifiedAt": "2027-01-01T18:16:56Z"
 }

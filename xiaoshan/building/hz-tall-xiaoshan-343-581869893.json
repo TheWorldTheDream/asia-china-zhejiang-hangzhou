@@ -2,86 +2,127 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-hz-tall-xiaoshan-343-581869893",
   "slug": "hz-tall-xiaoshan-343-581869893",
-  "tier": "LoD2-Enhanced",
-  "qualityStatus": "procedural",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "萧山建筑 (581869893)",
-  "nameEn": "Building 581869893",
-  "category": "skyscraper",
+  "name": "京港国际中楼",
+  "nameEn": "Jingang International Centre wing",
+  "category": "commercial",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.250988,
     "lat": 30.236955,
     "baseAltM": 12.68,
-    "yawDeg": 0.0,
-    "cutoutRadiusM": 4.0,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
       "581869893"
     ]
   },
   "architecturalAudit": {
-    "officialName": "萧山建筑 (581869893)",
-    "officialNameEn": "Building 581869893",
-    "architect": "未核实",
-    "architecturalHeightM": 120.0,
-    "sourceFootprints": [
-      {
-        "sourceId": "581869893",
-        "sourceUrl": "https://www.openstreetmap.org/way/581869893",
-        "heightM": 120.0,
-        "heightSource": "OSM height tag; individual architectural measurement pending.",
-        "baseAltM": 12.68,
-        "additionalSources": [],
-        "originalHeightTag": "120",
-        "sourceLevels": null
-      }
-    ],
-    "modelLocalTopM": 120.0,
-    "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+    "officialName": "京港国际中楼",
+    "officialNameEn": "Jingang International Centre wing",
+    "architect": null,
+    "architecturalHeightM": 100,
+    "modelMaximumY": 100.0,
+    "floors": 29,
+    "structuralSystem": "深窗、石材端墙及玻璃顶屏。受力体系未核实。",
     "keyFeaturesVerified": [
-      "OSM way/581869893 mapped exterior outline and any courtyard holes retained; height 120.00m.",
-      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/38). Individual facade, roof type, entrances, structure and lighting are unverified."
+      "地上 29 层，1 至 4 层为配套商业，5 至 29 层为大开间。三栋建筑两边宽、中间窄。",
+      "东南端窄面有竖排京港国际字牌和暖色石材。三栋临街的长面为浅色矩形内框，冠部留出深色竖窗。"
     ],
-    "photoReferences": [],
-    "recentPhotoVerified": false,
     "referenceSources": [
+      "https://www.jinggang-guoji.cn/",
+      "https://m.kan3721.com/show-1291.html",
+      "https://house.leju.com/hz/121410/xinxi/",
       "https://www.openstreetmap.org/way/581869893"
     ],
-    "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
+    "modelAssumptions": [
+      "公开资料为约 100 米，非竣工测量。三栋按 29 层和相近的屋脊估高，原 120 米标签与楼宇资料冲突。",
+      "端墙字牌和入口用楼宇近照补充，拍摄日未标。三栋间底商的连通范围未核，体量限于三块独立轮廓。"
+    ],
+    "recentPhotoVerified": true,
+    "photoReviewDate": "2027-01-01",
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Xiaoshan_Farm_CBD.jpg",
+        "dateEvidence": "Wikimedia Commons imageinfo.extmetadata.DateTimeOriginal: 2025-08-13 18:49:24",
+        "captureDate": "2025-08-13",
+        "author": "Takashishin / Wikimedia Commons (CC BY-SA 4.0)",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "萧山农场田埂地面视角，可见近处稻田及楼群相互遮挡。相机 AGL 未知。",
+        "sha256": "148bfe4473f98a8b82f3fbf603769cd81849e31f69f9693e98a95fefeb248ad3",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "两栋宽楼中间为独立窄楼。能看到两侧暗缝、较窄的内框和透光的高窗分格。"
+      }
+    ],
+    "supplementaryReferences": [],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "581869893"
+      ],
+      "pivotWGS84": [
+        120.250988,
+        30.236955
+      ],
+      "baseAltM": 12.68,
+      "yawDeg": 0,
+      "method": "保留原 OSM 平面与城市轴向，按地区 DEM 定位。仅按已核对的源轮廓编号替换，不用半径挖去邻楼。"
+    },
+    "constructionStatus": "existing",
     "nightLighting": {
-      "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
+      "signature": "入口横灯、少量分散窗光。保留东南端字牌，顶部不加大面积泛光。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
       ]
-    }
+    },
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_stone_granite_plaza"
+    ],
+    "photoReviewedSha256": "22c77423daf444897c65a0047f594e2d0a36e211dfd132318d27ef2013616367"
   },
   "modelArtifact": {
     "file": "landmarks/hz-tall-xiaoshan-343-581869893.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-tall-xiaoshan-343-581869893.glb",
-    "sha256": "194149a698b9fea606ac230483eeabf693c155d9bdcdb4228c2f499b7e02945e",
-    "bytes": 60800,
-    "vertices": 1404,
-    "triangles": 700,
-    "primitives": 5,
+    "sha256": "22c77423daf444897c65a0047f594e2d0a36e211dfd132318d27ef2013616367",
+    "bytes": 2058424,
+    "vertices": 58254,
+    "triangles": 29172,
+    "primitives": 14,
     "materialSlots": [
-      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
       "mat_metal_anodized_silver",
       "mat_glass_clear_structural",
       "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
       "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+    "generator": "pipeline/build_hangzhou_shixin.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2027-01-01T02:09:19Z"
+    "verifiedAt": "2027-01-01T18:16:56Z"
   }
 }

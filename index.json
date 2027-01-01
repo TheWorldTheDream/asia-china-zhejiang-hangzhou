@@ -4,7 +4,7 @@
   "name": "杭州市",
   "nameEn": "Hangzhou, Zhejiang, China",
   "adcode": "330100",
-  "updatedAt": "2027-01-01T17:33:53.109Z",
+  "updatedAt": "2027-01-01T18:17:26.997Z",
   "districts": [
     {
       "id": "asia/china/zhejiang/hangzhou/binjiang",
@@ -221,13 +221,13 @@
         "buildingsMidCount": 2614,
         "landmarkCutouts": 1298,
         "landmarksCount": 1248,
-        "landmarkBuildingsCount": 1242,
+        "landmarkBuildingsCount": 1240,
         "unmodeledOver100mCount": 0,
         "heightSources": {
-          "osm": 1513,
+          "osm": 1505,
           "dsm": 16,
-          "typology": 2340,
-          "reference": 43
+          "typology": 2338,
+          "reference": 53
         },
         "buildingArchetypes": {
           "residential_balcony_tower": 1280,
@@ -263,10 +263,10 @@
           "airfield": 30941
         },
         "footprintDuplicatesResolved": 1,
-        "recentPhotoVerifiedLandmarksCount": 26,
-        "recentPhotoVerifiedBuildingCount": 23,
-        "legacyPhotoAuditPendingCount": 19,
-        "proceduralLandmarksCount": 1203
+        "recentPhotoVerifiedLandmarksCount": 33,
+        "recentPhotoVerifiedBuildingCount": 30,
+        "legacyPhotoAuditPendingCount": 18,
+        "proceduralLandmarksCount": 1197
       },
       "tags": [
         "threejs",

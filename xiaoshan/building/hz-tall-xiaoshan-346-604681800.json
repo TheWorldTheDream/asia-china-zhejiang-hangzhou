@@ -2,86 +2,129 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-hz-tall-xiaoshan-346-604681800",
   "slug": "hz-tall-xiaoshan-346-604681800",
-  "tier": "LoD2-Enhanced",
-  "qualityStatus": "procedural",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
   "name": "大象国际中心",
-  "nameEn": "Building 604681800",
+  "nameEn": "Daxiang International Center",
   "category": "skyscraper",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.248726,
     "lat": 30.236651,
     "baseAltM": 11.78,
-    "yawDeg": 0.0,
-    "cutoutRadiusM": 4.0,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
       "604681800"
     ]
   },
   "architecturalAudit": {
     "officialName": "大象国际中心",
-    "officialNameEn": "Building 604681800",
-    "architect": "未核实",
-    "architecturalHeightM": 120.0,
-    "sourceFootprints": [
-      {
-        "sourceId": "604681800",
-        "sourceUrl": "https://www.openstreetmap.org/way/604681800",
-        "heightM": 120.0,
-        "heightSource": "OSM height tag; individual architectural measurement pending.",
-        "baseAltM": 11.78,
-        "additionalSources": [],
-        "originalHeightTag": "120",
-        "sourceLevels": null
-      }
-    ],
-    "modelLocalTopM": 120.0,
-    "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+    "officialNameEn": "Daxiang International Center",
+    "architect": "GCA 中国荷亚瑟建筑咨询事务所（项目资料）",
+    "architecturalHeightM": 150,
+    "modelMaximumY": 150.02,
+    "floors": 37,
+    "structuralSystem": "框架结构、玻璃幕墙及跨通廊楼层。",
     "keyFeaturesVerified": [
-      "OSM way/604681800 mapped exterior outline and any courtyard holes retained; height 120.00m.",
-      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 32/32). Individual facade, roof type, entrances, structure and lighting are unverified."
+      "2014 年封顶报道给出地上 37 层、总高 150 米、24 米挑空大堂和三处空中花园。",
+      "从东侧看，深色窄窗带位于通高玻璃立面两边，顶屏下方开口中可以看到天空。",
+      "项目外立面及入口照片补充了下方两个开口、宽门框和拉杆玻璃雨棚的构造。"
     ],
-    "photoReferences": [],
-    "recentPhotoVerified": false,
     "referenceSources": [
+      "https://m.fang.com/news/hz/0_13153992.html",
+      "https://www.dxguoji.cn/",
+      "https://www.daxingguoji.cn/",
       "https://www.openstreetmap.org/way/604681800"
     ],
-    "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
+    "modelAssumptions": [
+      "按封顶资料定高。两家租赁网站分别写 34 和 38 层，采用封顶报道的 37 层。",
+      "空中花园的净高和位置根据分格估算，未测量内部平台、栏杆和顶屏。租赁图拍摄日不明，仅作辅助。"
+    ],
+    "recentPhotoVerified": true,
+    "photoReviewDate": "2027-01-01",
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Xiaoshan_Farm_CBD.jpg",
+        "dateEvidence": "Wikimedia Commons imageinfo.extmetadata.DateTimeOriginal: 2025-08-13 18:49:24",
+        "captureDate": "2025-08-13",
+        "author": "Takashishin / Wikimedia Commons (CC BY-SA 4.0)",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "萧山农场田埂地面视角，可见近处稻田及楼群相互遮挡。相机 AGL 未知。",
+        "sha256": "148bfe4473f98a8b82f3fbf603769cd81849e31f69f9693e98a95fefeb248ad3",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "从田埂看向京港三栋楼背后，长条形平顶、山东高速大象国际中心字样和紧贴其下的透空横槽清晰可辨。"
+      }
+    ],
+    "supplementaryReferences": [],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "604681800"
+      ],
+      "pivotWGS84": [
+        120.248726,
+        30.236651
+      ],
+      "baseAltM": 11.78,
+      "yawDeg": 0,
+      "method": "保留原 OSM 平面与城市轴向，按地区 DEM 定位。仅按已核对的源轮廓编号替换，不用半径挖去邻楼。"
+    },
+    "constructionStatus": "existing",
     "nightLighting": {
-      "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
+      "signature": "暮色中顶字未强亮。局部办公窗及花园退入处使用少量暖光。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
       ]
-    }
+    },
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_stone_granite_plaza"
+    ],
+    "photoReviewedSha256": "bf882883c3212acb7862979e1b2f5150f3a3c11713f95ed0cc2bfc6d3b788c01"
   },
   "modelArtifact": {
     "file": "landmarks/hz-tall-xiaoshan-346-604681800.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-tall-xiaoshan-346-604681800.glb",
-    "sha256": "cce5a3730742f000b7070301df34ae66ba1fb959b1057db9e63693afcc06a362",
-    "bytes": 55320,
-    "vertices": 1260,
-    "triangles": 628,
-    "primitives": 5,
+    "sha256": "bf882883c3212acb7862979e1b2f5150f3a3c11713f95ed0cc2bfc6d3b788c01",
+    "bytes": 3147356,
+    "vertices": 89224,
+    "triangles": 45172,
+    "primitives": 16,
     "materialSlots": [
-      "mat_concrete_architectural",
-      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
       "mat_glass_clear_structural",
       "mat_concrete_architectural",
-      "mat_concrete_architectural"
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_stone_granite_plaza",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+    "generator": "pipeline/build_hangzhou_shixin.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2027-01-01T02:09:19Z"
+    "verifiedAt": "2027-01-01T18:16:56Z"
   }
 }

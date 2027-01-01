@@ -821,8 +821,8 @@
     },
     {
       "id": "boya-times-center",
-      "name": "博亚时代中心（223m）",
-      "nameEn": "Boya Times Center (223m)",
+      "name": "博亚时代中心",
+      "nameEn": "Boya Times Center",
       "file": "landmarks/boya-times-center.glb",
       "wgs84": {
         "lon": 120.24941991861846,
@@ -7126,8 +7126,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-085-581869894",
-      "name": "大象国际中心",
-      "nameEn": "Building 581869894",
+      "name": "大象国际中心西南附楼（体量）",
+      "nameEn": "Daxiang SW annex (massing)",
       "file": "landmarks/hz-tall-xiaoshan-085-581869894.glb",
       "wgs84": {
         "lon": 120.248666,
@@ -12391,8 +12391,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-166-604681806",
-      "name": "新世界·翡郦中心",
-      "nameEn": "Building 604681806",
+      "name": "新世界翡郦中心裙房（体量）",
+      "nameEn": "Feili podium (massing)",
       "file": "landmarks/hz-tall-xiaoshan-166-604681806.glb",
       "wgs84": {
         "lon": 120.252192,
@@ -23766,8 +23766,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-341-581869891",
-      "name": "萧山建筑 (581869891)",
-      "nameEn": "Building 581869891",
+      "name": "京港国际东南楼",
+      "nameEn": "Jingang International SE wing",
       "file": "landmarks/hz-tall-xiaoshan-341-581869891.glb",
       "wgs84": {
         "lon": 120.251392,
@@ -23831,8 +23831,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-342-581869892",
-      "name": "萧山建筑 (581869892)",
-      "nameEn": "Building 581869892",
+      "name": "京港国际西北楼",
+      "nameEn": "Jingang International NW wing",
       "file": "landmarks/hz-tall-xiaoshan-342-581869892.glb",
       "wgs84": {
         "lon": 120.250587,
@@ -23896,8 +23896,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-343-581869893",
-      "name": "萧山建筑 (581869893)",
-      "nameEn": "Building 581869893",
+      "name": "京港国际中楼",
+      "nameEn": "Jingang International Centre wing",
       "file": "landmarks/hz-tall-xiaoshan-343-581869893.glb",
       "wgs84": {
         "lon": 120.250988,
@@ -24092,7 +24092,7 @@
     {
       "id": "hz-tall-xiaoshan-346-604681800",
       "name": "大象国际中心",
-      "nameEn": "Building 604681800",
+      "nameEn": "Daxiang International Center",
       "file": "landmarks/hz-tall-xiaoshan-346-604681800.glb",
       "wgs84": {
         "lon": 120.248726,
@@ -62117,7 +62117,7 @@
     {
       "id": "hz-xs-refined-331-605314795",
       "name": "萧山农商银行总部",
-      "nameEn": "Building 605314795",
+      "nameEn": "Xiaoshan Rural Commercial Bank",
       "file": "landmarks/hz-xs-refined-331-605314795.glb",
       "wgs84": {
         "lon": 120.251796,
@@ -62441,8 +62441,8 @@
     },
     {
       "id": "hz-xs-refined-336-604681804",
-      "name": "萧山农商银行总部",
-      "nameEn": "Building 604681804",
+      "name": "新世界翡郦中心主楼",
+      "nameEn": "New World Feili Center",
       "file": "landmarks/hz-xs-refined-336-604681804.glb",
       "wgs84": {
         "lon": 120.252451,

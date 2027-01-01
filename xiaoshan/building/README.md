@@ -1,6 +1,6 @@
 # `asia/china/zhejiang/hangzhou/xiaoshan/building/` — 本行政区已 3D 化建筑物溯源与质量考证台账
 
-本目录随行政区块 `asia/china/zhejiang/hangzhou/xiaoshan`（行政区划代码 `330109`）自包含分发。已登记资产 1248 个，其中近期照片核验 26 个、历史待核验 19 个、程序化增强模型 1203 个。记录建筑原型资料、PBR 材质绑定、夜景灯效与 GLB SHA-256 校验摘要。
+本目录随行政区块 `asia/china/zhejiang/hangzhou/xiaoshan`（行政区划代码 `330109`）自包含分发。已登记资产 1248 个，其中近期照片核验 33 个、历史待核验 18 个、程序化增强模型 1197 个。记录建筑原型资料、PBR 材质绑定、夜景灯效与 GLB SHA-256 校验摘要。
 
 ## 文件清单
 
@@ -17,7 +17,7 @@
 - [`new-century-grand-hotel.json`](./new-century-grand-hotel.json) — **杭州开元名都大酒店（218m）**（218.0m · 95,186 tris · `legacy-unverified` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hangzhou-paradise-wheel.json`](./hangzhou-paradise-wheel.json) — **杭州乐园幸福摩天轮（49米）**（49.12m · 8,676 tris · `legacy-unverified` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`wangchao-center.json`](./wangchao-center.json) — **望朝中心 · 极氪总部（280m）**（280.0m · 91,846 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`boya-times-center.json`](./boya-times-center.json) — **博亚时代中心（223m）**（223.0m · 54,704 tris · `legacy-unverified` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`boya-times-center.json`](./boya-times-center.json) — **博亚时代中心**（223m · 112,590 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`nuode-wealth-center.json`](./nuode-wealth-center.json) — **诺德财富中心双塔（约155/110m，估算）**（155.0m · 77,500 tris · `legacy-unverified` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`bodi-center.json`](./bodi-center.json) — **博地中心东南侧150.2m塔楼（A/B）**（150.2m · 42,036 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`aoti-cr-twin-towers.json`](./aoti-cr-twin-towers.json) — **润奥商务中心双塔（200/160m）**（200.0m · 98,356 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
@@ -114,7 +114,7 @@
 - [`hz-tall-xiaoshan-082-627953870.json`](./hz-tall-xiaoshan-082-627953870.json) — **萧山建筑 (627953870)**（180.0m · 724 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-083-920617153.json`](./hz-tall-xiaoshan-083-920617153.json) — **山水时代 B 座**（177.4m · 36,840 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-084-1444652631.json`](./hz-tall-xiaoshan-084-1444652631.json) — **萧山建筑 (1444652631)**（169.0m · 706 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`hz-tall-xiaoshan-085-581869894.json`](./hz-tall-xiaoshan-085-581869894.json) — **大象国际中心**（165.0m · 764 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`hz-tall-xiaoshan-085-581869894.json`](./hz-tall-xiaoshan-085-581869894.json) — **大象国际中心西南附楼（体量）**（21.4m · 176 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-086-581869903.json`](./hz-tall-xiaoshan-086-581869903.json) — **萧山建筑 (581869903)**（165.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-087-628255342.json`](./hz-tall-xiaoshan-087-628255342.json) — **萧山建筑 (628255342)**（165.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-088-628255343.json`](./hz-tall-xiaoshan-088-628255343.json) — **萧山建筑 (628255343)**（165.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
@@ -195,7 +195,7 @@
 - [`hz-tall-xiaoshan-163-627953879.json`](./hz-tall-xiaoshan-163-627953879.json) — **萧山建筑 (627953879)**（140.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-164-581869910.json`](./hz-tall-xiaoshan-164-581869910.json) — **萧山建筑 (581869910)**（132.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-165-513198013.json`](./hz-tall-xiaoshan-165-513198013.json) — **萧山建筑 (513198013)**（130.0m · 808 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`hz-tall-xiaoshan-166-604681806.json`](./hz-tall-xiaoshan-166-604681806.json) — **新世界·翡郦中心**（130.0m · 956 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`hz-tall-xiaoshan-166-604681806.json`](./hz-tall-xiaoshan-166-604681806.json) — **新世界翡郦中心裙房（体量）**（15.7m · 648 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-167-627953797.json`](./hz-tall-xiaoshan-167-627953797.json) — **萧山建筑 (627953797)**（125.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-168-627953800.json`](./hz-tall-xiaoshan-168-627953800.json) — **萧山建筑 (627953800)**（125.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-169-627953802.json`](./hz-tall-xiaoshan-169-627953802.json) — **萧山建筑 (627953802)**（125.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
@@ -370,12 +370,12 @@
 - [`hz-tall-xiaoshan-338-581869860.json`](./hz-tall-xiaoshan-338-581869860.json) — **国泰科技大厦**（120.0m · 748 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-339-581869875.json`](./hz-tall-xiaoshan-339-581869875.json) — **萧山建筑 (581869875)**（120.0m · 758 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-340-581869886.json`](./hz-tall-xiaoshan-340-581869886.json) — **萧山建筑 (581869886)**（120.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`hz-tall-xiaoshan-341-581869891.json`](./hz-tall-xiaoshan-341-581869891.json) — **萧山建筑 (581869891)**（120.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`hz-tall-xiaoshan-342-581869892.json`](./hz-tall-xiaoshan-342-581869892.json) — **萧山建筑 (581869892)**（120.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`hz-tall-xiaoshan-343-581869893.json`](./hz-tall-xiaoshan-343-581869893.json) — **萧山建筑 (581869893)**（120.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`hz-tall-xiaoshan-341-581869891.json`](./hz-tall-xiaoshan-341-581869891.json) — **京港国际东南楼**（100m · 39,168 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`hz-tall-xiaoshan-342-581869892.json`](./hz-tall-xiaoshan-342-581869892.json) — **京港国际西北楼**（100m · 38,604 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`hz-tall-xiaoshan-343-581869893.json`](./hz-tall-xiaoshan-343-581869893.json) — **京港国际中楼**（100m · 29,172 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-344-581869908.json`](./hz-tall-xiaoshan-344-581869908.json) — **萧山建筑 (581869908)**（120.0m · 628 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-345-581869909.json`](./hz-tall-xiaoshan-345-581869909.json) — **宁成大厦**（120.0m · 628 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`hz-tall-xiaoshan-346-604681800.json`](./hz-tall-xiaoshan-346-604681800.json) — **大象国际中心**（120.0m · 628 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`hz-tall-xiaoshan-346-604681800.json`](./hz-tall-xiaoshan-346-604681800.json) — **大象国际中心**（150m · 45,172 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-347-605026695.json`](./hz-tall-xiaoshan-347-605026695.json) — **世华大厦**（120.0m · 628 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-348-605026699.json`](./hz-tall-xiaoshan-348-605026699.json) — **宝盛道谷酒店**（120.0m · 748 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-349-605026701.json`](./hz-tall-xiaoshan-349-605026701.json) — **B**（120.0m · 776 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
@@ -960,12 +960,12 @@
 - [`hz-xs-refined-328-1121141222.json`](./hz-xs-refined-328-1121141222.json) — **中共宁牧村委员会**（38.1m · 380 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-xs-refined-329-1159124160.json`](./hz-xs-refined-329-1159124160.json) — **坞里村村委会**（53.3m · 486 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-xs-refined-330-1159794947.json`](./hz-xs-refined-330-1159794947.json) — **中共党湾镇镇中村委员会**（44.6m · 412 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`hz-xs-refined-331-605314795.json`](./hz-xs-refined-331-605314795.json) — **萧山农商银行总部**（38.5m · 572 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`hz-xs-refined-331-605314795.json`](./hz-xs-refined-331-605314795.json) — **萧山农商银行总部**（92m · 42,324 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-xs-refined-332-1001055789.json`](./hz-xs-refined-332-1001055789.json) — **浙江国际影视中心**（37.8m · 380 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-xs-refined-333-1110651432.json`](./hz-xs-refined-333-1110651432.json) — **万叠公寓**（52.7m · 436 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-xs-refined-334-1160624493.json`](./hz-xs-refined-334-1160624493.json) — **杭州凌跃粮油专业合作社**（39.1m · 388 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-xs-refined-335-1163677284.json`](./hz-xs-refined-335-1163677284.json) — **民围村委会**（33.3m · 372 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`hz-xs-refined-336-604681804.json`](./hz-xs-refined-336-604681804.json) — **萧山农商银行总部**（39.8m · 616 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`hz-xs-refined-336-604681804.json`](./hz-xs-refined-336-604681804.json) — **新世界翡郦中心主楼**（156m · 76,782 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-xs-refined-337-1162010812.json`](./hz-xs-refined-337-1162010812.json) — **众力村警务室**（44.6m · 412 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-xs-refined-338-940250002.json`](./hz-xs-refined-338-940250002.json) — **2号楼**（45.4m · 412 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-xs-refined-339-445291613.json`](./hz-xs-refined-339-445291613.json) — **兆宇电机**（22.3m · 332 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）

@@ -5,7 +5,7 @@
   "name": "杭州市 · 连续城区",
   "nameEn": "Hangzhou Continuous Urban Scene",
   "description": "统一加载余杭、萧山、西湖及相邻城区的真实 OSM 建筑、地形、路网和水系。此范围为声明矩形内的连续城区，不代表整个杭州市行政域。",
-  "buildId": "metro-9c8d8fdcd1f6",
+  "buildId": "metro-9c632f3763c7",
   "contextColourEncoding": "normalized-rgba8",
   "origin": {
     "lon": 120.185,
@@ -4034,10 +4034,10 @@
         "contextBuildingsCount": 629,
         "roadSegments": 8227,
         "heightSources": {
-          "osm": 1691,
+          "osm": 1683,
           "dsm": 14,
-          "typology": 4389,
-          "reference": 23
+          "typology": 4387,
+          "reference": 33
         },
         "maxBuildingHeightM": 310.0,
         "triangles": {
@@ -5260,21 +5260,21 @@
     "districtDuplicatesRemoved": 0,
     "districtBuildingsMidCount": 27037,
     "landmarksCount": 1599,
-    "landmarkBuildingsCount": 1586,
+    "landmarkBuildingsCount": 1584,
     "landmarkCutouts": 1858,
-    "recentPhotoVerifiedBuildingCount": 40,
-    "recentPhotoVerifiedLandmarksCount": 47,
-    "legacyPhotoAuditPendingCount": 115,
-    "proceduralLandmarksCount": 1437,
+    "recentPhotoVerifiedBuildingCount": 47,
+    "recentPhotoVerifiedLandmarksCount": 54,
+    "legacyPhotoAuditPendingCount": 114,
+    "proceduralLandmarksCount": 1431,
     "siteSurfacesCount": 1,
     "heightSources": {
-      "osm": 3618,
+      "osm": 3610,
       "dsm": 845,
-      "typology": 46816,
-      "reference": 58
+      "typology": 46814,
+      "reference": 68
     },
-    "cityBuildingLandmarkRatio": 0.0007791651245690243,
-    "detailedBuildingLandmarkRatio": 0.0013843225471534867,
+    "cityBuildingLandmarkRatio": 0.0009155190213686036,
+    "detailedBuildingLandmarkRatio": 0.001626578992905347,
     "maxBuildingHeightM": 320.0,
     "contextBytes": 532107956
   }

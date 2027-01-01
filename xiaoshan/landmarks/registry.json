@@ -936,9 +936,9 @@
     },
     {
       "id": "boya-times-center",
-      "name": "博亚时代中心（223m）",
-      "nameEn": "Boya Times Center (223m)",
-      "category": "tower",
+      "name": "博亚时代中心",
+      "nameEn": "Boya Times Center",
+      "category": "skyscraper",
       "file": "landmarks/boya-times-center.glb",
       "lon": 120.24941991861846,
       "lat": 30.23778945321284,
@@ -950,77 +950,51 @@
         "1011581689",
         "1020171732"
       ],
-      "heightM": 223.0,
-      "description": "50层蓝银玻璃办公塔，立面真实连续横窗、双侧浅白长框和顶部弧线收拢，低层配套楼。",
-      "descriptionEn": "Fifty-storey blue-silver office shaft with actual continuous glazing and pale inset crest frame, plus mapped lower annex.",
-      "author": "TheWorld Contributors (Codex)",
-      "generator": "pipeline/build_xiaoshan_reviewed_commercial.py",
+      "heightM": 223,
+      "description": "市心北路西侧的办公塔。肩部逐渐内收，两层银色边框沿幕墙转折，内框上方嵌有一道深槽。",
+      "descriptionEn": "A tapered office tower with nested silver frames and a deep slot above the inner arch.",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_hangzhou_shixin.py",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "stats": {
-        "vertices": 109420,
-        "triangles": 54704,
-        "primitives": 8,
-        "textures": 10,
-        "bytes": 4168352
+        "sha256": "35685061e2ba121dce8943dff9e5ff5d1bea16500619400a3160fa4aa82ca86e",
+        "bytes": 4144520,
+        "vertices": 107834,
+        "triangles": 112590,
+        "primitives": 14,
+        "materialSlots": [
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
       },
-      "audit": {
-        "officialName": "博亚时代中心（223m）",
-        "officialNameEn": "Boya Times Center (223m)",
-        "architect": "美国Gresham Smith（公开项目介绍）；CVU未独立确认设计方",
-        "architecturalHeightM": 223.0,
-        "floors": 50,
-        "structuralSystem": "办公超高层框架与蓝银玻璃幕墙，顶部浅色外框在上段收拢。",
-        "photoReviewDate": "2027-01-01",
-        "recentPhotoVerified": false,
-        "keyFeaturesVerified": [
-          "50层蓝银玻璃办公塔，立面真实连续横窗、双侧浅白长框和顶部弧线收拢，低层配套楼。",
-          "CVU确认223m/50层2023年竣工，原OSM高度222m仅相差1m。2026出租网页外景图片的服务器路径是2024-08-15，不足以确认2025后实拍。2025 H07公园报道确认该楼仍在，但画面中该高塔完整轮廓辨识不足。本模型修正明显的旧造型、颜色和朝向错误，当前实景审核未通过。"
-        ],
-        "modelAssumptions": [
-          "CVU确认223m/50层2023年竣工，原OSM高度222m仅相差1m。2026出租网页外景图片的服务器路径是2024-08-15，不足以确认2025后实拍。2025 H07公园报道确认该楼仍在，但画面中该高塔完整轮廓辨识不足。本模型修正明显的旧造型、颜色和朝向错误，当前实景审核未通过。",
-          "使用本地原始OSM完整地面建筑轮廓与地形高度，ENU +X东、+Y高、-Z北，模型朝向已直接写入真实WGS84经纬坐标；yaw=0。窗框尺寸、屋面设备细节为照片视觉近似。"
-        ],
-        "photoReferences": [
-          {
-            "descriptionUrl": "https://m.fang.com/zf/hz/3_511472386.html",
-            "url": "https://m.fang.com/zf/hz/3_511472386.html",
-            "imageUrl": "https://cdnsfb.soufunimg.com/open/0/2024_8/15/M10/54/2f96e3f0-882e-413d-84c0-c603b25a7d11.jpg",
-            "author": "房天下项目外景图",
-            "license": "仅视觉资料参考；摄影者权利保留，图片未随资产重新发布。",
-            "captureDate": null,
-            "dateEvidence": "待核验：网页未给出照片拍摄日期，不能以网页发布时间或图片上传路径替代实拍日期。",
-            "cameraHeightAGLM": null,
-            "viewHeightEvidence": "地面仰拍，相机拍摄高度未公布，未证实≤100m AGL。",
-            "observation": "蓝银玻璃连续大面，顶部银白弧线围合，非旧模型金色镂空门。图片路径2024-08-15，2026房源网页仍引用旧图。"
-          }
-        ],
-        "historicalPhotoReferences": [],
-        "referenceSources": [
-          "https://www.skyscrapercenter.com/building/boya-times-center/42533",
-          "https://zh.wikipedia.org/wiki/博亚时代中心",
-          "https://m.fang.com/zf/hz/3_511472386.html",
-          "https://tidenews.com.cn/news.html?id=3264067",
-          "https://www.openstreetmap.org/way/1011581689",
-          "https://www.openstreetmap.org/way/1020171732"
-        ],
-        "nightLighting": {
-          "signature": "对应真实外观的室内窗光与局部轮廓灯；其余夜景模式是模拟可调效果，非实际逐晚亮灯记录。",
-          "supportedModes": [
-            "daily",
-            "asian_games",
-            "golden_gala",
-            "cyber_pulse"
-          ],
-          "emissiveMaterials": [
-            "mat_glass_clear_structural",
-            "mat_led_accent_secondary"
-          ]
-        }
-      },
-      "extentRadiusM": 79,
-      "focusDistanceM": 501.75,
-      "focusPitchDeg": 10,
-      "qualityTier": "provisional"
+      "extentRadiusM": 79.0,
+      "focusDistanceM": 312,
+      "focusPitchDeg": 12,
+      "qualityTier": "photo-reviewed",
+      "floors": 50,
+      "triangles": 112590,
+      "bytes": 4144520,
+      "photoVerified": true,
+      "focusYawDeg": 145,
+      "sourceFootprintCount": 2,
+      "heightSource": "https://www.skyscrapercenter.com/building/boya-times-center/42533",
+      "countsTowardBuildingCoverage": true,
+      "constructionStatus": "existing",
+      "tallBuildingRank": 111,
+      "independentBuildingId": "hz-xs-1011581689"
     },
     {
       "id": "nuode-wealth-center",
@@ -9469,79 +9443,53 @@
     },
     {
       "id": "hz-tall-xiaoshan-085-581869894",
-      "name": "大象国际中心",
-      "nameEn": "Building 581869894",
-      "category": "skyscraper",
+      "name": "大象国际中心西南附楼（体量）",
+      "nameEn": "Daxiang SW annex (massing)",
+      "category": "commercial",
       "file": "landmarks/hz-tall-xiaoshan-085-581869894.glb",
       "lon": 120.248666,
       "lat": 30.236592,
       "baseAltM": 11.74,
-      "yawDeg": 0.0,
-      "scale": 1.0,
-      "cutoutRadiusM": 4.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
       "replacesOsmIds": [
         "581869894"
       ],
-      "heightM": 165.0,
-      "description": "大象国际中心按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
-      "descriptionEn": "Refined >100m Xiaoshan landmark (OSM way/581869894, 165m) with 3D facade articulation & night LED crown.",
+      "heightM": 21.4,
+      "description": "保留主楼外侧的低层轮廓。西南附楼立面和高度待近景核实。",
+      "descriptionEn": "Provisional western apron outside the surveyed office shaft.",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+      "generator": "pipeline/build_hangzhou_shixin.py",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
-      "audit": {
-        "officialName": "大象国际中心",
-        "officialNameEn": "Building 581869894",
-        "architect": "未核实",
-        "architecturalHeightM": 165.0,
-        "sourceFootprints": [
-          {
-            "sourceId": "581869894",
-            "sourceUrl": "https://www.openstreetmap.org/way/581869894",
-            "heightM": 165.0,
-            "heightSource": "OSM height tag; individual architectural measurement pending.",
-            "baseAltM": 11.74,
-            "additionalSources": [],
-            "originalHeightTag": "165",
-            "sourceLevels": null
-          }
-        ],
-        "modelLocalTopM": 165.0,
-        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
-        "keyFeaturesVerified": [
-          "OSM way/581869894 mapped exterior outline and any courtyard holes retained; height 165.00m.",
-          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 25/49). Individual facade, roof type, entrances, structure and lighting are unverified."
-        ],
-        "photoReferences": [],
-        "recentPhotoVerified": false,
-        "referenceSources": [
-          "https://www.openstreetmap.org/way/581869894"
-        ],
-        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
-        "nightLighting": {
-          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
-          "supportedModes": [
-            "daily",
-            "asian_games",
-            "golden_gala",
-            "cyber_pulse"
-          ]
-        }
-      },
       "stats": {
-        "vertices": 1536,
-        "triangles": 764,
+        "sha256": "a5fb103440b28f4db54866be4af2b4938f57f740a16d0a349a1b4afb34bec71c",
+        "bytes": 16384,
+        "vertices": 236,
+        "triangles": 176,
         "primitives": 5,
-        "textures": 27,
-        "bytes": 65784
+        "materialSlots": [
+          "mat_concrete_architectural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
       },
-      "extentRadiusM": 56.96,
-      "triangles": 764,
-      "bytes": 65784,
+      "extentRadiusM": 69.0,
+      "triangles": 176,
+      "bytes": 16384,
       "qualityTier": "procedural-footprint",
       "photoVerified": false,
-      "focusDistanceM": 313.5,
+      "focusDistanceM": 128,
       "sourceFootprintCount": 1,
-      "heightSource": "See individual sourceFootprints records in architecturalAudit."
+      "heightSource": "https://m.fang.com/news/hz/0_13153992.html",
+      "floors": null,
+      "focusPitchDeg": 25,
+      "focusYawDeg": 220,
+      "countsTowardBuildingCoverage": false,
+      "constructionStatus": "existing"
     },
     {
       "id": "hz-tall-xiaoshan-086-581869903",
@@ -15625,79 +15573,52 @@
     },
     {
       "id": "hz-tall-xiaoshan-166-604681806",
-      "name": "新世界·翡郦中心",
-      "nameEn": "Building 604681806",
-      "category": "skyscraper",
+      "name": "新世界翡郦中心裙房（体量）",
+      "nameEn": "Feili podium (massing)",
+      "category": "commercial",
       "file": "landmarks/hz-tall-xiaoshan-166-604681806.glb",
       "lon": 120.252192,
       "lat": 30.239104,
       "baseAltM": 12.44,
-      "yawDeg": 0.0,
-      "scale": 1.0,
-      "cutoutRadiusM": 4.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
       "replacesOsmIds": [
         "604681806"
       ],
-      "heightM": 130.0,
-      "description": "新世界·翡郦中心按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
-      "descriptionEn": "Refined >100m Xiaoshan landmark (OSM way/604681806, 130m) with 3D facade articulation & night LED crown.",
+      "heightM": 15.7,
+      "description": "沿用外轮廓，扣除两栋塔楼后保留的低层商业部分。尚缺完整近照。",
+      "descriptionEn": "Provisional lower wing with both tower footprints removed.",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+      "generator": "pipeline/build_hangzhou_shixin.py",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
-      "audit": {
-        "officialName": "新世界·翡郦中心",
-        "officialNameEn": "Building 604681806",
-        "architect": "未核实",
-        "architecturalHeightM": 130.0,
-        "sourceFootprints": [
-          {
-            "sourceId": "604681806",
-            "sourceUrl": "https://www.openstreetmap.org/way/604681806",
-            "heightM": 130.0,
-            "heightSource": "OSM height tag; individual architectural measurement pending.",
-            "baseAltM": 12.55,
-            "additionalSources": [],
-            "originalHeightTag": "130",
-            "sourceLevels": null
-          }
-        ],
-        "modelLocalTopM": 130.11,
-        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
-        "keyFeaturesVerified": [
-          "OSM way/604681806 mapped exterior outline and any courtyard holes retained; height 130.00m.",
-          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 7/38). Individual facade, roof type, entrances, structure and lighting are unverified."
-        ],
-        "photoReferences": [],
-        "recentPhotoVerified": false,
-        "referenceSources": [
-          "https://www.openstreetmap.org/way/604681806"
-        ],
-        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
-        "nightLighting": {
-          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
-          "supportedModes": [
-            "daily",
-            "asian_games",
-            "golden_gala",
-            "cyber_pulse"
-          ]
-        }
-      },
       "stats": {
-        "vertices": 1948,
-        "triangles": 956,
-        "primitives": 5,
-        "textures": 24,
-        "bytes": 81372
+        "sha256": "1573d6e7c3331c6fcd6efda9f1181f98a25312872dacc99d8231e164a715a3a0",
+        "bytes": 49364,
+        "vertices": 1212,
+        "triangles": 648,
+        "primitives": 4,
+        "materialSlots": [
+          "mat_concrete_architectural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
       },
-      "extentRadiusM": 83.33,
-      "triangles": 956,
-      "bytes": 81372,
+      "extentRadiusM": 88.0,
+      "triangles": 648,
+      "bytes": 49364,
       "qualityTier": "procedural-footprint",
       "photoVerified": false,
-      "focusDistanceM": 247.0,
+      "focusDistanceM": 206,
       "sourceFootprintCount": 1,
-      "heightSource": "See individual sourceFootprints records in architecturalAudit."
+      "heightSource": "https://m.kan3721.com/news-70417.html",
+      "floors": null,
+      "focusPitchDeg": 33,
+      "focusYawDeg": 72,
+      "countsTowardBuildingCoverage": false,
+      "constructionStatus": "existing"
     },
     {
       "id": "hz-tall-xiaoshan-167-627953797",
@@ -28925,231 +28846,187 @@
     },
     {
       "id": "hz-tall-xiaoshan-341-581869891",
-      "name": "萧山建筑 (581869891)",
-      "nameEn": "Building 581869891",
-      "category": "skyscraper",
+      "name": "京港国际东南楼",
+      "nameEn": "Jingang International SE wing",
+      "category": "commercial",
       "file": "landmarks/hz-tall-xiaoshan-341-581869891.glb",
       "lon": 120.251392,
       "lat": 30.236755,
       "baseAltM": 12.53,
-      "yawDeg": 0.0,
-      "scale": 1.0,
-      "cutoutRadiusM": 4.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
       "replacesOsmIds": [
         "581869891"
       ],
-      "heightM": 120.0,
-      "description": "萧山建筑 (581869891)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
-      "descriptionEn": "Refined >100m Xiaoshan landmark (OSM way/581869891, 120m) with 3D facade articulation & night LED crown.",
+      "heightM": 100,
+      "description": "京港国际东南楼，立面由退入式窗带、浅色外框和深色屋顶屏组成。低区为四层商业配套。",
+      "descriptionEn": "One of three independent towers with deeply framed window bays, glazed caps and stone end piers.",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+      "generator": "pipeline/build_hangzhou_shixin.py",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
-      "audit": {
-        "officialName": "萧山建筑 (581869891)",
-        "officialNameEn": "Building 581869891",
-        "architect": "未核实",
-        "architecturalHeightM": 120.0,
-        "sourceFootprints": [
-          {
-            "sourceId": "581869891",
-            "sourceUrl": "https://www.openstreetmap.org/way/581869891",
-            "heightM": 120.0,
-            "heightSource": "OSM height tag; individual architectural measurement pending.",
-            "baseAltM": 12.53,
-            "additionalSources": [],
-            "originalHeightTag": "120",
-            "sourceLevels": null
-          }
-        ],
-        "modelLocalTopM": 120.0,
-        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
-        "keyFeaturesVerified": [
-          "OSM way/581869891 mapped exterior outline and any courtyard holes retained; height 120.00m.",
-          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/38). Individual facade, roof type, entrances, structure and lighting are unverified."
-        ],
-        "photoReferences": [],
-        "recentPhotoVerified": false,
-        "referenceSources": [
-          "https://www.openstreetmap.org/way/581869891"
-        ],
-        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
-        "nightLighting": {
-          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
-          "supportedModes": [
-            "daily",
-            "asian_games",
-            "golden_gala",
-            "cyber_pulse"
-          ]
-        }
-      },
       "stats": {
-        "vertices": 1404,
-        "triangles": 700,
-        "primitives": 5,
-        "textures": 28,
-        "bytes": 60796
+        "sha256": "8e910590d51f018eff887a00f770e0ab8bcc269124103e8450601bed29a80691",
+        "bytes": 2744192,
+        "vertices": 77774,
+        "triangles": 39168,
+        "primitives": 15,
+        "materialSlots": [
+          "mat_stone_granite_plaza",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_champagne_bronze",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
       },
-      "extentRadiusM": 26.5,
-      "triangles": 700,
-      "bytes": 60796,
-      "qualityTier": "procedural-footprint",
-      "photoVerified": false,
-      "focusDistanceM": 228.0,
+      "extentRadiusM": 33.0,
+      "triangles": 39168,
+      "bytes": 2744192,
+      "qualityTier": "photo-reviewed",
+      "photoVerified": true,
+      "focusDistanceM": 162,
       "sourceFootprintCount": 1,
-      "heightSource": "See individual sourceFootprints records in architecturalAudit."
+      "heightSource": "https://www.jinggang-guoji.cn/",
+      "floors": 29,
+      "focusPitchDeg": 15,
+      "focusYawDeg": 135,
+      "countsTowardBuildingCoverage": true,
+      "constructionStatus": "existing",
+      "tallBuildingRank": 113,
+      "independentBuildingId": "hz-xs-581869891"
     },
     {
       "id": "hz-tall-xiaoshan-342-581869892",
-      "name": "萧山建筑 (581869892)",
-      "nameEn": "Building 581869892",
-      "category": "skyscraper",
+      "name": "京港国际西北楼",
+      "nameEn": "Jingang International NW wing",
+      "category": "commercial",
       "file": "landmarks/hz-tall-xiaoshan-342-581869892.glb",
       "lon": 120.250587,
       "lat": 30.237167,
       "baseAltM": 12.88,
-      "yawDeg": 0.0,
-      "scale": 1.0,
-      "cutoutRadiusM": 4.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
       "replacesOsmIds": [
         "581869892"
       ],
-      "heightM": 120.0,
-      "description": "萧山建筑 (581869892)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
-      "descriptionEn": "Refined >100m Xiaoshan landmark (OSM way/581869892, 120m) with 3D facade articulation & night LED crown.",
+      "heightM": 100,
+      "description": "京港国际西北楼，立面由退入式窗带、浅色外框和深色屋顶屏组成。低区为四层商业配套。",
+      "descriptionEn": "One of three independent towers with deeply framed window bays, glazed caps and stone end piers.",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+      "generator": "pipeline/build_hangzhou_shixin.py",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
-      "audit": {
-        "officialName": "萧山建筑 (581869892)",
-        "officialNameEn": "Building 581869892",
-        "architect": "未核实",
-        "architecturalHeightM": 120.0,
-        "sourceFootprints": [
-          {
-            "sourceId": "581869892",
-            "sourceUrl": "https://www.openstreetmap.org/way/581869892",
-            "heightM": 120.0,
-            "heightSource": "OSM height tag; individual architectural measurement pending.",
-            "baseAltM": 12.88,
-            "additionalSources": [],
-            "originalHeightTag": "120",
-            "sourceLevels": null
-          }
-        ],
-        "modelLocalTopM": 120.0,
-        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
-        "keyFeaturesVerified": [
-          "OSM way/581869892 mapped exterior outline and any courtyard holes retained; height 120.00m.",
-          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/38). Individual facade, roof type, entrances, structure and lighting are unverified."
-        ],
-        "photoReferences": [],
-        "recentPhotoVerified": false,
-        "referenceSources": [
-          "https://www.openstreetmap.org/way/581869892"
-        ],
-        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
-        "nightLighting": {
-          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
-          "supportedModes": [
-            "daily",
-            "asian_games",
-            "golden_gala",
-            "cyber_pulse"
-          ]
-        }
-      },
       "stats": {
-        "vertices": 1404,
-        "triangles": 700,
-        "primitives": 5,
-        "textures": 31,
-        "bytes": 60796
+        "sha256": "34658bb553313bfe74dec03e3e3a426bea64a8a400c4732c741d704d4468d906",
+        "bytes": 2718604,
+        "vertices": 77116,
+        "triangles": 38604,
+        "primitives": 14,
+        "materialSlots": [
+          "mat_stone_granite_plaza",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_champagne_bronze",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_concrete_architectural"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
       },
-      "extentRadiusM": 26.51,
-      "triangles": 700,
-      "bytes": 60796,
-      "qualityTier": "procedural-footprint",
-      "photoVerified": false,
-      "focusDistanceM": 228.0,
+      "extentRadiusM": 33.0,
+      "triangles": 38604,
+      "bytes": 2718604,
+      "qualityTier": "photo-reviewed",
+      "photoVerified": true,
+      "focusDistanceM": 162,
       "sourceFootprintCount": 1,
-      "heightSource": "See individual sourceFootprints records in architecturalAudit."
+      "heightSource": "https://www.jinggang-guoji.cn/",
+      "floors": 29,
+      "focusPitchDeg": 15,
+      "focusYawDeg": 135,
+      "countsTowardBuildingCoverage": true,
+      "constructionStatus": "existing",
+      "tallBuildingRank": 115,
+      "independentBuildingId": "hz-xs-581869892"
     },
     {
       "id": "hz-tall-xiaoshan-343-581869893",
-      "name": "萧山建筑 (581869893)",
-      "nameEn": "Building 581869893",
-      "category": "skyscraper",
+      "name": "京港国际中楼",
+      "nameEn": "Jingang International Centre wing",
+      "category": "commercial",
       "file": "landmarks/hz-tall-xiaoshan-343-581869893.glb",
       "lon": 120.250988,
       "lat": 30.236955,
       "baseAltM": 12.68,
-      "yawDeg": 0.0,
-      "scale": 1.0,
-      "cutoutRadiusM": 4.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
       "replacesOsmIds": [
         "581869893"
       ],
-      "heightM": 120.0,
-      "description": "萧山建筑 (581869893)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
-      "descriptionEn": "Refined >100m Xiaoshan landmark (OSM way/581869893, 120m) with 3D facade articulation & night LED crown.",
+      "heightM": 100,
+      "description": "京港国际中楼，立面由退入式窗带、浅色外框和深色屋顶屏组成。低区为四层商业配套。",
+      "descriptionEn": "One of three independent towers with deeply framed window bays, glazed caps and stone end piers.",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+      "generator": "pipeline/build_hangzhou_shixin.py",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
-      "audit": {
-        "officialName": "萧山建筑 (581869893)",
-        "officialNameEn": "Building 581869893",
-        "architect": "未核实",
-        "architecturalHeightM": 120.0,
-        "sourceFootprints": [
-          {
-            "sourceId": "581869893",
-            "sourceUrl": "https://www.openstreetmap.org/way/581869893",
-            "heightM": 120.0,
-            "heightSource": "OSM height tag; individual architectural measurement pending.",
-            "baseAltM": 12.68,
-            "additionalSources": [],
-            "originalHeightTag": "120",
-            "sourceLevels": null
-          }
-        ],
-        "modelLocalTopM": 120.0,
-        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
-        "keyFeaturesVerified": [
-          "OSM way/581869893 mapped exterior outline and any courtyard holes retained; height 120.00m.",
-          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/38). Individual facade, roof type, entrances, structure and lighting are unverified."
-        ],
-        "photoReferences": [],
-        "recentPhotoVerified": false,
-        "referenceSources": [
-          "https://www.openstreetmap.org/way/581869893"
-        ],
-        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
-        "nightLighting": {
-          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
-          "supportedModes": [
-            "daily",
-            "asian_games",
-            "golden_gala",
-            "cyber_pulse"
-          ]
-        }
-      },
       "stats": {
-        "vertices": 1404,
-        "triangles": 700,
-        "primitives": 5,
-        "textures": 28,
-        "bytes": 60800
+        "sha256": "22c77423daf444897c65a0047f594e2d0a36e211dfd132318d27ef2013616367",
+        "bytes": 2058424,
+        "vertices": 58254,
+        "triangles": 29172,
+        "primitives": 14,
+        "materialSlots": [
+          "mat_stone_granite_plaza",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_champagne_bronze",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_concrete_architectural"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
       },
-      "extentRadiusM": 17.26,
-      "triangles": 700,
-      "bytes": 60800,
-      "qualityTier": "procedural-footprint",
-      "photoVerified": false,
-      "focusDistanceM": 228.0,
+      "extentRadiusM": 21.0,
+      "triangles": 29172,
+      "bytes": 2058424,
+      "qualityTier": "photo-reviewed",
+      "photoVerified": true,
+      "focusDistanceM": 162,
       "sourceFootprintCount": 1,
-      "heightSource": "See individual sourceFootprints records in architecturalAudit."
+      "heightSource": "https://www.jinggang-guoji.cn/",
+      "floors": 29,
+      "focusPitchDeg": 15,
+      "focusYawDeg": 135,
+      "countsTowardBuildingCoverage": true,
+      "constructionStatus": "existing",
+      "tallBuildingRank": 114,
+      "independentBuildingId": "hz-xs-581869893"
     },
     {
       "id": "hz-tall-xiaoshan-344-581869908",
@@ -29306,78 +29183,65 @@
     {
       "id": "hz-tall-xiaoshan-346-604681800",
       "name": "大象国际中心",
-      "nameEn": "Building 604681800",
+      "nameEn": "Daxiang International Center",
       "category": "skyscraper",
       "file": "landmarks/hz-tall-xiaoshan-346-604681800.glb",
       "lon": 120.248726,
       "lat": 30.236651,
       "baseAltM": 11.78,
-      "yawDeg": 0.0,
-      "scale": 1.0,
-      "cutoutRadiusM": 4.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
       "replacesOsmIds": [
         "604681800"
       ],
-      "heightM": 120.0,
-      "description": "大象国际中心按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
-      "descriptionEn": "Refined >100m Xiaoshan landmark (OSM way/604681800, 120m) with 3D facade articulation & night LED crown.",
+      "heightM": 150,
+      "description": "民和路东侧的板式办公楼。三处空中花园贯穿楼体，顶部保留山东高速大象国际中心字样。",
+      "descriptionEn": "A slender office slab punctured by three sky gardens, with a tall glazed entrance.",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+      "generator": "pipeline/build_hangzhou_shixin.py",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
-      "audit": {
-        "officialName": "大象国际中心",
-        "officialNameEn": "Building 604681800",
-        "architect": "未核实",
-        "architecturalHeightM": 120.0,
-        "sourceFootprints": [
-          {
-            "sourceId": "604681800",
-            "sourceUrl": "https://www.openstreetmap.org/way/604681800",
-            "heightM": 120.0,
-            "heightSource": "OSM height tag; individual architectural measurement pending.",
-            "baseAltM": 11.78,
-            "additionalSources": [],
-            "originalHeightTag": "120",
-            "sourceLevels": null
-          }
-        ],
-        "modelLocalTopM": 120.0,
-        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
-        "keyFeaturesVerified": [
-          "OSM way/604681800 mapped exterior outline and any courtyard holes retained; height 120.00m.",
-          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 32/32). Individual facade, roof type, entrances, structure and lighting are unverified."
-        ],
-        "photoReferences": [],
-        "recentPhotoVerified": false,
-        "referenceSources": [
-          "https://www.openstreetmap.org/way/604681800"
-        ],
-        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
-        "nightLighting": {
-          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
-          "supportedModes": [
-            "daily",
-            "asian_games",
-            "golden_gala",
-            "cyber_pulse"
-          ]
-        }
-      },
       "stats": {
-        "vertices": 1260,
-        "triangles": 628,
-        "primitives": 5,
-        "textures": 24,
-        "bytes": 55320
+        "sha256": "bf882883c3212acb7862979e1b2f5150f3a3c11713f95ed0cc2bfc6d3b788c01",
+        "bytes": 3147356,
+        "vertices": 89224,
+        "triangles": 45172,
+        "primitives": 16,
+        "materialSlots": [
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_stone_granite_plaza",
+          "mat_concrete_architectural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
       },
-      "extentRadiusM": 54.54,
-      "triangles": 628,
-      "bytes": 55320,
-      "qualityTier": "procedural-footprint",
-      "photoVerified": false,
-      "focusDistanceM": 228.0,
+      "extentRadiusM": 62.0,
+      "triangles": 45172,
+      "bytes": 3147356,
+      "qualityTier": "photo-reviewed",
+      "photoVerified": true,
+      "focusDistanceM": 217,
       "sourceFootprintCount": 1,
-      "heightSource": "See individual sourceFootprints records in architecturalAudit."
+      "heightSource": "https://m.fang.com/news/hz/0_13153992.html",
+      "floors": 37,
+      "focusPitchDeg": 13,
+      "focusYawDeg": 138,
+      "countsTowardBuildingCoverage": true,
+      "constructionStatus": "existing",
+      "tallBuildingRank": 110,
+      "independentBuildingId": "hz-xs-604681800"
     },
     {
       "id": "hz-tall-xiaoshan-347-605026695",
@@ -73936,78 +73800,60 @@
     {
       "id": "hz-xs-refined-331-605314795",
       "name": "萧山农商银行总部",
-      "nameEn": "Building 605314795",
-      "category": "procedural_building",
+      "nameEn": "Xiaoshan Rural Commercial Bank",
+      "category": "commercial",
       "file": "landmarks/hz-xs-refined-331-605314795.glb",
       "lon": 120.251796,
       "lat": 30.23933,
       "baseAltM": 12.16,
-      "yawDeg": 0.0,
-      "scale": 1.0,
-      "cutoutRadiusM": 4.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
       "replacesOsmIds": [
         "605314795"
       ],
-      "heightM": 38.5,
-      "description": "萧山农商银行总部按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
-      "descriptionEn": "Xiaoshan 30%+ district refinement LoD3 building (OSM way/605314795, 2,288 m²).",
+      "heightM": 92,
+      "description": "位于翡郦中心西北侧的低塔，临街弧形玻璃立面由两侧深色竖带夹合。",
+      "descriptionEn": "The shorter bank tower with an arched frontage and recessed glazed shoulders.",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+      "generator": "pipeline/build_hangzhou_shixin.py",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
-      "audit": {
-        "officialName": "萧山农商银行总部",
-        "officialNameEn": "Building 605314795",
-        "architect": "未核实",
-        "architecturalHeightM": 38.5,
-        "sourceFootprints": [
-          {
-            "sourceId": "605314795",
-            "sourceUrl": "https://www.openstreetmap.org/way/605314795",
-            "heightM": 38.5,
-            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
-            "baseAltM": 12.25,
-            "additionalSources": [],
-            "originalHeightTag": null,
-            "sourceLevels": null
-          }
-        ],
-        "modelLocalTopM": 38.59,
-        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
-        "keyFeaturesVerified": [
-          "OSM way/605314795 mapped exterior outline and any courtyard holes retained; height 38.50m.",
-          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 11/11). Individual facade, roof type, entrances, structure and lighting are unverified."
-        ],
-        "photoReferences": [],
-        "recentPhotoVerified": false,
-        "referenceSources": [
-          "https://www.openstreetmap.org/way/605314795"
-        ],
-        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
-        "nightLighting": {
-          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
-          "supportedModes": [
-            "daily",
-            "asian_games",
-            "golden_gala",
-            "cyber_pulse"
-          ]
-        }
-      },
       "stats": {
-        "vertices": 1156,
-        "triangles": 572,
-        "primitives": 5,
-        "textures": 31,
-        "bytes": 51412
+        "sha256": "3aef06b093de15b21475cdd6053bd4da044b4b83b1d6139c830c07ccde509d26",
+        "bytes": 1614872,
+        "vertices": 41992,
+        "triangles": 42324,
+        "primitives": 13,
+        "materialSlots": [
+          "mat_concrete_architectural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
       },
-      "extentRadiusM": 44.2,
-      "triangles": 572,
-      "bytes": 51412,
-      "qualityTier": "procedural-footprint",
-      "photoVerified": false,
-      "focusDistanceM": 140,
+      "extentRadiusM": 55.0,
+      "triangles": 42324,
+      "bytes": 1614872,
+      "qualityTier": "photo-reviewed",
+      "photoVerified": true,
+      "focusDistanceM": 160,
       "sourceFootprintCount": 1,
-      "heightSource": "See individual sourceFootprints records in architecturalAudit."
+      "heightSource": "https://commons.wikimedia.org/wiki/File:Xiaoshan_Farm_CBD.jpg",
+      "floors": null,
+      "focusPitchDeg": 17,
+      "focusYawDeg": 59,
+      "countsTowardBuildingCoverage": true,
+      "constructionStatus": "existing"
     },
     {
       "id": "hz-xs-refined-332-1001055789",
@@ -74315,79 +74161,63 @@
     },
     {
       "id": "hz-xs-refined-336-604681804",
-      "name": "萧山农商银行总部",
-      "nameEn": "Building 604681804",
-      "category": "procedural_building",
+      "name": "新世界翡郦中心主楼",
+      "nameEn": "New World Feili Center",
+      "category": "skyscraper",
       "file": "landmarks/hz-xs-refined-336-604681804.glb",
       "lon": 120.252451,
       "lat": 30.238922,
       "baseAltM": 12.75,
-      "yawDeg": 0.0,
-      "scale": 1.0,
-      "cutoutRadiusM": 4.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
       "replacesOsmIds": [
         "604681804"
       ],
-      "heightM": 39.8,
-      "description": "萧山农商银行总部按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
-      "descriptionEn": "Xiaoshan 30%+ district refinement LoD3 building (OSM way/604681804, 2,198 m²).",
+      "heightM": 156,
+      "description": "新世界翡郦中心东南侧的高塔。三面青绿色幕墙收至窄角，东立面可见横向通风带和 FLC 顶字。",
+      "descriptionEn": "A blue-green office tower on three shallow arcs, with short black vent slots and FLC letters.",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+      "generator": "pipeline/build_hangzhou_shixin.py",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
-      "audit": {
-        "officialName": "萧山农商银行总部",
-        "officialNameEn": "Building 604681804",
-        "architect": "未核实",
-        "architecturalHeightM": 39.8,
-        "sourceFootprints": [
-          {
-            "sourceId": "604681804",
-            "sourceUrl": "https://www.openstreetmap.org/way/604681804",
-            "heightM": 39.8,
-            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
-            "baseAltM": 12.75,
-            "additionalSources": [],
-            "originalHeightTag": null,
-            "sourceLevels": null
-          }
-        ],
-        "modelLocalTopM": 39.8,
-        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
-        "keyFeaturesVerified": [
-          "OSM way/604681804 mapped exterior outline and any courtyard holes retained; height 39.80m.",
-          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 12/12). Individual facade, roof type, entrances, structure and lighting are unverified."
-        ],
-        "photoReferences": [],
-        "recentPhotoVerified": false,
-        "referenceSources": [
-          "https://www.openstreetmap.org/way/604681804"
-        ],
-        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
-        "nightLighting": {
-          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
-          "supportedModes": [
-            "daily",
-            "asian_games",
-            "golden_gala",
-            "cyber_pulse"
-          ]
-        }
-      },
       "stats": {
-        "vertices": 1248,
-        "triangles": 616,
-        "primitives": 5,
-        "textures": 31,
-        "bytes": 54796
+        "sha256": "c7179e10ef6669e0bb830c55e99b850e62da8610a7b8e2023b03a14107d6d6ba",
+        "bytes": 2995748,
+        "vertices": 78683,
+        "triangles": 76782,
+        "primitives": 13,
+        "materialSlots": [
+          "mat_concrete_architectural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
       },
-      "extentRadiusM": 40.27,
-      "triangles": 616,
-      "bytes": 54796,
-      "qualityTier": "procedural-footprint",
-      "photoVerified": false,
-      "focusDistanceM": 140,
+      "extentRadiusM": 51.0,
+      "triangles": 76782,
+      "bytes": 2995748,
+      "qualityTier": "photo-reviewed",
+      "photoVerified": true,
+      "focusDistanceM": 228,
       "sourceFootprintCount": 1,
-      "heightSource": "See individual sourceFootprints records in architecturalAudit."
+      "heightSource": "https://commons.wikimedia.org/wiki/File:Xiaoshan_Farm_CBD.jpg",
+      "floors": 39,
+      "focusPitchDeg": 15,
+      "focusYawDeg": 91,
+      "countsTowardBuildingCoverage": true,
+      "constructionStatus": "existing",
+      "tallBuildingRank": 112,
+      "independentBuildingId": "hz-xs-604681804"
     },
     {
       "id": "hz-xs-refined-337-1162010812",

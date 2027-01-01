@@ -2,13 +2,13 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-boya-times-center",
   "slug": "boya-times-center",
-  "tier": "LoD3-Unverified",
-  "qualityStatus": "legacy-unverified",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "博亚时代中心（223m）",
-  "nameEn": "Boya Times Center (223m)",
-  "category": "tower",
+  "name": "博亚时代中心",
+  "nameEn": "Boya Times Center",
+  "category": "skyscraper",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.24941991861846,
@@ -22,86 +22,126 @@
     ]
   },
   "architecturalAudit": {
-    "officialName": "博亚时代中心（223m）",
-    "officialNameEn": "Boya Times Center (223m)",
-    "architect": "美国Gresham Smith（公开项目介绍）；CVU未独立确认设计方",
-    "architecturalHeightM": 223.0,
+    "officialName": "博亚时代中心",
+    "officialNameEn": "Boya Times Center",
+    "architect": "Gresham Smith（公开项目介绍，未单独核实）",
+    "architecturalHeightM": 223,
+    "modelMaximumY": 223.0,
     "floors": 50,
-    "structuralSystem": "办公超高层框架与蓝银玻璃幕墙，顶部浅色外框在上段收拢。",
-    "photoReviewDate": "2027-01-01",
-    "recentPhotoVerified": false,
+    "structuralSystem": "办公塔楼，低辐射中空玻璃幕墙与金属收边。",
     "keyFeaturesVerified": [
-      "50层蓝银玻璃办公塔，立面真实连续横窗、双侧浅白长框和顶部弧线收拢，低层配套楼。",
-      "CVU确认223m/50层2023年竣工，原OSM高度222m仅相差1m。2026出租网页外景图片的服务器路径是2024-08-15，不足以确认2025后实拍。2025 H07公园报道确认该楼仍在，但画面中该高塔完整轮廓辨识不足。本模型修正明显的旧造型、颜色和朝向错误，当前实景审核未通过。"
+      "地上 50 层，高 223 米，标准层 4.2 米。配楼在东南侧，主入口朝市心北路。",
+      "银色竖框自上部折入，内框止于屋冠下方的深色横槽。外框向下延至低层商铺的顶边。"
     ],
-    "modelAssumptions": [
-      "CVU确认223m/50层2023年竣工，原OSM高度222m仅相差1m。2026出租网页外景图片的服务器路径是2024-08-15，不足以确认2025后实拍。2025 H07公园报道确认该楼仍在，但画面中该高塔完整轮廓辨识不足。本模型修正明显的旧造型、颜色和朝向错误，当前实景审核未通过。",
-      "使用本地原始OSM完整地面建筑轮廓与地形高度，ENU +X东、+Y高、-Z北，模型朝向已直接写入真实WGS84经纬坐标；yaw=0。窗框尺寸、屋面设备细节为照片视觉近似。"
-    ],
-    "photoReferences": [],
-    "historicalPhotoReferences": [],
     "referenceSources": [
       "https://www.skyscrapercenter.com/building/boya-times-center/42533",
-      "https://zh.wikipedia.org/wiki/博亚时代中心",
-      "https://m.fang.com/zf/hz/3_511472386.html",
-      "https://tidenews.com.cn/news.html?id=3264067",
+      "https://house.hangzhou.com.cn/content/2019-10/31/content_7295301.html",
+      "https://m.fang.com/xf/hz/2010186288/housedetail.html",
+      "https://www.dskb.cn/articles/2026-10-14/TM2kioP22YY",
       "https://www.openstreetmap.org/way/1011581689",
       "https://www.openstreetmap.org/way/1020171732"
     ],
+    "modelAssumptions": [
+      "外框转折和凹槽高度按田埂及顺路视角照片估算。内凹深度、背面细节和裙房约 32 米均未实测。",
+      "沿路近景用于复核收分、分层和裙房连接。采用有独立拍摄时间的农场照片核实近期外观。"
+    ],
+    "recentPhotoVerified": true,
+    "photoReviewDate": "2027-01-01",
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Xiaoshan_Farm_CBD.jpg",
+        "dateEvidence": "Wikimedia Commons imageinfo.extmetadata.DateTimeOriginal: 2025-08-13 18:49:24",
+        "captureDate": "2025-08-13",
+        "author": "Takashishin / Wikimedia Commons (CC BY-SA 4.0)",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "萧山农场田埂地面视角，可见近处稻田及楼群相互遮挡。相机 AGL 未知。",
+        "sha256": "148bfe4473f98a8b82f3fbf603769cd81849e31f69f9693e98a95fefeb248ad3",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "大象国际右上，偏深的塔身两面都向顶部收分。两条亮边在塔冠下方形成独立收窄的内框。"
+      },
+      {
+        "descriptionUrl": "https://tidenews.com.cn/news.html?id=3595507",
+        "dateEvidence": "当季现场图片有收割机作业，报道明示本轮收割自 10 月 22 日开始，10 月 24 日发稿。",
+        "captureDate": "2026-10",
+        "author": "盈丰街道供图，潮新闻 章然",
+        "captureInterval": [
+          "2026-10-22",
+          "2026-10-24"
+        ],
+        "imageId": "2113934443918774272_1280px.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "可见收割机和稻田地面，近地向西拍摄。机位高度未公布。",
+        "sha256": "e62ba256e951eb5eeb5b3ddec419f35bd91740f7637a97e0682c4652deb2b3b3",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "从收割机右方看向远景，博亚在博地弧顶主塔左前，银色顶框和窄横槽与稻田西向照片一致。"
+      }
+    ],
+    "supplementaryReferences": [],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "1011581689",
+        "1020171732"
+      ],
+      "pivotWGS84": [
+        120.24941991861846,
+        30.23778945321284
+      ],
+      "baseAltM": 11.289,
+      "yawDeg": 0,
+      "method": "保留原 OSM 平面与城市轴向，按地区 DEM 定位。仅按已核对的源轮廓编号替换，不用半径挖去邻楼。"
+    },
+    "constructionStatus": "existing",
     "nightLighting": {
-      "signature": "对应真实外观的室内窗光与局部轮廓灯；其余夜景模式是模拟可调效果，非实际逐晚亮灯记录。",
+      "signature": "内框和入口少量暖白照明，其余幕墙以室内亮窗为主。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
-      ],
-      "emissiveMaterials": [
-        "mat_glass_clear_structural",
-        "mat_led_accent_secondary"
       ]
     },
-    "unresolvedPhotoReferences": [
-      {
-        "descriptionUrl": "https://m.fang.com/zf/hz/3_511472386.html",
-        "url": "https://m.fang.com/zf/hz/3_511472386.html",
-        "imageUrl": "https://cdnsfb.soufunimg.com/open/0/2024_8/15/M10/54/2f96e3f0-882e-413d-84c0-c603b25a7d11.jpg",
-        "author": "房天下项目外景图",
-        "license": "仅视觉资料参考；摄影者权利保留，图片未随资产重新发布。",
-        "captureDate": null,
-        "dateEvidence": "待核验：网页未给出照片拍摄日期，不能以网页发布时间或图片上传路径替代实拍日期。",
-        "cameraHeightAGLM": null,
-        "viewHeightEvidence": "地面仰拍，相机拍摄高度未公布，未证实≤100m AGL。",
-        "observation": "蓝银玻璃连续大面，顶部银白弧线围合，非旧模型金色镂空门。图片路径2024-08-15，2026房源网页仍引用旧图。"
-      }
-    ]
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver"
+    ],
+    "photoReviewedSha256": "35685061e2ba121dce8943dff9e5ff5d1bea16500619400a3160fa4aa82ca86e"
   },
   "modelArtifact": {
     "file": "landmarks/boya-times-center.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/boya-times-center.glb",
-    "sha256": "dea000bc75bf8e5398d6c02c8e409dc73712c9b3d37ca00a53c4f3278b45aa37",
-    "bytes": 4168352,
-    "vertices": 109420,
-    "triangles": 54704,
-    "primitives": 8,
+    "sha256": "35685061e2ba121dce8943dff9e5ff5d1bea16500619400a3160fa4aa82ca86e",
+    "bytes": 4144520,
+    "vertices": 107834,
+    "triangles": 112590,
+    "primitives": 14,
     "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
       "mat_glass_clear_structural",
       "mat_glass_clear_structural",
       "mat_metal_anodized_silver",
       "mat_concrete_architectural",
-      "mat_concrete_architectural",
-      "mat_led_accent_secondary",
-      "mat_concrete_architectural",
-      "occupied_room_luminaire"
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
-    "author": "TheWorld Contributors (Codex)",
-    "generator": "pipeline/build_xiaoshan_reviewed_commercial.py",
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_hangzhou_shixin.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:54:51Z"
+    "verifiedAt": "2027-01-01T18:16:56Z"
   }
 }

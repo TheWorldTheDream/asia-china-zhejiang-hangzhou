@@ -1,7 +1,7 @@
 {
   "schemaVersion": "theworld.metro-engine-export/v1",
   "regionId": "asia/china/zhejiang/hangzhou",
-  "buildId": "metro-9c8d8fdcd1f6",
+  "buildId": "metro-9c632f3763c7",
   "name": "杭州市 · 连续城区",
   "nameEn": "Hangzhou Continuous Urban Scene",
   "wgs84Origin": {
@@ -5101,8 +5101,8 @@
       "id": "boya-times-center",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/boya-times-center.glb",
-      "name": "博亚时代中心（223m）",
-      "nameEn": "Boya Times Center (223m)",
+      "name": "博亚时代中心",
+      "nameEn": "Boya Times Center",
       "wgs84": {
         "lon": 120.24941991861846,
         "lat": 30.23778945321284,
@@ -11309,8 +11309,8 @@
       "id": "hz-tall-xiaoshan-085-581869894",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-085-581869894.glb",
-      "name": "大象国际中心",
-      "nameEn": "Building 581869894",
+      "name": "大象国际中心西南附楼（体量）",
+      "nameEn": "Daxiang SW annex (massing)",
       "wgs84": {
         "lon": 120.248666,
         "lat": 30.236592,
@@ -11322,10 +11322,10 @@
           11.74,
           -3502.159
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -11342,12 +11342,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -11359,13 +11359,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -16493,8 +16493,8 @@
       "id": "hz-tall-xiaoshan-166-604681806",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-166-604681806.glb",
-      "name": "新世界·翡郦中心",
-      "nameEn": "Building 604681806",
+      "name": "新世界翡郦中心裙房（体量）",
+      "nameEn": "Feili podium (massing)",
       "wgs84": {
         "lon": 120.252192,
         "lat": 30.239104,
@@ -16506,10 +16506,10 @@
           12.44,
           -3780.629
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -16526,12 +16526,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -16543,13 +16543,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -27693,8 +27693,8 @@
       "id": "hz-tall-xiaoshan-341-581869891",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-341-581869891.glb",
-      "name": "萧山建筑 (581869891)",
-      "nameEn": "Building 581869891",
+      "name": "京港国际东南楼",
+      "nameEn": "Jingang International SE wing",
       "wgs84": {
         "lon": 120.251392,
         "lat": 30.236755,
@@ -27706,10 +27706,10 @@
           12.53,
           -3520.229
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -27726,12 +27726,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -27743,13 +27743,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -27757,8 +27757,8 @@
       "id": "hz-tall-xiaoshan-342-581869892",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-342-581869892.glb",
-      "name": "萧山建筑 (581869892)",
-      "nameEn": "Building 581869892",
+      "name": "京港国际西北楼",
+      "nameEn": "Jingang International NW wing",
       "wgs84": {
         "lon": 120.250587,
         "lat": 30.237167,
@@ -27770,10 +27770,10 @@
           12.88,
           -3565.901
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -27790,12 +27790,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -27807,13 +27807,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -27821,8 +27821,8 @@
       "id": "hz-tall-xiaoshan-343-581869893",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-343-581869893.glb",
-      "name": "萧山建筑 (581869893)",
-      "nameEn": "Building 581869893",
+      "name": "京港国际中楼",
+      "nameEn": "Jingang International Centre wing",
       "wgs84": {
         "lon": 120.250988,
         "lat": 30.236955,
@@ -27834,10 +27834,10 @@
           12.68,
           -3542.4
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -27854,12 +27854,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -27871,13 +27871,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -28014,7 +28014,7 @@
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-346-604681800.glb",
       "name": "大象国际中心",
-      "nameEn": "Building 604681800",
+      "nameEn": "Daxiang International Center",
       "wgs84": {
         "lon": 120.248726,
         "lat": 30.236651,
@@ -28026,10 +28026,10 @@
           11.78,
           -3508.7
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -28046,12 +28046,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -28063,13 +28063,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -65454,7 +65454,7 @@
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-xs-refined-331-605314795.glb",
       "name": "萧山农商银行总部",
-      "nameEn": "Building 605314795",
+      "nameEn": "Xiaoshan Rural Commercial Bank",
       "wgs84": {
         "lon": 120.251796,
         "lat": 30.23933,
@@ -65466,10 +65466,10 @@
           12.16,
           -3805.683
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -65486,12 +65486,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -65503,13 +65503,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -65773,8 +65773,8 @@
       "id": "hz-xs-refined-336-604681804",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-xs-refined-336-604681804.glb",
-      "name": "萧山农商银行总部",
-      "nameEn": "Building 604681804",
+      "name": "新世界翡郦中心主楼",
+      "nameEn": "New World Feili Center",
       "wgs84": {
         "lon": 120.252451,
         "lat": 30.238922,
@@ -65786,10 +65786,10 @@
           12.75,
           -3760.453
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -65806,12 +65806,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -65823,13 +65823,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },

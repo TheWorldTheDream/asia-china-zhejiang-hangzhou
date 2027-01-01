@@ -2,86 +2,124 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-hz-xs-refined-331-605314795",
   "slug": "hz-xs-refined-331-605314795",
-  "tier": "LoD2-Enhanced",
-  "qualityStatus": "procedural",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
   "name": "萧山农商银行总部",
-  "nameEn": "Building 605314795",
-  "category": "procedural_building",
+  "nameEn": "Xiaoshan Rural Commercial Bank",
+  "category": "commercial",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.251796,
     "lat": 30.23933,
     "baseAltM": 12.16,
-    "yawDeg": 0.0,
-    "cutoutRadiusM": 4.0,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
       "605314795"
     ]
   },
   "architecturalAudit": {
     "officialName": "萧山农商银行总部",
-    "officialNameEn": "Building 605314795",
-    "architect": "未核实",
-    "architecturalHeightM": 38.5,
-    "sourceFootprints": [
-      {
-        "sourceId": "605314795",
-        "sourceUrl": "https://www.openstreetmap.org/way/605314795",
-        "heightM": 38.5,
-        "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
-        "baseAltM": 12.25,
-        "additionalSources": [],
-        "originalHeightTag": null,
-        "sourceLevels": null
-      }
-    ],
-    "modelLocalTopM": 38.59,
-    "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+    "officialNameEn": "Xiaoshan Rural Commercial Bank",
+    "architect": null,
+    "architecturalHeightM": 92,
+    "modelMaximumY": 92.0,
+    "floors": null,
+    "structuralSystem": "弧形幕墙、竖向金属压条。结构体系待核。",
     "keyFeaturesVerified": [
-      "OSM way/605314795 mapped exterior outline and any courtyard holes retained; height 38.50m.",
-      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 11/11). Individual facade, roof type, entrances, structure and lighting are unverified."
+      "银行楼朝向农场的一侧在较低位置封顶，角部为深色竖向分格，玻璃外侧能看到亮起的门楣。"
     ],
-    "photoReferences": [],
-    "recentPhotoVerified": false,
     "referenceSources": [
+      "https://commons.wikimedia.org/wiki/File:Xiaoshan_Farm_CBD.jpg",
+      "https://gaoloumi.cc/forum.php?mod=viewthread&tid=3256027",
+      "https://m.kan3721.com/news-70417.html",
       "https://www.openstreetmap.org/way/605314795"
     ],
-    "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
+    "modelAssumptions": [
+      "采用农场向西照片的屋脊投影估高。按博亚、博地 C、望朝、大象四栋参照，主楼约 156 米、副楼约 92 米，误差可达十余米。2020 年建设记录列出 178 与 100 米，与现状相对高度有差异，均未获竣工图证实。",
+      "主副楼按各自 OSM 转折点拟合曲线。入口雨篷及背面分格为近似，营销渲染图中的交叉灯网不作现状依据。",
+      "21 组水平分格仅用于表现楼层节奏，标志细字未能读清，采用简化发光构件。"
+    ],
+    "recentPhotoVerified": true,
+    "photoReviewDate": "2027-01-01",
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Xiaoshan_Farm_CBD.jpg",
+        "dateEvidence": "Wikimedia Commons imageinfo.extmetadata.DateTimeOriginal: 2025-08-13 18:49:24",
+        "captureDate": "2025-08-13",
+        "author": "Takashishin / Wikimedia Commons (CC BY-SA 4.0)",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "萧山农场田埂地面视角，可见近处稻田及楼群相互遮挡。相机 AGL 未知。",
+        "sha256": "148bfe4473f98a8b82f3fbf603769cd81849e31f69f9693e98a95fefeb248ad3",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "FLC 主塔右侧较低的玻璃建筑与后方高塔相互遮挡，暗色边框、屋脊和蓝黄标志可分别辨认。"
+      }
+    ],
+    "supplementaryReferences": [],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "605314795"
+      ],
+      "pivotWGS84": [
+        120.251796,
+        30.23933
+      ],
+      "baseAltM": 12.16,
+      "yawDeg": 0,
+      "method": "保留原 OSM 平面与城市轴向，按地区 DEM 定位。仅按已核对的源轮廓编号替换，不用半径挖去邻楼。"
+    },
+    "constructionStatus": "existing",
     "nightLighting": {
-      "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
+      "signature": "入口和上端字牌位置保留局部暖光。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
       ]
-    }
+    },
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver"
+    ],
+    "photoReviewedSha256": "3aef06b093de15b21475cdd6053bd4da044b4b83b1d6139c830c07ccde509d26"
   },
   "modelArtifact": {
     "file": "landmarks/hz-xs-refined-331-605314795.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-xs-refined-331-605314795.glb",
-    "sha256": "e30b38414d8474552ddc9f04cc67fefa9448e9cd2d71c832f26e534c115bcdb1",
-    "bytes": 51412,
-    "vertices": 1156,
-    "triangles": 572,
-    "primitives": 5,
+    "sha256": "3aef06b093de15b21475cdd6053bd4da044b4b83b1d6139c830c07ccde509d26",
+    "bytes": 1614872,
+    "vertices": 41992,
+    "triangles": 42324,
+    "primitives": 13,
     "materialSlots": [
       "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
       "mat_metal_anodized_silver",
       "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
       "mat_concrete_architectural",
-      "mat_concrete_architectural"
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+    "generator": "pipeline/build_hangzhou_shixin.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2027-01-01T02:09:19Z"
+    "verifiedAt": "2027-01-01T18:16:56Z"
   }
 }

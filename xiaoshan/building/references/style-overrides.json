@@ -3,7 +3,7 @@
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "generatedAt": "2026-12-31T13:33:07Z",
   "summary": {
-    "totalOverrides": 1644,
+    "totalOverrides": 1646,
     "byArchetype": {
       "modern_curtain_tower": 341,
       "civic_arena_hub": 13,
@@ -13,7 +13,7 @@
       "financial_gold_tower": 17,
       "industrial_depot": 168,
       "tech_headquarters": 11,
-      "commercial_mall": 29
+      "commercial_mall": 31
     }
   },
   "overrides": {
@@ -2461,39 +2461,51 @@
     },
     "581869891": {
       "osmId": "581869891",
-      "name": "",
+      "name": "京港国际东南楼",
       "archetype": "residential_balcony_tower",
       "facadeMaterial": "mat_facade_residential_balcony",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "parapet_penthouse",
-      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy",
+      "heightM": 100,
+      "heightSource": "https://www.jinggang-guoji.cn/",
+      "reviewedLandmark": "hz-tall-xiaoshan-341-581869891"
     },
     "581869892": {
       "osmId": "581869892",
-      "name": "",
+      "name": "京港国际西北楼",
       "archetype": "residential_balcony_tower",
       "facadeMaterial": "mat_facade_residential_balcony",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "parapet_penthouse",
-      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy",
+      "heightM": 100,
+      "heightSource": "https://www.jinggang-guoji.cn/",
+      "reviewedLandmark": "hz-tall-xiaoshan-342-581869892"
     },
     "581869893": {
       "osmId": "581869893",
-      "name": "",
+      "name": "京港国际中楼",
       "archetype": "residential_balcony_tower",
       "facadeMaterial": "mat_facade_residential_balcony",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "parapet_penthouse",
-      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy",
+      "heightM": 100,
+      "heightSource": "https://www.jinggang-guoji.cn/",
+      "reviewedLandmark": "hz-tall-xiaoshan-343-581869893"
     },
     "581869894": {
       "osmId": "581869894",
-      "name": "大象国际中心",
+      "name": "大象国际中心西南附楼（体量）",
       "archetype": "modern_curtain_tower",
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 21.4,
+      "heightSource": "https://m.fang.com/news/hz/0_13153992.html",
+      "supportingPart": "hz-tall-xiaoshan-085-581869894"
     },
     "581869903": {
       "osmId": "581869903",
@@ -2890,25 +2902,34 @@
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 150,
+      "heightSource": "https://m.fang.com/news/hz/0_13153992.html",
+      "reviewedLandmark": "hz-tall-xiaoshan-346-604681800"
     },
     "604681804": {
       "osmId": "604681804",
-      "name": "萧山农商银行总部",
+      "name": "新世界翡郦中心主楼",
       "archetype": "financial_gold_tower",
       "facadeMaterial": "mat_glass_curtain_gold",
       "roofMaterial": "mat_metal_champagne_bronze",
       "roofShape": "illuminated_crown",
-      "rationale": "Financial HQ / CBD tower -> warm champagne-gold reflective curtain wall + illuminated crown"
+      "rationale": "Financial HQ / CBD tower -> warm champagne-gold reflective curtain wall + illuminated crown",
+      "heightM": 156,
+      "heightSource": "https://commons.wikimedia.org/wiki/File:Xiaoshan_Farm_CBD.jpg",
+      "reviewedLandmark": "hz-xs-refined-336-604681804"
     },
     "604681806": {
       "osmId": "604681806",
-      "name": "新世界·翡郦中心",
+      "name": "新世界翡郦中心裙房（体量）",
       "archetype": "modern_curtain_tower",
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 15.7,
+      "heightSource": "https://m.kan3721.com/news-70417.html",
+      "supportingPart": "hz-tall-xiaoshan-166-604681806"
     },
     "604681812": {
       "osmId": "604681812",
@@ -3163,7 +3184,10 @@
       "facadeMaterial": "mat_glass_curtain_gold",
       "roofMaterial": "mat_metal_champagne_bronze",
       "roofShape": "illuminated_crown",
-      "rationale": "Financial HQ / CBD tower -> warm champagne-gold reflective curtain wall + illuminated crown"
+      "rationale": "Financial HQ / CBD tower -> warm champagne-gold reflective curtain wall + illuminated crown",
+      "heightM": 92,
+      "heightSource": "https://commons.wikimedia.org/wiki/File:Xiaoshan_Farm_CBD.jpg",
+      "reviewedLandmark": "hz-xs-refined-331-605314795"
     },
     "605337013": {
       "osmId": "605337013",
@@ -10086,7 +10110,8 @@
       "roofShape": "illuminated_crown",
       "rationale": "Financial HQ / CBD tower -> warm champagne-gold reflective curtain wall + illuminated crown",
       "heightM": 223,
-      "heightSource": "https://www.skyscrapercenter.com/building/boya-times-center/42533"
+      "heightSource": "https://www.skyscrapercenter.com/building/boya-times-center/42533",
+      "reviewedLandmark": "boya-times-center"
     },
     "1011581692": {
       "osmId": "1011581692",
@@ -15018,6 +15043,22 @@
       "heightM": 45,
       "heightSource": "https://www.guandian.hk/article/20261206/10090647.html",
       "reviewedLandmark": "hz-mega-xiaoshan-027-1444652623"
+    },
+    "1020171732": {
+      "osmId": "1020171732",
+      "archetype": "commercial_mall",
+      "name": "博亚时代中心",
+      "heightM": 32.7,
+      "heightSource": "https://www.skyscrapercenter.com/building/boya-times-center/42533",
+      "reviewedLandmark": "boya-times-center"
+    },
+    "581811454": {
+      "osmId": "581811454",
+      "archetype": "commercial_mall",
+      "name": "山水时代商业裙房",
+      "heightM": 18,
+      "heightSource": "https://www.shanshuishidai.cn/",
+      "supportingPart": "hz-mega-xiaoshan-184-581811454"
     }
   }
 }

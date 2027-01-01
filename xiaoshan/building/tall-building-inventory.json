@@ -131,7 +131,92 @@
       "reviewStatus": "verified-recent",
       "constructionStatus": "under-construction",
       "notes": "高度和层数为项目技术指标，施工现场顶部标高未实测。现场记录截至 2026 年末，幕墙后续施工会改变外观。"
+    },
+    {
+      "rank": 110,
+      "district": "xiaoshan",
+      "name": "大象国际中心",
+      "heightM": 150,
+      "heightUrl": "https://m.fang.com/news/hz/0_13153992.html",
+      "sourceIds": [
+        "way/604681800"
+      ],
+      "landmarkId": "hz-tall-xiaoshan-346-604681800",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按封顶资料定高。两家租赁网站分别写 34 和 38 层，采用封顶报道的 37 层。"
+    },
+    {
+      "rank": 111,
+      "district": "xiaoshan",
+      "name": "博亚时代中心",
+      "heightM": 223,
+      "heightUrl": "https://www.skyscrapercenter.com/building/boya-times-center/42533",
+      "sourceIds": [
+        "way/1011581689",
+        "way/1020171732"
+      ],
+      "landmarkId": "boya-times-center",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "外框转折和凹槽高度按田埂及顺路视角照片估算。内凹深度、背面细节和裙房约 32 米均未实测。"
+    },
+    {
+      "rank": 112,
+      "district": "xiaoshan",
+      "name": "新世界翡郦中心主楼",
+      "heightM": 156,
+      "heightUrl": "https://commons.wikimedia.org/wiki/File:Xiaoshan_Farm_CBD.jpg",
+      "sourceIds": [
+        "way/604681804"
+      ],
+      "landmarkId": "hz-xs-refined-336-604681804",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "采用农场向西照片的屋脊投影估高。按博亚、博地 C、望朝、大象四栋参照，主楼约 156 米、副楼约 92 米，误差可达十余米。2020 年建设记录列出 178 与 100 米，与现状相对高度有差异，均未获竣工图证实。"
+    },
+    {
+      "rank": 113,
+      "district": "xiaoshan",
+      "name": "京港国际东南楼",
+      "heightM": 100,
+      "heightUrl": "https://www.jinggang-guoji.cn/",
+      "sourceIds": [
+        "way/581869891"
+      ],
+      "landmarkId": "hz-tall-xiaoshan-341-581869891",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "公开资料为约 100 米，非竣工测量。三栋按 29 层和相近的屋脊估高，原 120 米标签与楼宇资料冲突。"
+    },
+    {
+      "rank": 114,
+      "district": "xiaoshan",
+      "name": "京港国际中楼",
+      "heightM": 100,
+      "heightUrl": "https://www.jinggang-guoji.cn/",
+      "sourceIds": [
+        "way/581869893"
+      ],
+      "landmarkId": "hz-tall-xiaoshan-343-581869893",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "公开资料为约 100 米，非竣工测量。三栋按 29 层和相近的屋脊估高，原 120 米标签与楼宇资料冲突。"
+    },
+    {
+      "rank": 115,
+      "district": "xiaoshan",
+      "name": "京港国际西北楼",
+      "heightM": 100,
+      "heightUrl": "https://www.jinggang-guoji.cn/",
+      "sourceIds": [
+        "way/581869892"
+      ],
+      "landmarkId": "hz-tall-xiaoshan-342-581869892",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "公开资料为约 100 米，非竣工测量。三栋按 29 层和相近的屋脊估高，原 120 米标签与楼宇资料冲突。"
     }
   ],
-  "count": 9
+  "count": 15
 }
