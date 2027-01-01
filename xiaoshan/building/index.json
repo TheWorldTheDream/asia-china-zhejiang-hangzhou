@@ -4,13 +4,13 @@
   "adcode": "330109",
   "name": "杭州市萧山区（钱江世纪城 · 萧山国际机场 · 亚运村 · 湘湖 · 全域）",
   "nameEn": "Xiaoshan District, Hangzhou (Century City · Xiaoshan Int'l Airport · Asian Games Village · Xianghu)",
-  "updatedAt": "2027-01-01T21:20:23Z",
+  "updatedAt": "2027-01-01T22:00:20Z",
   "summary": {
-    "heroLandmarksCount": 54,
-    "registeredLandmarksCount": 1260,
-    "recentPhotoVerifiedBuildingCount": 51,
+    "heroLandmarksCount": 57,
+    "registeredLandmarksCount": 1263,
+    "recentPhotoVerifiedBuildingCount": 54,
     "qualityCounts": {
-      "verified-recent": 54,
+      "verified-recent": 57,
       "legacy-unverified": 16,
       "procedural": 1190
     },
@@ -28972,6 +28972,75 @@
       ],
       "recordFile": "building/tailong-bank-base.json",
       "glbFile": "landmarks/tailong-bank-base.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330109-inlong-tower-a",
+      "slug": "inlong-tower-a",
+      "tier": "LoD3-Hero",
+      "qualityStatus": "verified-recent",
+      "name": "汇德隆银隆百货 A 座",
+      "nameEn": "Inlong Department Store A",
+      "lon": 120.263944301,
+      "lat": 30.173883928,
+      "heightM": 73.0,
+      "triangles": 44794,
+      "bytes": 2844268,
+      "sha256": "53ce37f919edbff6e4c9f468108b36c8c58a00f67061393d4c2ad15435021441",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/inlong-tower-a.json",
+      "glbFile": "landmarks/inlong-tower-a.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330109-inlong-tower-b",
+      "slug": "inlong-tower-b",
+      "tier": "LoD3-Hero",
+      "qualityStatus": "verified-recent",
+      "name": "汇德隆银隆百货 B 座",
+      "nameEn": "Inlong Department Store B",
+      "lon": 120.263844625,
+      "lat": 30.172844917,
+      "heightM": 70.3,
+      "triangles": 45790,
+      "bytes": 3118396,
+      "sha256": "8bd5dff91d15563a80e8dc78b39043dacd1668b594d45974c2e8885784e437f1",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/inlong-tower-b.json",
+      "glbFile": "landmarks/inlong-tower-b.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330109-wangjiaocheng-gold",
+      "slug": "wangjiaocheng-gold",
+      "tier": "LoD3-Hero",
+      "qualityStatus": "verified-recent",
+      "name": "旺角城新天地金座",
+      "nameEn": "Wangjiaocheng Xintiandi Gold Tower",
+      "lon": 120.261597754,
+      "lat": 30.172639064,
+      "heightM": 78.24,
+      "triangles": 112956,
+      "bytes": 7434744,
+      "sha256": "09899a1055eaf424980c446f95c42f8500da5dc0edb4558de5d5131267774cb1",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/wangjiaocheng-gold.json",
+      "glbFile": "landmarks/wangjiaocheng-gold.glb",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     }
   ],

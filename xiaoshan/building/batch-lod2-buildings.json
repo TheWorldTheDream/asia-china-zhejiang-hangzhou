@@ -80,14 +80,23 @@
   "artifacts": {
     "lod1": {
       "file": "buildings/low.glb",
-      "sha256": "6b67488fbddfb7a484e643237080490bd6d693dfe139c7a695ffd89b6b75476b",
-      "bytes": 6408308,
-      "vertices": 127120,
-      "triangles": 67714,
-      "primitives": 2,
+      "sha256": "07e034cb310a9efd20f943ca1ab7d968efb99bcd16ebb1f0e5959c118364b103",
+      "bytes": 6435256,
+      "vertices": 127463,
+      "triangles": 67906,
+      "primitives": 11,
       "materialSlots": [
         "buildings_lod1_massing",
-        "landmark_proxy__shixin"
+        "landmark_proxy__hz-xs-refined-416-605026697",
+        "landmark_proxy__tailong-bank-base",
+        "landmark_proxy__hz-xs-refined-406-605026698",
+        "landmark_proxy__hz-tall-xiaoshan-348-605026699",
+        "landmark_proxy__new-century-grand-hotel",
+        "landmark_proxy__lvdu-world-trade-west",
+        "landmark_proxy__lvdu-world-trade-east",
+        "landmark_proxy__inlong-tower-a",
+        "landmark_proxy__inlong-tower-b",
+        "landmark_proxy__wangjiaocheng-gold"
       ],
       "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
     },
@@ -123,5 +132,5 @@
       "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
     }
   },
-  "verifiedAt": "2027-01-01T21:17:50Z"
+  "verifiedAt": "2027-01-01T22:00:20Z"
 }

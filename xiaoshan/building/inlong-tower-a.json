@@ -1,0 +1,251 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330109-inlong-tower-a",
+  "slug": "inlong-tower-a",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
+  "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
+  "adcode": "330109",
+  "name": "汇德隆银隆百货 A 座",
+  "nameEn": "Inlong Department Store A",
+  "category": "commercial",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.263944301,
+    "lat": 30.173883928,
+    "baseAltM": 8.2,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0.25,
+    "replacesOsmIds": []
+  },
+  "architecturalAudit": {
+    "officialName": "汇德隆银隆百货 A 座",
+    "officialNameEn": "Inlong Department Store A",
+    "architect": null,
+    "architecturalHeightM": 73.0,
+    "modelMaximumY": 73.0,
+    "floors": 18,
+    "structuralSystem": null,
+    "keyFeaturesVerified": [
+      "方塔西面九开间，塔冠使用独立框架、水平百叶及西、南两组中文立体字。",
+      "西向大板墙面有分格和金属方节点。首层内退，顶部玻璃带与高楼分开。",
+      "据改建报道，A、B 两座间增设玻璃拱形中庭。"
+    ],
+    "referenceSources": [
+      "https://commons.wikimedia.org/wiki/File:Inlong_Department_Store_11.jpg",
+      "https://commons.wikimedia.org/wiki/File:Inlong_Department_Store_09.jpg",
+      "https://commons.wikimedia.org/wiki/File:Inlong_Department_Store_08.jpg",
+      "https://www.sina.cn/news/detail/5348943362002992.html",
+      "https://www.openstreetmap.org/way/875625697",
+      "https://www.openstreetmap.org/way/1027019550",
+      "https://www.openstreetmap.org/way/1027019547"
+    ],
+    "modelAssumptions": [
+      "估计总高约 73 米。按商场与楼上约十三层窗带对照街景透视，约十八层。没有竣工测量数据。",
+      "以商场西面大板分缝、A 座格栅的三角点、南端橱窗转角和 B 座女儿墙为同名点，比对沿市心中路拍摄的五个机位。结合 C1、C2 口及北侧车道约束估计比例，平面位置和高度均可能相差数米。A、B 座之间保留通道，共享中庭由 A 座提供。",
+      "遮蔽的屋面和背街面简化。广告位仅做框体和深色屏面。中庭形状依据改建资料近似，未纳入跨街天桥或新建的 C 座。"
+    ],
+    "recentPhotoVerified": true,
+    "photoReviewDate": "2027-01-01",
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Inlong_Department_Store_09.jpg",
+        "dateEvidence": "Wikimedia Commons imageinfo.extmetadata.DateTimeOriginal: 2025-01-18",
+        "captureDate": "2025-01-18",
+        "author": "Huandy618 / Wikimedia Commons (CC0)",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "市心中路斜对面，灌木、交通灯、行车道与两翼同框。",
+        "sha256": "5bde65859d0dd7ae4078fbe899558e9d2ed6a9f78167ff166dcd007752ea3035",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "市心中路西南斜看，两座高楼分列商场两端。北侧方塔背后是格栅，南端楼体比下方的三面橱窗向东退。"
+      },
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Inlong_Department_Store_10.jpg",
+        "dateEvidence": "Wikimedia Commons imageinfo.extmetadata.DateTimeOriginal: 2025-01-18",
+        "captureDate": "2025-01-18",
+        "author": "Huandy618 / Wikimedia Commons (CC0)",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "隔街人行高度，照片前景有道路护栏和轿车。",
+        "sha256": "f9a7943b44fa4587ee8e9c51cf2918b7a676c1979fe0ee548fd7f11ce13251bb",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "中间通道北侧有大幅横屏，南侧为上下两行立体字。照片拍摄时还有广告围挡，后来的中庭另见改建报道。"
+      },
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Inlong_Department_Store_11.jpg",
+        "dateEvidence": "Wikimedia Commons imageinfo.extmetadata.DateTimeOriginal: 2025-01-18",
+        "captureDate": "2025-01-18",
+        "author": "Huandy618 / Wikimedia Commons (CC0)",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "市心中路西侧向东看，公交站牌和候车人可见。",
+        "sha256": "eccf3cde4c653d4c215b6be57b0551d82c3bf7a54de30b50392bd865caacec67",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "方塔正面九个深色双列玻璃开间，浅色竖墩上端各有一道深槽。深色透空格栅托起汇德隆集团红字。"
+      },
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Inlong_Department_Store_03.jpg",
+        "dateEvidence": "Wikimedia Commons imageinfo.extmetadata.DateTimeOriginal: 2025-01-18",
+        "captureDate": "2025-01-18",
+        "author": "Huandy618 / Wikimedia Commons (CC0)",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "步道近地视点，前景为街边石刻。",
+        "sha256": "f1403fc74c832b6185bde15f6d9d11cef908f31123595dc7c78c84ecd51af067",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "横向双语楼名与墙板间的金属节点清晰。底层店面后退，露出连续檐下空间。"
+      },
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Inlong_Department_Store_06.jpg",
+        "dateEvidence": "Wikimedia Commons imageinfo.extmetadata.DateTimeOriginal: 2025-01-18",
+        "captureDate": "2025-01-18",
+        "author": "Huandy618 / Wikimedia Commons (CC0)",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "近地视点，能看见地面入口和车辆。",
+        "sha256": "08ae237e92e073e75903f62ea3a9d6212b10ccb5b48ce8ac4c7e114b2f888aea",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "南侧红色银隆百货字牌，裙房山墙的横屏和上层围合玻璃。"
+      }
+    ],
+    "supplementaryReferences": [
+      {
+        "descriptionUrl": "https://www.sina.cn/news/detail/5348943362002992.html",
+        "dateEvidence": "2026 年 9 月 30 日为报道日期，未标明拍摄日。仅核对拱形中庭与 B 座南端。",
+        "captureDate": "",
+        "author": "钱塘精选，新浪新闻",
+        "imageId": "006z4C2ygy1ihlyosv3kuj33402c0npe.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "路缘外侧近地机位，可见首层车辆与入口。",
+        "sha256": "1b03970b4b1cd30ec0e43e57dd019d5fed79018fd785f1d706e4faca87ca3e15",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "新建中庭的拱顶连接两翼，南端玻璃窗后方可见 B 座竖肋。"
+      },
+      {
+        "imageId": "ilpo1.jpg",
+        "descriptionUrl": "https://hz.fang.anjuke.com/loupan/415047.html",
+        "author": "安居客建筑外景",
+        "captureDate": "",
+        "dateEvidence": "未标注拍摄日期，辅助核对 A 座西墙竖向分格、入口与层带。",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "人行道近地视点，画面中有竖向导视牌及入口。",
+        "sha256": "bad00464b2cc5c2e2b91d3f7c60fdefdf44a8009905e8b1f8ff1a44816af843b",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "侧看西向立面的九组双窗，侧墙一直下落至入口，楼顶格栅独立。"
+      }
+    ],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [],
+      "pivotWGS84": [
+        120.263944301,
+        30.173883928
+      ],
+      "baseAltM": 8.2,
+      "yawDeg": 0,
+      "method": "按市心中路走向、地块界线、地铁出入口和街面照片估算平面。没有可替换的 OSM 地上楼体，不把杭发厂地下车站或整个地块当成建筑。半径 0.25 米仅作登记提示。",
+      "controls": [
+        "https://www.openstreetmap.org/way/875625697",
+        "https://www.openstreetmap.org/way/1027019550",
+        "https://www.openstreetmap.org/way/1027019547"
+      ],
+      "observation": "以商场西面大板分缝、A 座格栅的三角点、南端橱窗转角和 B 座女儿墙为同名点，比对沿市心中路拍摄的五个机位。结合 C1、C2 口及北侧车道约束估计比例，平面位置和高度均可能相差数米。A、B 座之间保留通道，共享中庭由 A 座提供。",
+      "envelopeType": "estimated-envelope",
+      "envelopeWGS84": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.263294013,
+              30.174068411
+            ],
+            [
+              120.264404431,
+              30.174097045
+            ],
+            [
+              120.264425098,
+              30.173492018
+            ],
+            [
+              120.26331468,
+              30.173463384
+            ],
+            [
+              120.263294013,
+              30.174068411
+            ]
+          ]
+        ]
+      },
+      "localOriginWGS84": [
+        120.25,
+        30.18
+      ],
+      "axisNorthOfEastDeg": 1.7,
+      "dimensionsM": [
+        107.0,
+        67.1
+      ],
+      "metroBaseAltM": 12.73,
+      "groundMethod": "分别读取原区块和连片城市中景地形的地坪高度，保留两套高程和原有地形。"
+    },
+    "constructionStatus": "existing",
+    "nightLighting": {
+      "signature": "两面红字、商场入口及分散办公室亮灯。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm"
+    ],
+    "photoReviewedSha256": "53ce37f919edbff6e4c9f468108b36c8c58a00f67061393d4c2ad15435021441"
+  },
+  "modelArtifact": {
+    "file": "landmarks/inlong-tower-a.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/inlong-tower-a.glb",
+    "sha256": "53ce37f919edbff6e4c9f468108b36c8c58a00f67061393d4c2ad15435021441",
+    "bytes": 2844268,
+    "vertices": 79832,
+    "triangles": 44794,
+    "primitives": 15,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
+      "mat_metal_champagne_bronze"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_hangzhou_shixin.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2027-01-01T21:53:22Z"
+  }
+}

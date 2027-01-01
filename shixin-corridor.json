@@ -18,26 +18,31 @@
     "市心北路": {
       "segments": 31,
       "footprints": 176,
-      "candidates": 121
+      "candidates": 121,
+      "supplementalModels": 0
     },
     "市心中路": {
       "segments": 23,
       "footprints": 50,
-      "candidates": 10
+      "candidates": 10,
+      "supplementalModels": 3
     },
     "市心桥": {
       "segments": 2,
       "footprints": 1,
-      "candidates": 0
+      "candidates": 0,
+      "supplementalModels": 0
     },
     "市心南路": {
       "segments": 33,
       "footprints": 8,
-      "candidates": 0
+      "candidates": 0,
+      "supplementalModels": 0
     }
   },
   "method": "按源面至各段市心路和市心桥的最短距离归类。OSM 高度、层数乘 3.3 米或登记模型高度任一达到筛查值即进入候选，筛查高度不等于实测值。",
   "limits": "共用裙房、上下部和合并轮廓可重复指向同一楼宇。近期模型按通过照片和文件摘要核对的登记项去重，不等于独栋数。原数据缺失的楼宇需另行核对。",
+  "supplementalMethod": "补录模型仅按照片和地块估位，高度为估计值。它们单列在 supplemental，不增加 OSM 源面或候选数。近期模型数包含通过核验的补录项。",
   "labels": {
     "current": "近期实拍已核验",
     "support": "裙房或附属体",
@@ -49,7 +54,8 @@
   "summary": {
     "footprints": 235,
     "candidates": 131,
-    "currentModels": 40,
+    "supplementalModels": 3,
+    "currentModels": 43,
     "pendingCandidateParts": 80,
     "sourceHeightUnknown": 87
   },
@@ -4048,6 +4054,53 @@
       "modelName": null,
       "candidate": false,
       "status": "height"
+    }
+  ],
+  "supplemental": [
+    {
+      "road": "市心中路",
+      "distanceM": 47.71,
+      "modelName": "汇德隆银隆百货 A 座",
+      "sourceHeightM": null,
+      "sourceFloors": null,
+      "modelHeightM": 73.0,
+      "heightEstimated": true,
+      "landmarkId": "inlong-tower-a",
+      "candidate": true,
+      "lon": 120.263944301,
+      "lat": 30.173883928,
+      "reference": "https://www.openstreetmap.org/way/875625697",
+      "status": "current"
+    },
+    {
+      "road": "市心中路",
+      "distanceM": 46.01,
+      "modelName": "汇德隆银隆百货 B 座",
+      "sourceHeightM": null,
+      "sourceFloors": null,
+      "modelHeightM": 70.3,
+      "heightEstimated": true,
+      "landmarkId": "inlong-tower-b",
+      "candidate": true,
+      "lon": 120.263844625,
+      "lat": 30.172844917,
+      "reference": "https://www.openstreetmap.org/way/875625697",
+      "status": "current"
+    },
+    {
+      "road": "市心中路",
+      "distanceM": 67.9,
+      "modelName": "旺角城新天地金座",
+      "sourceHeightM": null,
+      "sourceFloors": null,
+      "modelHeightM": 78.24,
+      "heightEstimated": true,
+      "landmarkId": "wangjiaocheng-gold",
+      "candidate": true,
+      "lon": 120.261597754,
+      "lat": 30.172639064,
+      "reference": "https://www.openstreetmap.org/way/618130960",
+      "status": "current"
     }
   ]
 }

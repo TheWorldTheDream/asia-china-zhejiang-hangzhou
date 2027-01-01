@@ -1,7 +1,7 @@
 {
   "schemaVersion": "theworld.metro-engine-export/v1",
   "regionId": "asia/china/zhejiang/hangzhou",
-  "buildId": "metro-d775d91faca3",
+  "buildId": "metro-ed1f871c37f4",
   "name": "杭州市 · 连续城区",
   "nameEn": "Hangzhou Continuous Urban Scene",
   "wgs84Origin": {
@@ -84956,6 +84956,198 @@
           391292.17,
           556528.18,
           1107.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000013345489,
+          0.999117395519,
+          1
+        ]
+      }
+    },
+    {
+      "id": "inlong-tower-a",
+      "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
+      "file": "../xiaoshan/landmarks/inlong-tower-a.glb",
+      "name": "汇德隆银隆百货 A 座",
+      "nameEn": "Inlong Department Store A",
+      "wgs84": {
+        "lon": 120.263944301,
+        "lat": 30.173883928,
+        "baseAltM": 8.2
+      },
+      "threejs": {
+        "positionM": [
+          7601.343,
+          8.2,
+          3449.4
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -7601.343,
+          8.2,
+          3449.4
+        ],
+        "worldEnuPositionM": [
+          7601.343,
+          8.2,
+          -3449.4
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -344939.97,
+          760134.33,
+          820.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000013345489,
+          0.999117395519,
+          1
+        ]
+      }
+    },
+    {
+      "id": "inlong-tower-b",
+      "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
+      "file": "../xiaoshan/landmarks/inlong-tower-b.glb",
+      "name": "汇德隆银隆百货 B 座",
+      "nameEn": "Inlong Department Store B",
+      "wgs84": {
+        "lon": 120.263844625,
+        "lat": 30.172844917,
+        "baseAltM": 11.05
+      },
+      "threejs": {
+        "positionM": [
+          7591.746,
+          11.05,
+          3564.58
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -7591.746,
+          11.05,
+          3564.58
+        ],
+        "worldEnuPositionM": [
+          7591.746,
+          11.05,
+          -3564.58
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -356458.02,
+          759174.57,
+          1105.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000013345489,
+          0.999117395519,
+          1
+        ]
+      }
+    },
+    {
+      "id": "wangjiaocheng-gold",
+      "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
+      "file": "../xiaoshan/landmarks/wangjiaocheng-gold.glb",
+      "name": "旺角城新天地金座",
+      "nameEn": "Wangjiaocheng Xintiandi Gold Tower",
+      "wgs84": {
+        "lon": 120.261597754,
+        "lat": 30.172639064,
+        "baseAltM": 6.65
+      },
+      "threejs": {
+        "positionM": [
+          7375.4,
+          6.65,
+          3587.4
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -7375.4,
+          6.65,
+          3587.4
+        ],
+        "worldEnuPositionM": [
+          7375.4,
+          6.65,
+          -3587.4
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -358740.02,
+          737540.03,
+          665.0
         ],
         "rotationPYRDeg": [
           0,

@@ -229,9 +229,9 @@
         30.285
       ],
       "sourceBuildingPolygonParts": 3912,
-      "registeredBuildingLandmarks": 1244,
-      "recentPhotoVerifiedBuildings": 51,
-      "recentPhotoVerifiedRatio": 0.01303681,
+      "registeredBuildingLandmarks": 1247,
+      "recentPhotoVerifiedBuildings": 54,
+      "recentPhotoVerifiedRatio": 0.01380368,
       "notes": "Existing detailed overlay extent; not the whole administrative district or a scene denominator."
     },
     "xihu": {
@@ -269,9 +269,9 @@
     }
   },
   "refinement": {
-    "recentPhotoVerifiedBuildingsInExistingOverlays": 53,
-    "recentPhotoVerifiedBuildingsIncludingLandmarkOverlays": 68,
-    "metropolitanContextRatio": 0.00132458,
+    "recentPhotoVerifiedBuildingsInExistingOverlays": 56,
+    "recentPhotoVerifiedBuildingsIncludingLandmarkOverlays": 71,
+    "metropolitanContextRatio": 0.00138302,
     "detailedRatiosAreReportedPerExistingOverlay": true,
     "newDetailedRegionPublished": false,
     "notes": "Procedural context and grandfathered registrations do not certify current photographs. New detailed coverage remains subject to the 5% release gate and all confirmed ≥100 m / representative-building requirements."
@@ -297,7 +297,7 @@
     "status": "passed",
     "renderedLowBuildingPolygonParts": 51337,
     "contextTiles": 48,
-    "metroBuildId": "metro-d775d91faca3",
-    "metroManifestSha256": "9db8cdb8dca5de4492d841e19bda1f64fa4dbbb7462878ab1aa59404102ffbb4"
+    "metroBuildId": "metro-ed1f871c37f4",
+    "metroManifestSha256": "f83ea3fde5d37dd10a217370de7d44e265c9e96f08669f87980f8f6b12615173"
   }
 }

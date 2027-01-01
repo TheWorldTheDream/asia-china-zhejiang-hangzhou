@@ -2,7 +2,7 @@
   "asset": {
     "version": "1.1",
     "generator": "TheWorld Hangzhou Metro",
-    "tilesetVersion": "metro-d775d91faca3"
+    "tilesetVersion": "metro-ed1f871c37f4"
   },
   "geometricError": 1200,
   "root": {
@@ -57401,6 +57401,126 @@
         "geometricError": 0,
         "content": {
           "uri": "../xiaoshan/landmarks/tailong-bank-base.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            -13.28302,
+            -18.17908,
+            35.18,
+            59.92716,
+            0.0,
+            0.0,
+            0.0,
+            42.13915,
+            0.0,
+            0.0,
+            0.0,
+            37.92
+          ]
+        },
+        "transform": [
+          0.999117395519,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.000013345489,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          7601.343,
+          -3449.4,
+          8.2,
+          1.0
+        ],
+        "geometricError": 0,
+        "content": {
+          "uri": "../xiaoshan/landmarks/inlong-tower-a.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            -0.4614,
+            21.82494,
+            33.82,
+            56.99978,
+            0.0,
+            0.0,
+            0.0,
+            36.49646,
+            0.0,
+            0.0,
+            0.0,
+            36.56
+          ]
+        },
+        "transform": [
+          0.999117395519,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.000013345489,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          7591.746,
+          -3564.58,
+          11.05,
+          1.0
+        ],
+        "geometricError": 0,
+        "content": {
+          "uri": "../xiaoshan/landmarks/inlong-tower-b.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            6.6482,
+            -17.17075,
+            37.82,
+            31.48576,
+            0.0,
+            0.0,
+            0.0,
+            29.15801,
+            0.0,
+            0.0,
+            0.0,
+            40.52
+          ]
+        },
+        "transform": [
+          0.999117395519,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.000013345489,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          7375.4,
+          -3587.4,
+          6.65,
+          1.0
+        ],
+        "geometricError": 0,
+        "content": {
+          "uri": "../xiaoshan/landmarks/wangjiaocheng-gold.glb"
         }
       },
       {

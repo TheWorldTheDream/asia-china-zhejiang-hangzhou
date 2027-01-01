@@ -122,15 +122,15 @@
     "registrationQualityCounts": {
       "legacy-unverified": 112,
       "procedural": 1424,
-      "verified-recent": 75
+      "verified-recent": 78
     },
-    "reportedRecentPhotoVerifiedBuildingAssets": 68,
+    "reportedRecentPhotoVerifiedBuildingAssets": 71,
     "sharedRegistrationsNeedingTowerPartReview": 41,
     "currentTaskConfirmedVerifiedIndependent100mTowers": 44,
     "confirmedTowersOutsideOsmHeightScreen": 20,
     "sceneCompiledFootprints": 51337,
     "newDetailedSceneMinimumRecentBuildingsAt5Percent": 2567,
-    "reportedRecentBuildingAssetsToSceneFootprintsPct": 0.132458,
+    "reportedRecentBuildingAssetsToSceneFootprintsPct": 0.138302,
     "newDetailedReleaseEligibility": "pending-refinement-and-evidence"
   },
   "detailedStoragePatchCoverage": [
@@ -175,9 +175,9 @@
         30.285
       ],
       "compiledFootprints": 3912,
-      "registeredAssets": 1260,
-      "reportedRecentBuildingAssets": 51,
-      "reportedRecentBuildingCoveragePct": 1.303681,
+      "registeredAssets": 1263,
+      "reportedRecentBuildingAssets": 54,
+      "reportedRecentBuildingCoveragePct": 1.380368,
       "targetRecentBuildingsAt5Percent": 196,
       "showcaseTargetAt30Percent": 1174,
       "scopeNote": "Compatibility storage/detailed patch, not a separate city production or navigation unit. Registered assets need independent physical-building review before strict tower counts."

@@ -1,0 +1,201 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330109-wangjiaocheng-gold",
+  "slug": "wangjiaocheng-gold",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
+  "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
+  "adcode": "330109",
+  "name": "旺角城新天地金座",
+  "nameEn": "Wangjiaocheng Xintiandi Gold Tower",
+  "category": "skyscraper",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.261597754,
+    "lat": 30.172639064,
+    "baseAltM": 6.65,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0.25,
+    "replacesOsmIds": []
+  },
+  "architecturalAudit": {
+    "officialName": "旺角城新天地金座",
+    "officialNameEn": "Wangjiaocheng Xintiandi Gold Tower",
+    "architect": "华森设计，合作单位浙江南方建筑设计院（旺角城项目）",
+    "architecturalHeightM": 78.24,
+    "modelMaximumY": 78.24,
+    "floors": 22,
+    "structuralSystem": null,
+    "keyFeaturesVerified": [
+      "东立面石材窗套与三组抬高的檐口。中央拱门上方为跨层屏框，影院玻璃层退在檐口之后。",
+      "办公楼东面玻璃分成十二列，弧面与折角转向不同，折角在顶部多出一层围护。",
+      "街内一侧有连续深色外挑栏板，石材部分的低层窗带和腰线延续至侧墙。"
+    ],
+    "referenceSources": [
+      "https://www.5sw.com/agent/html/19892_18709x62373.html",
+      "https://www.huasen.com.cn/project/projectInner.aspx?Id=10000531",
+      "https://www.sohu.com/a/689332496_121117480",
+      "https://www.openstreetmap.org/way/618130960",
+      "https://www.openstreetmap.org/way/1027019548",
+      "https://www.openstreetmap.org/way/1027019558"
+    ],
+    "modelAssumptions": [
+      "楼宇资料列地上 22 层、标准层高 3.3 米。根据街景消失点、影院檐口和顶部高差估算总高约 78 米。玻璃幕墙横向分格未必与室内楼板一一对应。建筑师给出全盘约 10 至 100 米的范围，未给单栋竣工高度。",
+      "以东侧街拍的 27 毫米等效焦距、B 口、路缘和临街约 56 米宽的影院立面估算内退塔楼位置。照片使用基站定位，只取作视点近似值。",
+      "后场和被遮住的屋顶按可见层带简化。屏幕只做边框和面板，省略具体广告、商户招贴和临时活动设施。"
+    ],
+    "recentPhotoVerified": true,
+    "photoReviewDate": "2027-01-01",
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:20250425_Wangjiaocheng_Xintiandi.jpg",
+        "dateEvidence": "Wikimedia Commons imageinfo.extmetadata.DateTimeOriginal: 2025-04-25 11:17:41",
+        "captureDate": "2025-04-25",
+        "author": "Yumeto / Wikimedia Commons (CC BY-SA 4.0)",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "隔市心中路向西望。照片包含中央分隔带和路面，EXIF 为 27 毫米等效焦距，定位方法 CELLID。",
+        "sha256": "3ae4b666d28b748eebe5e8791ba2d00575e6e1ca4289ecaa1a02a9213bb5477f",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "2025 年 4 月的东向街面照。底层拱门、三组抬高的石材门楣、右半幅屏框和上方影院楼名可见。更高的蓝玻璃塔身偏向画面右侧，左侧弧形转面，右侧折角、双列开启扇、屋顶两处小型设备可辨。"
+      }
+    ],
+    "supplementaryReferences": [
+      {
+        "descriptionUrl": "https://www.5sw.com/agent/html/19892_18709x62373.html",
+        "dateEvidence": "未标拍摄日。仅补充裙楼侧面和街内一侧的幕墙结构。",
+        "captureDate": "",
+        "author": "五星写字楼网 · 旺角城新天地金座",
+        "imageId": "20230504162325395.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "商业步行街，夜市摊棚和行人入镜。",
+        "sha256": "6a7d916d540afe3894a24bef3fc1644db74d1a8308768e06f48675376dda71d2",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "从商业街向上看，石材窗框大约八层，玻璃层一侧可以看见反复外挑的深色横板。"
+      },
+      {
+        "imageId": "ilpo13.jpg",
+        "descriptionUrl": "https://www.sohu.com/a/689332496_121117480",
+        "author": "萧山活动报道，搜狐",
+        "captureDate": "",
+        "dateEvidence": "画面标牌写有 2023 年。只核对石材、腰线、窗边上照灯和街内转角。",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "临街步行视点，行人和商铺入口同框。",
+        "sha256": "8c818ae3e33dbd0b595079f011fa8e70369a15aa52fde8b578bc891a129fba0e",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "2023 年夜市照片可见腰线、石材窗套、拱门和沿墙暖光。"
+      }
+    ],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [],
+      "pivotWGS84": [
+        120.261597754,
+        30.172639064
+      ],
+      "baseAltM": 6.65,
+      "yawDeg": 0,
+      "method": "按市心中路走向、地块界线、地铁出入口和街面照片估算平面。没有可替换的 OSM 地上楼体，不把杭发厂地下车站或整个地块当成建筑。半径 0.25 米仅作登记提示。",
+      "controls": [
+        "https://www.openstreetmap.org/way/618130960",
+        "https://www.openstreetmap.org/way/1027019548",
+        "https://www.openstreetmap.org/way/1027019558"
+      ],
+      "observation": "以东侧街拍的 27 毫米等效焦距、B 口、路缘和临街约 56 米宽的影院立面估算内退塔楼位置。照片使用基站定位，只取作视点近似值。",
+      "envelopeType": "estimated-envelope",
+      "envelopeWGS84": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.261347595,
+              30.172725568
+            ],
+            [
+              120.261926665,
+              30.172740501
+            ],
+            [
+              120.261943667,
+              30.172242773
+            ],
+            [
+              120.261364596,
+              30.172227841
+            ],
+            [
+              120.261347595,
+              30.172725568
+            ]
+          ]
+        ]
+      },
+      "localOriginWGS84": [
+        120.25,
+        30.18
+      ],
+      "axisNorthOfEastDeg": 1.7,
+      "dimensionsM": [
+        55.8,
+        55.2
+      ],
+      "metroBaseAltM": 12.56,
+      "groundMethod": "分别读取原区块和连片城市中景地形的地坪高度，保留两套高程和原有地形。"
+    },
+    "constructionStatus": "existing",
+    "nightLighting": {
+      "signature": "按夜市街拍留出暖色窗边照明，楼上仅点亮部分内窗。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm"
+    ],
+    "photoReviewedSha256": "09899a1055eaf424980c446f95c42f8500da5dc0edb4558de5d5131267774cb1"
+  },
+  "modelArtifact": {
+    "file": "landmarks/wangjiaocheng-gold.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/wangjiaocheng-gold.glb",
+    "sha256": "09899a1055eaf424980c446f95c42f8500da5dc0edb4558de5d5131267774cb1",
+    "bytes": 7434744,
+    "vertices": 210515,
+    "triangles": 112956,
+    "primitives": 15,
+    "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_stone_travertine_warm",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
+      "mat_glass_clear_structural"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_hangzhou_shixin.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2027-01-01T22:00:20Z"
+  }
+}

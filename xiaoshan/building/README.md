@@ -1,6 +1,6 @@
 # `asia/china/zhejiang/hangzhou/xiaoshan/building/` — 本行政区已 3D 化建筑物溯源与质量考证台账
 
-本目录随行政区块 `asia/china/zhejiang/hangzhou/xiaoshan`（行政区划代码 `330109`）自包含分发。已登记资产 1260 个，其中近期照片核验 54 个、历史待核验 16 个、程序化增强模型 1190 个。记录建筑原型资料、PBR 材质绑定、夜景灯效与 GLB SHA-256 校验摘要。
+本目录随行政区块 `asia/china/zhejiang/hangzhou/xiaoshan`（行政区划代码 `330109`）自包含分发。已登记资产 1263 个，其中近期照片核验 57 个、历史待核验 16 个、程序化增强模型 1190 个。记录建筑原型资料、PBR 材质绑定、夜景灯效与 GLB SHA-256 校验摘要。
 
 ## 文件清单
 
@@ -1265,6 +1265,9 @@
 - [`boee-retail-south.json`](./boee-retail-south.json) — **保亿中心南侧商业翼**（13.95m · 784 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`blossom-century-b.json`](./blossom-century-b.json) — **宝盛世纪中心 B 座（体量）**（100m · 1,196 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`tailong-bank-base.json`](./tailong-bank-base.json) — **泰隆银行大厦裙房**（24.61m · 1,518 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`inlong-tower-a.json`](./inlong-tower-a.json) — **汇德隆银隆百货 A 座**（73.0m · 44,794 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`inlong-tower-b.json`](./inlong-tower-b.json) — **汇德隆银隆百货 B 座**（70.3m · 45,790 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`wangjiaocheng-gold.json`](./wangjiaocheng-gold.json) — **旺角城新天地金座**（78.24m · 112,956 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`batch-lod2-buildings.json`](./batch-lod2-buildings.json) — 本区块 3,912 栋 OSM+DSM 批量三维化建筑溯源档案
 
 全局规范详见仓库 [`docs/BUILDING_PROVENANCE.md`](../../../../../../docs/BUILDING_PROVENANCE.md)。

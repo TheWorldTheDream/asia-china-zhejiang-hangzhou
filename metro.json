@@ -5,7 +5,7 @@
   "name": "杭州市 · 连续城区",
   "nameEn": "Hangzhou Continuous Urban Scene",
   "description": "统一加载余杭、萧山、西湖及相邻城区的真实 OSM 建筑、地形、路网和水系。此范围为声明矩形内的连续城区，不代表整个杭州市行政域。",
-  "buildId": "metro-d775d91faca3",
+  "buildId": "metro-ed1f871c37f4",
   "contextColourEncoding": "normalized-rgba8",
   "origin": {
     "lon": 120.185,
@@ -123,7 +123,9 @@
       "stats": {
         "buildingsCount": 3912,
         "buildingsMidCount": 2603,
-        "landmarkCutouts": 1309
+        "landmarkCutouts": 1309,
+        "silhouetteSourceCount": 8,
+        "landmarkSilhouettes": 10
       }
     },
     "xihu": {
@@ -4047,7 +4049,7 @@
           "water": 3905
         },
         "silhouetteSourceCount": 4,
-        "landmarkSilhouettes": 1
+        "landmarkSilhouettes": 4
       }
     },
     {
@@ -4399,13 +4401,13 @@
         },
         "maxBuildingHeightM": 218.0,
         "triangles": {
-          "low": 39249,
+          "low": 39441,
           "mid": 0,
           "roads": 99900,
           "water": 10776
         },
         "silhouetteSourceCount": 4,
-        "landmarkSilhouettes": 1
+        "landmarkSilhouettes": 6
       }
     },
     {
@@ -5263,11 +5265,11 @@
     "districtFootprints": 28895,
     "districtDuplicatesRemoved": 0,
     "districtBuildingsMidCount": 27026,
-    "landmarksCount": 1611,
-    "landmarkBuildingsCount": 1588,
+    "landmarksCount": 1614,
+    "landmarkBuildingsCount": 1591,
     "landmarkCutouts": 1869,
-    "recentPhotoVerifiedBuildingCount": 68,
-    "recentPhotoVerifiedLandmarksCount": 75,
+    "recentPhotoVerifiedBuildingCount": 71,
+    "recentPhotoVerifiedLandmarksCount": 78,
     "legacyPhotoAuditPendingCount": 112,
     "proceduralLandmarksCount": 1424,
     "siteSurfacesCount": 1,
@@ -5277,9 +5279,9 @@
       "typology": 46800,
       "reference": 97
     },
-    "cityBuildingLandmarkRatio": 0.0013245807117673414,
-    "detailedBuildingLandmarkRatio": 0.0023533483301609276,
+    "cityBuildingLandmarkRatio": 0.0013830180961100181,
+    "detailedBuildingLandmarkRatio": 0.002457172521197439,
     "maxBuildingHeightM": 320.0,
-    "contextBytes": 532136540
+    "contextBytes": 532181900
   }
 }
