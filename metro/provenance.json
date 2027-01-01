@@ -717,8 +717,8 @@
       },
       "stats": {
         "buildingsCount": 3912,
-        "buildingsMidCount": 2611,
-        "landmarkCutouts": 1301
+        "buildingsMidCount": 2610,
+        "landmarkCutouts": 1302
       }
     },
     "xihu": {
@@ -3774,14 +3774,14 @@
     "inputFootprints": 51337,
     "districtFootprints": 28895,
     "districtDuplicatesRemoved": 0,
-    "districtBuildingsMidCount": 27034,
-    "landmarksCount": 1604,
+    "districtBuildingsMidCount": 27033,
+    "landmarksCount": 1605,
     "landmarkBuildingsCount": 1586,
-    "landmarkCutouts": 1861,
-    "recentPhotoVerifiedBuildingCount": 57,
-    "recentPhotoVerifiedLandmarksCount": 64,
+    "landmarkCutouts": 1862,
+    "recentPhotoVerifiedBuildingCount": 61,
+    "recentPhotoVerifiedLandmarksCount": 68,
     "legacyPhotoAuditPendingCount": 113,
-    "proceduralLandmarksCount": 1427,
+    "proceduralLandmarksCount": 1424,
     "siteSurfacesCount": 1
   },
   "artifacts": {
@@ -3803,11 +3803,11 @@
     },
     "metro/districts/xiaoshan-low.glb": {
       "bytes": 5512160,
-      "sha256": "43b9f58d0909900849d3ed68fb0256b2d78c4e3b359c9673b38dd171e1c12a97"
+      "sha256": "8847731f15810356f1ce9b964c28d9e868ae5fe3610d7eb2e73a3d08509ba9b7"
     },
     "metro/districts/xiaoshan-mid.glb": {
-      "bytes": 11286944,
-      "sha256": "665eaf18bc3c50df0be30c438560613b5caac54dbefdb681622a35c2404a5091"
+      "bytes": 11273756,
+      "sha256": "fa32d69a24629387cafc7147422cbeef7c7007aa9e280c511ed5a718a6851b83"
     },
     "metro/districts/xihu-low.glb": {
       "bytes": 8440188,
@@ -4235,7 +4235,7 @@
     },
     "metro/r2c4/buildings/low.glb": {
       "bytes": 8120288,
-      "sha256": "277382bed55f617da7fe4b66aa43d850fd56b36138267ef56cf2446a9e3c7aa2"
+      "sha256": "ffa821ec9ea33502f8b91eb50e89666100eec7191750e670165c6ad24711f471"
     },
     "metro/r2c4/buildings/mid.glb": {
       "bytes": 715576,
@@ -4812,6 +4812,6 @@
   },
   "contextEncodingAudit": {
     "file": "metro/context-color-encoding.json",
-    "sha256": "35fe814464478170f5355afdcb1c5947fa72c4a826bdd1d80f1b41db84d55152"
+    "sha256": "0656b66dd85828a0a05ff6dd574ae399589b79e0fda3b476c216b56150f7fb0b"
   }
 }

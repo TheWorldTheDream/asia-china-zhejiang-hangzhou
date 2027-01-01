@@ -314,7 +314,63 @@
       "reviewStatus": "verified-recent",
       "constructionStatus": "existing",
       "notes": "项目资料载地上 27 层、标准层高约 3.4 米。以三层商业约 14.4 米、上部 24 层与曲面屏风估至约 102 米。未取得竣工高度，原 180 米标注偏高。"
+    },
+    {
+      "rank": 123,
+      "district": "xiaoshan",
+      "name": "万和国际 6 幢",
+      "heightM": 106.8,
+      "heightUrl": "https://www.wh-gj.cn/",
+      "sourceIds": [
+        "way/581869886"
+      ],
+      "landmarkId": "hz-tall-xiaoshan-340-581869886",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "两楼取相同 106.8 米的近似高度。按 28 层与标准层高交叉估算，对照稻田相机中相邻已知高度楼宇的视高，估算约 105 米、有数米误差。未取得竣工标高。"
+    },
+    {
+      "rank": 124,
+      "district": "xiaoshan",
+      "name": "万和国际 7 幢",
+      "heightM": 106.8,
+      "heightUrl": "https://www.wh-gj.cn/",
+      "sourceIds": [
+        "way/581869885"
+      ],
+      "landmarkId": "hz-xs-refined-232-581869885",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "两楼取相同 106.8 米的近似高度。按 28 层与标准层高交叉估算，对照稻田相机中相邻已知高度楼宇的视高，估算约 105 米、有数米误差。未取得竣工标高。"
+    },
+    {
+      "rank": 125,
+      "district": "xiaoshan",
+      "name": "奥体朝龙汇南塔",
+      "heightM": 150.0,
+      "heightUrl": "https://www.zlhui.cn/",
+      "sourceIds": [
+        "way/920617150"
+      ],
+      "landmarkId": "hz-tall-xiaoshan-145-920617150",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "根据项目介绍采用两塔各约 150 米的设计高度。OSM 为 156 米，未取得竣工标高，屋面设备布置和停机坪未核实。"
+    },
+    {
+      "rank": 126,
+      "district": "xiaoshan",
+      "name": "奥体朝龙汇北塔",
+      "heightM": 150.0,
+      "heightUrl": "https://www.zlhui.cn/",
+      "sourceIds": [
+        "way/920617151"
+      ],
+      "landmarkId": "hz-tall-xiaoshan-146-920617151",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "根据项目介绍采用两塔各约 150 米的设计高度。OSM 为 156 米，未取得竣工标高，屋面设备布置和停机坪未核实。"
     }
   ],
-  "count": 22
+  "count": 26
 }

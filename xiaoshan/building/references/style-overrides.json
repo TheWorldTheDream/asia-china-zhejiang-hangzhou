@@ -3,9 +3,9 @@
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "generatedAt": "2026-12-31T13:33:07Z",
   "summary": {
-    "totalOverrides": 1648,
+    "totalOverrides": 1651,
     "byArchetype": {
-      "modern_curtain_tower": 342,
+      "modern_curtain_tower": 344,
       "civic_arena_hub": 13,
       "jiangnan_heritage": 8,
       "residential_balcony_tower": 942,
@@ -13,7 +13,7 @@
       "financial_gold_tower": 17,
       "industrial_depot": 168,
       "tech_headquarters": 11,
-      "commercial_mall": 32
+      "commercial_mall": 33
     }
   },
   "overrides": {
@@ -2403,21 +2403,27 @@
     },
     "581869885": {
       "osmId": "581869885",
-      "name": "万和国际七栋",
+      "name": "万和国际 7 幢",
       "archetype": "residential_balcony_tower",
       "facadeMaterial": "mat_facade_residential_balcony",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "parapet_penthouse",
-      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy",
+      "heightM": 106.8,
+      "heightSource": "https://www.wh-gj.cn/",
+      "reviewedLandmark": "hz-xs-refined-232-581869885"
     },
     "581869886": {
       "osmId": "581869886",
-      "name": "",
+      "name": "万和国际 6 幢",
       "archetype": "residential_balcony_tower",
       "facadeMaterial": "mat_facade_residential_balcony",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "parapet_penthouse",
-      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy",
+      "heightM": 106.8,
+      "heightSource": "https://www.wh-gj.cn/",
+      "reviewedLandmark": "hz-tall-xiaoshan-340-581869886"
     },
     "581869887": {
       "osmId": "581869887",
@@ -15106,6 +15112,30 @@
       "heightM": 13.5,
       "heightSource": "https://www.nd-cf.cn/index.html",
       "supportingPart": "nuode-wealth-podium"
+    },
+    "920617150": {
+      "osmId": "920617150",
+      "archetype": "modern_curtain_tower",
+      "name": "奥体朝龙汇南塔",
+      "heightM": 150.0,
+      "heightSource": "https://www.zlhui.cn/",
+      "reviewedLandmark": "hz-tall-xiaoshan-145-920617150"
+    },
+    "920617151": {
+      "osmId": "920617151",
+      "archetype": "modern_curtain_tower",
+      "name": "奥体朝龙汇北塔",
+      "heightM": 150.0,
+      "heightSource": "https://www.zlhui.cn/",
+      "reviewedLandmark": "hz-tall-xiaoshan-146-920617151"
+    },
+    "1085498447": {
+      "osmId": "1085498447",
+      "archetype": "commercial_mall",
+      "name": "朝龙汇 D+PARK 商业裙房",
+      "heightM": 22.95,
+      "heightSource": "https://www.zlhui.cn/",
+      "supportingPart": "zhaolonghui-d-park"
     }
   }
 }

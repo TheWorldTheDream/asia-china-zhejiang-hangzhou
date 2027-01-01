@@ -10961,8 +10961,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-145-920617150",
-      "name": "萧山建筑 (920617150)",
-      "nameEn": "Building 920617150",
+      "name": "奥体朝龙汇南塔",
+      "nameEn": "Zhaolonghui South Tower",
       "file": "landmarks/hz-tall-xiaoshan-145-920617150.glb",
       "wgs84": {
         "lon": 120.239713,
@@ -11026,8 +11026,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-146-920617151",
-      "name": "萧山建筑 (920617151)",
-      "nameEn": "Building 920617151",
+      "name": "奥体朝龙汇北塔",
+      "nameEn": "Zhaolonghui North Tower",
       "file": "landmarks/hz-tall-xiaoshan-146-920617151.glb",
       "wgs84": {
         "lon": 120.239709,
@@ -23636,8 +23636,8 @@
     },
     {
       "id": "hz-tall-xiaoshan-340-581869886",
-      "name": "萧山建筑 (581869886)",
-      "nameEn": "Building 581869886",
+      "name": "万和国际 6 幢",
+      "nameEn": "Wanhe International Office 6",
       "file": "landmarks/hz-tall-xiaoshan-340-581869886.glb",
       "wgs84": {
         "lon": 120.252467,
@@ -55616,8 +55616,8 @@
     },
     {
       "id": "hz-xs-refined-232-581869885",
-      "name": "万和国际七栋",
-      "nameEn": "Building 581869885",
+      "name": "万和国际 7 幢",
+      "nameEn": "Wanhe International Office 7",
       "file": "landmarks/hz-xs-refined-232-581869885.glb",
       "wgs84": {
         "lon": 120.252931,
@@ -81471,6 +81471,71 @@
           1317077.48,
           -1104226.26,
           1137.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "zhaolonghui-d-park",
+      "name": "朝龙汇 D+PARK 商业裙房",
+      "nameEn": "Zhaolonghui D+PARK",
+      "file": "landmarks/zhaolonghui-d-park.glb",
+      "wgs84": {
+        "lon": 120.239421431,
+        "lat": 30.241939531,
+        "baseAltM": 11.98
+      },
+      "threejs": {
+        "positionM": [
+          -12102.318,
+          11.98,
+          -13794.67
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          12102.318,
+          11.98,
+          -13794.67
+        ],
+        "worldEnuPositionM": [
+          -12102.318,
+          11.98,
+          13794.67
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1379467.02,
+          -1210231.83,
+          1198.0
         ],
         "rotationPYRDeg": [
           0.0,

@@ -3,8 +3,8 @@
   "method": "FLOAT RGB to core glTF normalized RGBA8, alpha 255. All non-colour buffer views and mesh topology are asserted byte-identical; no geometry or footprint is removed.",
   "maximumAllowedLinearColorError": 0.00196078431372549,
   "maximumLinearColorError": 0.0019607828236093694,
-  "inputBytes": 605868152,
-  "outputBytes": 530254424,
+  "inputBytes": 605854964,
+  "outputBytes": 530241236,
   "bytesSaved": 75613728,
   "artifacts": {
     "metro/districts/binjiang-low.glb": {
@@ -546,17 +546,17 @@
         {
           "bufferView": 0,
           "bytes": 1559604,
-          "sha256": "777fcd9986ec509eccb34a6b604cfa28af84f7966a16a18b67dc35812fb976fa"
+          "sha256": "78827b5e96c57efa6a512ed444e4e4a8493b80ef9ed8b3620b89ff03c0348b6e"
         },
         {
           "bufferView": 1,
           "bytes": 1559604,
-          "sha256": "59949f181ea213d7ef25bf8512028da1ce91e404659c02c8b15bb2fe4571c091"
+          "sha256": "1c668d766d95eb8b29abf0db15b9c3eaaa3acf7ded10758647cda38920bf63f1"
         },
         {
           "bufferView": 2,
           "bytes": 1039736,
-          "sha256": "9e54d46b0dabb47d9eefe97bf7553e1cbee2784975e1a9dceb4d30f4c4aac70f"
+          "sha256": "ac110013c6588e5ffe740268a1643bef96cdac2e4de5f0fad473e344708b00a0"
         },
         {
           "bufferView": 4,
@@ -564,8 +564,8 @@
           "sha256": "b16ba43352353f9ec89e9e82af4341a939f2cecdc7f60ee03b7412ea1cd74ed1"
         }
       ],
-      "inputSha256": "672f57ab271085bb842bc2f74fa2292f769875726fcfe793223774c39aff031c",
-      "outputSha256": "43b9f58d0909900849d3ed68fb0256b2d78c4e3b359c9673b38dd171e1c12a97",
+      "inputSha256": "0832898ec3880faddb07a8eb504289fbc274e496bef5a5a2be3320002af0b5a5",
+      "outputSha256": "8847731f15810356f1ce9b964c28d9e868ae5fe3610d7eb2e73a3d08509ba9b7",
       "inputBytes": 6551880,
       "outputBytes": 5512160,
       "bytesSaved": 1039720
@@ -717,23 +717,23 @@
         },
         {
           "bufferView": 24,
-          "bytes": 115296,
-          "sha256": "82b4fd9d11834613b62a7617eb292c90a3dcb76e19f69e812717dd1efcea1475"
+          "bytes": 114672,
+          "sha256": "9040d0ca4f62ee7a14cc85072a04496ba63d849e9ec1c8107c0e0cb9d7fed916"
         },
         {
           "bufferView": 25,
-          "bytes": 115296,
-          "sha256": "87f9bbe0d8f18f6c20b81caa3887d43fefa1e2b3049b2f64634e3d49862d4d1c"
+          "bytes": 114672,
+          "sha256": "0d4910ce2b9ba33de308d0776e35fc45f3a04ad55c4cc4f2ce3c191014e4d9d8"
         },
         {
           "bufferView": 26,
-          "bytes": 76864,
-          "sha256": "40dbc5b47a3cacf3bb115a83789bdc51aab800fef4fcf8d0c8e2fd94a250e029"
+          "bytes": 76448,
+          "sha256": "2a7274438aecb25e9846a15a955d28d7d4653fd5ddb2a9519f519392ebaebdbe"
         },
         {
           "bufferView": 27,
-          "bytes": 28824,
-          "sha256": "be96aea7970e44f3184694ba0ea4255612c51fb1cd01841406c33412cbb02b5d"
+          "bytes": 28668,
+          "sha256": "f7c34c7cffe7277efb96758bb6a281aef290f97b8c2d8b2c68add378488281e8"
         },
         {
           "bufferView": 28,
@@ -817,43 +817,43 @@
         },
         {
           "bufferView": 44,
-          "bytes": 275712,
-          "sha256": "693f948ead2ddeeff00eae7a08a5f12c1676a6b25b1d642e59e18433a9c02696"
+          "bytes": 275088,
+          "sha256": "cba5b5258eff84bf0ef5e6795241b5c685f2488cabd2193994c473a00e26e448"
         },
         {
           "bufferView": 45,
-          "bytes": 275712,
-          "sha256": "846805317d5e0e8ecae07c3e0350b1255925dba198aaa5f90de547daaf97375e"
+          "bytes": 275088,
+          "sha256": "cf599261895463d59912046e3e18eb0c895920d9e93b1bbc166e6bb018588e43"
         },
         {
           "bufferView": 46,
-          "bytes": 183808,
-          "sha256": "667fb40a9b7e193b7e3bdaad8b4f5af63460a679cc94924a43f56dcb0539cf41"
+          "bytes": 183392,
+          "sha256": "76e23933b69e7ae8deef46b26f06e73e5d10e9f8638db6094c05f9da570bffa8"
         },
         {
           "bufferView": 47,
-          "bytes": 68928,
-          "sha256": "9666fb37cfa77fe637abc094c5b2247cc45c8f48da2d2dffccead0104e29ae4e"
+          "bytes": 68772,
+          "sha256": "ecc1629d4d0d2dfa260d78c0f7f6bb08e1308b1fb4df4279e977b87839a88bff"
         },
         {
           "bufferView": 48,
-          "bytes": 1840056,
-          "sha256": "0f21e0d363b88fdc7d4f8dcc91c19c1e7e3b24ed92ab6de556f67ac27646dd45"
+          "bytes": 1837092,
+          "sha256": "2e6258c2af717f79b70afe3206d01fc6e6bb6c43c440e8fafadef03a48fc3924"
         },
         {
           "bufferView": 49,
-          "bytes": 1840056,
-          "sha256": "b9ad541e774fdbcc61f5852e63b9d83d4d7b95e9677a06c387c977eaaee8f3d2"
+          "bytes": 1837092,
+          "sha256": "14f4eb350495a4980c05a4892149943592d6ec5b899398cfde009a02e577dd92"
         },
         {
           "bufferView": 50,
-          "bytes": 1226704,
-          "sha256": "4b64eb606b2069a80502ecb75dc7ea02aa700aa40190a8359db1bc857f59b888"
+          "bytes": 1224728,
+          "sha256": "706761bc3a675706ff242be379706dd5ff3ba4b97c52c565d2ccc539e93f222f"
         },
         {
           "bufferView": 51,
-          "bytes": 954984,
-          "sha256": "cee6bcdebe9ba2157bdbe0c086ebd185375454098d3f304323b01374dd93f831"
+          "bytes": 953340,
+          "sha256": "8e8cfd573d7241165e237b0f1f0bf19d15ac64f485131f4a6ef3e02c413906f9"
         },
         {
           "bufferView": 52,
@@ -996,10 +996,10 @@
           "sha256": "0f749c84e216c9a345ab96220c4a04cac993a56c83f951cfc585c7062f64aa38"
         }
       ],
-      "inputSha256": "bc61bf0395c9fed4d6489d6a4b6204a3de66ad864cf36a13e57b2b86e02e8ecd",
-      "outputSha256": "665eaf18bc3c50df0be30c438560613b5caac54dbefdb681622a35c2404a5091",
-      "inputBytes": 11390124,
-      "outputBytes": 11286944,
+      "inputSha256": "04fcd3ec035ae319b56039590d4f42d4c4452f89b919e8b7a4f08275f1d40bc7",
+      "outputSha256": "fa32d69a24629387cafc7147422cbeef7c7007aa9e280c511ed5a718a6851b83",
+      "inputBytes": 11376936,
+      "outputBytes": 11273756,
       "bytesSaved": 103180
     },
     "metro/districts/xihu-low.glb": {
@@ -6053,17 +6053,17 @@
         {
           "bufferView": 0,
           "bytes": 2296020,
-          "sha256": "d9a2a2fa7249f0bfb4c54edeef0e5271be376cb6f0aef7630154235a871db02b"
+          "sha256": "74a8610989b75bdec5bf763b40677ada03eb425fdfad43ded52873883ff02985"
         },
         {
           "bufferView": 1,
           "bytes": 2296020,
-          "sha256": "1f126439cf3d826b43a4a429b7b052e72826206eb448a7029c68902a362e0964"
+          "sha256": "01a5298f7c7267862307360cb397b973b0919004242d77767b2fdca7070c89fa"
         },
         {
           "bufferView": 2,
           "bytes": 1530680,
-          "sha256": "a5a8b5487d92ec7a76d45bcda48212044a74c669ea39b2998807e98487ce2d0d"
+          "sha256": "6e58e7552ccdc934f768ead17e473c7bb50493477e3e42571bbbd2efc348e9e8"
         },
         {
           "bufferView": 4,
@@ -6071,8 +6071,8 @@
           "sha256": "c10a5b46c364a69102e51bc95dd6d0aa24663543f0758cd4073d57f488cace09"
         }
       ],
-      "inputSha256": "7f4eb2f7b8779998a444389c5b46167b1be428d5bdd81658766cbfd2ca2c4ee4",
-      "outputSha256": "277382bed55f617da7fe4b66aa43d850fd56b36138267ef56cf2446a9e3c7aa2",
+      "inputSha256": "d53d2d51baeab45484e457dcefc449ce2d757bc691fc8b29d624e18255725c52",
+      "outputSha256": "ffa821ec9ea33502f8b91eb50e89666100eec7191750e670165c6ad24711f471",
       "inputBytes": 9650952,
       "outputBytes": 8120288,
       "bytesSaved": 1530664

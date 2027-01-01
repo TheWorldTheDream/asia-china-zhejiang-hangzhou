@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-330109-zhaolonghui-d-park",
+  "slug": "zhaolonghui-d-park",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
+  "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
+  "adcode": "330109",
+  "name": "朝龙汇 D+PARK 商业裙房",
+  "nameEn": "Zhaolonghui D+PARK",
+  "category": "commercial",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 120.239421431,
+    "lat": 30.241939531,
+    "baseAltM": 11.98,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      "1085498447"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "朝龙汇 D+PARK 商业裙房",
+    "officialNameEn": "Zhaolonghui D+PARK",
+    "architect": null,
+    "architecturalHeightM": 22.95,
+    "modelMaximumY": 22.958,
+    "floors": 5,
+    "structuralSystem": null,
+    "keyFeaturesVerified": [
+      "开发商列明商场与钱江世纪城站相接，楼宇资料载地上五层商业，裙房西北侧为曲线檐口。"
+    ],
+    "referenceSources": [
+      "https://www.zlhui.cn/",
+      "https://chinadaja.com/ProjectDetail.aspx?cid=22&kid=138&tid=9",
+      "https://www.qjcbd.com/contents/331/24130.html",
+      "https://www.openstreetmap.org/way/1085498447"
+    ],
+    "modelAssumptions": [
+      "按五层商业估高约 23 米。近期镜头中仅有局部檐口，曲带与幕墙参考开发方图录和 2022 年开业历史记录。尚缺能覆盖完整裙房的近期相机照片，不单列核验数量。"
+    ],
+    "recentPhotoVerified": false,
+    "photoReviewDate": "2027-01-01",
+    "photoReferences": [],
+    "supplementaryReferences": [
+      {
+        "descriptionUrl": "https://cj.sina.com.cn/articles/view/2334162530/8b207e6201901ww1a",
+        "dateEvidence": "10 月 19 日事发，10 月 23 日刊发。取现场采访中从楼下指认两栋楼和楼号的连续相机画面，有当事人与记者在物业的同期影像。未标出准确拍摄日。",
+        "captureDate": "2026-10",
+        "author": "浙江电视台《1818黄金眼》现场采访，新浪转载",
+        "captureInterval": [
+          "2026-10-19",
+          "2026-10-23"
+        ],
+        "imageId": "1818黄金眼 · 图10 · 设备层与商业檐口",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "路边仰看设备层和竖肋，画面下部可见树冠及商业檐口，机位高度未公布。",
+        "sha256": "6da0379737490632add3cd23c4ba9443a629cf95eabf374b256fecb771ee874a",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "仰拍画面下沿能看到浅色圆弧收边，未覆盖首层和转角全貌。"
+      }
+    ],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "1085498447"
+      ],
+      "pivotWGS84": [
+        120.239421431,
+        30.241939531
+      ],
+      "baseAltM": 11.98,
+      "yawDeg": 0,
+      "method": "保留原 OSM 平面与城市轴向，按地区 DEM 定位。仅按已核对的源轮廓编号替换，不用半径挖去邻楼。"
+    },
+    "constructionStatus": "existing",
+    "nightLighting": {
+      "signature": "按项目图录模拟檐边细线照明。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_stone_granite_plaza"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/zhaolonghui-d-park.glb",
+    "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/zhaolonghui-d-park.glb",
+    "sha256": "440c798606a5cad669e8e14a991a57190ebd359a869389cbb0fd93c96cc001c4",
+    "bytes": 1170152,
+    "vertices": 29122,
+    "triangles": 37354,
+    "primitives": 10,
+    "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_hangzhou_shixin.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2027-01-01T19:46:16Z"
+  }
+}

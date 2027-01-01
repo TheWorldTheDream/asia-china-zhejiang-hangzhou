@@ -76,7 +76,7 @@
     "sceneHighRiseSourceCandidates": 842,
     "outsideSceneHighRiseSourceCandidates": 0,
     "sceneCandidatesWithoutRegisteredReplacement": 234,
-    "sceneCandidatesWithReportedRecentAsset": 31,
+    "sceneCandidatesWithReportedRecentAsset": 34,
     "sceneCandidateAdministrativeMemberships": {
       "330102": 122,
       "330105": 1,
@@ -121,16 +121,16 @@
     },
     "registrationQualityCounts": {
       "legacy-unverified": 113,
-      "procedural": 1427,
-      "verified-recent": 64
+      "procedural": 1424,
+      "verified-recent": 68
     },
-    "reportedRecentPhotoVerifiedBuildingAssets": 57,
+    "reportedRecentPhotoVerifiedBuildingAssets": 61,
     "sharedRegistrationsNeedingTowerPartReview": 41,
-    "currentTaskConfirmedVerifiedIndependent100mTowers": 33,
-    "confirmedTowersOutsideOsmHeightScreen": 14,
+    "currentTaskConfirmedVerifiedIndependent100mTowers": 37,
+    "confirmedTowersOutsideOsmHeightScreen": 15,
     "sceneCompiledFootprints": 51337,
     "newDetailedSceneMinimumRecentBuildingsAt5Percent": 2567,
-    "reportedRecentBuildingAssetsToSceneFootprintsPct": 0.111031,
+    "reportedRecentBuildingAssetsToSceneFootprintsPct": 0.118823,
     "newDetailedReleaseEligibility": "pending-refinement-and-evidence"
   },
   "detailedStoragePatchCoverage": [
@@ -175,9 +175,9 @@
         30.285
       ],
       "compiledFootprints": 3912,
-      "registeredAssets": 1253,
-      "reportedRecentBuildingAssets": 40,
-      "reportedRecentBuildingCoveragePct": 1.022495,
+      "registeredAssets": 1254,
+      "reportedRecentBuildingAssets": 44,
+      "reportedRecentBuildingCoveragePct": 1.124744,
       "targetRecentBuildingsAt5Percent": 196,
       "showcaseTargetAt30Percent": 1174,
       "scopeNote": "Compatibility storage/detailed patch, not a separate city production or navigation unit. Registered assets need independent physical-building review before strict tower counts."
@@ -9910,26 +9910,28 @@
       "sourceMinimumHeightTag": null,
       "sourceLayer": null,
       "sourceLocation": null,
-      "independentArchitecturalHeightStatus": "pending-source-and-physical-tower-verification",
-      "physicalTowerAndPodiumStatus": "pending-review-do-not-merge-by-overlap-alone",
+      "independentArchitecturalHeightStatus": "confirmed-height-citation-and-independent-recent-model",
+      "physicalTowerAndPodiumStatus": "reviewed-independent-building-in-current-task-inventory",
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-340-581869886",
-          "name": "萧山建筑 (581869886)",
+          "name": "万和国际 6 幢",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-340-581869886.glb",
-          "reportedQualityStatus": "procedural",
-          "reportedRecentPhotoVerified": false,
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 120.0,
-          "tallBuildingRank": null,
-          "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 120.0,
-          "reportedTriangles": 700,
+          "modelHeightM": 106.8,
+          "tallBuildingRank": 123,
+          "independentBuildingId": "hz-xs-581869886",
+          "recordedArchitecturalHeightM": 106.8,
+          "reportedTriangles": 32726,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-340-581869886.json"
         }
       ],
-      "numericReplacementIdMatchRequiresTypeReview": true,
-      "countsAsVerifiedIndependent100mTower": false
+      "numericReplacementIdMatchRequiresTypeReview": false,
+      "countsAsVerifiedIndependent100mTower": true,
+      "verifiedArchitecturalHeightM": 106.8,
+      "heightCitation": "https://www.wh-gj.cn/"
     },
     {
       "sourceId": "w581869887",
@@ -40049,26 +40051,28 @@
       "sourceMinimumHeightTag": null,
       "sourceLayer": null,
       "sourceLocation": null,
-      "independentArchitecturalHeightStatus": "pending-source-and-physical-tower-verification",
-      "physicalTowerAndPodiumStatus": "pending-review-do-not-merge-by-overlap-alone",
+      "independentArchitecturalHeightStatus": "confirmed-height-citation-and-independent-recent-model",
+      "physicalTowerAndPodiumStatus": "reviewed-independent-building-in-current-task-inventory",
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-145-920617150",
-          "name": "萧山建筑 (920617150)",
+          "name": "奥体朝龙汇南塔",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-145-920617150.glb",
-          "reportedQualityStatus": "procedural",
-          "reportedRecentPhotoVerified": false,
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 156.0,
-          "tallBuildingRank": null,
-          "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 156.0,
-          "reportedTriangles": 700,
+          "modelHeightM": 150.0,
+          "tallBuildingRank": 125,
+          "independentBuildingId": "hz-xs-920617150",
+          "recordedArchitecturalHeightM": 150.0,
+          "reportedTriangles": 29432,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-145-920617150.json"
         }
       ],
-      "numericReplacementIdMatchRequiresTypeReview": true,
-      "countsAsVerifiedIndependent100mTower": false
+      "numericReplacementIdMatchRequiresTypeReview": false,
+      "countsAsVerifiedIndependent100mTower": true,
+      "verifiedArchitecturalHeightM": 150.0,
+      "heightCitation": "https://www.zlhui.cn/"
     },
     {
       "sourceId": "w920617151",
@@ -40100,26 +40104,28 @@
       "sourceMinimumHeightTag": null,
       "sourceLayer": null,
       "sourceLocation": null,
-      "independentArchitecturalHeightStatus": "pending-source-and-physical-tower-verification",
-      "physicalTowerAndPodiumStatus": "pending-review-do-not-merge-by-overlap-alone",
+      "independentArchitecturalHeightStatus": "confirmed-height-citation-and-independent-recent-model",
+      "physicalTowerAndPodiumStatus": "reviewed-independent-building-in-current-task-inventory",
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-146-920617151",
-          "name": "萧山建筑 (920617151)",
+          "name": "奥体朝龙汇北塔",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-146-920617151.glb",
-          "reportedQualityStatus": "procedural",
-          "reportedRecentPhotoVerified": false,
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 156.0,
-          "tallBuildingRank": null,
-          "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 156.0,
-          "reportedTriangles": 700,
+          "modelHeightM": 150.0,
+          "tallBuildingRank": 126,
+          "independentBuildingId": "hz-xs-920617151",
+          "recordedArchitecturalHeightM": 150.0,
+          "reportedTriangles": 28640,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-146-920617151.json"
         }
       ],
-      "numericReplacementIdMatchRequiresTypeReview": true,
-      "countsAsVerifiedIndependent100mTower": false
+      "numericReplacementIdMatchRequiresTypeReview": false,
+      "countsAsVerifiedIndependent100mTower": true,
+      "verifiedArchitecturalHeightM": 150.0,
+      "heightCitation": "https://www.zlhui.cn/"
     },
     {
       "sourceId": "w920617152",
@@ -40623,6 +40629,21 @@
       "reviewStatus": "verified-recent",
       "constructionStatus": "existing",
       "notes": "采用农场向西照片的屋脊投影估高。按博亚、博地 C、望朝、大象四栋参照，主楼约 156 米、副楼约 92 米，误差可达十余米。2020 年建设记录列出 178 与 100 米，与现状相对高度有差异，均未获竣工图证实。",
+      "screeningReason": "osm-height-and-levels-below-screening-threshold-or-missing"
+    },
+    {
+      "rank": 124,
+      "district": "xiaoshan",
+      "name": "万和国际 7 幢",
+      "heightM": 106.8,
+      "heightUrl": "https://www.wh-gj.cn/",
+      "sourceIds": [
+        "way/581869885"
+      ],
+      "landmarkId": "hz-xs-refined-232-581869885",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "两楼取相同 106.8 米的近似高度。按 28 层与标准层高交叉估算，对照稻田相机中相邻已知高度楼宇的视高，估算约 105 米、有数米误差。未取得竣工标高。",
       "screeningReason": "osm-height-and-levels-below-screening-threshold-or-missing"
     },
     {

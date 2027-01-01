@@ -2,86 +2,148 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-hz-xs-refined-232-581869885",
   "slug": "hz-xs-refined-232-581869885",
-  "tier": "LoD2-Enhanced",
-  "qualityStatus": "procedural",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "万和国际七栋",
-  "nameEn": "Building 581869885",
-  "category": "procedural_building",
+  "name": "万和国际 7 幢",
+  "nameEn": "Wanhe International Office 7",
+  "category": "skyscraper",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.252931,
     "lat": 30.235903,
     "baseAltM": 12.42,
-    "yawDeg": 0.0,
-    "cutoutRadiusM": 4.0,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
       "581869885"
     ]
   },
   "architecturalAudit": {
-    "officialName": "万和国际七栋",
-    "officialNameEn": "Building 581869885",
-    "architect": "未核实",
-    "architecturalHeightM": 29.1,
-    "sourceFootprints": [
-      {
-        "sourceId": "581869885",
-        "sourceUrl": "https://www.openstreetmap.org/way/581869885",
-        "heightM": 29.1,
-        "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
-        "baseAltM": 12.42,
-        "additionalSources": [],
-        "originalHeightTag": null,
-        "sourceLevels": null
-      }
-    ],
-    "modelLocalTopM": 29.1,
-    "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+    "officialName": "万和国际 7 幢",
+    "officialNameEn": "Wanhe International Office 7",
+    "architect": null,
+    "architecturalHeightM": 106.8,
+    "modelMaximumY": 106.8,
+    "floors": 28,
+    "structuralSystem": "楼宇资料载框架结构。外墙为浅暖色石材分格和深窗，石种与连接构造未核验。",
     "keyFeaturesVerified": [
-      "OSM way/581869885 mapped exterior outline and any courtyard holes retained; height 29.10m.",
-      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 9/9). Individual facade, roof type, entrances, structure and lighting are unverified."
+      "楼宇资料载办公部分地上 28 层，标准层层高 3.8 米。框架结构，住宅与办公分开。",
+      "短面为六列深窗，横向浅石材每两层一道。长面密排竖向通长窗，角部留有实墙。两楼顶部均收成内凹通风屏。",
+      "高处对角看两幢屋顶很接近，东塔原 29.1 米的低层估计与远景不符。"
     ],
-    "photoReferences": [],
-    "recentPhotoVerified": false,
     "referenceSources": [
+      "https://www.wh-gj.cn/",
+      "https://www.wanhe-guoji.cn/index.html",
+      "https://www.sohu.com/a/1039914775_121484367",
       "https://www.openstreetmap.org/way/581869885"
     ],
-    "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
+    "modelAssumptions": [
+      "两楼取相同 106.8 米的近似高度。按 28 层与标准层高交叉估算，对照稻田相机中相邻已知高度楼宇的视高，估算约 105 米、有数米误差。未取得竣工标高。",
+      "两座矩形塔按各自 OSM 轮廓定位，楼号参考西塔门牌与园区楼栋关系。塔间退进处和低层商业的进深、后立面和开窗位置为近似，附属体只随 6 幢建一次。",
+      "近期稻田实拍仅能确认上段立面与屋顶轮廓。近景分格和低区参照楼宇页面中未标日期的外观照，不计入近期摄影证据。"
+    ],
+    "recentPhotoVerified": true,
+    "photoReviewDate": "2027-01-01",
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Xiaoshan_Farm_CBD.jpg",
+        "dateEvidence": "Wikimedia Commons imageinfo.extmetadata.DateTimeOriginal: 2025-08-13 18:49:24",
+        "captureDate": "2025-08-13",
+        "author": "Takashishin / Wikimedia Commons (CC BY-SA 4.0)",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "萧山农场田埂地面视角，可见近处稻田及楼群相互遮挡。相机 AGL 未知。",
+        "sha256": "148bfe4473f98a8b82f3fbf603769cd81849e31f69f9693e98a95fefeb248ad3",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "由东向西，近处白色横框楼后方可辨一排亮字、赭色浅墙和顶端深窗，靠近另一座同高的竖框塔。"
+      }
+    ],
+    "supplementaryReferences": [
+      {
+        "descriptionUrl": "https://tidenews.com.cn/news.html?id=3595507",
+        "dateEvidence": "当季现场图片有收割机作业，报道明示本轮收割自 10 月 22 日开始，10 月 24 日发稿。",
+        "captureDate": "2026-10",
+        "author": "盈丰街道供图，潮新闻 章然",
+        "captureInterval": [
+          "2026-10-22",
+          "2026-10-24"
+        ],
+        "imageId": "2113934443918774272_1280px.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "可见收割机和稻田地面，近地向西拍摄。机位高度未公布。",
+        "sha256": "e62ba256e951eb5eeb5b3ddec419f35bd91740f7637a97e0682c4652deb2b3b3",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "正凯圆顶前方有两段偏暖色的竖框和深色顶格，楼身较低，近处建筑遮住了基座。"
+      }
+    ],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "581869885"
+      ],
+      "pivotWGS84": [
+        120.252931,
+        30.235903
+      ],
+      "baseAltM": 12.42,
+      "yawDeg": 0,
+      "method": "保留原 OSM 平面与城市轴向，按地区 DEM 定位。仅按已核对的源轮廓编号替换，不用半径挖去邻楼。"
+    },
+    "constructionStatus": "existing",
     "nightLighting": {
-      "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
+      "signature": "近景未取得夜间布灯图，采用入口与部分窗格模拟照明。商业楼名按路口近照设置。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
       ]
-    }
+    },
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm"
+    ],
+    "photoReviewedSha256": "2d54dd51c7aaf02e69fded372649f9003c15d692ebe82db04820da3e753fdccf"
   },
   "modelArtifact": {
     "file": "landmarks/hz-xs-refined-232-581869885.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-xs-refined-232-581869885.glb",
-    "sha256": "cf55a72f1ffcc021de2ecc98e286d57502e563aa260093550e7e012fd0aee28b",
-    "bytes": 35264,
-    "vertices": 732,
-    "triangles": 364,
-    "primitives": 5,
+    "sha256": "2d54dd51c7aaf02e69fded372649f9003c15d692ebe82db04820da3e753fdccf",
+    "bytes": 2094624,
+    "vertices": 59276,
+    "triangles": 29648,
+    "primitives": 14,
     "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_stone_travertine_warm",
+      "mat_stone_granite_plaza",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_metal_anodized_silver",
       "mat_concrete_architectural",
       "mat_metal_anodized_silver",
-      "mat_glass_clear_structural",
-      "mat_concrete_architectural",
-      "mat_concrete_architectural"
+      "mat_metal_anodized_silver"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+    "generator": "pipeline/build_hangzhou_shixin.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2027-01-01T02:09:19Z"
+    "verifiedAt": "2027-01-01T19:38:47Z"
   }
 }

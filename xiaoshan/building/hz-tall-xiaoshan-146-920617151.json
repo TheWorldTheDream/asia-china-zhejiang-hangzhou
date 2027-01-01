@@ -2,86 +2,151 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-hz-tall-xiaoshan-146-920617151",
   "slug": "hz-tall-xiaoshan-146-920617151",
-  "tier": "LoD2-Enhanced",
-  "qualityStatus": "procedural",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "萧山建筑 (920617151)",
-  "nameEn": "Building 920617151",
+  "name": "奥体朝龙汇北塔",
+  "nameEn": "Zhaolonghui North Tower",
   "category": "skyscraper",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.239709,
     "lat": 30.242172,
     "baseAltM": 12.26,
-    "yawDeg": 0.0,
-    "cutoutRadiusM": 4.0,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
       "920617151"
     ]
   },
   "architecturalAudit": {
-    "officialName": "萧山建筑 (920617151)",
-    "officialNameEn": "Building 920617151",
-    "architect": "未核实",
-    "architecturalHeightM": 156.0,
-    "sourceFootprints": [
-      {
-        "sourceId": "920617151",
-        "sourceUrl": "https://www.openstreetmap.org/way/920617151",
-        "heightM": 156.0,
-        "heightSource": "OSM height tag; individual architectural measurement pending.",
-        "baseAltM": 12.26,
-        "additionalSources": [],
-        "originalHeightTag": "156",
-        "sourceLevels": null
-      }
-    ],
-    "modelLocalTopM": 156.0,
-    "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+    "officialName": "奥体朝龙汇北塔",
+    "officialNameEn": "Zhaolonghui North Tower",
+    "architect": null,
+    "architecturalHeightM": 150.0,
+    "modelMaximumY": 150.0,
+    "floors": 35,
+    "structuralSystem": "幕墙为铝复合板及低辐射中空玻璃，承重结构待结构资料核实。",
     "keyFeaturesVerified": [
-      "OSM way/920617151 mapped exterior outline and any courtyard holes retained; height 156.00m.",
-      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/46). Individual facade, roof type, entrances, structure and lighting are unverified."
+      "项目资料载五层商业和两栋地上 35 层的塔楼，外墙采用铝复合板、低辐射中空玻璃。办公楼 12 层、24 层为设备层。",
+      "现场仰拍可见宽门形框、其内密排的窄竖梃和两道暗横槽。顶框后方有内凹玻璃，转角两侧玻璃超出竖肋范围。",
+      "近处左塔的顶框内未见同样的字样，玻璃间散布较暗的外开窗。"
     ],
-    "photoReferences": [],
-    "recentPhotoVerified": false,
     "referenceSources": [
+      "https://www.zlhui.cn/",
+      "https://www.gbgcn.com/fgs10.html",
+      "https://chinadaja.com/ProjectDetail.aspx?cid=22&kid=138&tid=9",
+      "https://www.qjcbd.com/contents/331/24130.html",
       "https://www.openstreetmap.org/way/920617151"
     ],
-    "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
+    "modelAssumptions": [
+      "根据项目介绍采用两塔各约 150 米的设计高度。OSM 为 156 米，未取得竣工标高，屋面设备布置和停机坪未核实。",
+      "以西侧商场转角向内看，左塔靠北、右塔靠南。按标牌和注册地址推断办公塔在南，未以楼号代替实际方位。",
+      "横向按短边约 13 个、长边约 15 个开间，角柱和设备层结合项目近照近似。两座塔分别从独立源轮廓定位。"
+    ],
+    "recentPhotoVerified": true,
+    "photoReviewDate": "2027-01-01",
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://cj.sina.com.cn/articles/view/2334162530/8b207e6201901ww1a",
+        "dateEvidence": "10 月 19 日事发，10 月 23 日刊发。取现场采访中从楼下指认两栋楼和楼号的连续相机画面，有当事人与记者在物业的同期影像。未标出准确拍摄日。",
+        "captureDate": "2026-10",
+        "author": "浙江电视台《1818黄金眼》现场采访，新浪转载",
+        "captureInterval": [
+          "2026-10-19",
+          "2026-10-23"
+        ],
+        "imageId": "1818黄金眼 · 图12 · 95da630478f1f5d5e3.png",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "从基座外侧仰看两座塔楼，画面右下可见弧形转角。具体机位高度未知。",
+        "sha256": "6dd3a206dcfcef475be74ebcab08bb5ad177ed5e2ec05dda6bf59d1b0b3976ad",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "画面正中顶框颜色明亮，玻璃顶格后退，蓝色玻璃角部略低。竖肋在顶格下方横梁处收止。"
+      },
+      {
+        "descriptionUrl": "https://cj.sina.com.cn/articles/view/2334162530/8b207e6201901ww1a",
+        "dateEvidence": "10 月 19 日事发，10 月 23 日刊发。取现场采访中从楼下指认两栋楼和楼号的连续相机画面，有当事人与记者在物业的同期影像。未标出准确拍摄日。",
+        "captureDate": "2026-10",
+        "author": "浙江电视台《1818黄金眼》现场采访，新浪转载",
+        "captureInterval": [
+          "2026-10-19",
+          "2026-10-23"
+        ],
+        "imageId": "1818黄金眼 · 图10 · 设备层与商业檐口",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "路边仰看设备层和竖肋，画面下部可见树冠及商业檐口，机位高度未公布。",
+        "sha256": "6da0379737490632add3cd23c4ba9443a629cf95eabf374b256fecb771ee874a",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "左塔与右侧办公塔错开，两道暗色机房横带之间可见部分打开的窄窗。"
+      }
+    ],
+    "supplementaryReferences": [],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "920617151"
+      ],
+      "pivotWGS84": [
+        120.239709,
+        30.242172
+      ],
+      "baseAltM": 12.26,
+      "yawDeg": 0,
+      "method": "保留原 OSM 平面与城市轴向，按地区 DEM 定位。仅按已核对的源轮廓编号替换，不用半径挖去邻楼。"
+    },
+    "constructionStatus": "existing",
     "nightLighting": {
-      "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
+      "signature": "参考开发商夜景，顶框为蓝白色，竖肋设细窄的低亮度漫射光带。未复原动态媒体秀。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
       ]
-    }
+    },
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_stone_granite_plaza"
+    ],
+    "photoReviewedSha256": "da4fb4aeca7c70b6946efb8514b5d266603e1de8e3d072a962fc91f318ebd9fe"
   },
   "modelArtifact": {
     "file": "landmarks/hz-tall-xiaoshan-146-920617151.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-tall-xiaoshan-146-920617151.glb",
-    "sha256": "8174a4879dc3fe78a5500b14e6b6bb5d7713aca7bca80e9cb4e6eaf9a71051df",
-    "bytes": 60772,
-    "vertices": 1404,
-    "triangles": 700,
-    "primitives": 5,
+    "sha256": "da4fb4aeca7c70b6946efb8514b5d266603e1de8e3d072a962fc91f318ebd9fe",
+    "bytes": 2021828,
+    "vertices": 57222,
+    "triangles": 28640,
+    "primitives": 14,
     "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
       "mat_concrete_architectural",
       "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
       "mat_glass_clear_structural",
-      "mat_concrete_architectural",
-      "mat_concrete_architectural"
+      "mat_metal_anodized_silver",
+      "mat_stone_granite_plaza"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+    "generator": "pipeline/build_hangzhou_shixin.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2027-01-01T02:09:19Z"
+    "verifiedAt": "2027-01-01T19:38:47Z"
   }
 }
