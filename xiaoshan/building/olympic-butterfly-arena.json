@@ -3,6 +3,7 @@
   "buildingId": "cn-330109-olympic-butterfly-arena",
   "slug": "olympic-butterfly-arena",
   "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
   "name": "杭州奥体中心体育馆游泳馆“化蝶”双馆",
@@ -10,79 +11,145 @@
   "category": "stadium",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 120.22775,
-    "lat": 30.23555,
-    "baseAltM": 9.21,
-    "yawDeg": -32.3,
-    "cutoutRadiusM": 172,
+    "lon": 120.22780314,
+    "lat": 30.23543644,
+    "baseAltM": 9.073,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
       "385665186"
     ]
   },
   "architecturalAudit": {
-    "officialName": "杭州奥体中心体育馆、游泳馆（“化蝶”双馆）",
-    "officialNameEn": "Hangzhou Olympic Sports Center Gymnasium & Aquatic Center",
-    "architect": "北京市建筑设计研究院 (BIAD) + 华建集团",
-    "structuralHeightM": 42.5,
+    "officialName": "杭州奥体中心体育馆游泳馆“化蝶”双馆",
+    "officialNameEn": "Hangzhou Olympic Gymnasium & Aquatics Center (Butterfly)",
+    "architect": "北京市建筑设计研究院（BIAD）",
     "architecturalHeightM": 45.0,
+    "modelMaximumY": 45.214,
     "floors": 5,
-    "capacitySeats": 24000,
-    "structuralSystem": "双馆连体大跨度双曲面空间钢网壳结构 + 银白阳极氧化铝菱形肌理屋面 + 二层架空奥运大平台",
+    "structuralSystem": "双馆连体非线性空间钢网壳，由游泳馆、中央大厅与体育馆三部分围护构成。",
     "keyFeaturesVerified": [
-      "体育馆与游泳馆呈比翼双飞‘化蝶’流线型双曲网壳造型，中部鞍形连桥自然过渡",
-      "屋面外覆真 3D 菱形交叉金属肋龙骨与中央纵向弧形结构清玻采光天窗带",
-      "6m 高二层奥运观景平台配四座礼仪大台阶、底部全通透玻璃环廊与环场香樟树阵"
+      "OSM way/385665186显示河侧中央凹口、另一长侧连续弧形外缘的双翼形实际不对称平面。",
+      "工程文献明示45m最高标高、最大跨度164m、8m土建平台与约5.19万㎡钢屋面；场馆正式介绍明确顶部210个导光管，模型用独立屋顶采光罩表达。",
+      "2026年高位黄昏图片可见远景双翼整体银白外观；2026年6月21日两馆同时开展篮球和游泳赛事，当前运营状态经同期报道核验。"
     ],
+    "referenceSources": [
+      "https://www.10100.com/article/13154329",
+      "https://www.hangzhou2022.cn/xwzx/jdxw/ttxw/202206/t20220627_50173.shtml",
+      "https://www.openstreetmap.org/way/385665186",
+      "https://hzdaily.hangzhou.com.cn/hzrb/2026/06/24/article_detail_1_20260624A089.html",
+      "https://photo.zjol.com.cn/rd/202607/t20260726_31809476.shtml",
+      "https://www.thepaper.cn/newsDetail_forward_24367601"
+    ],
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": true,
+    "photoReferences": [
+      {
+        "title": "lotus2026-actual-0.jpg",
+        "descriptionUrl": "https://photo.zjol.com.cn/rd/202607/t20260726_31809476.shtml",
+        "imageUrl": "https://meizi-zjol-1577-pub.zjol.com.cn/rd/202607/2081220220323414016_1280px.jpg",
+        "artistHtml": "记者 董旭明 摄",
+        "license": "原版权方保留；公开照片仅供建筑事实核对，不随资产分发。",
+        "usage": "独立实图核查，无图像像素进入模型、贴图或分发资产。",
+        "captureDate": "2026-07",
+        "dateEvidence": "浙江在线摄影报道刊发于2026-07-26，配图由记者董旭明摄、与本月新获评4A级景区的新闻场景同期，照片上传路径为202607。照片不含EXIF，未公布具体拍摄日。",
+        "observation": "高位黄昏同帧清楚看到大莲花外圈宽大白色花瓣、开敞椭圆内场和白色泛光；小莲花近景封闭旋转屋面形成八瓣中心螺旋；化蝶双馆位于画面右后景。",
+        "viewHeightEvidence": "高位俯瞰，未公布相机离地高度或飞行参数。",
+        "imageSha256": "26664633e56bfce3b7373e5aafac54efcd01860f3816838909b210c14f001cae",
+        "captureDateRange": [
+          "2026-07-01",
+          "2026-07-26"
+        ]
+      },
+      {
+        "title": "butterfly2026-1.jpg",
+        "descriptionUrl": "https://hzdaily.hangzhou.com.cn/hzrb/2026/06/24/article_detail_1_20260624A089.html",
+        "imageUrl": "https://fsnews.hangzhou.com.cn/group1/M00/7E/E2/rB4AiWo6qSeALXqYAAF3UAkm5A8677.jpg",
+        "artistHtml": "杭州日报记者 丁以婕 摄",
+        "license": "原版权方保留；公开照片仅供建筑事实核对，不随资产分发。",
+        "usage": "独立实图核查，无图像像素进入模型、贴图或分发资产。",
+        "captureDate": "2026-06-21",
+        "dateEvidence": "2026-06-24独家摄影报道，正文明确6月21日两馆同日比赛，首图为当日现场篮球看台。",
+        "observation": "体育馆赛事看台、结构及灯光仍在投入使用；屋面室内总体与外观不能仅从图中推演。",
+        "viewHeightEvidence": "室内赛事近景，AGL未测。",
+        "imageSha256": "993a52d4babfcb518e03e4995cb11ed82fd47c5a3d700cbd6f6066efece5b6ce"
+      },
+      {
+        "title": "butterfly2026-2.jpg",
+        "descriptionUrl": "https://hzdaily.hangzhou.com.cn/hzrb/2026/06/24/article_detail_1_20260624A089.html",
+        "imageUrl": "https://fsnews.hangzhou.com.cn/group1/M00/7E/E2/rB4AiWo6qSeAHr94AAE_7biKhWg737.jpg",
+        "artistHtml": "杭州日报记者 丁以婕 摄",
+        "license": "原版权方保留；公开照片仅供建筑事实核对，不随资产分发。",
+        "usage": "独立实图核查，无图像像素进入模型、贴图或分发资产。",
+        "captureDate": "2026-06-21",
+        "dateEvidence": "6月24日报道明确照片对应6月21日全国游泳冠军赛收官和同期篮球赛事。",
+        "observation": "游泳馆比赛泳池和看台实际使用状态，以泳馆与体育馆双体独立使用互为佐证。",
+        "viewHeightEvidence": "室内拍摄，AGL未测。",
+        "imageSha256": "951c2ca9f3bb1679801e37e781b9deb7ef5bc85dd0b32692fe372db039ffc892"
+      }
+    ],
+    "modelAssumptions": [
+      "源形状与工程资料用于完整钢网壳曲面拟合；2026年高位图双馆位于远景，不能精确测量单片菱格和天窗尺寸；210个导光罩分别置于两馆曲面，实际排列和罩体尺度缺少调查。",
+      "平台、外立面窗格、网架密度及夜间配色为依据可见形态的估算；内部仅表达外围建筑实体，无具体座位和泳池复刻。"
+    ],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "385665186"
+      ],
+      "pivotWGS84": [
+        120.22780314,
+        30.23543644
+      ],
+      "baseAltM": 9.073,
+      "yawDeg": 0,
+      "method": "真实OSM平面按本地ENU米制直接转换，各模型世界轴向烘焙于网格；地面来自当前区DEM，基础向下覆盖。"
+    },
     "nightLighting": {
-      "signature": "化蝶双翼边缘与中央天窗裂隙亚运青蓝/暖金双色流光轮廓灯带 + 玻璃环廊内透",
+      "signature": "银白屋面与连续入口暖色灯线。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
-      ],
-      "emissiveMaterials": [
-        "mat_led_accent_primary",
-        "mat_led_accent_secondary",
-        "palace_luminaire_warm"
       ]
     },
-    "referenceSources": [
-      "OpenStreetMap Way 385665186 (杭州奥体体育馆游泳馆实测坐标与朝向)",
-      "杭州第 19 届亚运会场馆建筑档案 — 奥体中心体育馆游泳馆双馆合一工程"
-    ]
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_led_accent_secondary",
+      "mat_metal_anodized_silver",
+      "mat_shell_ptfe_perforated",
+      "mat_stone_travertine_warm"
+    ],
+    "capacitySeats": 24000,
+    "photoReviewedSha256": "942a5338fa75c7ad43968915d86954d64c0911f07834ee3687ec51ee588989d6"
   },
   "modelArtifact": {
     "file": "landmarks/olympic-butterfly-arena.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/olympic-butterfly-arena.glb",
-    "sha256": "7131c940030427a96380a4d5f15d958808ca9fa1f69aefdcda75fbcc0cd05173",
-    "bytes": 1245644,
-    "vertices": 29766,
-    "triangles": 23014,
-    "primitives": 13,
+    "sha256": "942a5338fa75c7ad43968915d86954d64c0911f07834ee3687ec51ee588989d6",
+    "bytes": 3475884,
+    "vertices": 86625,
+    "triangles": 57757,
+    "primitives": 7,
     "materialSlots": [
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_granite_paving_plaza",
-      "mat_glass_curtain_sky",
-      "mat_glass_clear_structural",
-      "mat_metal_anodized_silver",
-      "mat_steel_structural_dark",
+      "mat_stone_travertine_warm",
       "mat_shell_ptfe_perforated",
-      "mat_wood_timber_traditional",
-      "foliage_camphor_canopy",
-      "mat_led_accent_primary",
-      "mat_led_accent_secondary",
-      "palace_luminaire_warm"
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_led_accent_secondary"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+    "generator": "pipeline/build_hangzhou_hero_2027.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:13:48Z"
+    "verifiedAt": "2027-01-01T00:00:00Z"
   }
 }

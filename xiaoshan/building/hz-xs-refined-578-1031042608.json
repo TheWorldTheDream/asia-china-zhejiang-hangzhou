@@ -2,12 +2,13 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-hz-xs-refined-578-1031042608",
   "slug": "hz-xs-refined-578-1031042608",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
   "name": "12栋",
-  "nameEn": "Xiaoshan Refined Urban Building #578 (22m)",
-  "category": "tower",
+  "nameEn": "Building 1031042608",
+  "category": "procedural_building",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.245855,
@@ -21,50 +22,66 @@
   },
   "architecturalAudit": {
     "officialName": "12栋",
-    "officialNameEn": "Xiaoshan Refined Urban Building #578 (22m)",
-    "architecturalHeightM": 22.0,
-    "keyFeaturesVerified": [
-      "萧山 30%+ 精修覆盖：OSM way/1031042608 1:1 基底校准"
+    "officialNameEn": "Building 1031042608",
+    "architect": "未核实",
+    "architecturalHeightM": 9.6,
+    "sourceFootprints": [
+      {
+        "sourceId": "1031042608",
+        "sourceUrl": "https://www.openstreetmap.org/way/1031042608",
+        "heightM": 9.6,
+        "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+        "baseAltM": 10.32,
+        "additionalSources": [],
+        "originalHeightTag": null,
+        "sourceLevels": null
+      }
     ],
+    "modelLocalTopM": 9.6,
+    "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+    "keyFeaturesVerified": [
+      "OSM way/1031042608 mapped exterior outline and any courtyard holes retained; height 9.60m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 3/3). Individual facade, roof type, entrances, structure and lighting are unverified."
+    ],
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/1031042608"
+    ],
+    "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
     "nightLighting": {
+      "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
       ]
-    },
-    "referenceSources": [
-      "OpenStreetMap way/1031042608"
-    ]
+    }
   },
   "modelArtifact": {
     "file": "landmarks/hz-xs-refined-578-1031042608.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-xs-refined-578-1031042608.glb",
-    "sha256": "4d9851fd09cc58cabe63ac3e8a648420984b7efd6413256b8ecf0da62b6bcc80",
-    "bytes": 38448,
-    "vertices": 602,
-    "triangles": 388,
-    "primitives": 9,
+    "sha256": "5f6ae9e8aa0da59c8ccb376a31002eda1bc91b3287ea87a36ca75dca52d9b6ee",
+    "bytes": 27356,
+    "vertices": 524,
+    "triangles": 260,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_glass_curtain_gold",
+      "mat_metal_anodized_silver",
       "mat_glass_clear_structural",
-      "mat_metal_champagne_bronze",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_secondary"
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+    "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:13:48Z"
+    "verifiedAt": "2027-01-01T02:09:19Z"
   }
 }

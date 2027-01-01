@@ -2,12 +2,13 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330108-hz-mega-binjiang-021-1006336285",
   "slug": "hz-mega-binjiang-021-1006336285",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/zhejiang/hangzhou/binjiang",
   "adcode": "330108",
-  "name": "浙江百腾",
-  "nameEn": "Binjiang 浙江百腾",
-  "category": "civic",
+  "name": "滨江建筑组 (2个源轮廓)",
+  "nameEn": "Binjiang context building group (2 source outlines)",
+  "category": "procedural_building",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.216244,
@@ -21,52 +22,80 @@
     ]
   },
   "architecturalAudit": {
-    "officialName": "浙江百腾",
-    "officialNameEn": "Binjiang 浙江百腾",
-    "architecturalHeightM": 22.0,
-    "keyFeaturesVerified": [
-      "大截面单体实测轮廓精修: 1006336285, 653407332"
+    "officialName": "滨江建筑组 (2个源轮廓)",
+    "officialNameEn": "Binjiang context building group (2 source outlines)",
+    "architect": "未核实",
+    "architecturalHeightM": 47.6,
+    "sourceFootprints": [
+      {
+        "sourceId": "1006336285",
+        "sourceUrl": "https://www.openstreetmap.org/way/1006336285",
+        "heightM": 47.6,
+        "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+        "baseAltM": 8.85,
+        "additionalSources": [],
+        "originalHeightTag": null,
+        "sourceLevels": null
+      },
+      {
+        "sourceId": "653407332",
+        "sourceUrl": "https://www.openstreetmap.org/way/653407332",
+        "heightM": 23.2,
+        "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+        "baseAltM": 9.05,
+        "additionalSources": [],
+        "originalHeightTag": null,
+        "sourceLevels": null
+      }
     ],
+    "modelLocalTopM": 47.61,
+    "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+    "keyFeaturesVerified": [
+      "OSM way/1006336285 mapped exterior outline and any courtyard holes retained; height 47.60m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 14/14). Individual facade, roof type, entrances, structure and lighting are unverified.",
+      "OSM way/653407332 mapped exterior outline and any courtyard holes retained; height 23.20m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 7/7). Individual facade, roof type, entrances, structure and lighting are unverified."
+    ],
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/1006336285",
+      "https://www.openstreetmap.org/way/653407332"
+    ],
+    "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
     "nightLighting": {
+      "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
       ]
-    },
-    "referenceSources": [
-      "OpenStreetMap (13,643 m²)"
-    ]
+    }
   },
   "modelArtifact": {
     "file": "landmarks/hz-mega-binjiang-021-1006336285.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/binjiang/landmarks/hz-mega-binjiang-021-1006336285.glb",
-    "sha256": "1a60c401b1e0e6e405f06ad36d2a077f5b21737681adf9aea5b2c42505b16431",
-    "bytes": 157740,
-    "vertices": 3540,
-    "triangles": 2352,
-    "primitives": 10,
+    "sha256": "8862c69e8a44e359dd6cca48dc2a2a2906eea073607aeef2ce5b2087b23c5e87",
+    "bytes": 75740,
+    "vertices": 1796,
+    "triangles": 892,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_glass_curtain_sky",
-      "mat_glass_clear_structural",
       "mat_metal_anodized_silver",
-      "mat_metal_champagne_bronze",
-      "mat_shell_ptfe_perforated",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_primary"
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+    "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:14:02Z"
+    "verifiedAt": "2027-01-01T02:09:19Z"
   }
 }

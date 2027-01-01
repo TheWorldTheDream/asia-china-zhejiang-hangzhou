@@ -1335,7 +1335,9 @@
       "scale": 1.0,
       "cutoutRadiusM": 61.7,
       "replacesOsmIds": [
-        "600800342"
+        "600800342",
+        "600800340",
+        "600800341"
       ],
       "heightM": 220.0,
       "description": "基于 OSM 实测基底 (124m×50m, 高 220m) 构建高空双层玻璃连廊双子总部塔楼、商业裙房与屋顶停机坪。",
@@ -2119,7 +2121,13 @@
       "scale": 1.0,
       "cutoutRadiusM": 55.7,
       "replacesOsmIds": [
-        "611958775"
+        "611958775",
+        "611958779",
+        "611958780",
+        "611958781",
+        "611958782",
+        "611958783",
+        "611958784"
       ],
       "heightM": 78.0,
       "description": "基于 OSM 实测基底 (111m×49m, 高 78m) 构建高空双层玻璃连廊双子总部塔楼、商业裙房与屋顶停机坪。",
@@ -3463,7 +3471,8 @@
       "scale": 1.0,
       "cutoutRadiusM": 72.0,
       "replacesOsmIds": [
-        "28538110"
+        "28538110",
+        "548510277"
       ],
       "heightM": 52.0,
       "description": "基于 OSM 实测基底 (138m×82m) 构建转角水晶圆柱玻璃中庭、椭球采光穹顶、首层全周落地橱窗与综合体塔楼。",
@@ -4628,9 +4637,9 @@
     },
     {
       "id": "hz-tall-shangcheng-001-627090473",
-      "name": "上城天际线高层建筑群 #01 (220m · 2栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #01 (220m · 2 Towers)",
-      "category": "tower",
+      "name": "上城建筑组 (2个源轮廓)",
+      "nameEn": "Shangcheng context building group (2 source outlines)",
+      "category": "skyscraper",
       "file": "landmarks/hz-tall-shangcheng-001-627090473.glb",
       "lon": 120.200961,
       "lat": 30.243061,
@@ -4643,43 +4652,84 @@
         "627090474"
       ],
       "heightM": 220.0,
-      "description": "杭州高于 100m 建筑专项精修：锚定 2 栋 OSM 实测轮廓 (最高 220m)，配三维立面与夜景发光塔冠。",
+      "description": "上城建筑组 (2个源轮廓)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined >100m high-rise landmark (2 OSM footprint(s), peak 220m).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "上城天际线高层建筑群 #01 (220m · 2栋)",
-        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #01 (220m · 2 Towers)",
+        "officialName": "上城建筑组 (2个源轮廓)",
+        "officialNameEn": "Shangcheng context building group (2 source outlines)",
+        "architect": "未核实",
         "architecturalHeightM": 220.0,
-        "keyFeaturesVerified": [
-          "OSM >100m 实测多塔校准: 627090473, 627090474"
+        "sourceFootprints": [
+          {
+            "sourceId": "627090473",
+            "sourceUrl": "https://www.openstreetmap.org/way/627090473",
+            "heightM": 220.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 10.27,
+            "additionalSources": [],
+            "originalHeightTag": "220",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "627090474",
+            "sourceUrl": "https://www.openstreetmap.org/way/627090474",
+            "heightM": 220.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 10.19,
+            "additionalSources": [],
+            "originalHeightTag": "220",
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 220.04,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/627090473 mapped exterior outline and any courtyard holes retained; height 220.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 11/65). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/627090474 mapped exterior outline and any courtyard holes retained; height 220.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 15/65). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/627090473",
+          "https://www.openstreetmap.org/way/627090474"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (120.20096E, 30.24306N)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 9807,
-        "triangles": 5088,
-        "primitives": 12,
+        "vertices": 3022,
+        "triangles": 1492,
+        "primitives": 5,
         "textures": 35,
-        "bytes": 393812
-      }
+        "bytes": 122192
+      },
+      "extentRadiusM": 80.98,
+      "triangles": 1492,
+      "bytes": 122192,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 418.0,
+      "sourceFootprintCount": 2,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-tall-shangcheng-002-293000743",
-      "name": "泛海国际中心等超高层建筑群 (2塔)",
-      "nameEn": "Shangcheng 泛海国际中心 (2 Towers)",
-      "category": "tower",
+      "name": "上城建筑组 (2个源轮廓)",
+      "nameEn": "Shangcheng context building group (2 source outlines)",
+      "category": "skyscraper",
       "file": "landmarks/hz-tall-shangcheng-002-293000743.glb",
       "lon": 120.206797,
       "lat": 30.243845,
@@ -4692,43 +4742,84 @@
         "921144017"
       ],
       "heightM": 200.0,
-      "description": "杭州高于 100m 建筑专项精修：锚定 2 栋 OSM 实测轮廓 (最高 200m)，配三维立面与夜景发光塔冠。",
+      "description": "上城建筑组 (2个源轮廓)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined >100m high-rise landmark (2 OSM footprint(s), peak 200m).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "泛海国际中心等超高层建筑群 (2塔)",
-        "officialNameEn": "Shangcheng 泛海国际中心 (2 Towers)",
+        "officialName": "上城建筑组 (2个源轮廓)",
+        "officialNameEn": "Shangcheng context building group (2 source outlines)",
+        "architect": "未核实",
         "architecturalHeightM": 200.0,
-        "keyFeaturesVerified": [
-          "OSM >100m 实测多塔校准: 293000743, 921144017"
+        "sourceFootprints": [
+          {
+            "sourceId": "293000743",
+            "sourceUrl": "https://www.openstreetmap.org/way/293000743",
+            "heightM": 200.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 10.26,
+            "additionalSources": [],
+            "originalHeightTag": "200",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "921144017",
+            "sourceUrl": "https://www.openstreetmap.org/way/921144017",
+            "heightM": 200.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 13.63,
+            "additionalSources": [],
+            "originalHeightTag": "200",
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 202.45,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/293000743 mapped exterior outline and any courtyard holes retained; height 200.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/53). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/921144017 mapped exterior outline and any courtyard holes retained; height 200.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/59). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/293000743",
+          "https://www.openstreetmap.org/way/921144017"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (120.20680E, 30.24385N)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 2112,
-        "triangles": 2748,
-        "primitives": 12,
+        "vertices": 2808,
+        "triangles": 1400,
+        "primitives": 7,
         "textures": 35,
-        "bytes": 119476
-      }
+        "bytes": 116408
+      },
+      "extentRadiusM": 90.27,
+      "triangles": 1400,
+      "bytes": 116408,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 380.0,
+      "sourceFootprintCount": 2,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-tall-shangcheng-003-293132114",
-      "name": "迪凯国际中心等超高层建筑群 (2塔)",
-      "nameEn": "Shangcheng 迪凯国际中心 (2 Towers)",
-      "category": "tower",
+      "name": "上城建筑组 (2个源轮廓)",
+      "nameEn": "Shangcheng context building group (2 source outlines)",
+      "category": "skyscraper",
       "file": "landmarks/hz-tall-shangcheng-003-293132114.glb",
       "lon": 120.211882,
       "lat": 30.249605,
@@ -4741,43 +4832,84 @@
         "600800337"
       ],
       "heightM": 200.0,
-      "description": "杭州高于 100m 建筑专项精修：锚定 2 栋 OSM 实测轮廓 (最高 200m)，配三维立面与夜景发光塔冠。",
+      "description": "上城建筑组 (2个源轮廓)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined >100m high-rise landmark (2 OSM footprint(s), peak 200m).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "迪凯国际中心等超高层建筑群 (2塔)",
-        "officialNameEn": "Shangcheng 迪凯国际中心 (2 Towers)",
+        "officialName": "上城建筑组 (2个源轮廓)",
+        "officialNameEn": "Shangcheng context building group (2 source outlines)",
+        "architect": "未核实",
         "architecturalHeightM": 200.0,
-        "keyFeaturesVerified": [
-          "OSM >100m 实测多塔校准: 293132114, 600800337"
+        "sourceFootprints": [
+          {
+            "sourceId": "293132114",
+            "sourceUrl": "https://www.openstreetmap.org/way/293132114",
+            "heightM": 200.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 12.33,
+            "additionalSources": [],
+            "originalHeightTag": "200",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "600800337",
+            "sourceUrl": "https://www.openstreetmap.org/way/600800337",
+            "heightM": 180.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 12.23,
+            "additionalSources": [],
+            "originalHeightTag": "180",
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 200.05,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/293132114 mapped exterior outline and any courtyard holes retained; height 200.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/59). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/600800337 mapped exterior outline and any courtyard holes retained; height 180.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 21/47). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/293132114",
+          "https://www.openstreetmap.org/way/600800337"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (120.21188E, 30.24960N)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 6286,
-        "triangles": 4076,
-        "primitives": 11,
+        "vertices": 2862,
+        "triangles": 1424,
+        "primitives": 7,
         "textures": 35,
-        "bytes": 267992
-      }
+        "bytes": 118416
+      },
+      "extentRadiusM": 62.62,
+      "triangles": 1424,
+      "bytes": 118416,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 380.0,
+      "sourceFootprintCount": 2,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-tall-shangcheng-004-627124372",
       "name": "泛海国际中心",
-      "nameEn": "Shangcheng 泛海国际中心 (200m)",
-      "category": "tower",
+      "nameEn": "Building 627124372",
+      "category": "skyscraper",
       "file": "landmarks/hz-tall-shangcheng-004-627124372.glb",
       "lon": 120.206886,
       "lat": 30.243013,
@@ -4789,43 +4921,71 @@
         "627124372"
       ],
       "heightM": 200.0,
-      "description": "杭州高于 100m 建筑专项精修：锚定 1 栋 OSM 实测轮廓 (最高 200m)，配三维立面与夜景发光塔冠。",
+      "description": "泛海国际中心按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined >100m high-rise landmark (1 OSM footprint(s), peak 200m).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "泛海国际中心",
-        "officialNameEn": "Shangcheng 泛海国际中心 (200m)",
+        "officialNameEn": "Building 627124372",
+        "architect": "未核实",
         "architecturalHeightM": 200.0,
-        "keyFeaturesVerified": [
-          "OSM >100m 实测多塔校准: 627124372"
+        "sourceFootprints": [
+          {
+            "sourceId": "627124372",
+            "sourceUrl": "https://www.openstreetmap.org/way/627124372",
+            "heightM": 200.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 12.51,
+            "additionalSources": [],
+            "originalHeightTag": "200",
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 200.0,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/627124372 mapped exterior outline and any courtyard holes retained; height 200.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/59). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/627124372"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (120.20689E, 30.24301N)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 1056,
-        "triangles": 1374,
-        "primitives": 10,
+        "vertices": 1404,
+        "triangles": 700,
+        "primitives": 5,
         "textures": 31,
-        "bytes": 66448
-      }
+        "bytes": 60796
+      },
+      "extentRadiusM": 25.44,
+      "triangles": 700,
+      "bytes": 60796,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 380.0,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-tall-shangcheng-005-293132502",
-      "name": "上城天际线高层建筑群 #05 (160m · 1栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #05 (160m · 1 Towers)",
-      "category": "tower",
+      "name": "上城建筑 (293132502)",
+      "nameEn": "Building 293132502",
+      "category": "skyscraper",
       "file": "landmarks/hz-tall-shangcheng-005-293132502.glb",
       "lon": 120.220203,
       "lat": 30.257896,
@@ -4837,43 +4997,71 @@
         "293132502"
       ],
       "heightM": 160.0,
-      "description": "杭州高于 100m 建筑专项精修：锚定 1 栋 OSM 实测轮廓 (最高 160m)，配三维立面与夜景发光塔冠。",
+      "description": "上城建筑 (293132502)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined >100m high-rise landmark (1 OSM footprint(s), peak 160m).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "上城天际线高层建筑群 #05 (160m · 1栋)",
-        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #05 (160m · 1 Towers)",
+        "officialName": "上城建筑 (293132502)",
+        "officialNameEn": "Building 293132502",
+        "architect": "未核实",
         "architecturalHeightM": 160.0,
-        "keyFeaturesVerified": [
-          "OSM >100m 实测多塔校准: 293132502"
+        "sourceFootprints": [
+          {
+            "sourceId": "293132502",
+            "sourceUrl": "https://www.openstreetmap.org/way/293132502",
+            "heightM": 160.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 14.67,
+            "additionalSources": [],
+            "originalHeightTag": "160",
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 159.89,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/293132502 mapped exterior outline and any courtyard holes retained; height 160.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 15/47). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/293132502"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (120.22020E, 30.25790N)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 4697,
-        "triangles": 2446,
-        "primitives": 10,
+        "vertices": 1448,
+        "triangles": 716,
+        "primitives": 5,
         "textures": 31,
-        "bytes": 195820
-      }
+        "bytes": 62508
+      },
+      "extentRadiusM": 68.85,
+      "triangles": 716,
+      "bytes": 62508,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 304.0,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-tall-shangcheng-006-612729809",
-      "name": "东方润园会所等超高层建筑群 (5塔)",
-      "nameEn": "Shangcheng 东方润园会所 (5 Towers)",
-      "category": "tower",
+      "name": "上城建筑组 (5个源轮廓)",
+      "nameEn": "Shangcheng context building group (5 source outlines)",
+      "category": "skyscraper",
       "file": "landmarks/hz-tall-shangcheng-006-612729809.glb",
       "lon": 120.218259,
       "lat": 30.254834,
@@ -4889,43 +5077,123 @@
         "612729813"
       ],
       "heightM": 160.0,
-      "description": "杭州高于 100m 建筑专项精修：锚定 5 栋 OSM 实测轮廓 (最高 160m)，配三维立面与夜景发光塔冠。",
+      "description": "上城建筑组 (5个源轮廓)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined >100m high-rise landmark (5 OSM footprint(s), peak 160m).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "东方润园会所等超高层建筑群 (5塔)",
-        "officialNameEn": "Shangcheng 东方润园会所 (5 Towers)",
+        "officialName": "上城建筑组 (5个源轮廓)",
+        "officialNameEn": "Shangcheng context building group (5 source outlines)",
+        "architect": "未核实",
         "architecturalHeightM": 160.0,
-        "keyFeaturesVerified": [
-          "OSM >100m 实测多塔校准: 612729809, 612729810, 612729812, 612729811, 612729813"
+        "sourceFootprints": [
+          {
+            "sourceId": "612729809",
+            "sourceUrl": "https://www.openstreetmap.org/way/612729809",
+            "heightM": 160.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 16.73,
+            "additionalSources": [],
+            "originalHeightTag": "160",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "612729810",
+            "sourceUrl": "https://www.openstreetmap.org/way/612729810",
+            "heightM": 150.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 16.56,
+            "additionalSources": [],
+            "originalHeightTag": "150",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "612729812",
+            "sourceUrl": "https://www.openstreetmap.org/way/612729812",
+            "heightM": 150.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 16.9,
+            "additionalSources": [],
+            "originalHeightTag": "150",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "612729811",
+            "sourceUrl": "https://www.openstreetmap.org/way/612729811",
+            "heightM": 130.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 16.33,
+            "additionalSources": [],
+            "originalHeightTag": "130",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "612729813",
+            "sourceUrl": "https://www.openstreetmap.org/way/612729813",
+            "heightM": 130.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 17.01,
+            "additionalSources": [],
+            "originalHeightTag": "130",
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 160.01,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/612729809 mapped exterior outline and any courtyard holes retained; height 160.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 11/47). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/612729810 mapped exterior outline and any courtyard holes retained; height 150.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 12/44). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/612729812 mapped exterior outline and any courtyard holes retained; height 150.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 13/44). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/612729811 mapped exterior outline and any courtyard holes retained; height 130.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 18/38). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/612729813 mapped exterior outline and any courtyard holes retained; height 130.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 15/38). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/612729809",
+          "https://www.openstreetmap.org/way/612729810",
+          "https://www.openstreetmap.org/way/612729812",
+          "https://www.openstreetmap.org/way/612729811",
+          "https://www.openstreetmap.org/way/612729813"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (120.21826E, 30.25483N)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 21271,
-        "triangles": 11338,
-        "primitives": 14,
+        "vertices": 7488,
+        "triangles": 3700,
+        "primitives": 5,
         "textures": 43,
-        "bytes": 839276
-      }
+        "bytes": 291636
+      },
+      "extentRadiusM": 45.59,
+      "triangles": 3700,
+      "bytes": 291636,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 304.0,
+      "sourceFootprintCount": 5,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-tall-shangcheng-007-627093792",
-      "name": "上城天际线高层建筑群 #07 (160m · 1栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #07 (160m · 1 Towers)",
-      "category": "tower",
+      "name": "上城建筑 (627093792)",
+      "nameEn": "Building 627093792",
+      "category": "skyscraper",
       "file": "landmarks/hz-tall-shangcheng-007-627093792.glb",
       "lon": 120.202441,
       "lat": 30.244727,
@@ -4937,43 +5205,71 @@
         "627093792"
       ],
       "heightM": 160.0,
-      "description": "杭州高于 100m 建筑专项精修：锚定 1 栋 OSM 实测轮廓 (最高 160m)，配三维立面与夜景发光塔冠。",
+      "description": "上城建筑 (627093792)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined >100m high-rise landmark (1 OSM footprint(s), peak 160m).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "上城天际线高层建筑群 #07 (160m · 1栋)",
-        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #07 (160m · 1 Towers)",
+        "officialName": "上城建筑 (627093792)",
+        "officialNameEn": "Building 627093792",
+        "architect": "未核实",
         "architecturalHeightM": 160.0,
-        "keyFeaturesVerified": [
-          "OSM >100m 实测多塔校准: 627093792"
+        "sourceFootprints": [
+          {
+            "sourceId": "627093792",
+            "sourceUrl": "https://www.openstreetmap.org/way/627093792",
+            "heightM": 160.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 11.3,
+            "additionalSources": [],
+            "originalHeightTag": "160",
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 160.0,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/627093792 mapped exterior outline and any courtyard holes retained; height 160.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/47). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/627093792"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (120.20244E, 30.24473N)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 1056,
-        "triangles": 1374,
-        "primitives": 10,
+        "vertices": 1404,
+        "triangles": 700,
+        "primitives": 5,
         "textures": 31,
-        "bytes": 66404
-      }
+        "bytes": 60800
+      },
+      "extentRadiusM": 27.51,
+      "triangles": 700,
+      "bytes": 60800,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 304.0,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-tall-shangcheng-008-895437247",
-      "name": "上城天际线高层建筑群 #08 (160m · 1栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #08 (160m · 1 Towers)",
-      "category": "tower",
+      "name": "上城建筑 (895437247)",
+      "nameEn": "Building 895437247",
+      "category": "skyscraper",
       "file": "landmarks/hz-tall-shangcheng-008-895437247.glb",
       "lon": 120.219392,
       "lat": 30.257021,
@@ -4985,43 +5281,71 @@
         "895437247"
       ],
       "heightM": 160.0,
-      "description": "杭州高于 100m 建筑专项精修：锚定 1 栋 OSM 实测轮廓 (最高 160m)，配三维立面与夜景发光塔冠。",
+      "description": "上城建筑 (895437247)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined >100m high-rise landmark (1 OSM footprint(s), peak 160m).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "上城天际线高层建筑群 #08 (160m · 1栋)",
-        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #08 (160m · 1 Towers)",
+        "officialName": "上城建筑 (895437247)",
+        "officialNameEn": "Building 895437247",
+        "architect": "未核实",
         "architecturalHeightM": 160.0,
-        "keyFeaturesVerified": [
-          "OSM >100m 实测多塔校准: 895437247"
+        "sourceFootprints": [
+          {
+            "sourceId": "895437247",
+            "sourceUrl": "https://www.openstreetmap.org/way/895437247",
+            "heightM": 160.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 15.89,
+            "additionalSources": [],
+            "originalHeightTag": "160",
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 159.98,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/895437247 mapped exterior outline and any courtyard holes retained; height 160.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 6/47). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/895437247"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (120.21939E, 30.25702N)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 4977,
-        "triangles": 2586,
-        "primitives": 10,
+        "vertices": 2150,
+        "triangles": 1054,
+        "primitives": 5,
         "textures": 31,
-        "bytes": 206512
-      }
+        "bytes": 89044
+      },
+      "extentRadiusM": 35.59,
+      "triangles": 1054,
+      "bytes": 89044,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 304.0,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-tall-shangcheng-009-605335716",
       "name": "东杭大厦",
-      "nameEn": "Shangcheng 东杭大厦 (137m)",
-      "category": "tower",
+      "nameEn": "Building 605335716",
+      "category": "skyscraper",
       "file": "landmarks/hz-tall-shangcheng-009-605335716.glb",
       "lon": 120.205289,
       "lat": 30.240372,
@@ -5033,43 +5357,71 @@
         "605335716"
       ],
       "heightM": 136.8,
-      "description": "杭州高于 100m 建筑专项精修：锚定 1 栋 OSM 实测轮廓 (最高 137m)，配三维立面与夜景发光塔冠。",
+      "description": "东杭大厦按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined >100m high-rise landmark (1 OSM footprint(s), peak 137m).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "东杭大厦",
-        "officialNameEn": "Shangcheng 东杭大厦 (137m)",
+        "officialNameEn": "Building 605335716",
+        "architect": "未核实",
         "architecturalHeightM": 136.8,
-        "keyFeaturesVerified": [
-          "OSM >100m 实测多塔校准: 605335716"
+        "sourceFootprints": [
+          {
+            "sourceId": "605335716",
+            "sourceUrl": "https://www.openstreetmap.org/way/605335716",
+            "heightM": 136.8,
+            "heightSource": "OSM storey count × compiler floor-spacing estimate; individual actual height pending.",
+            "baseAltM": 9.42,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": "36"
+          }
         ],
+        "modelLocalTopM": 136.8,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/605335716 mapped exterior outline and any courtyard holes retained; height 136.80m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 36/36). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/605335716"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (120.20529E, 30.24037N)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 1056,
-        "triangles": 1374,
-        "primitives": 10,
+        "vertices": 1356,
+        "triangles": 676,
+        "primitives": 5,
         "textures": 31,
-        "bytes": 66372
-      }
+        "bytes": 58980
+      },
+      "extentRadiusM": 24.95,
+      "triangles": 676,
+      "bytes": 58980,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 259.9,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-tall-shangcheng-010-293132504",
-      "name": "上城天际线高层建筑群 #10 (120m · 2栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #10 (120m · 2 Towers)",
-      "category": "tower",
+      "name": "上城建筑组 (2个源轮廓)",
+      "nameEn": "Shangcheng context building group (2 source outlines)",
+      "category": "skyscraper",
       "file": "landmarks/hz-tall-shangcheng-010-293132504.glb",
       "lon": 120.218021,
       "lat": 30.258216,
@@ -5082,43 +5434,84 @@
         "293132505"
       ],
       "heightM": 120.0,
-      "description": "杭州高于 100m 建筑专项精修：锚定 2 栋 OSM 实测轮廓 (最高 120m)，配三维立面与夜景发光塔冠。",
+      "description": "上城建筑组 (2个源轮廓)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined >100m high-rise landmark (2 OSM footprint(s), peak 120m).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "上城天际线高层建筑群 #10 (120m · 2栋)",
-        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #10 (120m · 2 Towers)",
+        "officialName": "上城建筑组 (2个源轮廓)",
+        "officialNameEn": "Shangcheng context building group (2 source outlines)",
+        "architect": "未核实",
         "architecturalHeightM": 120.0,
-        "keyFeaturesVerified": [
-          "OSM >100m 实测多塔校准: 293132504, 293132505"
+        "sourceFootprints": [
+          {
+            "sourceId": "293132504",
+            "sourceUrl": "https://www.openstreetmap.org/way/293132504",
+            "heightM": 120.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 13.29,
+            "additionalSources": [],
+            "originalHeightTag": "120",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "293132505",
+            "sourceUrl": "https://www.openstreetmap.org/way/293132505",
+            "heightM": 120.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 15.11,
+            "additionalSources": [],
+            "originalHeightTag": "120",
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 120.56,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/293132504 mapped exterior outline and any courtyard holes retained; height 120.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 25/35). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/293132505 mapped exterior outline and any courtyard holes retained; height 120.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 35/35). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/293132504",
+          "https://www.openstreetmap.org/way/293132505"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (120.21802E, 30.25822N)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 5433,
-        "triangles": 3660,
-        "primitives": 12,
+        "vertices": 2852,
+        "triangles": 1420,
+        "primitives": 5,
         "textures": 35,
-        "bytes": 236648
-      }
+        "bytes": 115888
+      },
+      "extentRadiusM": 97.48,
+      "triangles": 1420,
+      "bytes": 115888,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 228.0,
+      "sourceFootprintCount": 2,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-tall-shangcheng-011-293132497",
-      "name": "上城天际线高层建筑群 #11 (220m · 2栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #11 (220m · 2 Towers)",
-      "category": "tower",
+      "name": "上城建筑组 (2个源轮廓)",
+      "nameEn": "Shangcheng context building group (2 source outlines)",
+      "category": "skyscraper",
       "file": "landmarks/hz-tall-shangcheng-011-293132497.glb",
       "lon": 120.218804,
       "lat": 30.25601,
@@ -5131,43 +5524,84 @@
         "293132498"
       ],
       "heightM": 220.0,
-      "description": "杭州高于 100m 建筑专项精修：锚定 2 栋 OSM 实测轮廓 (最高 220m)，配三维立面与夜景发光塔冠。",
+      "description": "上城建筑组 (2个源轮廓)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined >100m high-rise landmark (2 OSM footprint(s), peak 220m).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "上城天际线高层建筑群 #11 (220m · 2栋)",
-        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #11 (220m · 2 Towers)",
+        "officialName": "上城建筑组 (2个源轮廓)",
+        "officialNameEn": "Shangcheng context building group (2 source outlines)",
+        "architect": "未核实",
         "architecturalHeightM": 220.0,
-        "keyFeaturesVerified": [
-          "OSM >100m 实测多塔校准: 293132497, 293132498"
+        "sourceFootprints": [
+          {
+            "sourceId": "293132497",
+            "sourceUrl": "https://www.openstreetmap.org/way/293132497",
+            "heightM": 220.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 16.76,
+            "additionalSources": [],
+            "originalHeightTag": "220",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "293132498",
+            "sourceUrl": "https://www.openstreetmap.org/way/293132498",
+            "heightM": 220.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 16.12,
+            "additionalSources": [],
+            "originalHeightTag": "220",
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 220.3,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/293132497 mapped exterior outline and any courtyard holes retained; height 220.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/69). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/293132498 mapped exterior outline and any courtyard holes retained; height 220.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 25/69). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/293132497",
+          "https://www.openstreetmap.org/way/293132498"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (120.21880E, 30.25601N)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 1244,
-        "triangles": 796,
-        "primitives": 11,
+        "vertices": 2940,
+        "triangles": 1464,
+        "primitives": 5,
         "textures": 35,
-        "bytes": 67332
-      }
+        "bytes": 119200
+      },
+      "extentRadiusM": 92.22,
+      "triangles": 1464,
+      "bytes": 119200,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 418.0,
+      "sourceFootprintCount": 2,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-tall-shangcheng-012-627148993",
-      "name": "上城天际线高层建筑群 #12 (220m · 9栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #12 (220m · 9 Towers)",
-      "category": "tower",
+      "name": "上城建筑组 (9个源轮廓)",
+      "nameEn": "Shangcheng context building group (9 source outlines)",
+      "category": "skyscraper",
       "file": "landmarks/hz-tall-shangcheng-012-627148993.glb",
       "lon": 120.209397,
       "lat": 30.264151,
@@ -5187,43 +5621,175 @@
         "627149001"
       ],
       "heightM": 220.0,
-      "description": "杭州高于 100m 建筑专项精修：锚定 9 栋 OSM 实测轮廓 (最高 220m)，配三维立面与夜景发光塔冠。",
+      "description": "上城建筑组 (9个源轮廓)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined >100m high-rise landmark (9 OSM footprint(s), peak 220m).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "上城天际线高层建筑群 #12 (220m · 9栋)",
-        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #12 (220m · 9 Towers)",
+        "officialName": "上城建筑组 (9个源轮廓)",
+        "officialNameEn": "Shangcheng context building group (9 source outlines)",
+        "architect": "未核实",
         "architecturalHeightM": 220.0,
-        "keyFeaturesVerified": [
-          "OSM >100m 实测多塔校准: 627148993, 627148994, 627148995, 627148996, 627148997, 627148998"
+        "sourceFootprints": [
+          {
+            "sourceId": "627148993",
+            "sourceUrl": "https://www.openstreetmap.org/way/627148993",
+            "heightM": 220.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 12.03,
+            "additionalSources": [],
+            "originalHeightTag": "220",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "627148994",
+            "sourceUrl": "https://www.openstreetmap.org/way/627148994",
+            "heightM": 220.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 11.54,
+            "additionalSources": [],
+            "originalHeightTag": "220",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "627148995",
+            "sourceUrl": "https://www.openstreetmap.org/way/627148995",
+            "heightM": 220.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 11.64,
+            "additionalSources": [],
+            "originalHeightTag": "220",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "627148996",
+            "sourceUrl": "https://www.openstreetmap.org/way/627148996",
+            "heightM": 220.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 12.83,
+            "additionalSources": [],
+            "originalHeightTag": "220",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "627148997",
+            "sourceUrl": "https://www.openstreetmap.org/way/627148997",
+            "heightM": 220.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 11.87,
+            "additionalSources": [],
+            "originalHeightTag": "220",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "627148998",
+            "sourceUrl": "https://www.openstreetmap.org/way/627148998",
+            "heightM": 220.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 13.36,
+            "additionalSources": [],
+            "originalHeightTag": "220",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "627148999",
+            "sourceUrl": "https://www.openstreetmap.org/way/627148999",
+            "heightM": 220.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 14.2,
+            "additionalSources": [],
+            "originalHeightTag": "220",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "627149000",
+            "sourceUrl": "https://www.openstreetmap.org/way/627149000",
+            "heightM": 220.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 12.39,
+            "additionalSources": [],
+            "originalHeightTag": "220",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "627149001",
+            "sourceUrl": "https://www.openstreetmap.org/way/627149001",
+            "heightM": 220.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 13.64,
+            "additionalSources": [],
+            "originalHeightTag": "220",
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 221.72,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/627148993 mapped exterior outline and any courtyard holes retained; height 220.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/69). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/627148994 mapped exterior outline and any courtyard holes retained; height 220.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/69). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/627148995 mapped exterior outline and any courtyard holes retained; height 220.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/69). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/627148996 mapped exterior outline and any courtyard holes retained; height 220.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/69). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/627148997 mapped exterior outline and any courtyard holes retained; height 220.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/69). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/627148998 mapped exterior outline and any courtyard holes retained; height 220.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/69). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/627148999 mapped exterior outline and any courtyard holes retained; height 220.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/69). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/627149000 mapped exterior outline and any courtyard holes retained; height 220.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/69). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/627149001 mapped exterior outline and any courtyard holes retained; height 220.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/69). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/627148993",
+          "https://www.openstreetmap.org/way/627148994",
+          "https://www.openstreetmap.org/way/627148995",
+          "https://www.openstreetmap.org/way/627148996",
+          "https://www.openstreetmap.org/way/627148997",
+          "https://www.openstreetmap.org/way/627148998",
+          "https://www.openstreetmap.org/way/627148999",
+          "https://www.openstreetmap.org/way/627149000",
+          "https://www.openstreetmap.org/way/627149001"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (120.20940E, 30.26415N)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 5598,
-        "triangles": 3582,
-        "primitives": 11,
+        "vertices": 12636,
+        "triangles": 6300,
+        "primitives": 5,
         "textures": 35,
-        "bytes": 240228
-      }
+        "bytes": 487564
+      },
+      "extentRadiusM": 97.31,
+      "triangles": 6300,
+      "bytes": 487564,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 418.0,
+      "sourceFootprintCount": 9,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-tall-shangcheng-013-627149015",
-      "name": "上城天际线高层建筑群 #13 (220m · 5栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #13 (220m · 5 Towers)",
-      "category": "tower",
+      "name": "上城建筑组 (5个源轮廓)",
+      "nameEn": "Shangcheng context building group (5 source outlines)",
+      "category": "skyscraper",
       "file": "landmarks/hz-tall-shangcheng-013-627149015.glb",
       "lon": 120.205637,
       "lat": 30.26099,
@@ -5239,43 +5805,123 @@
         "627149019"
       ],
       "heightM": 220.0,
-      "description": "杭州高于 100m 建筑专项精修：锚定 5 栋 OSM 实测轮廓 (最高 220m)，配三维立面与夜景发光塔冠。",
+      "description": "上城建筑组 (5个源轮廓)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined >100m high-rise landmark (5 OSM footprint(s), peak 220m).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "上城天际线高层建筑群 #13 (220m · 5栋)",
-        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #13 (220m · 5 Towers)",
+        "officialName": "上城建筑组 (5个源轮廓)",
+        "officialNameEn": "Shangcheng context building group (5 source outlines)",
+        "architect": "未核实",
         "architecturalHeightM": 220.0,
-        "keyFeaturesVerified": [
-          "OSM >100m 实测多塔校准: 627149015, 627149016, 627149017, 627149018, 627149019"
+        "sourceFootprints": [
+          {
+            "sourceId": "627149015",
+            "sourceUrl": "https://www.openstreetmap.org/way/627149015",
+            "heightM": 220.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 14.25,
+            "additionalSources": [],
+            "originalHeightTag": "220",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "627149016",
+            "sourceUrl": "https://www.openstreetmap.org/way/627149016",
+            "heightM": 220.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 15.71,
+            "additionalSources": [],
+            "originalHeightTag": "220",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "627149017",
+            "sourceUrl": "https://www.openstreetmap.org/way/627149017",
+            "heightM": 220.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 15.45,
+            "additionalSources": [],
+            "originalHeightTag": "220",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "627149018",
+            "sourceUrl": "https://www.openstreetmap.org/way/627149018",
+            "heightM": 220.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 14.53,
+            "additionalSources": [],
+            "originalHeightTag": "220",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "627149019",
+            "sourceUrl": "https://www.openstreetmap.org/way/627149019",
+            "heightM": 220.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 14.87,
+            "additionalSources": [],
+            "originalHeightTag": "220",
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 220.26,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/627149015 mapped exterior outline and any courtyard holes retained; height 220.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/69). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/627149016 mapped exterior outline and any courtyard holes retained; height 220.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/69). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/627149017 mapped exterior outline and any courtyard holes retained; height 220.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/69). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/627149018 mapped exterior outline and any courtyard holes retained; height 220.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/69). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/627149019 mapped exterior outline and any courtyard holes retained; height 220.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/69). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/627149015",
+          "https://www.openstreetmap.org/way/627149016",
+          "https://www.openstreetmap.org/way/627149017",
+          "https://www.openstreetmap.org/way/627149018",
+          "https://www.openstreetmap.org/way/627149019"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (120.20564E, 30.26099N)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 3110,
-        "triangles": 1990,
-        "primitives": 11,
+        "vertices": 7020,
+        "triangles": 3500,
+        "primitives": 5,
         "textures": 35,
-        "bytes": 141460
-      }
+        "bytes": 274240
+      },
+      "extentRadiusM": 112.41,
+      "triangles": 3500,
+      "bytes": 274240,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 418.0,
+      "sourceFootprintCount": 5,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-tall-shangcheng-014-627149020",
-      "name": "上城天际线高层建筑群 #14 (220m · 1栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #14 (220m · 1 Towers)",
-      "category": "tower",
+      "name": "上城建筑 (627149020)",
+      "nameEn": "Building 627149020",
+      "category": "skyscraper",
       "file": "landmarks/hz-tall-shangcheng-014-627149020.glb",
       "lon": 120.206583,
       "lat": 30.260162,
@@ -5287,43 +5933,71 @@
         "627149020"
       ],
       "heightM": 220.0,
-      "description": "杭州高于 100m 建筑专项精修：锚定 1 栋 OSM 实测轮廓 (最高 220m)，配三维立面与夜景发光塔冠。",
+      "description": "上城建筑 (627149020)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined >100m high-rise landmark (1 OSM footprint(s), peak 220m).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "上城天际线高层建筑群 #14 (220m · 1栋)",
-        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #14 (220m · 1 Towers)",
+        "officialName": "上城建筑 (627149020)",
+        "officialNameEn": "Building 627149020",
+        "architect": "未核实",
         "architecturalHeightM": 220.0,
-        "keyFeaturesVerified": [
-          "OSM >100m 实测多塔校准: 627149020"
+        "sourceFootprints": [
+          {
+            "sourceId": "627149020",
+            "sourceUrl": "https://www.openstreetmap.org/way/627149020",
+            "heightM": 220.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 13.76,
+            "additionalSources": [],
+            "originalHeightTag": "220",
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 220.0,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/627149020 mapped exterior outline and any courtyard holes retained; height 220.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/69). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/627149020"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (120.20658E, 30.26016N)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 622,
-        "triangles": 398,
-        "primitives": 10,
+        "vertices": 1404,
+        "triangles": 700,
+        "primitives": 5,
         "textures": 31,
-        "bytes": 40828
-      }
+        "bytes": 60768
+      },
+      "extentRadiusM": 26.81,
+      "triangles": 700,
+      "bytes": 60768,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 418.0,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-tall-shangcheng-015-627149021",
-      "name": "上城天际线高层建筑群 #15 (220m · 1栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #15 (220m · 1 Towers)",
-      "category": "tower",
+      "name": "上城建筑 (627149021)",
+      "nameEn": "Building 627149021",
+      "category": "skyscraper",
       "file": "landmarks/hz-tall-shangcheng-015-627149021.glb",
       "lon": 120.209605,
       "lat": 30.260132,
@@ -5335,43 +6009,71 @@
         "627149021"
       ],
       "heightM": 220.0,
-      "description": "杭州高于 100m 建筑专项精修：锚定 1 栋 OSM 实测轮廓 (最高 220m)，配三维立面与夜景发光塔冠。",
+      "description": "上城建筑 (627149021)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined >100m high-rise landmark (1 OSM footprint(s), peak 220m).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "上城天际线高层建筑群 #15 (220m · 1栋)",
-        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #15 (220m · 1 Towers)",
+        "officialName": "上城建筑 (627149021)",
+        "officialNameEn": "Building 627149021",
+        "architect": "未核实",
         "architecturalHeightM": 220.0,
-        "keyFeaturesVerified": [
-          "OSM >100m 实测多塔校准: 627149021"
+        "sourceFootprints": [
+          {
+            "sourceId": "627149021",
+            "sourceUrl": "https://www.openstreetmap.org/way/627149021",
+            "heightM": 220.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 13.09,
+            "additionalSources": [],
+            "originalHeightTag": "220",
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 220.0,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/627149021 mapped exterior outline and any courtyard holes retained; height 220.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/69). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/627149021"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (120.20960E, 30.26013N)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 622,
-        "triangles": 398,
-        "primitives": 9,
+        "vertices": 1404,
+        "triangles": 700,
+        "primitives": 5,
         "textures": 28,
-        "bytes": 39268
-      }
+        "bytes": 60776
+      },
+      "extentRadiusM": 26.81,
+      "triangles": 700,
+      "bytes": 60776,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 418.0,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-tall-shangcheng-016-627104714",
-      "name": "上城天际线高层建筑群 #16 (180m · 5栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #16 (180m · 5 Towers)",
-      "category": "tower",
+      "name": "上城建筑组 (5个源轮廓)",
+      "nameEn": "Shangcheng context building group (5 source outlines)",
+      "category": "skyscraper",
       "file": "landmarks/hz-tall-shangcheng-016-627104714.glb",
       "lon": 120.195867,
       "lat": 30.246131,
@@ -5387,43 +6089,123 @@
         "627104718"
       ],
       "heightM": 180.0,
-      "description": "杭州高于 100m 建筑专项精修：锚定 5 栋 OSM 实测轮廓 (最高 180m)，配三维立面与夜景发光塔冠。",
+      "description": "上城建筑组 (5个源轮廓)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined >100m high-rise landmark (5 OSM footprint(s), peak 180m).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "上城天际线高层建筑群 #16 (180m · 5栋)",
-        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #16 (180m · 5 Towers)",
+        "officialName": "上城建筑组 (5个源轮廓)",
+        "officialNameEn": "Shangcheng context building group (5 source outlines)",
+        "architect": "未核实",
         "architecturalHeightM": 180.0,
-        "keyFeaturesVerified": [
-          "OSM >100m 实测多塔校准: 627104714, 627104715, 627104716, 627104717, 627104718"
+        "sourceFootprints": [
+          {
+            "sourceId": "627104714",
+            "sourceUrl": "https://www.openstreetmap.org/way/627104714",
+            "heightM": 180.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 15.39,
+            "additionalSources": [],
+            "originalHeightTag": "180",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "627104715",
+            "sourceUrl": "https://www.openstreetmap.org/way/627104715",
+            "heightM": 180.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 16.84,
+            "additionalSources": [],
+            "originalHeightTag": "180",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "627104716",
+            "sourceUrl": "https://www.openstreetmap.org/way/627104716",
+            "heightM": 180.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 16.89,
+            "additionalSources": [],
+            "originalHeightTag": "180",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "627104717",
+            "sourceUrl": "https://www.openstreetmap.org/way/627104717",
+            "heightM": 180.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 16.89,
+            "additionalSources": [],
+            "originalHeightTag": "180",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "627104718",
+            "sourceUrl": "https://www.openstreetmap.org/way/627104718",
+            "heightM": 180.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 17.4,
+            "additionalSources": [],
+            "originalHeightTag": "180",
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 181.02,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/627104714 mapped exterior outline and any courtyard holes retained; height 180.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 9/56). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/627104715 mapped exterior outline and any courtyard holes retained; height 180.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 9/56). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/627104716 mapped exterior outline and any courtyard holes retained; height 180.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 8/56). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/627104717 mapped exterior outline and any courtyard holes retained; height 180.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 8/56). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/627104718 mapped exterior outline and any courtyard holes retained; height 180.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 8/56). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/627104714",
+          "https://www.openstreetmap.org/way/627104715",
+          "https://www.openstreetmap.org/way/627104716",
+          "https://www.openstreetmap.org/way/627104717",
+          "https://www.openstreetmap.org/way/627104718"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (120.19587E, 30.24613N)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 3110,
-        "triangles": 1990,
-        "primitives": 11,
+        "vertices": 9096,
+        "triangles": 4472,
+        "primitives": 5,
         "textures": 35,
-        "bytes": 141436
-      }
+        "bytes": 352352
+      },
+      "extentRadiusM": 102.04,
+      "triangles": 4472,
+      "bytes": 352352,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 342.0,
+      "sourceFootprintCount": 5,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-tall-shangcheng-017-517711594",
-      "name": "上城天际线高层建筑群 #17 (140m · 2栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #17 (140m · 2 Towers)",
-      "category": "tower",
+      "name": "上城建筑组 (2个源轮廓)",
+      "nameEn": "Shangcheng context building group (2 source outlines)",
+      "category": "skyscraper",
       "file": "landmarks/hz-tall-shangcheng-017-517711594.glb",
       "lon": 120.166534,
       "lat": 30.212421,
@@ -5436,43 +6218,84 @@
         "517711595"
       ],
       "heightM": 140.0,
-      "description": "杭州高于 100m 建筑专项精修：锚定 2 栋 OSM 实测轮廓 (最高 140m)，配三维立面与夜景发光塔冠。",
+      "description": "上城建筑组 (2个源轮廓)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined >100m high-rise landmark (2 OSM footprint(s), peak 140m).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "上城天际线高层建筑群 #17 (140m · 2栋)",
-        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #17 (140m · 2 Towers)",
+        "officialName": "上城建筑组 (2个源轮廓)",
+        "officialNameEn": "Shangcheng context building group (2 source outlines)",
+        "architect": "未核实",
         "architecturalHeightM": 140.0,
-        "keyFeaturesVerified": [
-          "OSM >100m 实测多塔校准: 517711594, 517711595"
+        "sourceFootprints": [
+          {
+            "sourceId": "517711594",
+            "sourceUrl": "https://www.openstreetmap.org/way/517711594",
+            "heightM": 140.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 16.43,
+            "additionalSources": [],
+            "originalHeightTag": "140",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "517711595",
+            "sourceUrl": "https://www.openstreetmap.org/way/517711595",
+            "heightM": 140.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 12.28,
+            "additionalSources": [],
+            "originalHeightTag": "140",
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 141.84,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/517711594 mapped exterior outline and any courtyard holes retained; height 140.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 25/44). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/517711595 mapped exterior outline and any courtyard holes retained; height 140.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/44). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/517711594",
+          "https://www.openstreetmap.org/way/517711595"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (120.16653E, 30.21242N)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 1124,
-        "triangles": 736,
-        "primitives": 11,
+        "vertices": 2940,
+        "triangles": 1464,
+        "primitives": 5,
         "textures": 35,
-        "bytes": 62832
-      }
+        "bytes": 119232
+      },
+      "extentRadiusM": 120.15,
+      "triangles": 1464,
+      "bytes": 119232,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 266.0,
+      "sourceFootprintCount": 2,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-tall-shangcheng-018-521052973",
-      "name": "上城天际线高层建筑群 #18 (120m · 7栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #18 (120m · 7 Towers)",
-      "category": "tower",
+      "name": "上城建筑组 (7个源轮廓)",
+      "nameEn": "Shangcheng context building group (7 source outlines)",
+      "category": "skyscraper",
       "file": "landmarks/hz-tall-shangcheng-018-521052973.glb",
       "lon": 120.161691,
       "lat": 30.213393,
@@ -5490,43 +6313,149 @@
         "521052995"
       ],
       "heightM": 120.0,
-      "description": "杭州高于 100m 建筑专项精修：锚定 7 栋 OSM 实测轮廓 (最高 120m)，配三维立面与夜景发光塔冠。",
+      "description": "上城建筑组 (7个源轮廓)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined >100m high-rise landmark (7 OSM footprint(s), peak 120m).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "上城天际线高层建筑群 #18 (120m · 7栋)",
-        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #18 (120m · 7 Towers)",
+        "officialName": "上城建筑组 (7个源轮廓)",
+        "officialNameEn": "Shangcheng context building group (7 source outlines)",
+        "architect": "未核实",
         "architecturalHeightM": 120.0,
-        "keyFeaturesVerified": [
-          "OSM >100m 实测多塔校准: 521052973, 521052977, 521052979, 521052984, 521052990, 521052992"
+        "sourceFootprints": [
+          {
+            "sourceId": "521052973",
+            "sourceUrl": "https://www.openstreetmap.org/way/521052973",
+            "heightM": 120.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 13.66,
+            "additionalSources": [],
+            "originalHeightTag": "120",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "521052977",
+            "sourceUrl": "https://www.openstreetmap.org/way/521052977",
+            "heightM": 120.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 13.7,
+            "additionalSources": [],
+            "originalHeightTag": "120",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "521052979",
+            "sourceUrl": "https://www.openstreetmap.org/way/521052979",
+            "heightM": 120.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 14.66,
+            "additionalSources": [],
+            "originalHeightTag": "120",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "521052984",
+            "sourceUrl": "https://www.openstreetmap.org/way/521052984",
+            "heightM": 120.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 15.02,
+            "additionalSources": [],
+            "originalHeightTag": "120",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "521052990",
+            "sourceUrl": "https://www.openstreetmap.org/way/521052990",
+            "heightM": 120.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 14.53,
+            "additionalSources": [],
+            "originalHeightTag": "120",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "521052992",
+            "sourceUrl": "https://www.openstreetmap.org/way/521052992",
+            "heightM": 120.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 14.55,
+            "additionalSources": [],
+            "originalHeightTag": "120",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "521052995",
+            "sourceUrl": "https://www.openstreetmap.org/way/521052995",
+            "heightM": 120.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 15.08,
+            "additionalSources": [],
+            "originalHeightTag": "120",
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 120.79,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/521052973 mapped exterior outline and any courtyard holes retained; height 120.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/38). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/521052977 mapped exterior outline and any courtyard holes retained; height 120.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/38). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/521052979 mapped exterior outline and any courtyard holes retained; height 120.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/38). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/521052984 mapped exterior outline and any courtyard holes retained; height 120.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/38). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/521052990 mapped exterior outline and any courtyard holes retained; height 120.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/38). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/521052992 mapped exterior outline and any courtyard holes retained; height 120.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/38). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/521052995 mapped exterior outline and any courtyard holes retained; height 120.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 12/38). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/521052973",
+          "https://www.openstreetmap.org/way/521052977",
+          "https://www.openstreetmap.org/way/521052979",
+          "https://www.openstreetmap.org/way/521052984",
+          "https://www.openstreetmap.org/way/521052990",
+          "https://www.openstreetmap.org/way/521052992",
+          "https://www.openstreetmap.org/way/521052995"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (120.16169E, 30.21339N)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 3794,
-        "triangles": 2506,
-        "primitives": 11,
+        "vertices": 9924,
+        "triangles": 4940,
+        "primitives": 5,
         "textures": 35,
-        "bytes": 169572
-      }
+        "bytes": 384452
+      },
+      "extentRadiusM": 100.26,
+      "triangles": 4940,
+      "bytes": 384452,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 228.0,
+      "sourceFootprintCount": 7,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-tall-shangcheng-019-555039730",
-      "name": "上城天际线高层建筑群 #19 (120m · 5栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #19 (120m · 5 Towers)",
-      "category": "tower",
+      "name": "上城建筑组 (5个源轮廓)",
+      "nameEn": "Shangcheng context building group (5 source outlines)",
+      "category": "skyscraper",
       "file": "landmarks/hz-tall-shangcheng-019-555039730.glb",
       "lon": 120.200605,
       "lat": 30.247973,
@@ -5542,43 +6471,123 @@
         "555039734"
       ],
       "heightM": 120.0,
-      "description": "杭州高于 100m 建筑专项精修：锚定 5 栋 OSM 实测轮廓 (最高 120m)，配三维立面与夜景发光塔冠。",
+      "description": "上城建筑组 (5个源轮廓)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined >100m high-rise landmark (5 OSM footprint(s), peak 120m).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "上城天际线高层建筑群 #19 (120m · 5栋)",
-        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #19 (120m · 5 Towers)",
+        "officialName": "上城建筑组 (5个源轮廓)",
+        "officialNameEn": "Shangcheng context building group (5 source outlines)",
+        "architect": "未核实",
         "architecturalHeightM": 120.0,
-        "keyFeaturesVerified": [
-          "OSM >100m 实测多塔校准: 555039730, 555039731, 555039732, 555039733, 555039734"
+        "sourceFootprints": [
+          {
+            "sourceId": "555039730",
+            "sourceUrl": "https://www.openstreetmap.org/way/555039730",
+            "heightM": 120.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 14.91,
+            "additionalSources": [],
+            "originalHeightTag": "120",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "555039731",
+            "sourceUrl": "https://www.openstreetmap.org/way/555039731",
+            "heightM": 120.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 15.08,
+            "additionalSources": [],
+            "originalHeightTag": "120",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "555039732",
+            "sourceUrl": "https://www.openstreetmap.org/way/555039732",
+            "heightM": 120.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 13.92,
+            "additionalSources": [],
+            "originalHeightTag": "120",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "555039733",
+            "sourceUrl": "https://www.openstreetmap.org/way/555039733",
+            "heightM": 120.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 13.62,
+            "additionalSources": [],
+            "originalHeightTag": "120",
+            "sourceLevels": null
+          },
+          {
+            "sourceId": "555039734",
+            "sourceUrl": "https://www.openstreetmap.org/way/555039734",
+            "heightM": 120.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 14.12,
+            "additionalSources": [],
+            "originalHeightTag": "120",
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 120.45,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/555039730 mapped exterior outline and any courtyard holes retained; height 120.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 12/38). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/555039731 mapped exterior outline and any courtyard holes retained; height 120.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 12/38). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/555039732 mapped exterior outline and any courtyard holes retained; height 120.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 21/38). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/555039733 mapped exterior outline and any courtyard holes retained; height 120.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 13/38). Individual facade, roof type, entrances, structure and lighting are unverified.",
+          "OSM way/555039734 mapped exterior outline and any courtyard holes retained; height 120.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 12/38). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/555039730",
+          "https://www.openstreetmap.org/way/555039731",
+          "https://www.openstreetmap.org/way/555039732",
+          "https://www.openstreetmap.org/way/555039733",
+          "https://www.openstreetmap.org/way/555039734"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (120.20060E, 30.24797N)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 2710,
-        "triangles": 1790,
-        "primitives": 11,
+        "vertices": 7428,
+        "triangles": 3670,
+        "primitives": 5,
         "textures": 35,
-        "bytes": 126232
-      }
+        "bytes": 289344
+      },
+      "extentRadiusM": 90.8,
+      "triangles": 3670,
+      "bytes": 289344,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 228.0,
+      "sourceFootprintCount": 5,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-tall-shangcheng-020-555039785",
-      "name": "上城天际线高层建筑群 #20 (120m · 1栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #20 (120m · 1 Towers)",
-      "category": "tower",
+      "name": "上城建筑 (555039785)",
+      "nameEn": "Building 555039785",
+      "category": "skyscraper",
       "file": "landmarks/hz-tall-shangcheng-020-555039785.glb",
       "lon": 120.199035,
       "lat": 30.248606,
@@ -5590,43 +6599,71 @@
         "555039785"
       ],
       "heightM": 120.0,
-      "description": "杭州高于 100m 建筑专项精修：锚定 1 栋 OSM 实测轮廓 (最高 120m)，配三维立面与夜景发光塔冠。",
+      "description": "上城建筑 (555039785)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined >100m high-rise landmark (1 OSM footprint(s), peak 120m).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "上城天际线高层建筑群 #20 (120m · 1栋)",
-        "officialNameEn": "Shangcheng Skyline High-Rise Cluster #20 (120m · 1 Towers)",
+        "officialName": "上城建筑 (555039785)",
+        "officialNameEn": "Building 555039785",
+        "architect": "未核实",
         "architecturalHeightM": 120.0,
-        "keyFeaturesVerified": [
-          "OSM >100m 实测多塔校准: 555039785"
+        "sourceFootprints": [
+          {
+            "sourceId": "555039785",
+            "sourceUrl": "https://www.openstreetmap.org/way/555039785",
+            "heightM": 120.0,
+            "heightSource": "OSM height tag; individual architectural measurement pending.",
+            "baseAltM": 12.93,
+            "additionalSources": [],
+            "originalHeightTag": "120",
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 120.0,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/555039785 mapped exterior outline and any courtyard holes retained; height 120.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 10/38). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/555039785"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (120.19903E, 30.24861N)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 542,
-        "triangles": 358,
-        "primitives": 10,
+        "vertices": 1746,
+        "triangles": 860,
+        "primitives": 5,
         "textures": 31,
-        "bytes": 37792
-      }
+        "bytes": 73664
+      },
+      "extentRadiusM": 27.91,
+      "triangles": 860,
+      "bytes": 73664,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 228.0,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-mega-shangcheng-001-611775872",
-      "name": "上城大型城市综合体 #01 (20,704㎡)",
-      "nameEn": "Shangcheng Mega Complex #01 (20,704 m²)",
-      "category": "civic",
+      "name": "上城建筑 (611775872)",
+      "nameEn": "Building 611775872",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-shangcheng-001-611775872.glb",
       "lon": 120.254171,
       "lat": 30.290269,
@@ -5637,44 +6674,72 @@
       "replacesOsmIds": [
         "611775872"
       ],
-      "heightM": 22.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 20,704㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 27.5,
+      "description": "上城建筑 (611775872)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (20,704 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "上城大型城市综合体 #01 (20,704㎡)",
-        "officialNameEn": "Shangcheng Mega Complex #01 (20,704 m²)",
-        "architecturalHeightM": 22.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 611775872"
+        "officialName": "上城建筑 (611775872)",
+        "officialNameEn": "Building 611775872",
+        "architect": "未核实",
+        "architecturalHeightM": 27.5,
+        "sourceFootprints": [
+          {
+            "sourceId": "611775872",
+            "sourceUrl": "https://www.openstreetmap.org/way/611775872",
+            "heightM": 27.5,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 15.59,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 27.19,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/611775872 mapped exterior outline and any courtyard holes retained; height 27.50m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 8/8). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/611775872"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (20,704 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 1910,
-        "triangles": 1246,
-        "primitives": 10,
+        "vertices": 888,
+        "triangles": 440,
+        "primitives": 5,
         "textures": 31,
-        "bytes": 92236
-      }
+        "bytes": 41248
+      },
+      "extentRadiusM": 119.51,
+      "triangles": 440,
+      "bytes": 41248,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 235.0,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-mega-shangcheng-002-1469988920",
-      "name": "上城大型城市综合体 #02 (17,269㎡)",
-      "nameEn": "Shangcheng Mega Complex #02 (17,269 m²)",
-      "category": "civic",
+      "name": "上城建筑 (1469988920)",
+      "nameEn": "Building 1469988920",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-shangcheng-002-1469988920.glb",
       "lon": 120.212921,
       "lat": 30.292978,
@@ -5685,44 +6750,72 @@
       "replacesOsmIds": [
         "1469988920"
       ],
-      "heightM": 22.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 17,269㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 51.9,
+      "description": "上城建筑 (1469988920)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (17,269 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "上城大型城市综合体 #02 (17,269㎡)",
-        "officialNameEn": "Shangcheng Mega Complex #02 (17,269 m²)",
-        "architecturalHeightM": 22.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 1469988920"
+        "officialName": "上城建筑 (1469988920)",
+        "officialNameEn": "Building 1469988920",
+        "architect": "未核实",
+        "architecturalHeightM": 51.9,
+        "sourceFootprints": [
+          {
+            "sourceId": "1469988920",
+            "sourceUrl": "https://www.openstreetmap.org/way/1469988920",
+            "heightM": 51.9,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 11.69,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 52.46,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/1469988920 mapped exterior outline and any courtyard holes retained; height 51.90m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 15/15). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/1469988920"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (17,269 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 1910,
-        "triangles": 1246,
-        "primitives": 11,
+        "vertices": 1152,
+        "triangles": 572,
+        "primitives": 5,
         "textures": 35,
-        "bytes": 94020
-      }
+        "bytes": 51292
+      },
+      "extentRadiusM": 137.54,
+      "triangles": 572,
+      "bytes": 51292,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 271.1,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-mega-shangcheng-003-533803783",
-      "name": "上城大型城市综合体 #03 (16,992㎡)",
-      "nameEn": "Shangcheng Mega Complex #03 (16,992 m²)",
-      "category": "civic",
+      "name": "上城建筑 (533803783)",
+      "nameEn": "Building 533803783",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-shangcheng-003-533803783.glb",
       "lon": 120.207196,
       "lat": 30.289931,
@@ -5733,44 +6826,72 @@
       "replacesOsmIds": [
         "533803783"
       ],
-      "heightM": 22.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 16,992㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 41.9,
+      "description": "上城建筑 (533803783)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (16,992 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "上城大型城市综合体 #03 (16,992㎡)",
-        "officialNameEn": "Shangcheng Mega Complex #03 (16,992 m²)",
-        "architecturalHeightM": 22.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 533803783"
+        "officialName": "上城建筑 (533803783)",
+        "officialNameEn": "Building 533803783",
+        "architect": "未核实",
+        "architecturalHeightM": 41.9,
+        "sourceFootprints": [
+          {
+            "sourceId": "533803783",
+            "sourceUrl": "https://www.openstreetmap.org/way/533803783",
+            "heightM": 41.9,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 15.67,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 42.0,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/533803783 mapped exterior outline and any courtyard holes retained; height 41.90m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 12/12). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/533803783"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (16,992 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 1910,
-        "triangles": 1246,
-        "primitives": 10,
+        "vertices": 1188,
+        "triangles": 588,
+        "primitives": 5,
         "textures": 31,
-        "bytes": 92248
-      }
+        "bytes": 52592
+      },
+      "extentRadiusM": 115.41,
+      "triangles": 588,
+      "bytes": 52592,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 226.8,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-mega-shangcheng-004-611645479",
-      "name": "上城大型城市综合体 #04 (16,725㎡)",
-      "nameEn": "Shangcheng Mega Complex #04 (16,725 m²)",
-      "category": "civic",
+      "name": "上城建筑 (611645479)",
+      "nameEn": "Building 611645479",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-shangcheng-004-611645479.glb",
       "lon": 120.248745,
       "lat": 30.309874,
@@ -5781,44 +6902,72 @@
       "replacesOsmIds": [
         "611645479"
       ],
-      "heightM": 22.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 16,725㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 44.0,
+      "description": "上城建筑 (611645479)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (16,725 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "上城大型城市综合体 #04 (16,725㎡)",
-        "officialNameEn": "Shangcheng Mega Complex #04 (16,725 m²)",
-        "architecturalHeightM": 22.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 611645479"
+        "officialName": "上城建筑 (611645479)",
+        "officialNameEn": "Building 611645479",
+        "architect": "未核实",
+        "architecturalHeightM": 44.0,
+        "sourceFootprints": [
+          {
+            "sourceId": "611645479",
+            "sourceUrl": "https://www.openstreetmap.org/way/611645479",
+            "heightM": 44.0,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 10.96,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 44.01,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/611645479 mapped exterior outline and any courtyard holes retained; height 44.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 12/13). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/611645479"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (16,725 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 1910,
-        "triangles": 1246,
-        "primitives": 11,
+        "vertices": 1500,
+        "triangles": 740,
+        "primitives": 5,
         "textures": 35,
-        "bytes": 94008
-      }
+        "bytes": 64432
+      },
+      "extentRadiusM": 96.13,
+      "triangles": 740,
+      "bytes": 64432,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 188.3,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-mega-shangcheng-005-1497302780",
       "name": "杭州七堡花园城",
-      "nameEn": "Shangcheng 杭州七堡花园城",
-      "category": "commercial",
+      "nameEn": "Building 1497302780",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-shangcheng-005-1497302780.glb",
       "lon": 120.238059,
       "lat": 30.302414,
@@ -5829,44 +6978,72 @@
       "replacesOsmIds": [
         "1497302780"
       ],
-      "heightM": 22.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 13,800㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 35.1,
+      "description": "杭州七堡花园城按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (13,800 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州七堡花园城",
-        "officialNameEn": "Shangcheng 杭州七堡花园城",
-        "architecturalHeightM": 22.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 1497302780"
+        "officialNameEn": "Building 1497302780",
+        "architect": "未核实",
+        "architecturalHeightM": 35.1,
+        "sourceFootprints": [
+          {
+            "sourceId": "1497302780",
+            "sourceUrl": "https://www.openstreetmap.org/way/1497302780",
+            "heightM": 35.1,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 11.62,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 35.03,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/1497302780 mapped exterior outline and any courtyard holes retained; height 35.10m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 5/10). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/1497302780"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (13,800 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 2857,
-        "triangles": 1742,
-        "primitives": 9,
+        "vertices": 2418,
+        "triangles": 1184,
+        "primitives": 5,
         "textures": 28,
-        "bytes": 126984
-      }
+        "bytes": 99184
+      },
+      "extentRadiusM": 152.03,
+      "triangles": 1184,
+      "bytes": 99184,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 300.1,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-mega-shangcheng-006-1498154486",
-      "name": "上城大型城市综合体 #06 (12,368㎡)",
-      "nameEn": "Shangcheng Mega Complex #06 (12,368 m²)",
-      "category": "civic",
+      "name": "上城建筑 (1498154486)",
+      "nameEn": "Building 1498154486",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-shangcheng-006-1498154486.glb",
       "lon": 120.182666,
       "lat": 30.237484,
@@ -5877,44 +7054,72 @@
       "replacesOsmIds": [
         "1498154486"
       ],
-      "heightM": 22.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 12,368㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 45.3,
+      "description": "上城建筑 (1498154486)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (12,368 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "上城大型城市综合体 #06 (12,368㎡)",
-        "officialNameEn": "Shangcheng Mega Complex #06 (12,368 m²)",
-        "architecturalHeightM": 22.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 1498154486"
+        "officialName": "上城建筑 (1498154486)",
+        "officialNameEn": "Building 1498154486",
+        "architect": "未核实",
+        "architecturalHeightM": 45.3,
+        "sourceFootprints": [
+          {
+            "sourceId": "1498154486",
+            "sourceUrl": "https://www.openstreetmap.org/way/1498154486",
+            "heightM": 45.3,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 12.86,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 45.24,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/1498154486 mapped exterior outline and any courtyard holes retained; height 45.30m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 2/14). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/1498154486"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (12,368 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 1830,
-        "triangles": 1206,
-        "primitives": 11,
+        "vertices": 5086,
+        "triangles": 2472,
+        "primitives": 5,
         "textures": 35,
-        "bytes": 90980
-      }
+        "bytes": 200048
+      },
+      "extentRadiusM": 136.86,
+      "triangles": 2472,
+      "bytes": 200048,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 269.7,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-mega-shangcheng-007-1468629792",
-      "name": "上城大型城市综合体 #07 (12,201㎡)",
-      "nameEn": "Shangcheng Mega Complex #07 (12,201 m²)",
-      "category": "civic",
+      "name": "上城建筑 (1468629792)",
+      "nameEn": "Building 1468629792",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-shangcheng-007-1468629792.glb",
       "lon": 120.221908,
       "lat": 30.295987,
@@ -5925,44 +7130,72 @@
       "replacesOsmIds": [
         "1468629792"
       ],
-      "heightM": 22.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 12,201㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 53.4,
+      "description": "上城建筑 (1468629792)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (12,201 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "上城大型城市综合体 #07 (12,201㎡)",
-        "officialNameEn": "Shangcheng Mega Complex #07 (12,201 m²)",
-        "architecturalHeightM": 22.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 1468629792"
+        "officialName": "上城建筑 (1468629792)",
+        "officialNameEn": "Building 1468629792",
+        "architect": "未核实",
+        "architecturalHeightM": 53.4,
+        "sourceFootprints": [
+          {
+            "sourceId": "1468629792",
+            "sourceUrl": "https://www.openstreetmap.org/way/1468629792",
+            "heightM": 53.4,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 11.96,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 53.35,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/1468629792 mapped exterior outline and any courtyard holes retained; height 53.40m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 16/16). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/1468629792"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (12,201 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 1750,
-        "triangles": 1166,
-        "primitives": 10,
+        "vertices": 1284,
+        "triangles": 636,
+        "primitives": 5,
         "textures": 31,
-        "bytes": 86152
-      }
+        "bytes": 56284
+      },
+      "extentRadiusM": 110.76,
+      "triangles": 636,
+      "bytes": 56284,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 217.5,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-mega-shangcheng-008-613063889",
       "name": "杭州四季青面料市场",
-      "nameEn": "Shangcheng 杭州四季青面料市场",
-      "category": "commercial",
+      "nameEn": "Building 613063889",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-shangcheng-008-613063889.glb",
       "lon": 120.197545,
       "lat": 30.256102,
@@ -5973,44 +7206,72 @@
       "replacesOsmIds": [
         "613063889"
       ],
-      "heightM": 22.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 11,844㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 36.4,
+      "description": "杭州四季青面料市场按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (11,844 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州四季青面料市场",
-        "officialNameEn": "Shangcheng 杭州四季青面料市场",
-        "architecturalHeightM": 22.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 613063889"
+        "officialNameEn": "Building 613063889",
+        "architect": "未核实",
+        "architecturalHeightM": 36.4,
+        "sourceFootprints": [
+          {
+            "sourceId": "613063889",
+            "sourceUrl": "https://www.openstreetmap.org/way/613063889",
+            "heightM": 36.4,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 18.37,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 36.03,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/613063889 mapped exterior outline and any courtyard holes retained; height 36.40m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 11/11). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/613063889"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (11,844 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 2977,
-        "triangles": 1802,
-        "primitives": 9,
+        "vertices": 1330,
+        "triangles": 656,
+        "primitives": 5,
         "textures": 28,
-        "bytes": 131508
-      }
+        "bytes": 57996
+      },
+      "extentRadiusM": 121.67,
+      "triangles": 656,
+      "bytes": 57996,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 239.3,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-mega-shangcheng-009-292998657",
       "name": "杭州电视台／杭州广播电台",
-      "nameEn": "Shangcheng 杭州电视台／杭州广播电台",
-      "category": "civic",
+      "nameEn": "Building 292998657",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-shangcheng-009-292998657.glb",
       "lon": 120.195633,
       "lat": 30.230098,
@@ -6021,44 +7282,72 @@
       "replacesOsmIds": [
         "292998657"
       ],
-      "heightM": 22.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 11,448㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 29.7,
+      "description": "杭州电视台／杭州广播电台按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (11,448 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州电视台／杭州广播电台",
-        "officialNameEn": "Shangcheng 杭州电视台／杭州广播电台",
-        "architecturalHeightM": 22.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 292998657"
+        "officialNameEn": "Building 292998657",
+        "architect": "未核实",
+        "architecturalHeightM": 29.7,
+        "sourceFootprints": [
+          {
+            "sourceId": "292998657",
+            "sourceUrl": "https://www.openstreetmap.org/way/292998657",
+            "heightM": 29.7,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 12.36,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 29.8,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/292998657 mapped exterior outline and any courtyard holes retained; height 29.70m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 8/9). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/292998657"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (11,448 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 1830,
-        "triangles": 1206,
-        "primitives": 10,
+        "vertices": 1722,
+        "triangles": 846,
+        "primitives": 5,
         "textures": 31,
-        "bytes": 89228
-      }
+        "bytes": 72804
+      },
+      "extentRadiusM": 107.94,
+      "triangles": 846,
+      "bytes": 72804,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 211.9,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-mega-shangcheng-010-888309132",
       "name": "杭州大勇招待所",
-      "nameEn": "Shangcheng 杭州大勇招待所",
-      "category": "civic",
+      "nameEn": "Building 888309132",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-shangcheng-010-888309132.glb",
       "lon": 120.191391,
       "lat": 30.287204,
@@ -6069,44 +7358,72 @@
       "replacesOsmIds": [
         "888309132"
       ],
-      "heightM": 22.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 10,659㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 32.4,
+      "description": "杭州大勇招待所按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (10,659 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州大勇招待所",
-        "officialNameEn": "Shangcheng 杭州大勇招待所",
-        "architecturalHeightM": 22.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 888309132"
+        "officialNameEn": "Building 888309132",
+        "architect": "未核实",
+        "architecturalHeightM": 32.4,
+        "sourceFootprints": [
+          {
+            "sourceId": "888309132",
+            "sourceUrl": "https://www.openstreetmap.org/way/888309132",
+            "heightM": 32.4,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 13.93,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 32.43,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/888309132 mapped exterior outline and any courtyard holes retained; height 32.40m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 10/10). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/888309132"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (10,659 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 1830,
-        "triangles": 1206,
-        "primitives": 11,
+        "vertices": 748,
+        "triangles": 372,
+        "primitives": 5,
         "textures": 35,
-        "bytes": 90964
-      }
+        "bytes": 35952
+      },
+      "extentRadiusM": 78.79,
+      "triangles": 372,
+      "bytes": 35952,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 153.6,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-mega-shangcheng-011-29993233",
       "name": "龙翔服饰城",
       "nameEn": "Longxiang",
-      "category": "civic",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-shangcheng-011-29993233.glb",
       "lon": 120.159993,
       "lat": 30.258671,
@@ -6117,44 +7434,72 @@
       "replacesOsmIds": [
         "29993233"
       ],
-      "heightM": 22.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 9,632㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 38.4,
+      "description": "龙翔服饰城按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (9,632 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "龙翔服饰城",
         "officialNameEn": "Longxiang",
-        "architecturalHeightM": 22.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 29993233"
+        "architect": "未核实",
+        "architecturalHeightM": 38.4,
+        "sourceFootprints": [
+          {
+            "sourceId": "29993233",
+            "sourceUrl": "https://www.openstreetmap.org/way/29993233",
+            "heightM": 38.4,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 20.53,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 38.27,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/29993233 mapped exterior outline and any courtyard holes retained; height 38.40m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 11/11). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/29993233"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (9,632 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 1670,
-        "triangles": 1126,
-        "primitives": 10,
+        "vertices": 1574,
+        "triangles": 776,
+        "primitives": 5,
         "textures": 31,
-        "bytes": 83116
-      }
+        "bytes": 67248
+      },
+      "extentRadiusM": 82.24,
+      "triangles": 776,
+      "bytes": 67248,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 160.5,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-mega-shangcheng-012-529830175",
       "name": "杭州市公安局指挥大楼",
-      "nameEn": "Shangcheng 杭州市公安局指挥大楼",
-      "category": "civic",
+      "nameEn": "Building 529830175",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-shangcheng-012-529830175.glb",
       "lon": 120.193888,
       "lat": 30.231732,
@@ -6165,44 +7510,72 @@
       "replacesOsmIds": [
         "529830175"
       ],
-      "heightM": 22.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 9,625㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 37.9,
+      "description": "杭州市公安局指挥大楼按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (9,625 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州市公安局指挥大楼",
-        "officialNameEn": "Shangcheng 杭州市公安局指挥大楼",
-        "architecturalHeightM": 22.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 529830175"
+        "officialNameEn": "Building 529830175",
+        "architect": "未核实",
+        "architecturalHeightM": 37.9,
+        "sourceFootprints": [
+          {
+            "sourceId": "529830175",
+            "sourceUrl": "https://www.openstreetmap.org/way/529830175",
+            "heightM": 37.9,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 8.78,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 37.9,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/529830175 mapped exterior outline and any courtyard holes retained; height 37.90m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 11/11). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/529830175"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (9,625 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 1710,
-        "triangles": 1146,
-        "primitives": 11,
+        "vertices": 764,
+        "triangles": 380,
+        "primitives": 5,
         "textures": 35,
-        "bytes": 86384
-      }
+        "bytes": 36496
+      },
+      "extentRadiusM": 74.61,
+      "triangles": 380,
+      "bytes": 36496,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 145.2,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-mega-shangcheng-013-611757907",
       "name": "欧亚达家居",
-      "nameEn": "Shangcheng 欧亚达家居",
-      "category": "civic",
+      "nameEn": "Building 611757907",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-shangcheng-013-611757907.glb",
       "lon": 120.197665,
       "lat": 30.262074,
@@ -6213,44 +7586,72 @@
       "replacesOsmIds": [
         "611757907"
       ],
-      "heightM": 22.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 9,369㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 50.7,
+      "description": "欧亚达家居按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (9,369 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "欧亚达家居",
-        "officialNameEn": "Shangcheng 欧亚达家居",
-        "architecturalHeightM": 22.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 611757907"
+        "officialNameEn": "Building 611757907",
+        "architect": "未核实",
+        "architecturalHeightM": 50.7,
+        "sourceFootprints": [
+          {
+            "sourceId": "611757907",
+            "sourceUrl": "https://www.openstreetmap.org/way/611757907",
+            "heightM": 50.7,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 13.85,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 50.63,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/611757907 mapped exterior outline and any courtyard holes retained; height 50.70m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 15/15). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/611757907"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (9,369 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 1790,
-        "triangles": 1186,
-        "primitives": 10,
+        "vertices": 1154,
+        "triangles": 572,
+        "primitives": 5,
         "textures": 31,
-        "bytes": 87664
-      }
+        "bytes": 51360
+      },
+      "extentRadiusM": 89.22,
+      "triangles": 572,
+      "bytes": 51360,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 174.4,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-mega-shangcheng-014-546775127",
       "name": "杭州近江食品市场",
-      "nameEn": "Shangcheng 杭州近江食品市场",
-      "category": "commercial",
+      "nameEn": "Building 546775127",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-shangcheng-014-546775127.glb",
       "lon": 120.191855,
       "lat": 30.24388,
@@ -6261,44 +7662,72 @@
       "replacesOsmIds": [
         "546775127"
       ],
-      "heightM": 22.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 9,321㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 44.5,
+      "description": "杭州近江食品市场按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (9,321 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州近江食品市场",
-        "officialNameEn": "Shangcheng 杭州近江食品市场",
-        "architecturalHeightM": 22.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 546775127"
+        "officialNameEn": "Building 546775127",
+        "architect": "未核实",
+        "architecturalHeightM": 44.5,
+        "sourceFootprints": [
+          {
+            "sourceId": "546775127",
+            "sourceUrl": "https://www.openstreetmap.org/way/546775127",
+            "heightM": 44.5,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 15.34,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 44.59,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/546775127 mapped exterior outline and any courtyard holes retained; height 44.50m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 9/13). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/546775127"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (9,321 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 2857,
-        "triangles": 1742,
-        "primitives": 9,
+        "vertices": 1812,
+        "triangles": 892,
+        "primitives": 5,
         "textures": 28,
-        "bytes": 126956
-      }
+        "bytes": 76260
+      },
+      "extentRadiusM": 95.19,
+      "triangles": 892,
+      "bytes": 76260,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 186.4,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-mega-shangcheng-015-611272083",
       "name": "1号楼",
-      "nameEn": "Shangcheng 1号楼",
-      "category": "civic",
+      "nameEn": "Building 611272083",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-shangcheng-015-611272083.glb",
       "lon": 120.194571,
       "lat": 30.308692,
@@ -6309,44 +7738,72 @@
       "replacesOsmIds": [
         "611272083"
       ],
-      "heightM": 22.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 9,134㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 43.2,
+      "description": "1号楼按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (9,134 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "1号楼",
-        "officialNameEn": "Shangcheng 1号楼",
-        "architecturalHeightM": 22.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 611272083"
+        "officialNameEn": "Building 611272083",
+        "architect": "未核实",
+        "architecturalHeightM": 43.2,
+        "sourceFootprints": [
+          {
+            "sourceId": "611272083",
+            "sourceUrl": "https://www.openstreetmap.org/way/611272083",
+            "heightM": 43.2,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 10.54,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 42.87,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/611272083 mapped exterior outline and any courtyard holes retained; height 43.20m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 13/13). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/611272083"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (9,134 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 1710,
-        "triangles": 1146,
-        "primitives": 10,
+        "vertices": 1368,
+        "triangles": 676,
+        "primitives": 5,
         "textures": 31,
-        "bytes": 84628
-      }
+        "bytes": 59460
+      },
+      "extentRadiusM": 97.1,
+      "triangles": 676,
+      "bytes": 59460,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 190.2,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-mega-shangcheng-016-8467511",
       "name": "杭州地铁七堡OCC/七堡车辆段DCC",
-      "nameEn": "Shangcheng 杭州地铁七堡OCC/七堡车辆段DCC",
-      "category": "civic",
+      "nameEn": "Building 8467511",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-shangcheng-016-8467511.glb",
       "lon": 120.239685,
       "lat": 30.306322,
@@ -6357,44 +7814,72 @@
       "replacesOsmIds": [
         "8467511"
       ],
-      "heightM": 22.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 9,012㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 41.6,
+      "description": "杭州地铁七堡OCC/七堡车辆段DCC按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (9,012 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州地铁七堡OCC/七堡车辆段DCC",
-        "officialNameEn": "Shangcheng 杭州地铁七堡OCC/七堡车辆段DCC",
-        "architecturalHeightM": 22.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 8467511"
+        "officialNameEn": "Building 8467511",
+        "architect": "未核实",
+        "architecturalHeightM": 41.6,
+        "sourceFootprints": [
+          {
+            "sourceId": "8467511",
+            "sourceUrl": "https://www.openstreetmap.org/relation/8467511",
+            "heightM": 41.6,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 10.03,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 41.32,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM relation/8467511 mapped exterior outline and any courtyard holes retained; height 41.60m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 9/12). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/relation/8467511"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (9,012 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 1710,
-        "triangles": 1146,
-        "primitives": 11,
+        "vertices": 1824,
+        "triangles": 896,
+        "primitives": 5,
         "textures": 35,
-        "bytes": 86392
-      }
+        "bytes": 76688
+      },
+      "extentRadiusM": 85.4,
+      "triangles": 896,
+      "bytes": 76688,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 166.8,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-mega-shangcheng-017-516172072",
       "name": "乐购",
-      "nameEn": "Shangcheng 乐购",
-      "category": "civic",
+      "nameEn": "Building 516172072",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-shangcheng-017-516172072.glb",
       "lon": 120.202584,
       "lat": 30.262069,
@@ -6405,38 +7890,66 @@
       "replacesOsmIds": [
         "516172072"
       ],
-      "heightM": 22.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 8,514㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 24.7,
+      "description": "乐购按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (8,514 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "乐购",
-        "officialNameEn": "Shangcheng 乐购",
-        "architecturalHeightM": 22.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 516172072"
+        "officialNameEn": "Building 516172072",
+        "architect": "未核实",
+        "architecturalHeightM": 24.7,
+        "sourceFootprints": [
+          {
+            "sourceId": "516172072",
+            "sourceUrl": "https://www.openstreetmap.org/way/516172072",
+            "heightM": 24.7,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 10.57,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 24.7,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/516172072 mapped exterior outline and any courtyard holes retained; height 24.70m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 7/7). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/516172072"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (8,514 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 1590,
-        "triangles": 1086,
-        "primitives": 10,
+        "vertices": 668,
+        "triangles": 332,
+        "primitives": 5,
         "textures": 31,
-        "bytes": 80080
-      }
+        "bytes": 32852
+      },
+      "extentRadiusM": 70.12,
+      "triangles": 332,
+      "bytes": 32852,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 140,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     }
   ]
 }

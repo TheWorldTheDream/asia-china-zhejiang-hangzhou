@@ -2,80 +2,90 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-guali-cultural-sports-center",
   "slug": "guali-cultural-sports-center",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "萧山瓜沥文体中心（亚运卡巴迪与武术馆）",
-  "nameEn": "Guali Cultural & Sports Center (Asian Games Arena)",
+  "name": "萧山瓜沥文化体育中心主馆与训练馆",
+  "nameEn": "Guali Cultural and Sports Center Main Arena and Training Hall",
   "category": "stadium",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.45285,
     "lat": 30.19062,
     "baseAltM": 9.15,
-    "yawDeg": 8.0,
-    "cutoutRadiusM": 115,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
       "601299496",
       "601299497"
     ]
   },
   "architecturalAudit": {
-    "officialName": "杭州萧山瓜沥文化体育中心",
-    "officialNameEn": "Hangzhou Xiaoshan Guali Cultural and Sports Center",
-    "architect": "杭州第 19 届亚运会瓜沥竞赛场馆工程",
-    "structuralHeightM": 33.0,
-    "architecturalHeightM": 34.0,
-    "floors": 3,
-    "structuralSystem": "主副双圆空间钢网壳 + 24 榀斜向金属外柱廊 + 空中玻璃连廊",
+    "officialName": "萧山瓜沥文化体育中心主馆与训练馆",
+    "officialNameEn": "Guali Cultural and Sports Center Main Arena and Training Hall",
+    "architect": "未独立核实",
+    "structuralHeightM": 28.02,
+    "architecturalHeightM": 28.02,
+    "structuralSystem": "独立椭圆主馆金属网壳、中心浅凹采光屋盖；矩形训练馆三角格网立面和锯齿状玻璃屋顶。",
     "keyFeaturesVerified": [
-      "完整整合 OSM Ways 601299496 (瓜沥文体中心) 与 601299497 (瓜沥文体中心副馆)",
-      "主副双圆形银白金属网壳通过二层玻璃连廊贯通，配环形亚运流光灯带"
+      "2022年设备供应商场馆照片显示辅助训练馆为矩形体、三角白色格网、锯齿形玻璃顶",
+      "同一案例的效果图主馆椭圆环形表皮与中央光顶，平面与OSM椭圆主馆、矩形副馆轮廓相吻合",
+      "2025萧BA及2026乒乓球赛现场报道证实继续使用，近期照片仅室内"
     ],
     "nightLighting": {
-      "signature": "双圆挑檐与穹顶双色环形亚运灯光秀",
+      "signature": "参考当前模型的低强度窗面内透；无夜景证据，不标实景灯光。",
       "supportedModes": [
-        "daily",
-        "asian_games",
-        "golden_gala",
-        "cyber_pulse"
-      ],
-      "emissiveMaterials": [
-        "mat_led_accent_primary",
-        "mat_led_accent_secondary"
+        "daily"
       ]
     },
     "referenceSources": [
-      "OpenStreetMap Ways 601299496 & 601299497 (萧山瓜沥文体中心)"
+      "https://www.itc.vip/cases-gymnasium-zhejiang-gualiwentizgongxin.html",
+      "https://www.hangzhou2022.cn/xwzx/jdxw/ttxw/202205/t20220520_49000.shtml",
+      "https://pic.hangzhou.com.cn/hzyx/content/content_9103283.html",
+      "https://cs.zjol.com.cn/202606/t20260623_31741066.shtml"
+    ],
+    "photoReferences": [],
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": false,
+    "modelLimitations": "主馆屋盖细分按早期方案效果图及轮廓近似；未找到符合近两年要求的外观照片，28.02m最高点估算，非实测。",
+    "unresolvedPhotoReferences": [
+      {
+        "descriptionUrl": "https://www.itc.vip/cases-gymnasium-zhejiang-gualiwentizgongxin.html",
+        "imageUrl": "https://itc-tv.cn/Public/upload/2022-04-26/1650965771.7172_wm_2885.jpeg",
+        "captureDate": "unknown",
+        "dateEvidence": "2022年测试赛案例旧照片，实际日期未记录。",
+        "observation": "矩形训练馆真实三角格网、玻璃锯齿屋顶。",
+        "viewHeightEvidence": "较高街景，AGL未知。",
+        "license": "公开可浏览，著作权归原作者；仅供参照，不复制照片到资产",
+        "reviewImageSha256": "afad8493dbb87f1e271c92e0cf86dbc4e376fa6702710af34de36579621d3683",
+        "reviewImageTransform": "本地审阅JPEG转换文件散列；源网页图片仅作视觉参考。"
+      }
     ]
   },
   "modelArtifact": {
     "file": "landmarks/guali-cultural-sports-center.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/guali-cultural-sports-center.glb",
-    "sha256": "44f70eed30a05b6e86eab6900a54d3033d9642b0f33cddbc6e9a7c13fc9e34ad",
-    "bytes": 175636,
-    "vertices": 3587,
-    "triangles": 4108,
-    "primitives": 9,
+    "sha256": "25687b54e901f6ca61a963d6b53d7896e7ba33a60c38e7b2392dd91d2279ccf8",
+    "bytes": 1713760,
+    "vertices": 45230,
+    "triangles": 21588,
+    "primitives": 5,
     "materialSlots": [
       "mat_concrete_architectural",
-      "mat_granite_paving_plaza",
-      "mat_glass_clear_structural",
       "mat_metal_anodized_silver",
-      "mat_shell_ptfe_perforated",
-      "mat_wood_timber_traditional",
-      "foliage_camphor_canopy",
-      "mat_led_accent_primary",
-      "mat_led_accent_secondary"
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "charcoal-metal"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+    "generator": "pipeline/refine_xiaoshan_civic_landmarks.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:13:48Z"
+    "verifiedAt": "2027-01-01T02:00:00Z"
   }
 }

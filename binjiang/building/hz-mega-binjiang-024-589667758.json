@@ -2,12 +2,13 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330108-hz-mega-binjiang-024-589667758",
   "slug": "hz-mega-binjiang-024-589667758",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/zhejiang/hangzhou/binjiang",
   "adcode": "330108",
-  "name": "滨江大型城市综合体 #24 (13,262㎡)",
-  "nameEn": "Binjiang Mega Complex #24 (13,262 m²)",
-  "category": "industrial",
+  "name": "滨江建筑 (589667758)",
+  "nameEn": "Building 589667758",
+  "category": "procedural_building",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.201507,
@@ -20,52 +21,67 @@
     ]
   },
   "architecturalAudit": {
-    "officialName": "滨江大型城市综合体 #24 (13,262㎡)",
-    "officialNameEn": "Binjiang Mega Complex #24 (13,262 m²)",
-    "architecturalHeightM": 22.0,
-    "keyFeaturesVerified": [
-      "大截面单体实测轮廓精修: 589667758"
+    "officialName": "滨江建筑 (589667758)",
+    "officialNameEn": "Building 589667758",
+    "architect": "未核实",
+    "architecturalHeightM": 18.6,
+    "sourceFootprints": [
+      {
+        "sourceId": "589667758",
+        "sourceUrl": "https://www.openstreetmap.org/way/589667758",
+        "heightM": 18.6,
+        "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+        "baseAltM": 9.17,
+        "additionalSources": [],
+        "originalHeightTag": null,
+        "sourceLevels": null
+      }
     ],
+    "modelLocalTopM": 18.59,
+    "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+    "keyFeaturesVerified": [
+      "OSM way/589667758 mapped exterior outline and any courtyard holes retained; height 18.60m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 4/4). Individual facade, roof type, entrances, structure and lighting are unverified."
+    ],
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/589667758"
+    ],
+    "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
     "nightLighting": {
+      "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
       ]
-    },
-    "referenceSources": [
-      "OpenStreetMap (13,262 m²)"
-    ]
+    }
   },
   "modelArtifact": {
     "file": "landmarks/hz-mega-binjiang-024-589667758.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/binjiang/landmarks/hz-mega-binjiang-024-589667758.glb",
-    "sha256": "78e78da4b6cc826c3770435b7e996d0762f1f2b85738d65452716240f0d8b672",
-    "bytes": 33216,
-    "vertices": 422,
-    "triangles": 298,
-    "primitives": 10,
+    "sha256": "5fb687a1f0363de9d52d600b5d9f082634045e6a659f12d9b7ccbe2003518cc1",
+    "bytes": 39144,
+    "vertices": 834,
+    "triangles": 408,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_glass_curtain_teal",
-      "mat_glass_clear_structural",
       "mat_metal_anodized_silver",
-      "mat_metal_champagne_bronze",
-      "mat_facade_industrial_metal",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_primary"
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+    "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:14:02Z"
+    "verifiedAt": "2027-01-01T02:09:19Z"
   }
 }

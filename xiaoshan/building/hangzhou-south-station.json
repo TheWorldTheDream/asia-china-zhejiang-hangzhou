@@ -3,18 +3,19 @@
   "buildingId": "cn-330109-hangzhou-south-station",
   "slug": "hangzhou-south-station",
   "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "铁路杭州南站特大高铁枢纽",
-  "nameEn": "Hangzhou South High-Speed Railway Station",
+  "name": "杭州南站站房与站台雨棚",
+  "nameEn": "Hangzhou South Railway Station",
   "category": "hub",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.28936,
     "lat": 30.17468,
     "baseAltM": 11.57,
-    "yawDeg": 8.0,
-    "cutoutRadiusM": 168,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
       "544319841",
       "606762973",
@@ -22,20 +23,70 @@
     ]
   },
   "architecturalAudit": {
-    "officialName": "铁路杭州南站综合交通枢纽（钱塘江南岸核心高铁站）",
-    "officialNameEn": "Hangzhou South Railway Station Hub",
-    "architect": "铁四院 (CRSDI) + 中南建筑设计院",
-    "structuralHeightM": 39.6,
-    "architecturalHeightM": 42.0,
-    "floors": 5,
-    "structuralSystem": "7 台 21 线线上高架候车钢结构 + 五波拱大跨白色金属与膜材云浪屋盖 + 东西双侧高架落客匝道桥",
+    "officialName": "杭州南站站房与站台雨棚",
+    "officialNameEn": "Hangzhou South Railway Station",
+    "architect": "杭州南站改扩建工程，设计分工未核定",
+    "architecturalHeightM": 29.07,
+    "structuralSystem": "跨线候车厅横跨南北铁路。七列窄长雨棚分列站房两侧，东西两端接入进站层。",
     "keyFeaturesVerified": [
-      "屋顶采用舒展起伏的五波拱白色云浪大跨悬挑屋面，嵌 4 条纵向通长结构玻璃采光天窗",
-      "东西立面由成排倾斜 V 型分叉树状钢柱托举大挑檐，幕墙融入江南传统几何窗花细部",
-      "东西广场均建有 10.6m 标高独立高架送客平台与双向斜坡引桥匝道、独柱墩盖梁及防撞护栏"
+      "两张航空实拍均显示浅色矩形屋顶和成对的深色纵向窄带。七排站台雨棚有长短差异，与轨道平行。",
+      "西侧双层进站口采用通透玻璃和深色横向标识，二层站名为红色。"
     ],
+    "modelAssumptions": [
+      "站房、东侧到达通道与西广场采用三个 OSM 轮廓。站台雨棚长度和间距按航空照片与主楼比例估计，未绘制供行车使用的铁轨。",
+      "屋盖高度、局部坡度以及深色板带的材质未经现场测量，深色板不能仅凭照片认定为光伏组件。"
+    ],
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/544319841",
+      "https://www.openstreetmap.org/way/606762973",
+      "https://www.openstreetmap.org/way/606762969"
+    ],
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E6%9D%AD%E5%B7%9E%E5%8D%97%E7%AB%99%E4%B9%8B%E8%88%AA%E6%8B%8D_01.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/%E6%9D%AD%E5%B7%9E%E5%8D%97%E7%AB%99%E4%B9%8B%E8%88%AA%E6%8B%8D_01.jpg",
+        "author": "Liuxingy",
+        "license": "CC BY-SA 4.0",
+        "captureDate": "2025-09-19",
+        "dateEvidence": "Commons 文件原始拍摄时间 2025-09-19 10:10:18",
+        "viewHeightEvidence": "图中可见飞机机翼及车站俯视全貌，离地高度未知，未确认低空。",
+        "observation": "自空中可见车站横向大厅、七排上盖和深浅交替的板带。"
+      },
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E6%9D%AD%E5%B7%9E%E5%8D%97%E7%AB%99%E4%B9%8B%E8%88%AA%E6%8B%8D_02.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/%E6%9D%AD%E5%B7%9E%E5%8D%97%E7%AB%99%E4%B9%8B%E8%88%AA%E6%8B%8D_02.jpg",
+        "author": "Liuxingy",
+        "license": "CC BY-SA 4.0",
+        "captureDate": "2025-09-19",
+        "dateEvidence": "Commons 文件原始拍摄时间 2025-09-19 10:10:20",
+        "viewHeightEvidence": "图中可见飞机机翼及车站俯视全貌，离地高度未知，未确认低空。",
+        "observation": "较远视角可辨四列与三列雨棚的端部错位及南北走向。"
+      },
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Hangzhounan_Railway_Station_West_Entrance_2F_20250720.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Hangzhounan_Railway_Station_West_Entrance_2F_20250720.jpg",
+        "author": "4084470 0.smil",
+        "license": "CC BY 4.0",
+        "captureDate": "2025-07-20",
+        "dateEvidence": "Commons 文件原始拍摄时间 2025-07-20 08:36:24",
+        "viewHeightEvidence": "地面或步行平台视角，未提供离地高度。",
+        "observation": "西侧二层进站口上方为红色站名、细银框玻璃和通长横向导向板。"
+      },
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Hangzhounan_Railway_Station_West_Entrance_1F_for_Shaoxing_Urban_Rail_Line_20250720.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Hangzhounan_Railway_Station_West_Entrance_1F_for_Shaoxing_Urban_Rail_Line_20250720.jpg",
+        "author": "4084470 0.smil",
+        "license": "CC BY 4.0",
+        "captureDate": "2025-07-20",
+        "dateEvidence": "Commons 文件原始拍摄时间 2025-07-20 08:34:28",
+        "viewHeightEvidence": "地面或步行平台视角，未提供离地高度。",
+        "observation": "西侧首层进站口外为连续玻璃门及浅色钢柱。"
+      }
+    ],
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": true,
     "nightLighting": {
-      "signature": "五拱云浪檐口暖金洗墙光带 + 屋顶四条采光天窗青蓝冷光脉动 + 东西高架匝道连续路灯链",
+      "signature": "站台雨棚和东西入口设置暖白照明，非夜间实测。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -43,46 +94,38 @@
         "cyber_pulse"
       ],
       "emissiveMaterials": [
-        "mat_led_accent_primary",
-        "mat_led_accent_secondary",
-        "palace_luminaire_warm"
+        "mat_glass_clear_structural",
+        "mat_led_accent_primary"
       ]
     },
-    "referenceSources": [
-      "OpenStreetMap Ways 544319841 & 606762973 (铁路杭州南站站房与东西广场实测基底)",
-      "铁道第四勘察设计院《杭州南站站房改扩建现代江南建筑设计》"
-    ]
+    "photoReviewedSha256": "1cc7356c1cbeaed083e6fc440bc0f2c87cdc50cd9d9d93900217a74e6bb69f9f"
   },
   "modelArtifact": {
     "file": "landmarks/hangzhou-south-station.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hangzhou-south-station.glb",
-    "sha256": "46e3a0c7b8c29d8f27b5b4ac88fc55ece6736f5916ee8c8850155a68332fef56",
-    "bytes": 706840,
-    "vertices": 16262,
-    "triangles": 14272,
-    "primitives": 12,
+    "sha256": "1cc7356c1cbeaed083e6fc440bc0f2c87cdc50cd9d9d93900217a74e6bb69f9f",
+    "bytes": 2657764,
+    "vertices": 69268,
+    "triangles": 35840,
+    "primitives": 8,
     "materialSlots": [
-      "mat_facade_office_stone",
-      "mat_concrete_architectural",
-      "mat_granite_paving_plaza",
-      "mat_glass_clear_structural",
       "mat_metal_anodized_silver",
-      "mat_steel_structural_dark",
-      "mat_shell_ptfe_perforated",
-      "mat_wood_timber_traditional",
-      "foliage_camphor_canopy",
-      "mat_led_accent_primary",
-      "mat_led_accent_secondary",
-      "palace_luminaire_warm"
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_led_accent_primary"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+    "generator": "pipeline/build_xiaoshan_hubs_2027.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:13:48Z"
+    "verifiedAt": "2027-01-01T01:56:00.876383+00:00"
   }
 }

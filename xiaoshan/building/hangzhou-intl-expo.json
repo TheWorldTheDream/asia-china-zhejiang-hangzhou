@@ -3,6 +3,7 @@
   "buildingId": "cn-330109-hangzhou-intl-expo",
   "slug": "hangzhou-intl-expo",
   "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
   "name": "杭州国际博览中心 (G20 主会场)",
@@ -10,82 +11,168 @@
   "category": "expo",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 120.23445,
-    "lat": 30.23205,
-    "baseAltM": 9.51,
-    "yawDeg": 38,
-    "cutoutRadiusM": 168,
+    "lon": 120.23410884,
+    "lat": 30.23209339,
+    "baseAltM": 8.222,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
-      "582090764",
       "582242842",
-      "581734185",
+      "582090764",
       "582090760",
       "582090761",
       "582090762",
       "582090763",
+      "582090766",
       "582090776",
       "582090789",
-      "582090766"
+      "581734185",
+      "13341418"
     ]
   },
   "architecturalAudit": {
-    "officialName": "杭州国际博览中心（G20 杭州峰会主会场）",
-    "officialNameEn": "Hangzhou International Expo Center (G20 Summit Main Venue)",
-    "architect": "北京市建筑设计研究院 (BIAD)",
-    "structuralHeightM": 62.0,
-    "architecturalHeightM": 82.0,
-    "floors": 5,
-    "structuralSystem": "大跨度钢结构波浪悬挑屋面 + 屋顶 44m 直径球形单层钢网壳空中花园穹顶（城市客厅）",
+    "officialName": "杭州国际博览中心 (G20 主会场)",
+    "officialNameEn": "Hangzhou Int'l Expo Center (G20 Venue)",
+    "architect": "北京市建筑设计研究院（BIAD）",
+    "architecturalHeightM": 78.0,
+    "modelMaximumY": 78.323,
+    "floors": null,
+    "structuralSystem": "钢筋混凝土展览平台、会展钢结构、上盖物业及曲面城市客厅网壳。",
     "keyFeaturesVerified": [
-      "全四周真 3D 内凹玻璃幕墙展厅与 42 根香槟金礼仪巨柱柱廊",
-      "飘逸双波浪悬挑大屋面及底部外露钢结构空间桁架梁",
-      "屋顶标志性 44m 球形香槟金菱形钢网玻璃穹顶（内含空中花园露台与绿植树木）"
+      "2025年8月29日实拍显示与杭州之门相邻的国博一期白色横向窗带及弧形金属高冠；2026年6月同期连廊实摄明确一期连续弧冠物业外墙。",
+      "真实平台源轮廓约583×346m，中央主要体量约283×258m；按源ID区分三上盖翼楼和五个椭圆天窗。",
+      "工程资料明确43.800m屋面及城市客厅球壳、屋顶花园和上盖物业；BIAD公开资料明确新建落客平台最大约100m和主入口32m跨度。"
     ],
+    "referenceSources": [
+      "https://www.tunnelling.cn/PLibrary/PLibraryTechnicalDetail.aspx?Tech=1214",
+      "https://www.biad.com.cn/project/id/23/",
+      "https://www.openstreetmap.org/way/582242842",
+      "https://www.openstreetmap.org/way/582090764",
+      "https://www.openstreetmap.org/relation/13341418",
+      "https://pic.hangzhou.com.cn/hzyx/content/content_9072256.html",
+      "https://hznews.hangzhou.com.cn/jingji/content/2026-06/30/content_9247182.htm"
+    ],
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": true,
+    "photoReferences": [
+      {
+        "title": "sunflower2025-3.jpg",
+        "descriptionUrl": "https://pic.hangzhou.com.cn/hzyx/content/content_9072256.html",
+        "imageUrl": "https://pic.hangzhou.com.cn/hzyx/images/2025-08/30/033a3b4b-d861-497d-989b-280c606666ef.jpg",
+        "artistHtml": "潮新闻记者 俞刘东 摄",
+        "license": "原版权方保留；公开照片仅供建筑事实核对，不随资产分发。",
+        "usage": "独立实图核查，无图像像素进入模型、贴图或分发资产。",
+        "captureDate": "2025-08-29",
+        "dateEvidence": "新闻正文明确记者8月29日到博奥路与奔竞大道交叉口东南侧实地拍摄；每图分别注明潮新闻记者俞刘东摄，次日发布。",
+        "observation": "花海后方双塔深蓝玻璃、连续竖向分格、柔和弧顶；相邻国博上盖楼体的波浪形金属屋面与深色玻璃横窗明确可见。",
+        "viewHeightEvidence": "地面花海视角，拍摄机位高度未测。",
+        "imageSha256": "0a7c8d327f927cb223463b2818a14ed8a01e261cdcb5b5cb4234b19a0f81a60f"
+      },
+      {
+        "title": "sunflower2025-8.jpg",
+        "descriptionUrl": "https://pic.hangzhou.com.cn/hzyx/content/content_9072256.html",
+        "imageUrl": "https://pic.hangzhou.com.cn/hzyx/images/2025-08/30/3c0736a6-3348-48c3-ad74-e4555568719a.jpg",
+        "artistHtml": "潮新闻记者 俞刘东 摄",
+        "license": "原版权方保留；公开照片仅供建筑事实核对，不随资产分发。",
+        "usage": "独立实图核查，无图像像素进入模型、贴图或分发资产。",
+        "captureDate": "2025-08-29",
+        "dateEvidence": "采访正文明确2025-08-29实地，图片逐张署记者俞刘东。",
+        "observation": "高位宽景同框定位双塔与国博一期多段长廊及上盖物业弧形高冠，确认各实体之间的空间关系与色调。",
+        "viewHeightEvidence": "高位或地面远视，实际AGL未公布。",
+        "imageSha256": "5523379450745aed53111d25fc5d90540ae7cb82e9822e83b01059a419b4f67e"
+      },
+      {
+        "title": "expo2026-2.jpg",
+        "descriptionUrl": "https://hznews.hangzhou.com.cn/jingji/content/2026-06/30/content_9247182.htm",
+        "imageUrl": "https://hznews.hangzhou.com.cn/jingji/content/2026-06/30/a0d81a05-fa15-40bf-aad5-fbfcdef7696c.jpg",
+        "artistHtml": "杭州日报 记者 金华珊 文/摄",
+        "license": "原版权方保留；公开照片仅供建筑事实核对，不随资产分发。",
+        "usage": "独立实图核查，无图像像素进入模型、贴图或分发资产。",
+        "captureDate": "2026-06",
+        "dateEvidence": "2026-06-30首场一期二期合体办展报道，明确活动2026-06-24至26日、摄影记者金华珊从空中连廊现场远眺一期；未识别单日。",
+        "observation": "清晰记录一期多个高层上盖物业连续白色层间飘带、深色条窗，单侧向上翘曲弧形屋面和前方平台间的高位连接关系。",
+        "viewHeightEvidence": "连廊高位实摄，相机AGL未测。",
+        "imageSha256": "a62e746f8e51cd9191ae3634cb4b681d6fc0b269fd1e1e6af393674292b4f378",
+        "captureDateRange": [
+          "2026-06-24",
+          "2026-06-26"
+        ]
+      }
+    ],
+    "modelAssumptions": [
+      "仅一期G20主会场源平台与属于一期的附属体量；2026年二期已具备运营，此资产不把外部二期独立建筑并入。",
+      "三个物业高冠高度约72–78m按当期照片比例估算，未得到完整的工程实测建筑最高点；43.8m主屋面来自工程文献。半球形城市客厅屋面是低矮弧面网壳表达，五个低位天窗采用OSM实际尺寸。",
+      "一期屋顶隐蔽机房及屋面细部无经校准的近期航拍，平台弧面、门头细节及灯具位置为估计。"
+    ],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "582242842",
+        "582090764",
+        "582090760",
+        "582090761",
+        "582090762",
+        "582090763",
+        "582090766",
+        "582090776",
+        "582090789",
+        "581734185",
+        "13341418"
+      ],
+      "pivotWGS84": [
+        120.23410884,
+        30.23209339
+      ],
+      "baseAltM": 8.222,
+      "yawDeg": 0,
+      "method": "真实OSM平面按本地ENU米制直接转换，各模型世界轴向烘焙于网格；地面来自当前区DEM，基础向下覆盖。"
+    },
     "nightLighting": {
-      "signature": "屋顶 44m 球形城市客厅晶莹金光透射 + 香槟金柱廊洗墙暖光 + 展厅内透",
+      "signature": "礼仪入口的暖色灯光、屋檐线轮廓。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
-      ],
-      "emissiveMaterials": [
-        "mat_glass_clear_structural",
-        "g20_warm_lights"
       ]
     },
-    "referenceSources": [
-      "北京市建筑设计研究院《G20 杭州峰会主会场——杭州国际博览中心建筑设计》"
-    ]
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_led_accent_secondary",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_shell_ptfe_perforated",
+      "mat_stone_travertine_warm"
+    ],
+    "photoReviewedSha256": "18bc83beacfe4f8bb4b5fe15e4a56565da8a8f6d8fb47e8d19bb77d141bd7bc7"
   },
   "modelArtifact": {
     "file": "landmarks/hangzhou-intl-expo.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hangzhou-intl-expo.glb",
-    "sha256": "524b67f2c5f664c50d1b5cab327f0e4a04951ac21fffe1c04cc8bd6b38063c3b",
-    "bytes": 2333108,
-    "vertices": 58435,
-    "triangles": 37342,
-    "primitives": 10,
+    "sha256": "18bc83beacfe4f8bb4b5fe15e4a56565da8a8f6d8fb47e8d19bb77d141bd7bc7",
+    "bytes": 7290848,
+    "vertices": 190474,
+    "triangles": 98608,
+    "primitives": 8,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_stone_travertine_warm",
       "mat_concrete_architectural",
-      "mat_glass_clear_structural",
+      "mat_stone_travertine_warm",
       "mat_shell_ptfe_perforated",
       "mat_metal_anodized_silver",
       "mat_metal_champagne_bronze",
-      "mat_foliage_canopy_lush",
-      "expo_tree_bark",
-      "g20_warm_lights"
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_led_accent_secondary"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/build_hangzhou_landmarks.py (v4 WebGPU-PBR)",
+    "generator": "pipeline/build_hangzhou_hero_2027.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:13:48Z"
+    "verifiedAt": "2027-01-01T00:00:00Z"
   }
 }

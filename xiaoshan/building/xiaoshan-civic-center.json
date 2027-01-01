@@ -2,11 +2,12 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-xiaoshan-civic-center",
   "slug": "xiaoshan-civic-center",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "萧山区行政中心与人民广场",
-  "nameEn": "Xiaoshan Civic Center & Plaza",
+  "name": "萧山区人民政府办公建筑群",
+  "nameEn": "Xiaoshan District Government Offices",
   "category": "civic",
   "location": {
     "crs": "EPSG:4326",
@@ -14,77 +15,78 @@
     "lat": 30.18626,
     "baseAltM": 13.49,
     "yawDeg": 0,
-    "cutoutRadiusM": 118,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
       "601301584",
-      "18944926",
-      "1010851633",
-      "1010851634",
-      "1010851635",
-      "1025838171",
-      "1025838176",
-      "1446467303",
-      "1527431118"
+      "601301578",
+      "601301580",
+      "601301582",
+      "601301583"
     ]
   },
   "architecturalAudit": {
-    "officialName": "萧山区行政中心与人民广场礼仪建筑群",
-    "officialNameEn": "Xiaoshan Civic Center & People's Square Complex",
-    "architect": "现代新古典政务中轴对称建筑群",
-    "structuralHeightM": 88.0,
-    "architecturalHeightM": 92.0,
-    "floors": 16,
-    "structuralSystem": "16 层阶梯退台主楼 + 东西对称 6 层院落辅楼 + 12 柱古典南向柱廊 + 24 肋玻璃采光穹顶",
+    "officialName": "萧山区人民政府办公建筑群",
+    "officialNameEn": "Xiaoshan District Government Offices",
+    "architect": "未独立核实",
+    "structuralHeightM": 21.1,
+    "architecturalHeightM": 21.1,
+    "structuralSystem": "实测中心多瓣平面和四座辅楼；中央低层绿玻穹顶及水平白色条带，辅楼平顶挑檐。人民广场位于河对岸。",
     "keyFeaturesVerified": [
-      "全部主辅楼四面均采用真 3D 内凹 0.5m 洞石窗龛、铝合金窗梃与纯反射清玻（彻底杜绝平面格子贴图）",
-      "屋顶 24 根香槟金三维经向肋骨 + 4 道纬向环梁纯透玻璃穹顶，12 柱门厅配旋转门与筒灯",
-      "南向人民广场礼仪大台阶、双镜面水池石材护岸、三座旗杆、20 棵香樟树池与 12 盏双臂庭院灯"
+      "OSM中心楼与四栋毗邻政务办公翼楼轮廓",
+      "园林设计单位公开的人民广场现场照片：中央低矮绿色玻璃穹顶、白色横带，周边浅色办公楼平屋顶"
     ],
     "nightLighting": {
-      "signature": "门厅柱廊檐下暖色洗墙筒灯 + 玻璃穹顶柔和内透 + 广场双臂路灯暖光",
+      "signature": "参考当前模型的低强度窗面内透；无夜景证据，不标实景灯光。",
       "supportedModes": [
-        "daily",
-        "asian_games",
-        "golden_gala",
-        "cyber_pulse"
-      ],
-      "emissiveMaterials": [
-        "mat_glass_clear_structural",
-        "civic_warm_luminaires"
+        "daily"
       ]
     },
     "referenceSources": [
-      "OpenStreetMap 萧山区人民广场与市心中路中轴线坐标 + 现代政务建筑立面细部规范"
+      "https://www.hzyly.com/mobile/case-show.aspx?id=1279",
+      "https://m.thepaper.cn/newsDetail_forward_16118551",
+      "https://www.openstreetmap.org/way/601301584"
+    ],
+    "photoReferences": [],
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": false,
+    "modelLimitations": "照片网页上传于2025-06-23，工程早已竣工，拍摄日期未知；约4层中央楼、5层翼楼及21.1m最高点均为照片比例推算。未找到施工图或实测高度。广场位于河道南侧，清除此前不相关的地铁/商业楼替换。",
+    "unresolvedPhotoReferences": [
+      {
+        "descriptionUrl": "https://www.hzyly.com/mobile/case-show.aspx?id=1279",
+        "imageUrl": "https://www.hzyly.com/upload/202506/23/202506231606129020.jpg",
+        "captureDate": "unknown",
+        "dateEvidence": "园林设计单位案例页图片路径为2025/06/23；项目2022年开放，无法凭上传时间确定拍摄年份。",
+        "observation": "从人民广场正面看见实际政府楼低矮绿色玻璃穹顶、横向窗带和平顶辅楼。",
+        "viewHeightEvidence": "广场地面视角。",
+        "license": "公开可浏览，著作权归原作者；仅供参照，不复制照片到资产",
+        "reviewImageSha256": "fd3d2ee3ce4e4c49fe7a9329142cd73d0fe3708018da1797e61d0507e70d21ba",
+        "reviewImageTransform": "本地审阅JPEG转换文件散列；源网页图片仅作视觉参考。"
+      }
     ]
   },
   "modelArtifact": {
     "file": "landmarks/xiaoshan-civic-center.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/xiaoshan-civic-center.glb",
-    "sha256": "3a2d8d79e1d76ca79052458899b94c6a9c3c962b80129f01239c26ebc0f131b2",
-    "bytes": 2739080,
-    "vertices": 69942,
-    "triangles": 40552,
-    "primitives": 10,
+    "sha256": "f76504193e36b433f3c07866296a56ed5abe923b74c8cef3bcc22152bc2dcdf4",
+    "bytes": 1243372,
+    "vertices": 32560,
+    "triangles": 16208,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_stone_travertine_warm",
       "mat_concrete_architectural",
       "mat_glass_clear_structural",
-      "mat_metal_anodized_silver",
-      "mat_metal_champagne_bronze",
-      "civic_reflecting_water",
-      "mat_foliage_canopy_lush",
-      "tree_bark_dark",
-      "civic_warm_luminaires"
+      "charcoal-metal",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/build_hangzhou_landmarks.py (v4 WebGPU-PBR)",
+    "generator": "pipeline/refine_xiaoshan_civic_landmarks.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:13:48Z"
+    "verifiedAt": "2027-01-01T02:00:00Z"
   }
 }

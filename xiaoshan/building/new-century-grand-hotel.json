@@ -2,42 +2,78 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-new-century-grand-hotel",
   "slug": "new-century-grand-hotel",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "杭州开元名都大酒店 (218m)",
+  "name": "杭州开元名都大酒店（218m）",
   "nameEn": "New Century Grand Hotel Hangzhou (218m)",
   "category": "tower",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 120.26085,
-    "lat": 30.18115,
-    "baseAltM": 11.33,
-    "yawDeg": -2.0,
-    "cutoutRadiusM": 74,
+    "lon": 120.26381680059187,
+    "lat": 30.182206219462515,
+    "baseAltM": 8.68,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
-      "1010851625",
-      "1010851626",
-      "1010851627",
-      "1010851629",
-      "1010851630"
+      "544319782"
     ]
   },
   "architecturalAudit": {
-    "officialName": "杭州开元名都大酒店（萧山老城区天际线制高点）",
-    "officialNameEn": "New Century Grand Hotel Hangzhou",
-    "architect": "开元旅业集团与华东现代超高层酒店设计团队",
-    "structuralHeightM": 193.5,
+    "officialName": "杭州开元名都大酒店（218m）",
+    "officialNameEn": "New Century Grand Hotel Hangzhou (218m)",
+    "architect": "原设计方未独立确认",
     "architecturalHeightM": 218.0,
     "floors": 47,
-    "structuralSystem": "钢筋混凝土核心筒-外框三段阶梯退台主塔 + 圆形玻璃穹顶国际宴会厅裙房 + 屋顶偏置钢桁架通讯景观桅杆",
+    "structuralSystem": "棕灰石材窗格超高层酒店、金色阶梯式金字塔形屋冠及宽低裙房。",
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": false,
     "keyFeaturesVerified": [
-      "坐落市心中路 818 号人民广场南侧，三段阶梯收分超高层玻璃塔身配通高银色铝合金竖向肋条",
-      "底部四层五星级酒店石材裙房东翼结合圆柱形金色玻璃大宴会厅及门前环形落客雨棚喷泉",
-      "顶部设八角晶冠、直升机停机坪与标志性偏置式钢格构发光双环桅杆天线直达 218m"
+      "真实酒店轮廓坐标迁正，棕灰四方格窗塔体及金色阶梯式屋冠、低层宴会厅裙房。",
+      "正确酒店OSM way/544319782 带 Wikidata Q15923809，名称和市心中路818号、landuse/1120937154独立相符，中心120.263817/30.182206；原坐标在约300m以西，5个无关替代足迹全部释放。新模型定位在真实酒店复杂裙房内部，方塔具体落脚位置据高位照片与多边形几何近似拟合，无独立塔脚测量，不声称厘米级对齐。运营方47层218m，金字塔冠从历史照片和2026项目图可见，移除旧虚构桅杆和停机坪。2026图像路径/证券资料中的照片拍摄日期不能独立确认，当前照片审核待补。"
+    ],
+    "modelAssumptions": [
+      "正确酒店OSM way/544319782 带 Wikidata Q15923809，名称和市心中路818号、landuse/1120937154独立相符，中心120.263817/30.182206；原坐标在约300m以西，5个无关替代足迹全部释放。新模型定位在真实酒店复杂裙房内部，方塔具体落脚位置据高位照片与多边形几何近似拟合，无独立塔脚测量，不声称厘米级对齐。运营方47层218m，金字塔冠从历史照片和2026项目图可见，移除旧虚构桅杆和停机坪。2026图像路径/证券资料中的照片拍摄日期不能独立确认，当前照片审核待补。",
+      "使用本地原始OSM完整地面建筑轮廓与地形高度，ENU +X东、+Y高、-Z北，模型朝向已直接写入真实WGS84经纬坐标；yaw=0。窗框尺寸、屋面设备细节为照片视觉近似。"
+    ],
+    "photoReferences": [],
+    "historicalPhotoReferences": [
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Xiaoshan_Kaiyuan_Grand_Hotel_01.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Xiaoshan_Kaiyuan_Grand_Hotel_01.jpg",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Xiaoshan_Kaiyuan_Grand_Hotel_01.jpg/960px-Xiaoshan_Kaiyuan_Grand_Hotel_01.jpg",
+        "author": "Huandy618",
+        "license": "CC BY-SA 4.0",
+        "captureDate": "2014-12-08",
+        "dateEvidence": "Wikimedia Commons 文件页作者注明的实际拍摄日期，而非上传日期。",
+        "cameraHeightAGLM": null,
+        "viewHeightEvidence": "街道视角，相机拍摄高度未公布，未证实≤100m AGL。",
+        "observation": "石材格框塔身、顶部阶梯式金色金字塔形屋冠。"
+      },
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Xiaoshan_Kaiyuan_Grand_Hotel_02.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Xiaoshan_Kaiyuan_Grand_Hotel_02.jpg",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Xiaoshan_Kaiyuan_Grand_Hotel_02.jpg/960px-Xiaoshan_Kaiyuan_Grand_Hotel_02.jpg",
+        "author": "Huandy618",
+        "license": "CC BY-SA 4.0",
+        "captureDate": "2014-12-08",
+        "dateEvidence": "Wikimedia Commons 文件页作者注明的实际拍摄日期，而非上传日期。",
+        "cameraHeightAGLM": null,
+        "viewHeightEvidence": "街道视角，相机拍摄高度未公布，未证实≤100m AGL。",
+        "observation": "与街道相邻的独立高塔及宽低裙房，屋冠非偏置桅杆。"
+      }
+    ],
+    "referenceSources": [
+      "https://www.newcenturygrandhangzhou.cn/Contact.html",
+      "https://mapcarta.com/W1120937154",
+      "https://static.sse.com.cn/bond/bridge2/disclosure/announcement/c/202609/9c0e79_20260906_TIFN.pdf#page=93",
+      "https://i.meadin.com/hotelindex/1365",
+      "https://www.wikidata.org/wiki/Q15923809",
+      "https://www.openstreetmap.org/way/544319782"
     ],
     "nightLighting": {
-      "signature": "四棱通高天际线冰蓝垂直光带 + 三道避难层水平光环 + 218m 偏置桅杆双金环与航标灯",
+      "signature": "实际黄金塔冠暖光与少量室内窗光",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -45,51 +81,53 @@
         "cyber_pulse"
       ],
       "emissiveMaterials": [
-        "mat_led_accent_primary",
-        "mat_led_accent_secondary",
-        "palace_luminaire_warm"
+        "mat_glass_clear_structural",
+        "mat_led_accent_secondary"
       ]
     },
-    "referenceSources": [
-      "OpenStreetMap 市心中路 818 号实测街区基底 (Ways 1010851625-1010851630)",
-      "CTBUH Skyscraper Center — New Century Grand Hotel Hangzhou (218m, 47F)"
+    "positionEvidenceStatus": "site verified; tower sub-footprint inferred",
+    "unresolvedPhotoReferences": [
+      {
+        "descriptionUrl": "https://i.meadin.com/hotelindex/1365",
+        "url": "https://i.meadin.com/hotelindex/1365",
+        "imageUrl": "https://img-md.veimg.cn/meadinindex/img5/2026/6/638222cac5a3569b290f146dfafb53b0.jpg",
+        "author": "迈点酒店项目页 / 酒店外景摄影",
+        "license": "仅视觉资料参考；摄影者权利保留，图片未随资产重新发布。",
+        "captureDate": null,
+        "dateEvidence": "待核验：网页未给出照片拍摄日期，不能以网页发布时间或图片上传路径替代实拍日期。",
+        "cameraHeightAGLM": null,
+        "viewHeightEvidence": "高位斜俯视，相机拍摄高度未公布，未证实≤100m AGL。",
+        "observation": "金色阶梯式屋冠、实际暖调矩形石材窗格、低层弧形宴会裙房。图片路径2026/6，拍摄日期未发布。"
+      }
     ]
   },
   "modelArtifact": {
     "file": "landmarks/new-century-grand-hotel.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/new-century-grand-hotel.glb",
-    "sha256": "915329fbcccb9b97ed05ceaeb29e66cd0438aa7e1581ab3558c887917933abeb",
-    "bytes": 567792,
-    "vertices": 13570,
-    "triangles": 9210,
-    "primitives": 17,
+    "sha256": "0cb8ffb2488072f0b257f64e05548dbb154b886be26aa31d7ca1037738dbe23f",
+    "bytes": 7251152,
+    "vertices": 190516,
+    "triangles": 95186,
+    "primitives": 9,
     "materialSlots": [
-      "mat_facade_office_stone",
-      "mat_concrete_architectural",
-      "mat_granite_paving_plaza",
-      "mat_facade_retail_podium",
-      "mat_glass_curtain_sky",
-      "mat_glass_curtain_teal",
-      "mat_glass_curtain_gold",
       "mat_glass_clear_structural",
       "mat_metal_anodized_silver",
-      "mat_metal_champagne_bronze",
-      "mat_steel_structural_dark",
-      "mat_wood_timber_traditional",
-      "foliage_camphor_canopy",
-      "reflecting_water_mirror_pool",
-      "mat_led_accent_primary",
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural",
       "mat_led_accent_secondary",
-      "palace_luminaire_warm"
+      "mat_metal_champagne_bronze",
+      "golden_crown_luminaire",
+      "occupied_room_luminaire"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
-    "author": "TheWorld Contributors",
-    "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_xiaoshan_reviewed_commercial.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:13:48Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

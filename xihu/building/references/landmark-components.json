@@ -1,0 +1,23 @@
+{
+  "schema": "theworld.landmark-components/v1",
+  "source": "raw-sources/hangzhou/xihu/osm.zip",
+  "sourceSHA256": "fdf0dba7f6b0deaa4b6988f4a9819807fe6cf06c9d01f8990394f76befc6fdd9",
+  "method": "Area and perimeter ratios compare each component to the original registered parent in the source grid. These in-building parts remain present in the low source layer and are represented by one landmark in the near view. They do not add to the landmark count. The specific division into floors and surface articulation are estimates.",
+  "landmarks": [
+    {
+      "id": "baihua-arts-center",
+      "replacesOsmIds": [
+        "559755370",
+        "559755369"
+      ],
+      "componentEvidence": [
+        {
+          "osmId": "559755369",
+          "areaFractionInsideParent": 0.9555,
+          "perimeterFractionShared": 0.0
+        }
+      ],
+      "reason": "The butterfly theatre auditorium sits under the raised arts centre (layer 1, 559755370). Their outlines share vertices. The mapped auditorium lies 96% inside the parent and wholly under the modelled roof. Neighbouring school traces stay independent."
+    }
+  ]
+}

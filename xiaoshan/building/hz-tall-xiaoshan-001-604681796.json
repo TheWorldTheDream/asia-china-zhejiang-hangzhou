@@ -3,69 +3,148 @@
   "buildingId": "cn-330109-hz-tall-xiaoshan-001-604681796",
   "slug": "hz-tall-xiaoshan-001-604681796",
   "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "萧山天际线高塔 #001 (280m)",
-  "nameEn": "Xiaoshan Skyline High-Rise #001 (280m)",
+  "name": "博地中心C塔（279.7m）",
+  "nameEn": "Bodi Center Tower C (279.7m)",
   "category": "tower",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 120.248209,
-    "lat": 30.238441,
-    "baseAltM": 11.64,
-    "yawDeg": 0.0,
-    "cutoutRadiusM": 4.0,
+    "lon": 120.24821526931918,
+    "lat": 30.23845147765132,
+    "baseAltM": 12.54,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
-      "604681796"
+      "604681796",
+      "604681815",
+      "604681794",
+      "604681795",
+      "604681812",
+      "604681814"
     ]
   },
   "architecturalAudit": {
-    "officialName": "萧山天际线高塔 #001 (280m)",
-    "officialNameEn": "Xiaoshan Skyline High-Rise #001 (280m)",
-    "architecturalHeightM": 280.0,
+    "officialName": "博地中心C塔（279.7m）",
+    "officialNameEn": "Bodi Center Tower C (279.7m)",
+    "architect": "Woods Bagot",
+    "architecturalHeightM": 279.7,
+    "floors": 57,
+    "structuralSystem": "圆角三角剖面超高层玻璃商务塔，弧线顶部与共用低层商业裙房。",
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": true,
     "keyFeaturesVerified": [
-      "OSM 1:1 实测轮廓精修 (way/604681796, 280m)"
+      "真实279.7m C塔，圆滑收分的玻璃塔冠、细银竖带、深蓝青玻璃及一次性共用裙房。",
+      "CVU 279.7m/57层、开发商约280m。OSM 604681815 位于C塔 604681796 主轮廓内，是重叠部件而非独立180m塔，因此C塔一次替换两者。真实共用低裙房按映射低部轮廓一次建模，同时扣除三座独立塔体；裙房实际高度和局部设备未测。"
+    ],
+    "modelAssumptions": [
+      "CVU 279.7m/57层、开发商约280m。OSM 604681815 位于C塔 604681796 主轮廓内，是重叠部件而非独立180m塔，因此C塔一次替换两者。真实共用低裙房按映射低部轮廓一次建模，同时扣除三座独立塔体；裙房实际高度和局部设备未测。",
+      "使用本地原始OSM完整地面建筑轮廓与地形高度，ENU +X东、+Y高、-Z北，模型朝向已直接写入真实WGS84经纬坐标；yaw=0。窗框尺寸、屋面设备细节为照片视觉近似。"
+    ],
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://tidenews.com.cn/news.html?id=3264067",
+        "url": "https://tidenews.com.cn/news.html?id=3264067",
+        "imageUrl": "https://meizi-chao-pub.8531.cn/1972941753019113476_1280px.jpg",
+        "author": "潮新闻 / 钱江世纪城现场报道图片",
+        "license": "仅视觉资料参考；摄影者权利保留，图片未随资产重新发布。",
+        "captureDate": "2025-09",
+        "dateEvidence": "2025-09-30潮新闻当日报道H07公园近期完成改造并首次亮相。选取文中明确标记“改造后”的现场画面，可据同期报道定位2025年9月；确切拍摄日未公布。",
+        "cameraHeightAGLM": null,
+        "viewHeightEvidence": "地面实景或高位视角。相机拍摄高度未公布，未证实≤100m AGL。",
+        "observation": "改造后下方近景中具有外侧浅色竖框的博地真实塔体与一侧望朝塔可辨；改造后对照证明该楼近期已建成外观。"
+      }
+    ],
+    "historicalPhotoReferences": [
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Bodizhongxin_01.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Bodizhongxin_01.jpg",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Bodizhongxin_01.jpg/960px-Bodizhongxin_01.jpg",
+        "author": "Huandy618",
+        "license": "CC0 1.0",
+        "captureDate": "2024-05-26",
+        "dateEvidence": "Wikimedia Commons 文件页作者注明的实际拍摄日期，而非上传日期。",
+        "cameraHeightAGLM": null,
+        "viewHeightEvidence": "街道视角，相机拍摄高度未公布，未证实≤100m AGL。",
+        "observation": "博地C及两低塔的圆润三角截面、弧形顶屏和深青蓝纯净玻璃。"
+      },
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Bodizhongxin_02.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Bodizhongxin_02.jpg",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Bodizhongxin_02.jpg/960px-Bodizhongxin_02.jpg",
+        "author": "Huandy618",
+        "license": "CC0 1.0",
+        "captureDate": "2024-05-26",
+        "dateEvidence": "Wikimedia Commons 文件页作者注明的实际拍摄日期，而非上传日期。",
+        "cameraHeightAGLM": null,
+        "viewHeightEvidence": "街道视角，相机拍摄高度未公布，未证实≤100m AGL。",
+        "observation": "独立三塔高低、上部实景回收与银色边带，最矮两塔没有虚构塔尖。"
+      },
+      {
+        "descriptionUrl": "https://woodsbagot.shallpay.cn/zh-cn/projects/hangzhou-bodi-centre/",
+        "url": "https://woodsbagot.shallpay.cn/zh-cn/projects/hangzhou-bodi-centre/",
+        "imageUrl": "https://woodsbagot.shallpay.cn/filer/public/1606303041/72664/",
+        "author": "Woods Bagot 建筑项目照片",
+        "license": "仅视觉资料参考；摄影者权利保留，图片未随资产重新发布。",
+        "captureDate": null,
+        "dateEvidence": "待核验：网页未给出照片拍摄日期，不能以网页发布时间或图片上传路径替代实拍日期。",
+        "cameraHeightAGLM": null,
+        "viewHeightEvidence": "高位俯拍，相机拍摄高度未公布，未证实≤100m AGL。",
+        "observation": "实际两座独立塔围合的裙房、圆角边缘与真实玻璃幕墙。"
+      }
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/bodi-center-tower-c/15877",
+      "https://woodsbagot.shallpay.cn/zh-cn/projects/hangzhou-bodi-centre/",
+      "https://www.bodichina.com.cn/集团产品/博地中心丽筠酒店/",
+      "https://www.openstreetmap.org/way/604681796",
+      "https://www.openstreetmap.org/way/604681815",
+      "https://www.openstreetmap.org/way/604681794",
+      "https://www.openstreetmap.org/way/604681795",
+      "https://www.openstreetmap.org/way/604681812",
+      "https://www.openstreetmap.org/way/604681814"
     ],
     "nightLighting": {
+      "signature": "对应真实外观的室内窗光与局部轮廓灯；其余夜景模式是模拟可调效果，非实际逐晚亮灯记录。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_secondary"
       ]
     },
-    "referenceSources": [
-      "OpenStreetMap way/604681796"
-    ]
+    "photoReviewedSha256": "7b9651dce18b411429b2758c3da5c854a79c6f6375e8b2a0412470e6dbf52f13"
   },
   "modelArtifact": {
     "file": "landmarks/hz-tall-xiaoshan-001-604681796.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-tall-xiaoshan-001-604681796.glb",
-    "sha256": "4f8dc5e731d80bb62dc5622a3624e58d803557f58c39a79ce3a84072e202ea0b",
-    "bytes": 66372,
-    "vertices": 1056,
-    "triangles": 1374,
-    "primitives": 10,
+    "sha256": "7b9651dce18b411429b2758c3da5c854a79c6f6375e8b2a0412470e6dbf52f13",
+    "bytes": 6641240,
+    "vertices": 174532,
+    "triangles": 87214,
+    "primitives": 7,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_facade_office_stone",
-      "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_glass_curtain_sky",
+      "mat_glass_clear_structural",
       "mat_glass_clear_structural",
       "mat_metal_anodized_silver",
-      "mat_metal_champagne_bronze",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_primary"
+      "mat_concrete_architectural",
+      "mat_concrete_architectural",
+      "mat_led_accent_secondary",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
-    "author": "TheWorld Contributors",
-    "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_xiaoshan_reviewed_commercial.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:13:48Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

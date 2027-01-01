@@ -32139,7 +32139,17 @@
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 130,
+      "heightSource": "https://www.openstreetmap.org/way/627093797",
+      "highRiseRefinement": {
+        "kind": "curtain",
+        "glassTint": "neutral",
+        "floors": 25,
+        "separatePodiumId": "627093796",
+        "supportDepthM": 7.5
+      },
+      "reference": "OSM height 130 m, min_height 30 m. Independent upper shaft above GT Land Plaza. Curtain-wall rhythm, floor count and the support above the modelled retail roof are estimated."
     },
     "627093798": {
       "osmId": "627093798",
@@ -32148,7 +32158,17 @@
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 130,
+      "heightSource": "https://www.openstreetmap.org/way/627093798",
+      "highRiseRefinement": {
+        "kind": "curtain",
+        "glassTint": "neutral",
+        "floors": 25,
+        "separatePodiumId": "627093796",
+        "supportDepthM": 7.5
+      },
+      "reference": "OSM height 130 m, min_height 30 m. Independent upper shaft above GT Land Plaza. Curtain-wall rhythm, floor count and the support above the modelled retail roof are estimated."
     },
     "627104700": {
       "osmId": "627104700",

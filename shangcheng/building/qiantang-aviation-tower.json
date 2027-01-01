@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330102-qiantang-aviation-tower",
   "slug": "qiantang-aviation-tower",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/zhejiang/hangzhou/shangcheng",
   "adcode": "330102",
   "name": "钱塘航空大厦",
@@ -16,7 +17,13 @@
     "yawDeg": -44.6,
     "cutoutRadiusM": 55.7,
     "replacesOsmIds": [
-      "611958775"
+      "611958775",
+      "611958779",
+      "611958780",
+      "611958781",
+      "611958782",
+      "611958783",
+      "611958784"
     ]
   },
   "architecturalAudit": {
@@ -44,7 +51,9 @@
     "referenceSources": [
       "OpenStreetMap WGS84 Building Footprint way/611958775 (120.204082, 30.239876)",
       "Copernicus 30m Bare-Earth Terrain Elevation & ESA WorldCover Urban Context"
-    ]
+    ],
+    "photoReferences": [],
+    "recentPhotoVerified": false
   },
   "modelArtifact": {
     "file": "landmarks/qiantang-aviation-tower.glb",
@@ -77,6 +86,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:14:12Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

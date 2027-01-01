@@ -4,7 +4,7 @@
   "name": "杭州市",
   "nameEn": "Hangzhou, Zhejiang, China",
   "adcode": "330100",
-  "updatedAt": "2026-12-31T16:54:53.109Z",
+  "updatedAt": "2027-01-01T02:09:25.749Z",
   "districts": [
     {
       "id": "asia/china/zhejiang/hangzhou/binjiang",
@@ -37,24 +37,25 @@
         "high"
       ],
       "stats": {
-        "buildingsCount": 4000,
-        "buildingsMidCount": 3794,
-        "landmarkCutouts": 206,
-        "landmarksCount": 103,
-        "landmarkBuildingsCount": 102,
+        "buildingsCount": 3995,
+        "buildingsMidCount": 3807,
+        "landmarkCutouts": 188,
+        "landmarksCount": 104,
+        "landmarkBuildingsCount": 103,
         "unmodeledOver100mCount": 0,
         "heightSources": {
-          "osm": 746,
+          "osm": 739,
           "dsm": 1,
-          "typology": 3253
+          "typology": 3249,
+          "reference": 6
         },
         "buildingArchetypes": {
-          "residential_balcony_tower": 2525,
-          "modern_curtain_tower": 848,
+          "residential_balcony_tower": 2527,
+          "modern_curtain_tower": 854,
+          "academic_campus": 296,
           "jiangnan_heritage": 26,
-          "academic_campus": 293,
-          "tech_headquarters": 31,
-          "financial_gold_tower": 18,
+          "tech_headquarters": 32,
+          "financial_gold_tower": 19,
           "industrial_depot": 35,
           "commercial_mall": 10,
           "civic_arena_hub": 8
@@ -65,21 +66,26 @@
           230.553
         ],
         "bytes": {
-          "terrainLow": 535136,
-          "terrainMid": 3773064,
+          "terrainLow": 1443920,
+          "terrainMid": 5136120,
           "water": 1691508,
           "roads": 3761820,
-          "buildingsLow": 7916420,
-          "buildingsMid": 19820468
+          "buildingsLow": 7903228,
+          "buildingsMid": 19861952
         },
         "triangles": {
-          "terrainLow": 15470,
-          "terrainMid": 110322,
+          "terrainLow": 42111,
+          "terrainMid": 150430,
           "water": 36277,
           "roads": 61492,
-          "buildingsLow": 85879,
-          "buildingsMid": 270026
-        }
+          "buildingsLow": 85733,
+          "buildingsMid": 270599
+        },
+        "footprintDuplicatesResolved": 5,
+        "recentPhotoVerifiedLandmarksCount": 2,
+        "recentPhotoVerifiedBuildingCount": 2,
+        "legacyPhotoAuditPendingCount": 19,
+        "proceduralLandmarksCount": 83
       },
       "tags": [
         "threejs",
@@ -121,25 +127,26 @@
         "high"
       ],
       "stats": {
-        "buildingsCount": 6350,
-        "buildingsMidCount": 6091,
-        "landmarkCutouts": 259,
+        "buildingsCount": 6348,
+        "buildingsMidCount": 6127,
+        "landmarkCutouts": 221,
         "landmarksCount": 121,
         "landmarkBuildingsCount": 120,
         "unmodeledOver100mCount": 0,
         "heightSources": {
-          "osm": 301,
+          "osm": 299,
           "dsm": 52,
-          "typology": 5997
+          "typology": 5995,
+          "reference": 2
         },
         "buildingArchetypes": {
-          "modern_curtain_tower": 907,
-          "commercial_mall": 49,
-          "academic_campus": 491,
-          "jiangnan_heritage": 68,
-          "financial_gold_tower": 32,
-          "residential_balcony_tower": 4415,
+          "modern_curtain_tower": 918,
+          "commercial_mall": 50,
+          "academic_campus": 492,
+          "financial_gold_tower": 33,
+          "residential_balcony_tower": 4438,
           "civic_arena_hub": 12,
+          "jiangnan_heritage": 67,
           "tech_headquarters": 7,
           "industrial_depot": 110
         },
@@ -149,21 +156,26 @@
           140.525
         ],
         "bytes": {
-          "terrainLow": 535140,
-          "terrainMid": 3773064,
-          "water": 1507680,
+          "terrainLow": 1443628,
+          "terrainMid": 4834004,
+          "water": 1507684,
           "roads": 5348308,
-          "buildingsLow": 9406252,
-          "buildingsMid": 29041028
+          "buildingsLow": 9403996,
+          "buildingsMid": 31000756
         },
         "triangles": {
-          "terrainLow": 15470,
-          "terrainMid": 110322,
+          "terrainLow": 42094,
+          "terrainMid": 141519,
           "water": 32785,
           "roads": 86574,
-          "buildingsLow": 99299,
-          "buildingsMid": 390564
-        }
+          "buildingsLow": 99276,
+          "buildingsMid": 410967
+        },
+        "footprintDuplicatesResolved": 2,
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 40,
+        "proceduralLandmarksCount": 81
       },
       "tags": [
         "threejs",
@@ -205,26 +217,27 @@
         "high"
       ],
       "stats": {
-        "buildingsCount": 3913,
-        "buildingsMidCount": 2567,
-        "landmarkCutouts": 1346,
-        "landmarksCount": 1245,
-        "landmarkBuildingsCount": 1244,
+        "buildingsCount": 3912,
+        "buildingsMidCount": 2620,
+        "landmarkCutouts": 1292,
+        "landmarksCount": 1242,
+        "landmarkBuildingsCount": 1238,
         "unmodeledOver100mCount": 0,
         "heightSources": {
-          "osm": 1533,
+          "osm": 1516,
           "dsm": 16,
-          "typology": 2364
+          "typology": 2347,
+          "reference": 33
         },
         "buildingArchetypes": {
-          "residential_balcony_tower": 1278,
-          "modern_curtain_tower": 679,
+          "residential_balcony_tower": 1281,
+          "modern_curtain_tower": 695,
           "academic_campus": 265,
-          "jiangnan_heritage": 119,
-          "financial_gold_tower": 67,
-          "tech_headquarters": 55,
-          "industrial_depot": 94,
-          "commercial_mall": 10
+          "jiangnan_heritage": 126,
+          "financial_gold_tower": 66,
+          "tech_headquarters": 58,
+          "industrial_depot": 113,
+          "commercial_mall": 16
         },
         "maxBuildingHeightM": 310,
         "elevationRangeM": [
@@ -232,21 +245,26 @@
           570.88
         ],
         "bytes": {
-          "terrainLow": 535136,
-          "terrainMid": 3773052,
+          "terrainLow": 1444348,
+          "terrainMid": 6076712,
           "water": 2996752,
           "roads": 6388908,
-          "buildingsLow": 5936292,
-          "buildingsMid": 10737500
+          "buildingsLow": 6393608,
+          "buildingsMid": 11943680
         },
         "triangles": {
-          "terrainLow": 15470,
-          "terrainMid": 110322,
+          "terrainLow": 42147,
+          "terrainMid": 178110,
           "water": 64704,
           "roads": 103926,
-          "buildingsLow": 62824,
-          "buildingsMid": 143128
-        }
+          "buildingsLow": 67420,
+          "buildingsMid": 157073
+        },
+        "footprintDuplicatesResolved": 1,
+        "recentPhotoVerifiedLandmarksCount": 16,
+        "recentPhotoVerifiedBuildingCount": 14,
+        "legacyPhotoAuditPendingCount": 19,
+        "proceduralLandmarksCount": 1207
       },
       "tags": [
         "threejs",
@@ -288,27 +306,27 @@
         "high"
       ],
       "stats": {
-        "buildingsCount": 6732,
-        "buildingsMidCount": 6512,
-        "landmarkCutouts": 220,
+        "buildingsCount": 6729,
+        "buildingsMidCount": 6632,
+        "landmarkCutouts": 97,
         "landmarksCount": 89,
         "landmarkBuildingsCount": 89,
         "unmodeledOver100mCount": 0,
         "heightSources": {
           "osm": 42,
           "dsm": 37,
-          "typology": 6653
+          "typology": 6650
         },
         "buildingArchetypes": {
-          "tech_headquarters": 26,
-          "modern_curtain_tower": 1408,
-          "residential_balcony_tower": 3137,
-          "academic_campus": 634,
-          "civic_arena_hub": 17,
-          "jiangnan_heritage": 1261,
+          "tech_headquarters": 30,
+          "modern_curtain_tower": 1451,
+          "residential_balcony_tower": 3182,
+          "academic_campus": 646,
+          "civic_arena_hub": 19,
+          "jiangnan_heritage": 1273,
           "financial_gold_tower": 10,
           "industrial_depot": 12,
-          "commercial_mall": 7
+          "commercial_mall": 9
         },
         "maxBuildingHeightM": 78,
         "elevationRangeM": [
@@ -316,21 +334,26 @@
           392.112
         ],
         "bytes": {
-          "terrainLow": 535148,
-          "terrainMid": 3773064,
+          "terrainLow": 1444024,
+          "terrainMid": 5869124,
           "water": 2163792,
           "roads": 3355180,
-          "buildingsLow": 9961312,
-          "buildingsMid": 24025912
+          "buildingsLow": 9956264,
+          "buildingsMid": 24548708
         },
         "triangles": {
-          "terrainLow": 15470,
-          "terrainMid": 110322,
+          "terrainLow": 42123,
+          "terrainMid": 171990,
           "water": 46890,
           "roads": 54292,
-          "buildingsLow": 105147,
-          "buildingsMid": 320420
-        }
+          "buildingsLow": 105093,
+          "buildingsMid": 327526
+        },
+        "footprintDuplicatesResolved": 3,
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 37,
+        "proceduralLandmarksCount": 52
       },
       "tags": [
         "threejs",

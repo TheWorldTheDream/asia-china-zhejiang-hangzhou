@@ -3158,8 +3158,8 @@
     },
     {
       "id": "hz-tall-binjiang-001-626581832",
-      "name": "滨江天际线高层建筑群 #01 (192m · 1栋)",
-      "nameEn": "Binjiang Skyline High-Rise Cluster #01 (192m · 1 Towers)",
+      "name": "滨江建筑 (626581832)",
+      "nameEn": "Building 626581832",
       "file": "landmarks/hz-tall-binjiang-001-626581832.glb",
       "wgs84": {
         "lon": 120.157646,
@@ -3223,8 +3223,8 @@
     },
     {
       "id": "hz-tall-binjiang-002-626585834",
-      "name": "滨江天际线高层建筑群 #02 (180m · 1栋)",
-      "nameEn": "Binjiang Skyline High-Rise Cluster #02 (180m · 1 Towers)",
+      "name": "滨江建筑 (626585834)",
+      "nameEn": "Building 626585834",
       "file": "landmarks/hz-tall-binjiang-002-626585834.glb",
       "wgs84": {
         "lon": 120.162442,
@@ -3288,8 +3288,8 @@
     },
     {
       "id": "hz-tall-binjiang-003-627162077",
-      "name": "滨江天际线高层建筑群 #03 (180m · 2栋)",
-      "nameEn": "Binjiang Skyline High-Rise Cluster #03 (180m · 2 Towers)",
+      "name": "滨江建筑组 (2个源轮廓)",
+      "nameEn": "Binjiang context building group (2 source outlines)",
       "file": "landmarks/hz-tall-binjiang-003-627162077.glb",
       "wgs84": {
         "lon": 120.160357,
@@ -3353,8 +3353,8 @@
     },
     {
       "id": "hz-tall-binjiang-004-626573869",
-      "name": "滨江天际线高层建筑群 #04 (160m · 2栋)",
-      "nameEn": "Binjiang Skyline High-Rise Cluster #04 (160m · 2 Towers)",
+      "name": "滨江建筑组 (2个源轮廓)",
+      "nameEn": "Binjiang context building group (2 source outlines)",
       "file": "landmarks/hz-tall-binjiang-004-626573869.glb",
       "wgs84": {
         "lon": 120.134215,
@@ -3418,8 +3418,8 @@
     },
     {
       "id": "hz-tall-binjiang-005-601252867",
-      "name": "滨江天际线高层建筑群 #05 (148m · 1栋)",
-      "nameEn": "Binjiang Skyline High-Rise Cluster #05 (148m · 1 Towers)",
+      "name": "滨江建筑 (601252867)",
+      "nameEn": "Building 601252867",
       "file": "landmarks/hz-tall-binjiang-005-601252867.glb",
       "wgs84": {
         "lon": 120.200914,
@@ -3483,8 +3483,8 @@
     },
     {
       "id": "hz-tall-binjiang-006-544761193",
-      "name": "滨江天际线高层建筑群 #06 (140m · 1栋)",
-      "nameEn": "Binjiang Skyline High-Rise Cluster #06 (140m · 1 Towers)",
+      "name": "滨江建筑 (544761193)",
+      "nameEn": "Building 544761193",
       "file": "landmarks/hz-tall-binjiang-006-544761193.glb",
       "wgs84": {
         "lon": 120.134276,
@@ -3548,8 +3548,8 @@
     },
     {
       "id": "hz-tall-binjiang-007-544761188",
-      "name": "滨江天际线高层建筑群 #07 (120m · 1栋)",
-      "nameEn": "Binjiang Skyline High-Rise Cluster #07 (120m · 1 Towers)",
+      "name": "滨江建筑 (544761188)",
+      "nameEn": "Building 544761188",
       "file": "landmarks/hz-tall-binjiang-007-544761188.glb",
       "wgs84": {
         "lon": 120.130773,
@@ -3613,8 +3613,8 @@
     },
     {
       "id": "hz-tall-binjiang-008-337812361",
-      "name": "滨江天际线高层建筑群 #08 (192m · 1栋)",
-      "nameEn": "Binjiang Skyline High-Rise Cluster #08 (192m · 1 Towers)",
+      "name": "滨江建筑 (337812361)",
+      "nameEn": "Building 337812361",
       "file": "landmarks/hz-tall-binjiang-008-337812361.glb",
       "wgs84": {
         "lon": 120.191498,
@@ -3678,8 +3678,8 @@
     },
     {
       "id": "hz-tall-binjiang-009-443566691",
-      "name": "滨江天际线高层建筑群 #09 (180m · 1栋)",
-      "nameEn": "Binjiang Skyline High-Rise Cluster #09 (180m · 1 Towers)",
+      "name": "滨江建筑 (443566691)",
+      "nameEn": "Building 443566691",
       "file": "landmarks/hz-tall-binjiang-009-443566691.glb",
       "wgs84": {
         "lon": 120.152498,
@@ -3743,8 +3743,8 @@
     },
     {
       "id": "hz-tall-binjiang-010-626581819",
-      "name": "滨江天际线高层建筑群 #10 (180m · 5栋)",
-      "nameEn": "Binjiang Skyline High-Rise Cluster #10 (180m · 5 Towers)",
+      "name": "滨江建筑组 (5个源轮廓)",
+      "nameEn": "Binjiang context building group (5 source outlines)",
       "file": "landmarks/hz-tall-binjiang-010-626581819.glb",
       "wgs84": {
         "lon": 120.163635,
@@ -3808,8 +3808,8 @@
     },
     {
       "id": "hz-tall-binjiang-011-626581822",
-      "name": "滨江天际线高层建筑群 #11 (180m · 3栋)",
-      "nameEn": "Binjiang Skyline High-Rise Cluster #11 (180m · 3 Towers)",
+      "name": "滨江建筑组 (3个源轮廓)",
+      "nameEn": "Binjiang context building group (3 source outlines)",
       "file": "landmarks/hz-tall-binjiang-011-626581822.glb",
       "wgs84": {
         "lon": 120.165637,
@@ -3873,8 +3873,8 @@
     },
     {
       "id": "hz-tall-binjiang-012-626585810",
-      "name": "滨江天际线高层建筑群 #12 (180m · 3栋)",
-      "nameEn": "Binjiang Skyline High-Rise Cluster #12 (180m · 3 Towers)",
+      "name": "滨江建筑组 (3个源轮廓)",
+      "nameEn": "Binjiang context building group (3 source outlines)",
       "file": "landmarks/hz-tall-binjiang-012-626585810.glb",
       "wgs84": {
         "lon": 120.15544,
@@ -3938,8 +3938,8 @@
     },
     {
       "id": "hz-tall-binjiang-013-626585815",
-      "name": "滨江天际线高层建筑群 #13 (180m · 2栋)",
-      "nameEn": "Binjiang Skyline High-Rise Cluster #13 (180m · 2 Towers)",
+      "name": "滨江建筑组 (2个源轮廓)",
+      "nameEn": "Binjiang context building group (2 source outlines)",
       "file": "landmarks/hz-tall-binjiang-013-626585815.glb",
       "wgs84": {
         "lon": 120.158445,
@@ -4003,8 +4003,8 @@
     },
     {
       "id": "hz-tall-binjiang-014-626585817",
-      "name": "滨江天际线高层建筑群 #14 (180m · 2栋)",
-      "nameEn": "Binjiang Skyline High-Rise Cluster #14 (180m · 2 Towers)",
+      "name": "滨江建筑组 (2个源轮廓)",
+      "nameEn": "Binjiang context building group (2 source outlines)",
       "file": "landmarks/hz-tall-binjiang-014-626585817.glb",
       "wgs84": {
         "lon": 120.159701,
@@ -4068,8 +4068,8 @@
     },
     {
       "id": "hz-tall-binjiang-015-626585822",
-      "name": "滨江天际线高层建筑群 #15 (180m · 3栋)",
-      "nameEn": "Binjiang Skyline High-Rise Cluster #15 (180m · 3 Towers)",
+      "name": "滨江建筑组 (3个源轮廓)",
+      "nameEn": "Binjiang context building group (3 source outlines)",
       "file": "landmarks/hz-tall-binjiang-015-626585822.glb",
       "wgs84": {
         "lon": 120.161481,
@@ -4133,8 +4133,8 @@
     },
     {
       "id": "hz-tall-binjiang-016-626585830",
-      "name": "滨江天际线高层建筑群 #16 (180m · 3栋)",
-      "nameEn": "Binjiang Skyline High-Rise Cluster #16 (180m · 3 Towers)",
+      "name": "滨江建筑组 (3个源轮廓)",
+      "nameEn": "Binjiang context building group (3 source outlines)",
       "file": "landmarks/hz-tall-binjiang-016-626585830.glb",
       "wgs84": {
         "lon": 120.161713,
@@ -4198,8 +4198,8 @@
     },
     {
       "id": "hz-tall-binjiang-017-626585831",
-      "name": "滨江天际线高层建筑群 #17 (180m · 1栋)",
-      "nameEn": "Binjiang Skyline High-Rise Cluster #17 (180m · 1 Towers)",
+      "name": "滨江建筑 (626585831)",
+      "nameEn": "Building 626585831",
       "file": "landmarks/hz-tall-binjiang-017-626585831.glb",
       "wgs84": {
         "lon": 120.163262,
@@ -4263,8 +4263,8 @@
     },
     {
       "id": "hz-tall-binjiang-018-626600808",
-      "name": "3号楼等超高层建筑群 (3塔)",
-      "nameEn": "Binjiang 3号楼 (3 Towers)",
+      "name": "滨江建筑组 (3个源轮廓)",
+      "nameEn": "Binjiang context building group (3 source outlines)",
       "file": "landmarks/hz-tall-binjiang-018-626600808.glb",
       "wgs84": {
         "lon": 120.220647,
@@ -4329,7 +4329,7 @@
     {
       "id": "hz-tall-binjiang-019-626600859",
       "name": "9号楼",
-      "nameEn": "Binjiang 9号楼 (180m)",
+      "nameEn": "Building 626600859",
       "file": "landmarks/hz-tall-binjiang-019-626600859.glb",
       "wgs84": {
         "lon": 120.219423,
@@ -4393,8 +4393,8 @@
     },
     {
       "id": "hz-tall-binjiang-020-443566684",
-      "name": "滨江天际线高层建筑群 #20 (160m · 3栋)",
-      "nameEn": "Binjiang Skyline High-Rise Cluster #20 (160m · 3 Towers)",
+      "name": "滨江建筑组 (3个源轮廓)",
+      "nameEn": "Binjiang context building group (3 source outlines)",
       "file": "landmarks/hz-tall-binjiang-020-443566684.glb",
       "wgs84": {
         "lon": 120.149134,
@@ -4458,8 +4458,8 @@
     },
     {
       "id": "hz-tall-binjiang-021-626573877",
-      "name": "滨江天际线高层建筑群 #21 (160m · 3栋)",
-      "nameEn": "Binjiang Skyline High-Rise Cluster #21 (160m · 3 Towers)",
+      "name": "滨江建筑组 (3个源轮廓)",
+      "nameEn": "Binjiang context building group (3 source outlines)",
       "file": "landmarks/hz-tall-binjiang-021-626573877.glb",
       "wgs84": {
         "lon": 120.128591,
@@ -4523,8 +4523,8 @@
     },
     {
       "id": "hz-tall-binjiang-022-1416036333",
-      "name": "滨江天际线高层建筑群 #22 (160m · 2栋)",
-      "nameEn": "Binjiang Skyline High-Rise Cluster #22 (160m · 2 Towers)",
+      "name": "滨江建筑组 (2个源轮廓)",
+      "nameEn": "Binjiang context building group (2 source outlines)",
       "file": "landmarks/hz-tall-binjiang-022-1416036333.glb",
       "wgs84": {
         "lon": 120.150328,
@@ -4588,8 +4588,8 @@
     },
     {
       "id": "hz-tall-binjiang-023-545008820",
-      "name": "滨江天际线高层建筑群 #23 (150m · 3栋)",
-      "nameEn": "Binjiang Skyline High-Rise Cluster #23 (150m · 3 Towers)",
+      "name": "滨江建筑组 (3个源轮廓)",
+      "nameEn": "Binjiang context building group (3 source outlines)",
       "file": "landmarks/hz-tall-binjiang-023-545008820.glb",
       "wgs84": {
         "lon": 120.136181,
@@ -4653,8 +4653,8 @@
     },
     {
       "id": "hz-tall-binjiang-024-627052906",
-      "name": "滨江天际线高层建筑群 #24 (145m · 2栋)",
-      "nameEn": "Binjiang Skyline High-Rise Cluster #24 (145m · 2 Towers)",
+      "name": "滨江建筑组 (2个源轮廓)",
+      "nameEn": "Binjiang context building group (2 source outlines)",
       "file": "landmarks/hz-tall-binjiang-024-627052906.glb",
       "wgs84": {
         "lon": 120.128042,
@@ -4718,8 +4718,8 @@
     },
     {
       "id": "hz-mega-binjiang-001-626581752",
-      "name": "滨江大型城市综合体 #01 (35,258㎡)",
-      "nameEn": "Binjiang Mega Complex #01 (35,258 m²)",
+      "name": "滨江建筑 (626581752)",
+      "nameEn": "Building 626581752",
       "file": "landmarks/hz-mega-binjiang-001-626581752.glb",
       "wgs84": {
         "lon": 120.172595,
@@ -4783,8 +4783,8 @@
     },
     {
       "id": "hz-mega-binjiang-002-157967260",
-      "name": "滨江大型城市综合体 #02 (32,305㎡)",
-      "nameEn": "Binjiang Mega Complex #02 (32,305 m²)",
+      "name": "滨江建筑 (157967260)",
+      "nameEn": "Building 157967260",
       "file": "landmarks/hz-mega-binjiang-002-157967260.glb",
       "wgs84": {
         "lon": 120.136904,
@@ -4848,8 +4848,8 @@
     },
     {
       "id": "hz-mega-binjiang-003-392752209",
-      "name": "滨江大型城市综合体 #03 (24,232㎡)",
-      "nameEn": "Binjiang Mega Complex #03 (24,232 m²)",
+      "name": "滨江建筑 (392752209)",
+      "nameEn": "Building 392752209",
       "file": "landmarks/hz-mega-binjiang-003-392752209.glb",
       "wgs84": {
         "lon": 120.196344,
@@ -4913,8 +4913,8 @@
     },
     {
       "id": "hz-mega-binjiang-004-1024121558",
-      "name": "滨江大型城市综合体 #04 (22,774㎡)",
-      "nameEn": "Binjiang Mega Complex #04 (22,774 m²)",
+      "name": "滨江建筑 (1024121558)",
+      "nameEn": "Building 1024121558",
       "file": "landmarks/hz-mega-binjiang-004-1024121558.glb",
       "wgs84": {
         "lon": 120.201911,
@@ -4978,8 +4978,8 @@
     },
     {
       "id": "hz-mega-binjiang-005-1472141609",
-      "name": "滨江大型城市综合体 #05 (20,693㎡)",
-      "nameEn": "Binjiang Mega Complex #05 (20,693 m²)",
+      "name": "滨江建筑 (1472141609)",
+      "nameEn": "Building 1472141609",
       "file": "landmarks/hz-mega-binjiang-005-1472141609.glb",
       "wgs84": {
         "lon": 120.195019,
@@ -5043,8 +5043,8 @@
     },
     {
       "id": "hz-mega-binjiang-006-1006336283",
-      "name": "滨江大型城市综合体 #06 (19,355㎡)",
-      "nameEn": "Binjiang Mega Complex #06 (19,355 m²)",
+      "name": "滨江建筑 (1006336283)",
+      "nameEn": "Building 1006336283",
       "file": "landmarks/hz-mega-binjiang-006-1006336283.glb",
       "wgs84": {
         "lon": 120.207782,
@@ -5108,8 +5108,8 @@
     },
     {
       "id": "hz-mega-binjiang-007-1006336284",
-      "name": "滨江大型城市综合体 #07 (18,316㎡)",
-      "nameEn": "Binjiang Mega Complex #07 (18,316 m²)",
+      "name": "滨江建筑 (1006336284)",
+      "nameEn": "Building 1006336284",
       "file": "landmarks/hz-mega-binjiang-007-1006336284.glb",
       "wgs84": {
         "lon": 120.212073,
@@ -5173,8 +5173,8 @@
     },
     {
       "id": "hz-mega-binjiang-008-20582062",
-      "name": "滨江大型城市综合体 #08 (18,278㎡)",
-      "nameEn": "Binjiang Mega Complex #08 (18,278 m²)",
+      "name": "滨江建筑 (20582062)",
+      "nameEn": "Building 20582062",
       "file": "landmarks/hz-mega-binjiang-008-20582062.glb",
       "wgs84": {
         "lon": 120.178109,
@@ -5239,7 +5239,7 @@
     {
       "id": "hz-mega-binjiang-009-1120923139",
       "name": "杭州第十一机动车检测站",
-      "nameEn": "Binjiang 杭州第十一机动车检测站",
+      "nameEn": "Building 1120923139",
       "file": "landmarks/hz-mega-binjiang-009-1120923139.glb",
       "wgs84": {
         "lon": 120.172959,
@@ -5304,7 +5304,7 @@
     {
       "id": "hz-mega-binjiang-010-1370046076",
       "name": "保利时光里",
-      "nameEn": "Binjiang 保利时光里",
+      "nameEn": "Building 1370046076",
       "file": "landmarks/hz-mega-binjiang-010-1370046076.glb",
       "wgs84": {
         "lon": 120.193524,
@@ -5369,7 +5369,7 @@
     {
       "id": "hz-mega-binjiang-011-441775176",
       "name": "慧而特(中国)餐饮设备有限公司",
-      "nameEn": "Binjiang 慧而特(中国)餐饮设备有限公司",
+      "nameEn": "Building 441775176",
       "file": "landmarks/hz-mega-binjiang-011-441775176.glb",
       "wgs84": {
         "lon": 120.175801,
@@ -5433,8 +5433,8 @@
     },
     {
       "id": "hz-mega-binjiang-012-1057868969",
-      "name": "滨江大型城市综合体 #12 (17,055㎡)",
-      "nameEn": "Binjiang Mega Complex #12 (17,055 m²)",
+      "name": "滨江建筑 (1057868969)",
+      "nameEn": "Building 1057868969",
       "file": "landmarks/hz-mega-binjiang-012-1057868969.glb",
       "wgs84": {
         "lon": 120.180684,
@@ -5498,8 +5498,8 @@
     },
     {
       "id": "hz-mega-binjiang-013-1566496339",
-      "name": "滨江大型城市综合体 #13 (16,433㎡)",
-      "nameEn": "Binjiang Mega Complex #13 (16,433 m²)",
+      "name": "滨江建筑 (1566496339)",
+      "nameEn": "Building 1566496339",
       "file": "landmarks/hz-mega-binjiang-013-1566496339.glb",
       "wgs84": {
         "lon": 120.130005,
@@ -5563,8 +5563,8 @@
     },
     {
       "id": "hz-mega-binjiang-014-302764062",
-      "name": "滨江大型城市综合体 #14 (16,407㎡)",
-      "nameEn": "Binjiang Mega Complex #14 (16,407 m²)",
+      "name": "滨江建筑 (302764062)",
+      "nameEn": "Building 302764062",
       "file": "landmarks/hz-mega-binjiang-014-302764062.glb",
       "wgs84": {
         "lon": 120.21431,
@@ -5628,8 +5628,8 @@
     },
     {
       "id": "hz-mega-binjiang-015-1034395927",
-      "name": "滨江大型城市综合体 #15 (15,017㎡)",
-      "nameEn": "Binjiang Mega Complex #15 (15,017 m²)",
+      "name": "滨江建筑 (1034395927)",
+      "nameEn": "Building 1034395927",
       "file": "landmarks/hz-mega-binjiang-015-1034395927.glb",
       "wgs84": {
         "lon": 120.228885,
@@ -5693,8 +5693,8 @@
     },
     {
       "id": "hz-mega-binjiang-016-626581762",
-      "name": "滨江大型城市综合体 #16 (14,845㎡)",
-      "nameEn": "Binjiang Mega Complex #16 (14,845 m²)",
+      "name": "滨江建筑 (626581762)",
+      "nameEn": "Building 626581762",
       "file": "landmarks/hz-mega-binjiang-016-626581762.glb",
       "wgs84": {
         "lon": 120.171703,
@@ -5757,74 +5757,9 @@
       }
     },
     {
-      "id": "hz-mega-binjiang-017-9874418",
-      "name": "网球中心总决赛大厅",
-      "nameEn": "Tennis Centre Finals Hall",
-      "file": "landmarks/hz-mega-binjiang-017-9874418.glb",
-      "wgs84": {
-        "lon": 120.228989,
-        "lat": 30.229821,
-        "baseAltM": 10.43
-      },
-      "threejs": {
-        "positionM": [
-          5102.948,
-          10.43,
-          -4414.382
-        ],
-        "rotationYDeg": 0.0,
-        "scale": [
-          1.0,
-          1.0,
-          1.0
-        ]
-      },
-      "unity": {
-        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
-        "positionM": [
-          -5102.948,
-          10.43,
-          -4414.382
-        ],
-        "worldEnuPositionM": [
-          5102.948,
-          10.43,
-          4414.382
-        ],
-        "rotationEulerDeg": [
-          0.0,
-          -0.0,
-          0.0
-        ],
-        "scale": [
-          1.0,
-          1.0,
-          1.0
-        ]
-      },
-      "unreal": {
-        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
-        "locationCm": [
-          441438.21,
-          510294.78,
-          1043.0
-        ],
-        "rotationPYRDeg": [
-          0.0,
-          -0.0,
-          0.0
-        ],
-        "scale": [
-          1.0,
-          1.0,
-          1.0
-        ]
-      }
-    },
-    {
       "id": "hz-mega-binjiang-018-626581806",
-      "name": "滨江大型城市综合体 #18 (14,121㎡)",
-      "nameEn": "Binjiang Mega Complex #18 (14,121 m²)",
+      "name": "滨江建筑 (626581806)",
+      "nameEn": "Building 626581806",
       "file": "landmarks/hz-mega-binjiang-018-626581806.glb",
       "wgs84": {
         "lon": 120.169849,
@@ -5888,8 +5823,8 @@
     },
     {
       "id": "hz-mega-binjiang-019-429904046",
-      "name": "滨江大型城市综合体 #19 (13,765㎡)",
-      "nameEn": "Binjiang Mega Complex #19 (13,765 m²)",
+      "name": "滨江建筑 (429904046)",
+      "nameEn": "Building 429904046",
       "file": "landmarks/hz-mega-binjiang-019-429904046.glb",
       "wgs84": {
         "lon": 120.138513,
@@ -5953,8 +5888,8 @@
     },
     {
       "id": "hz-mega-binjiang-020-626581812",
-      "name": "滨江大型城市综合体 #20 (13,657㎡)",
-      "nameEn": "Binjiang Mega Complex #20 (13,657 m²)",
+      "name": "滨江建筑 (626581812)",
+      "nameEn": "Building 626581812",
       "file": "landmarks/hz-mega-binjiang-020-626581812.glb",
       "wgs84": {
         "lon": 120.164248,
@@ -6018,8 +5953,8 @@
     },
     {
       "id": "hz-mega-binjiang-021-1006336285",
-      "name": "浙江百腾",
-      "nameEn": "Binjiang 浙江百腾",
+      "name": "滨江建筑组 (2个源轮廓)",
+      "nameEn": "Binjiang context building group (2 source outlines)",
       "file": "landmarks/hz-mega-binjiang-021-1006336285.glb",
       "wgs84": {
         "lon": 120.216244,
@@ -6083,8 +6018,8 @@
     },
     {
       "id": "hz-mega-binjiang-022-589377309",
-      "name": "滨江大型城市综合体 #22 (13,569㎡)",
-      "nameEn": "Binjiang Mega Complex #22 (13,569 m²)",
+      "name": "滨江建筑 (589377309)",
+      "nameEn": "Building 589377309",
       "file": "landmarks/hz-mega-binjiang-022-589377309.glb",
       "wgs84": {
         "lon": 120.157371,
@@ -6148,8 +6083,8 @@
     },
     {
       "id": "hz-mega-binjiang-023-342431202",
-      "name": "滨江大型城市综合体 #23 (13,363㎡)",
-      "nameEn": "Binjiang Mega Complex #23 (13,363 m²)",
+      "name": "滨江建筑 (342431202)",
+      "nameEn": "Building 342431202",
       "file": "landmarks/hz-mega-binjiang-023-342431202.glb",
       "wgs84": {
         "lon": 120.204008,
@@ -6213,8 +6148,8 @@
     },
     {
       "id": "hz-mega-binjiang-024-589667758",
-      "name": "滨江大型城市综合体 #24 (13,262㎡)",
-      "nameEn": "Binjiang Mega Complex #24 (13,262 m²)",
+      "name": "滨江建筑 (589667758)",
+      "nameEn": "Building 589667758",
       "file": "landmarks/hz-mega-binjiang-024-589667758.glb",
       "wgs84": {
         "lon": 120.201507,
@@ -6278,8 +6213,8 @@
     },
     {
       "id": "hz-mega-binjiang-025-338154567",
-      "name": "滨江大型城市综合体 #25 (12,964㎡)",
-      "nameEn": "Binjiang Mega Complex #25 (12,964 m²)",
+      "name": "滨江建筑 (338154567)",
+      "nameEn": "Building 338154567",
       "file": "landmarks/hz-mega-binjiang-025-338154567.glb",
       "wgs84": {
         "lon": 120.189527,
@@ -6343,8 +6278,8 @@
     },
     {
       "id": "hz-mega-binjiang-026-429904045",
-      "name": "滨江大型城市综合体 #26 (12,858㎡)",
-      "nameEn": "Binjiang Mega Complex #26 (12,858 m²)",
+      "name": "滨江建筑 (429904045)",
+      "nameEn": "Building 429904045",
       "file": "landmarks/hz-mega-binjiang-026-429904045.glb",
       "wgs84": {
         "lon": 120.136678,
@@ -6408,8 +6343,8 @@
     },
     {
       "id": "hz-mega-binjiang-027-533720350",
-      "name": "彩钢瓦钢材",
-      "nameEn": "Binjiang 彩钢瓦钢材",
+      "name": "滨江建筑组 (2个源轮廓)",
+      "nameEn": "Binjiang context building group (2 source outlines)",
       "file": "landmarks/hz-mega-binjiang-027-533720350.glb",
       "wgs84": {
         "lon": 120.167647,
@@ -6474,7 +6409,7 @@
     {
       "id": "hz-mega-binjiang-028-1120244683",
       "name": "白马湖摄影基地",
-      "nameEn": "Binjiang 白马湖摄影基地",
+      "nameEn": "Building 1120244683",
       "file": "landmarks/hz-mega-binjiang-028-1120244683.glb",
       "wgs84": {
         "lon": 120.193203,
@@ -6538,8 +6473,8 @@
     },
     {
       "id": "hz-mega-binjiang-029-1468678384",
-      "name": "滨江大型城市综合体 #29 (11,121㎡)",
-      "nameEn": "Binjiang Mega Complex #29 (11,121 m²)",
+      "name": "滨江建筑 (1468678384)",
+      "nameEn": "Building 1468678384",
       "file": "landmarks/hz-mega-binjiang-029-1468678384.glb",
       "wgs84": {
         "lon": 120.147821,
@@ -6604,7 +6539,7 @@
     {
       "id": "hz-mega-binjiang-030-1119515729",
       "name": "浦沿街道办事处",
-      "nameEn": "Binjiang 浦沿街道办事处",
+      "nameEn": "Building 1119515729",
       "file": "landmarks/hz-mega-binjiang-030-1119515729.glb",
       "wgs84": {
         "lon": 120.157051,
@@ -6669,7 +6604,7 @@
     {
       "id": "hz-mega-binjiang-031-1119515743",
       "name": "杭州市滨江区行政复议局",
-      "nameEn": "Binjiang 杭州市滨江区行政复议局",
+      "nameEn": "Building 1119515743",
       "file": "landmarks/hz-mega-binjiang-031-1119515743.glb",
       "wgs84": {
         "lon": 120.163517,
@@ -6718,6 +6653,136 @@
           -299587.34,
           -120213.81,
           1567.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "olympic-big-lotus",
+      "name": "杭州奥体中心“大莲花”",
+      "nameEn": "Hangzhou Olympic Sports Center (Big Lotus)",
+      "file": "landmarks/olympic-big-lotus.glb",
+      "wgs84": {
+        "lon": 120.22441242,
+        "lat": 30.23169573,
+        "baseAltM": 10.404
+      },
+      "threejs": {
+        "positionM": [
+          4662.214,
+          10.404,
+          -4622.206
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -4662.214,
+          10.404,
+          -4622.206
+        ],
+        "worldEnuPositionM": [
+          4662.214,
+          10.404,
+          4622.206
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          462220.64,
+          466221.39,
+          1040.4
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "olympic-small-lotus",
+      "name": "奥体网球中心“小莲花”",
+      "nameEn": "Olympic Tennis Finals (Small Lotus)",
+      "file": "landmarks/olympic-small-lotus.glb",
+      "wgs84": {
+        "lon": 120.22899374,
+        "lat": 30.22982134,
+        "baseAltM": 9.475
+      },
+      "threejs": {
+        "positionM": [
+          5103.404,
+          9.475,
+          -4414.42
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -5103.404,
+          9.475,
+          -4414.42
+        ],
+        "worldEnuPositionM": [
+          5103.404,
+          9.475,
+          4414.42
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          441441.98,
+          510340.42,
+          947.5
         ],
         "rotationPYRDeg": [
           0.0,

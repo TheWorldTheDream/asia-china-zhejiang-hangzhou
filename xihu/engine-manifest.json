@@ -5108,8 +5108,8 @@
     },
     {
       "id": "hz-mega-xihu-001-57179",
-      "name": "西湖大型城市综合体 #01 (30,556㎡)",
-      "nameEn": "Xihu Mega Complex #01 (30,556 m²)",
+      "name": "西湖建筑 (57179)",
+      "nameEn": "Building 57179",
       "file": "landmarks/hz-mega-xihu-001-57179.glb",
       "wgs84": {
         "lon": 120.129159,
@@ -5173,8 +5173,8 @@
     },
     {
       "id": "hz-mega-xihu-002-1395445934",
-      "name": "西湖大型城市综合体 #02 (25,969㎡)",
-      "nameEn": "Xihu Mega Complex #02 (25,969 m²)",
+      "name": "西湖建筑 (1395445934)",
+      "nameEn": "Building 1395445934",
       "file": "landmarks/hz-mega-xihu-002-1395445934.glb",
       "wgs84": {
         "lon": 120.06619,
@@ -5239,7 +5239,7 @@
     {
       "id": "hz-mega-xihu-003-1187987030",
       "name": "浙江金湖机电有限公司",
-      "nameEn": "Xihu 浙江金湖机电有限公司",
+      "nameEn": "Building 1187987030",
       "file": "landmarks/hz-mega-xihu-003-1187987030.glb",
       "wgs84": {
         "lon": 120.085122,
@@ -5304,7 +5304,7 @@
     {
       "id": "hz-mega-xihu-004-674577859",
       "name": "浙江浙能燃料集团有限公司",
-      "nameEn": "Xihu 浙江浙能燃料集团有限公司",
+      "nameEn": "Building 674577859",
       "file": "landmarks/hz-mega-xihu-004-674577859.glb",
       "wgs84": {
         "lon": 120.09281,
@@ -5369,7 +5369,7 @@
     {
       "id": "hz-mega-xihu-005-13114675",
       "name": "8号楼",
-      "nameEn": "Xihu 8号楼",
+      "nameEn": "Building 13114675",
       "file": "landmarks/hz-mega-xihu-005-13114675.glb",
       "wgs84": {
         "lon": 120.128844,
@@ -5433,8 +5433,8 @@
     },
     {
       "id": "hz-mega-xihu-006-29104516",
-      "name": "西湖大型城市综合体 #06 (13,460㎡)",
-      "nameEn": "Xihu Mega Complex #06 (13,460 m²)",
+      "name": "西湖建筑 (29104516)",
+      "nameEn": "Building 29104516",
       "file": "landmarks/hz-mega-xihu-006-29104516.glb",
       "wgs84": {
         "lon": 120.116517,
@@ -5499,7 +5499,7 @@
     {
       "id": "hz-mega-xihu-007-1413025893",
       "name": "杭州市电信工程有限公司",
-      "nameEn": "Xihu 杭州市电信工程有限公司",
+      "nameEn": "Building 1413025893",
       "file": "landmarks/hz-mega-xihu-007-1413025893.glb",
       "wgs84": {
         "lon": 120.122079,
@@ -5563,8 +5563,8 @@
     },
     {
       "id": "hz-mega-xihu-008-1175565204",
-      "name": "西湖大型城市综合体 #08 (9,382㎡)",
-      "nameEn": "Xihu Mega Complex #08 (9,382 m²)",
+      "name": "西湖建筑 (1175565204)",
+      "nameEn": "Building 1175565204",
       "file": "landmarks/hz-mega-xihu-008-1175565204.glb",
       "wgs84": {
         "lon": 120.063839,
@@ -5629,7 +5629,7 @@
     {
       "id": "hz-mega-xihu-009-232500959",
       "name": "东6东7教学楼",
-      "nameEn": "Xihu 东6东7教学楼",
+      "nameEn": "Building 232500959",
       "file": "landmarks/hz-mega-xihu-009-232500959.glb",
       "wgs84": {
         "lon": 120.086351,
@@ -5694,7 +5694,7 @@
     {
       "id": "hz-mega-xihu-010-161393066",
       "name": "东4教学楼",
-      "nameEn": "Xihu 东4教学楼",
+      "nameEn": "Building 161393066",
       "file": "landmarks/hz-mega-xihu-010-161393066.glb",
       "wgs84": {
         "lon": 120.084197,

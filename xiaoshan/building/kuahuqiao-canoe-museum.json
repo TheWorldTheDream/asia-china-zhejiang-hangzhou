@@ -2,86 +2,100 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-kuahuqiao-canoe-museum",
   "slug": "kuahuqiao-canoe-museum",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "湘湖跨湖桥遗址博物馆（中华第一舟）",
-  "nameEn": "Kuahuqiao Site Museum (8,000-Year Dugout Canoe)",
+  "name": "跨湖桥遗址博物馆",
+  "nameEn": "Kuahuqiao Site Museum",
   "category": "museum",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.21725,
     "lat": 30.14445,
     "baseAltM": 4.31,
-    "yawDeg": 51.1,
-    "cutoutRadiusM": 82,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
       "1022141178",
       "154508907"
     ]
   },
   "architecturalAudit": {
-    "officialName": "跨湖桥遗址博物馆（八千年中华第一舟主题馆）",
-    "officialNameEn": "Kuahuqiao Neolithic Site Museum",
-    "architect": "浙江省建筑设计研究院 (ZIAD)",
-    "structuralHeightM": 22.8,
-    "architecturalHeightM": 24.0,
-    "floors": 3,
-    "structuralSystem": "大跨斜向悬挑钢木复合船体桁架 + 水下沉井式原址遗址保护大厅 + 亲水木桩栈桥",
+    "officialName": "跨湖桥遗址博物馆",
+    "officialNameEn": "Kuahuqiao Site Museum",
+    "architect": "未独立核实",
+    "structuralHeightM": 14.01,
+    "architecturalHeightM": 14.01,
+    "structuralSystem": "横跨两个真实独立足迹：深褐色蚀刻铜板船形陈列厅、架空深色底层及低矮圆形遗址保护厅。",
     "keyFeaturesVerified": [
-      "建筑整体取意出土‘八千年中华第一舟’，118m 流线船体自湖岸斜向破浪悬挑入湘湖湖面",
-      "船腹外露 24 道三维弧形木质龙骨肋架，船首设临湖全景倾斜观景玻璃窗",
-      "船腹下方内嵌下沉式水下遗址原址保护玻璃厅，湖侧延伸木栈道码头与独木舟展示飞檐亭"
+      "省级公开博物馆介绍记载外墙为蚀刻铜板，以仿木纹表现独木舟意象",
+      "亲历游记照片可见长条倾斜暗铜船壳、横向板缝、架空支柱与低矮圆形遗址厅",
+      "OSM 1022141178、154508907为两个实测轮廓"
     ],
     "nightLighting": {
-      "signature": "独木舟双舷暖金灯带洗亮弧形木肋船壳 + 水下遗址厅幽蓝水面反光 + 木栈道夜航灯柱",
+      "signature": "参考当前模型的低强度窗面内透；无夜景证据，不标实景灯光。",
       "supportedModes": [
-        "daily",
-        "asian_games",
-        "golden_gala",
-        "cyber_pulse"
-      ],
-      "emissiveMaterials": [
-        "palace_luminaire_warm",
-        "reflecting_water_mirror_pool"
+        "daily"
       ]
     },
     "referenceSources": [
-      "OpenStreetMap Ways 1022141178 & 154508907 (跨湖桥遗址博物馆湖岸实测轮廓)",
-      "浙江省建筑设计研究院《跨湖桥遗址博物馆建筑创作与水下原址保护》"
+      "https://www.wenxuecity.com/blog/202512/57811/22993.html",
+      "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3794/site/attach/0/b6b892c924a3469a851eb42e21654697.pdf#page=143",
+      "https://tidenews.com.cn/news.html?id=3602446"
+    ],
+    "photoReferences": [],
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": false,
+    "modelLimitations": "2025年12月28日第一人称实地游记附湖上现场照片，但无法从照片文件确认具体游览时间。按可辨造型及测绘足迹重建，14m船厅高度及圆厅2.65m露地高度属比例估计。",
+    "unresolvedPhotoReferences": [
+      {
+        "descriptionUrl": "https://www.wenxuecity.com/blog/202512/57811/22993.html",
+        "imageUrl": "https://blog.wenxuecity.com/upload/album/0b/49/6d/0a13eecb4583ZEm4eR7c.jpeg?v=20260517",
+        "captureDate": "unknown",
+        "dateEvidence": "2025-12-28发布第一人称游记，照片拍摄日及游览日期无可验证元数据。",
+        "observation": "湖面观察，船厅与低矮圆形遗址厅分立。",
+        "viewHeightEvidence": "船上低位水面视角。",
+        "license": "公开可浏览，著作权归原作者；仅供参照，不复制照片到资产",
+        "reviewImageSha256": "bdcb121c76697b9c82877f338a56a13000d3074a0a288f4f070c0898e7b51aa8",
+        "reviewImageTransform": "本地审阅JPEG转换文件散列；源网页图片仅作视觉参考。"
+      },
+      {
+        "descriptionUrl": "https://www.wenxuecity.com/blog/202512/57811/22993.html",
+        "imageUrl": "https://blog.wenxuecity.com/upload/album/0b/49/6d/0a13eecb7268Bb7ZzLWk.jpeg?v=20260517",
+        "captureDate": "unknown",
+        "dateEvidence": "同次游记，拍摄日期未证实。",
+        "observation": "侧面铜棕色横向板缝、上宽下窄船舷以及薄柱架空底层。",
+        "viewHeightEvidence": "船上低位水面视角。",
+        "license": "公开可浏览，著作权归原作者；仅供参照，不复制照片到资产",
+        "reviewImageSha256": "21004722d2123b9b54ef8a14a9e461dc5443ca45be3ce90f3fb0fbf503773c93",
+        "reviewImageTransform": "本地审阅JPEG转换文件散列；源网页图片仅作视觉参考。"
+      }
     ]
   },
   "modelArtifact": {
     "file": "landmarks/kuahuqiao-canoe-museum.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/kuahuqiao-canoe-museum.glb",
-    "sha256": "a2535350a86ae267312cd0f2056ab7c8fe709c5c10f8ad8b6b0eeb37a5b2331b",
-    "bytes": 820752,
-    "vertices": 19245,
-    "triangles": 15626,
-    "primitives": 13,
+    "sha256": "263ab5f0175dd2684d055a6b01c7e5a37fd1a89b86efc4b9e32f6a5c0427c8a3",
+    "bytes": 944240,
+    "vertices": 24664,
+    "triangles": 12308,
+    "primitives": 5,
     "materialSlots": [
-      "mat_facade_office_stone",
-      "mat_concrete_architectural",
-      "mat_granite_paving_plaza",
-      "mat_facade_brick_academic",
-      "mat_glass_clear_structural",
-      "mat_metal_anodized_silver",
       "mat_metal_champagne_bronze",
-      "mat_steel_structural_dark",
-      "mat_roof_clay_tile_jiangnan",
-      "mat_wood_timber_traditional",
-      "foliage_camphor_canopy",
-      "reflecting_water_mirror_pool",
-      "palace_luminaire_warm"
+      "patinated-copper-joint",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+    "generator": "pipeline/refine_xiaoshan_civic_landmarks.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:13:48Z"
+    "verifiedAt": "2027-01-01T02:00:00Z"
   }
 }

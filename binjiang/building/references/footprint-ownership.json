@@ -1,0 +1,32 @@
+{
+  "source": "raw-sources/hangzhou/binjiang/osm.zip",
+  "sourceSHA256": "488b1a057fe631e1b8bd1d78301772f2fb4f4aee0817dffecd71311db4361077",
+  "removed": [
+    {
+      "source": "relation/4662534",
+      "reason": "member",
+      "retainedBy": "way/332152048"
+    },
+    {
+      "source": "relation/4662534",
+      "reason": "member",
+      "retainedBy": "way/332152049"
+    },
+    {
+      "source": "relation/8742292",
+      "reason": "member",
+      "retainedBy": "way/626541588"
+    },
+    {
+      "source": "relation/8742292",
+      "reason": "member",
+      "retainedBy": "way/628216984"
+    },
+    {
+      "source": "way/1322429255",
+      "reason": "border",
+      "retainedBy": "xiaoshan"
+    }
+  ],
+  "command": "python pipeline/repair_china_footprints.py --district binjiang --layers-only --apply"
+}

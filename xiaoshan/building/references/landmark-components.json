@@ -1,0 +1,68 @@
+{
+  "schema": "theworld.landmark-components/v1",
+  "source": "raw-sources/hangzhou/xiaoshan/osm.zip",
+  "sourceSHA256": "5b692d04d806e1b45ebeadc931d312f07ce8dab6e3d1a901066b54bfb034122e",
+  "method": "Area and perimeter ratios compare each component to the original registered parent in the source grid. These in-building parts remain present in the low source layer and are represented by one landmark in the near view. They do not add to the landmark count. The specific division into floors and surface articulation are estimates.",
+  "landmarks": [
+    {
+      "id": "hz-mega-xiaoshan-012-1444652633",
+      "replacesOsmIds": [
+        "1444652633",
+        "1501790164"
+      ],
+      "componentEvidence": [
+        {
+          "osmId": "1501790164",
+          "areaFractionInsideParent": 1.0,
+          "perimeterFractionShared": 0.2725
+        }
+      ],
+      "reason": "Contained mass sharing about 27% of its perimeter with the large 46 m parent envelope 1444652633."
+    },
+    {
+      "id": "hz-mega-xiaoshan-164-1444640561",
+      "replacesOsmIds": [
+        "1444640561",
+        "1444640562"
+      ],
+      "componentEvidence": [
+        {
+          "osmId": "1444640562",
+          "areaFractionInsideParent": 1.0,
+          "perimeterFractionShared": 0.523
+        }
+      ],
+      "reason": "Nested commercial volume sharing about 52% of its perimeter with parent 1444640561."
+    },
+    {
+      "id": "hz-xs-refined-003-285385168",
+      "replacesOsmIds": [
+        "285385168",
+        "605017678"
+      ],
+      "componentEvidence": [
+        {
+          "osmId": "605017678",
+          "areaFractionInsideParent": 1.0,
+          "perimeterFractionShared": 0.7195
+        }
+      ],
+      "reason": "Nested commercial volume sharing about 72% of its perimeter with the Agricultural Mansion parent 285385168."
+    },
+    {
+      "id": "hz-xs-refined-080-581848041",
+      "replacesOsmIds": [
+        "581848041",
+        "608108274"
+      ],
+      "componentEvidence": [
+        {
+          "osmId": "608108274",
+          "areaFractionInsideParent": 1.0,
+          "perimeterFractionShared": 0.5577
+        }
+      ],
+      "reason": "A component sharing about 56% of its perimeter with the 60 m Qianjiang Electric parent 581848041."
+    }
+  ]
+}

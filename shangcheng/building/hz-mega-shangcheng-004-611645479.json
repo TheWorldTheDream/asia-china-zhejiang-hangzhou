@@ -2,12 +2,13 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330102-hz-mega-shangcheng-004-611645479",
   "slug": "hz-mega-shangcheng-004-611645479",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/zhejiang/hangzhou/shangcheng",
   "adcode": "330102",
-  "name": "上城大型城市综合体 #04 (16,725㎡)",
-  "nameEn": "Shangcheng Mega Complex #04 (16,725 m²)",
-  "category": "civic",
+  "name": "上城建筑 (611645479)",
+  "nameEn": "Building 611645479",
+  "category": "procedural_building",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.248745,
@@ -20,53 +21,67 @@
     ]
   },
   "architecturalAudit": {
-    "officialName": "上城大型城市综合体 #04 (16,725㎡)",
-    "officialNameEn": "Shangcheng Mega Complex #04 (16,725 m²)",
-    "architecturalHeightM": 22.0,
-    "keyFeaturesVerified": [
-      "大截面单体实测轮廓精修: 611645479"
+    "officialName": "上城建筑 (611645479)",
+    "officialNameEn": "Building 611645479",
+    "architect": "未核实",
+    "architecturalHeightM": 44.0,
+    "sourceFootprints": [
+      {
+        "sourceId": "611645479",
+        "sourceUrl": "https://www.openstreetmap.org/way/611645479",
+        "heightM": 44.0,
+        "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+        "baseAltM": 10.96,
+        "additionalSources": [],
+        "originalHeightTag": null,
+        "sourceLevels": null
+      }
     ],
+    "modelLocalTopM": 44.01,
+    "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+    "keyFeaturesVerified": [
+      "OSM way/611645479 mapped exterior outline and any courtyard holes retained; height 44.00m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 12/13). Individual facade, roof type, entrances, structure and lighting are unverified."
+    ],
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/611645479"
+    ],
+    "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
     "nightLighting": {
+      "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
       ]
-    },
-    "referenceSources": [
-      "OpenStreetMap (16,725 m²)"
-    ]
+    }
   },
   "modelArtifact": {
     "file": "landmarks/hz-mega-shangcheng-004-611645479.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/hz-mega-shangcheng-004-611645479.glb",
-    "sha256": "bf9f4c5423fbe24f4bcd93d029883920ec22e31857f6670e08febf76ab31baa7",
-    "bytes": 94008,
-    "vertices": 1910,
-    "triangles": 1246,
-    "primitives": 11,
+    "sha256": "fea3f4123a0a57797610f2079cddf5902239a24cb0f11b3bb2121ed3e0d95e05",
+    "bytes": 64432,
+    "vertices": 1500,
+    "triangles": 740,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_glass_curtain_sky",
-      "mat_glass_clear_structural",
       "mat_metal_anodized_silver",
-      "mat_metal_champagne_bronze",
-      "mat_shell_ptfe_perforated",
-      "mat_facade_brick_academic",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_primary"
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+    "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:14:12Z"
+    "verifiedAt": "2027-01-01T02:09:19Z"
   }
 }

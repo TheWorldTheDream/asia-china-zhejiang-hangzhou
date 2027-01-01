@@ -3,18 +3,19 @@
   "buildingId": "cn-330109-xiaoshan-intl-airport",
   "slug": "xiaoshan-intl-airport",
   "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "杭州萧山国际机场 T1–T4 航站楼群与空管塔台",
-  "nameEn": "Hangzhou Xiaoshan International Airport (T1–T4 Terminals & ATC Tower)",
+  "name": "杭州萧山国际机场航站楼群及塔台",
+  "nameEn": "Hangzhou Xiaoshan International Airport, terminals and control tower",
   "category": "hub",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.4275,
     "lat": 30.2375,
     "baseAltM": 9.91,
-    "yawDeg": 29.8,
-    "cutoutRadiusM": 420,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
       "776023304",
       "775893373",
@@ -27,20 +28,69 @@
     ]
   },
   "architecturalAudit": {
-    "officialName": "杭州萧山国际机场 T1/T2/T3/T4 航站区及空管塔台",
-    "officialNameEn": "Hangzhou Xiaoshan International Airport Terminal Complex & ATC Tower",
-    "architect": "华东建筑设计研究院 (ECADI) / Aedas",
-    "structuralHeightM": 99.5,
+    "officialName": "杭州萧山国际机场航站楼群及塔台",
+    "officialNameEn": "Hangzhou Xiaoshan International Airport, terminals and control tower",
+    "architect": "航站楼分期建设，设计团队未逐期核定",
     "architecturalHeightM": 99.5,
-    "floors": 5,
-    "structuralSystem": "T4 大跨度荷叶曲面空间钢网架屋盖 + X 形四指廊登机桥 + 99.5m 钢筋混凝土核心筒空管塔台",
+    "structuralSystem": "T4 双曲屋盖及分叉柱头，航站楼玻璃幕墙、固定指廊和塔台核心筒。",
     "keyFeaturesVerified": [
-      "完整锚定 OSM T1(r16330394)、T2(w775893371)、T3(w775893373)、T4(w776023304) 与萧山机场塔台(w1177045534)实测坐标与 06/24、07/25 双跑道方位角",
-      "T4 采用西湖荷叶双曲波浪银白大屋盖与中央菱形玻璃采光穹顶，四翼指廊配廊桥与停靠客机",
-      "99.5m 空管塔台设 360° 全景指挥舱、雷达罩与航空信标灯"
+      "T4 白色柱头在屋面下向外扩展，形成花瓣状天窗。北三指廊白色实体墙面与深色框架玻璃登机桥相接。",
+      "T3 到达层室外沿线为圆柱、深灰石材地坪和横梁下的玻璃侧墙。",
+      "T1 至 T4、连廊与塔台按八个 OSM 轮廓独立定位，模型坐标已按真北烘焙。"
     ],
+    "modelAssumptions": [
+      "航站区模型复核范围限于近期照片可见的 T4 柱头、采光口和指廊及 T3 到达层。T1、T2 轮廓取自 OSM，未核实各阶段运营状态。",
+      "塔台高度沿用旧模型的 99.5 米估计。航站楼高程、屋面弧度、机位登机桥伸缩段及玻璃分格为近似。交通换乘中心及相邻酒店独立，不在本体上叠建。",
+      "三层独立屋盖由原始背景保留。1168236196 仅重建与该屋盖不相交的连廊部分。"
+    ],
+    "referenceSources": [
+      "https://www.cscec.com/zgjz_new/xwzx_new/202209/3578274.html",
+      "https://www.openstreetmap.org/way/1576772106",
+      "https://www.openstreetmap.org/way/776023304",
+      "https://www.openstreetmap.org/way/775893373",
+      "https://www.openstreetmap.org/way/775893371",
+      "https://www.openstreetmap.org/relation/16330394",
+      "https://www.openstreetmap.org/way/775896972",
+      "https://www.openstreetmap.org/way/1165474208",
+      "https://www.openstreetmap.org/way/1168236196",
+      "https://www.openstreetmap.org/way/1177045534"
+    ],
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:20260425_Terminal_4_of_HGH.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/20260425_Terminal_4_of_HGH.jpg",
+        "author": "Windmemories",
+        "license": "CC BY-SA 4.0",
+        "captureDate": "2026-04-25",
+        "dateEvidence": "Wikimedia Commons 原始文件页所列拍摄时间 25 April 2026, 14:30:06",
+        "viewHeightEvidence": "航站楼值机层室内，层高及相机离地高度未知。",
+        "observation": "T4 值机厅照片显示白色外展柱头与三角形圆角天窗，靠外墙为通高钢框玻璃。"
+      },
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:ANA_Boeing_787-9_at_the_North_Third_Concourse_of_Terminal_4,_Hangzhou_Xiaoshan_International_Airport.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/ANA_Boeing_787-9_at_the_North_Third_Concourse_of_Terminal_4%2C_Hangzhou_Xiaoshan_International_Airport.jpg",
+        "author": "SQYDSG",
+        "license": "CC BY-SA 4.0",
+        "captureDate": "2025-01-13",
+        "dateEvidence": "Wikimedia Commons 原始文件页所列拍摄时间 13 January 2025",
+        "viewHeightEvidence": "从候机区向外平视，离地高度未知。",
+        "observation": "T4 北三指廊可见玻璃登机桥、白色外墙及立柱支座。"
+      },
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E6%9D%AD%E5%B7%9E%E8%90%A7%E5%B1%B1%E6%9C%BA%E5%9C%BAT3%E8%88%AA%E7%AB%99%E6%A5%BC%E5%88%B0%E8%BE%BE%E5%B1%82%E6%88%B7%E5%A4%96%E7%A9%BA%E9%97%B4.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/%E6%9D%AD%E5%B7%9E%E8%90%A7%E5%B1%B1%E6%9C%BA%E5%9C%BAT3%E8%88%AA%E7%AB%99%E6%A5%BC%E5%88%B0%E8%BE%BE%E5%B1%82%E6%88%B7%E5%A4%96%E7%A9%BA%E9%97%B4.jpg",
+        "author": "Liuxingy",
+        "license": "CC BY-SA 4.0",
+        "captureDate": "2025-09-19",
+        "dateEvidence": "Wikimedia Commons 原始文件页所列拍摄时间 19 September 2025, 10:41:04",
+        "viewHeightEvidence": "地面或步行平台视角，未提供离地高度。",
+        "observation": "T3 到达层室外有成排白色圆柱、玻璃墙和架空梁。"
+      }
+    ],
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": true,
     "nightLighting": {
-      "signature": "T4 荷叶挑檐与天窗青蓝流光 + 四指廊暖白内透 + 99.5m 塔台航空导航信标",
+      "signature": "出发层挑檐和指廊暖光、T4 采光口青色轮廓和塔台顶部信号光。照明为示意。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -48,45 +98,42 @@
         "cyber_pulse"
       ],
       "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_glass_clear_structural",
         "mat_led_accent_primary",
-        "mat_led_accent_secondary",
-        "palace_luminaire_warm"
+        "mat_led_accent_secondary"
       ]
     },
-    "referenceSources": [
-      "OpenStreetMap Ways 776023304, 775893373, 775893371, 1177045534 & Relation 16330394 (杭州萧山国际机场)"
-    ]
+    "photoReviewedSha256": "f5f0963c3ebf3e68e837c4570de54122f3b25c9a667d590cbb17a0561487e133"
   },
   "modelArtifact": {
     "file": "landmarks/xiaoshan-intl-airport.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/xiaoshan-intl-airport.glb",
-    "sha256": "9fcd753d69024651a0c7e8c1c394f721bf74e2ecd32b365e8c8c975a0680a8a0",
-    "bytes": 705816,
-    "vertices": 16476,
-    "triangles": 13558,
-    "primitives": 12,
+    "sha256": "f5f0963c3ebf3e68e837c4570de54122f3b25c9a667d590cbb17a0561487e133",
+    "bytes": 4861804,
+    "vertices": 126125,
+    "triangles": 67726,
+    "primitives": 10,
     "materialSlots": [
-      "mat_facade_office_stone",
-      "mat_concrete_architectural",
-      "mat_granite_paving_plaza",
-      "mat_glass_clear_structural",
       "mat_metal_anodized_silver",
-      "mat_metal_champagne_bronze",
-      "mat_shell_ptfe_perforated",
-      "mat_wood_timber_traditional",
-      "foliage_camphor_canopy",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
       "mat_led_accent_primary",
-      "mat_led_accent_secondary",
-      "palace_luminaire_warm"
+      "mat_led_accent_secondary"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+    "generator": "pipeline/build_xiaoshan_hubs_2027.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:13:48Z"
+    "verifiedAt": "2027-01-01T01:56:03.952295+00:00"
   }
 }

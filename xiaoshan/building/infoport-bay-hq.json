@@ -2,19 +2,20 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-infoport-bay-hq",
   "slug": "infoport-bay-hq",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "湾区数字公园 · 萧山信息港总部群",
-  "nameEn": "Bay Area Digital Park · Xiaoshan InfoPort HQ",
+  "name": "杭州湾信息港 A、B、D、E 幢",
+  "nameEn": "Hangzhou Bay InfoPort — Buildings A, B, D and E",
   "category": "office",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 120.24325,
-    "lat": 30.20575,
-    "baseAltM": 9.48,
-    "yawDeg": 4.5,
-    "cutoutRadiusM": 92,
+    "lon": 120.24332152459486,
+    "lat": 30.205616877049824,
+    "baseAltM": 9.409,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
       "564564910",
       "564564912",
@@ -23,65 +24,274 @@
     ]
   },
   "architecturalAudit": {
-    "officialName": "杭州湾信息港小镇（湾区数字公园研发总部院落）",
-    "officialNameEn": "Hangzhou Bay InfoPort Town R&D Headquarters",
-    "architect": "现代硅谷式围合庭院数字科技研发园区",
-    "structuralHeightM": 52.5,
-    "architecturalHeightM": 54.0,
-    "floors": 12,
-    "structuralSystem": "南北双研发翼楼 + 西侧通高中庭连体楼 + 东侧高空大跨钢构玻璃天桥合院体系",
+    "officialName": "杭州湾信息港 A、B、D、E 幢",
+    "officialNameEn": "Hangzhou Bay InfoPort — Buildings A, B, D and E",
+    "architect": "原建筑设计单位未独立证实",
+    "architecturalHeightM": 95.0,
+    "heightEvidence": "模型几何最高点（m）；真实未测部分见modelAssumptions和独立资料，非宣称实测建筑高。",
+    "floors": "A约5层、B13层、D25层、E18层；BDE依官网招商表同名座号对应冻结OSM幢估算。未独立测绘总高度。",
+    "structuralSystem": "杭州湾信息港一二期中的四栋独立不规则研发办公建筑，南侧低层石材窗框建筑、内院蓝玻璃幕墙，带橘铜细竖肋及不同高度的研发办公翼楼。",
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": false,
     "keyFeaturesVerified": [
-      "整合 OSM Ways 564564910/564564912/564850928/564850929 (信息港 A/B/D/E 幢) 核心研发组团",
-      "深灰科技幕墙外挑多层连续银色水平遮阳铝百叶翼板，东侧架设悬空透明玻璃研发连廊",
-      "内院设中央镜面水池与树岛景观，呼应萧山人工智能与数字经济科创高地风貌"
+      "政府经开区招商资料2026年公开图表记录B座13层、3.6m层高；D座25层、3.8m层高；E座18层、3.8m层高，C/F两栋系实际独立实体并由现有单体资产保留。",
+      "2025杭州日报与2026经开区政府招商页照片展示真实开放院落、低层石框窗、深蓝玻璃、橘铜色细竖肋、高低错落，未见跨院天桥或大面积虚构镜池。",
+      "冻结OSM四栋A/B/D/E分别保留原精确边界与独立垂直体量；D/E仅有约13平方米的源足迹小重叠，E几何剔除D的重叠；删除旧半径误切逻辑。"
     ],
+    "modelAssumptions": [
+      "2025及2026发表的实景图未公布确切拍摄时间与原始EXIF，因此recentPhotoVerified=false，需补同期照片。",
+      "A层数由南向照片估算。B/D/E为官网一二期合并招商表的同名座号，具体座与冻结OSM幢对应暂无单栋竣工测绘，估高分别46.8、95、68.4m；不声称总建筑高度经过测量。上部塔身相对复杂裙楼的收进比例据招商每层面积和照片近似。",
+      "四栋是同址建筑组但没有虚构连接；保留C/F和独立车站、临近高层不受切除。夜间暖色办公窗与入口光为模拟。"
+    ],
+    "photoReferences": [],
+    "historicalPhotoReferences": [
+      {
+        "descriptionUrl": "https://hzdaily.hangzhou.com.cn/hzrb/2025/03/27/article_detail_1_20250327A065.html",
+        "url": "https://hzdaily.hangzhou.com.cn/hzrb/2025/03/27/article_detail_1_20250327A065.html",
+        "imageUrl": "https://fsnews.hangzhou.com.cn/group1/M00/72/8F/rB4AiWfksaOAOqmHAAFYAmnQKKs395.jpg",
+        "author": "杭州日报 / 方亮、吴雨佳、冯佳程报道",
+        "license": "摄影者权利保留，仅视觉观察，不复制图片。",
+        "captureDate": null,
+        "dateEvidence": "来源于2025/2026刊载资料；公开图片未提供摄制日期或EXIF，日期政策下待核验。",
+        "cameraHeightAGLM": null,
+        "viewHeightEvidence": "高位城市斜视图，拍摄高度及确切AGL未知。",
+        "observation": "高位斜视公开资料展示杭州湾信息港南向服务大楼、后方玻璃办公组团与开敞院落。"
+      },
+      {
+        "descriptionUrl": "https://www.xetznet.cn/company-pc/kong-jian/content?id=39300",
+        "url": "https://www.xetznet.cn/company-pc/kong-jian/content?id=39300",
+        "imageUrl": "https://img.xetznet.cn/uploads/chanfa/2026/05/11/ebe99e43564b4d6c6a9454c3cd1a7a3b.jpg",
+        "author": "萧山经济技术开发区官方网站招商资料",
+        "license": "摄影者权利保留，仅视觉观察，不复制图片。",
+        "captureDate": null,
+        "dateEvidence": "来源于2025/2026刊载资料；公开图片未提供摄制日期或EXIF，日期政策下待核验。",
+        "cameraHeightAGLM": null,
+        "viewHeightEvidence": "高位城市斜视图，拍摄高度及确切AGL未知。",
+        "observation": "正南向高位照片；左侧低层浅石窗框与M6酒店标识，后方深蓝玻璃，右侧高层玻璃立面配橘铜细纵肋，开放绿化与地面庭院。"
+      }
+    ],
+    "referenceSources": [
+      "https://www.xetznet.cn/company-pc/kong-jian/content?id=39300",
+      "https://hzdaily.hangzhou.com.cn/hzrb/2025/03/27/article_detail_1_20250327A065.html",
+      "https://hznews.hangzhou.com.cn/chengshi/content/2021-02/23/content_7914869_0.html",
+      "https://img.xetznet.cn/uploads/chanfa/2026/05/11/f8d5151891d971cfddb5693d7073f7a1.png",
+      "https://www.openstreetmap.org/way/564564910",
+      "https://www.openstreetmap.org/way/564564912",
+      "https://www.openstreetmap.org/way/564850928",
+      "https://www.openstreetmap.org/way/564850929"
+    ],
+    "coordinateAudit": {
+      "pivotWGS84": [
+        120.24332152459486,
+        30.205616877049824
+      ],
+      "sourceComponentIds": [
+        "564564910",
+        "564564912",
+        "564850928",
+        "564850929"
+      ],
+      "componentAreasM2": {
+        "564564910": 2689.06,
+        "564564912": 4114.56,
+        "564850928": 3870.24,
+        "564850929": 3118.16
+      },
+      "componentOutlinesXZ": {
+        "564564910": [
+          [
+            [
+              -115.69,
+              22.52
+            ],
+            [
+              -114.91,
+              57.21
+            ],
+            [
+              -10.83,
+              57.21
+            ],
+            [
+              -21.17,
+              11.98
+            ],
+            [
+              -45.18,
+              15.33
+            ],
+            [
+              -48.28,
+              40.76
+            ],
+            [
+              -103.03,
+              41.03
+            ],
+            [
+              -103.03,
+              22.52
+            ],
+            [
+              -115.69,
+              22.52
+            ]
+          ]
+        ],
+        "564564912": [
+          [
+            [
+              -121.37,
+              -24.5
+            ],
+            [
+              -120.32,
+              9.71
+            ],
+            [
+              -23.23,
+              -6.27
+            ],
+            [
+              -33.43,
+              -84.01
+            ],
+            [
+              -48.57,
+              -83.43
+            ],
+            [
+              -49.64,
+              -35.82
+            ],
+            [
+              -121.37,
+              -24.5
+            ]
+          ]
+        ],
+        "564850928": [
+          [
+            [
+              18.39,
+              26.31
+            ],
+            [
+              26.14,
+              56.64
+            ],
+            [
+              102.58,
+              57.15
+            ],
+            [
+              101.8,
+              24.77
+            ],
+            [
+              85.53,
+              24.94
+            ],
+            [
+              84.43,
+              -24.48
+            ],
+            [
+              56.34,
+              -20.79
+            ],
+            [
+              56.34,
+              26.38
+            ],
+            [
+              18.39,
+              26.31
+            ]
+          ]
+        ],
+        "564850929": [
+          [
+            [
+              6.77,
+              -47.43
+            ],
+            [
+              14.0,
+              -14.54
+            ],
+            [
+              103.35,
+              -26.62
+            ],
+            [
+              102.58,
+              -60.02
+            ],
+            [
+              6.77,
+              -47.43
+            ]
+          ]
+        ]
+      },
+      "groundDatum": "冻结萧山共享DEM，基底取真实轮廓周边样本中位数。",
+      "baseAltM": 9.409,
+      "minimumModelY": -3.803,
+      "perimeterGroundM": [
+        8.405576602005276,
+        10.374334399444816
+      ],
+      "cutoutRadiusM": 0,
+      "method": "直接转换冻结OSM矢量到ENU米制，实际不规则轮廓、独立物体和相邻足迹都保留。嵌套商户或同一复合体内部幢单独注明。"
+    },
     "nightLighting": {
-      "signature": "屋顶水平青蓝科技流光灯带 + 悬空玻璃天桥内透 + 中央水院倒影暖光",
+      "signature": "根据可见真实入口商业/办公照明布局的暖色发光几何。永久灯光具体运作未知，季节性或节庆灯效为仿真。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
-      ],
-      "emissiveMaterials": [
-        "mat_led_accent_primary",
-        "palace_luminaire_warm",
-        "reflecting_water_mirror_pool"
       ]
     },
-    "referenceSources": [
-      "OpenStreetMap Ways 564564910-564850929 (杭州湾信息港小镇核心组团)"
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_led_accent_secondary",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_stone_travertine_warm",
+      "occupied_room_luminaire"
     ]
   },
   "modelArtifact": {
     "file": "landmarks/infoport-bay-hq.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/infoport-bay-hq.glb",
-    "sha256": "512411d104b39f24612e3afef6d6f37216825647c3e085e9f8d6cf9ed7152ed5",
-    "bytes": 393256,
-    "vertices": 9761,
-    "triangles": 5613,
-    "primitives": 11,
+    "sha256": "0bd2676feee47ca965ab81cb06e42ef8dab02d2fd83ca17ecc20bd938d5ee6b0",
+    "bytes": 3253056,
+    "vertices": 85258,
+    "triangles": 42586,
+    "primitives": 10,
     "materialSlots": [
-      "mat_concrete_architectural",
-      "mat_granite_paving_plaza",
-      "mat_glass_curtain_charcoal",
+      "mat_glass_clear_structural",
       "mat_glass_clear_structural",
       "mat_metal_anodized_silver",
-      "mat_steel_structural_dark",
-      "mat_wood_timber_traditional",
-      "foliage_camphor_canopy",
-      "reflecting_water_mirror_pool",
-      "mat_led_accent_primary",
-      "palace_luminaire_warm"
+      "mat_metal_anodized_silver",
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural",
+      "mat_led_accent_secondary",
+      "mat_metal_champagne_bronze",
+      "occupied_room_luminaire"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+    "generator": "pipeline/build_xiaoshan_remaining_commercial.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:13:48Z"
+    "verifiedAt": "2027-01-01T02:09:19Z"
   }
 }

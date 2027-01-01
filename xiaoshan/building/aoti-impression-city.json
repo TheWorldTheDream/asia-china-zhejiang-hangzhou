@@ -3,84 +3,331 @@
   "buildingId": "cn-330109-aoti-impression-city",
   "slug": "aoti-impression-city",
   "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "杭州奥体印象城",
-  "nameEn": "Hangzhou Olympic Impression City Mall",
+  "name": "杭州奥体印象城（含山姆B1商户）",
+  "nameEn": "Hangzhou Olympic InCity Mall",
   "category": "commercial",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 120.248278,
-    "lat": 30.225996,
-    "baseAltM": 10.02,
-    "yawDeg": 14.6,
-    "cutoutRadiusM": 108,
+    "lon": 120.24836569462234,
+    "lat": 30.225978210311112,
+    "baseAltM": 9.23,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
-      "992184074"
+      "992184074",
+      "994290593"
     ]
   },
   "architecturalAudit": {
-    "officialName": "杭州奥体印象城（印力集团钱江世纪城旗舰商业中心）",
-    "officialNameEn": "Hangzhou Olympic Impression City",
-    "architect": "PHA 湃昂国际建筑设计顾问",
-    "structuralHeightM": 35.0,
-    "architecturalHeightM": 38.0,
-    "floors": 6,
-    "structuralSystem": "大跨度多层商业钢混框架 + 转角全玻圆柱中庭 + 屋顶天空花园与椭圆形采光穹顶",
+    "officialName": "杭州奥体印象城（含山姆B1商户）",
+    "officialNameEn": "Hangzhou Olympic InCity Mall",
+    "architect": "PHA湃昂国际建筑设计顾问有限公司；景观设计LCO",
+    "architecturalHeightM": 38.045,
+    "heightEvidence": "模型几何最高点（m）；真实未测部分见modelAssumptions和独立资料，非宣称实测建筑高。",
+    "floors": "地上6层、B1山姆；38m级屋面高度为照片和层数估算，无正式实测高度。",
+    "structuralSystem": "采用真实曲线不规则商场足迹，白色波形斜缝金属立面、深色玻璃开口、两层通透商业入口、六层屋顶采光构架与高层景观跑道。",
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": true,
     "keyFeaturesVerified": [
-      "对应 OSM Way 992184074 (奥体印象城) 飞虹路与金鸡路交汇处实测巨型商业体量与 14.6° 朝向",
-      "主街转角塑造通高透明圆柱形玻璃中庭入口与金色发光顶部环梁，屋顶设大尺度椭圆采光顶",
-      "全四周街道层具备真 3D 内凹商业橱窗、香槟金窗框、广场台阶与行道樟树"
+      "2025-01-19实际多视角与2026-07官网照显示白色波形铝板壳体、细密倾斜接缝、斜向深色开口、连续低层玻璃入口，以及有机曲面顶部蓝玻璃。",
+      "2021开业前实际探营报道确认六层商业体、400米屋顶彩色跑道、天空之镜、山姆B1商户。设计机构公布屋顶飞鹰形构架、层层景观退台。",
+      "OSM 992184074商场外轮廓覆盖994290593山姆铺面100%；嵌套商户同一实体，独立体量只建一次，cutoutRadiusM=0。"
     ],
+    "modelAssumptions": [
+      "当前屋顶全景无2025后精确拍摄日期资料；屋面跑道路径、顶棚尺寸、楼层高度均依据早期验收实景和设计资料估算，不能视作测绘值。2025/2026门面照片用于准确验证现存外观。",
+      "公共标牌、广告不复制。商场暖色外部玻璃入口光源是模拟灯效。"
+    ],
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Hangzhou_Olympic_Incity_04.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Hangzhou_Olympic_Incity_04.jpg",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Hangzhou_Olympic_Incity_04.jpg/960px-Hangzhou_Olympic_Incity_04.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/47/Hangzhou_Olympic_Incity_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "author": "Huandy618",
+        "license": "CC0；仅视觉参考，照片不写进GLB或仓库。",
+        "captureDate": "2025-01-19",
+        "dateEvidence": "Wikimedia Commons作者原创作品及描述中的实拍日期；2025组照片画面同时有原始日期时间水印。",
+        "cameraHeightAGLM": null,
+        "viewHeightEvidence": "街面或现场相机视角。没有精确相机离地高度记录，未宣称≤100m。",
+        "observation": "2025年1月19日：圆润白色主门外壳、大幅浅灰斜线格、玻璃入口和蓝色屋顶玻璃。"
+      },
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Hangzhou_Olympic_Incity_07.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Hangzhou_Olympic_Incity_07.jpg",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Hangzhou_Olympic_Incity_07.jpg/960px-Hangzhou_Olympic_Incity_07.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Hangzhou_Olympic_Incity_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "author": "Huandy618",
+        "license": "CC0；仅视觉参考，照片不写进GLB或仓库。",
+        "captureDate": "2025-01-19",
+        "dateEvidence": "Wikimedia Commons作者原创作品及描述中的实拍日期；2025组照片画面同时有原始日期时间水印。",
+        "cameraHeightAGLM": null,
+        "viewHeightEvidence": "街面或现场相机视角。没有精确相机离地高度记录，未宣称≤100m。",
+        "observation": "2025年1月19日：东北/东向外立面斜向深色玻璃大开口，连续玻璃商业入口和弯曲白色幕墙。"
+      },
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Hangzhou_Olympic_Incity_10.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Hangzhou_Olympic_Incity_10.jpg",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Hangzhou_Olympic_Incity_10.jpg/960px-Hangzhou_Olympic_Incity_10.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Hangzhou_Olympic_Incity_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "author": "Huandy618",
+        "license": "CC0；仅视觉参考，照片不写进GLB或仓库。",
+        "captureDate": "2025-01-19",
+        "dateEvidence": "Wikimedia Commons作者原创作品及描述中的实拍日期；2025组照片画面同时有原始日期时间水印。",
+        "cameraHeightAGLM": null,
+        "viewHeightEvidence": "街面或现场相机视角。没有精确相机离地高度记录，未宣称≤100m。",
+        "observation": "2025年1月19日：多层弧形层叠商业侧墙、屋顶曲面玻璃采光小体量。"
+      },
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Facade_of_Hangzhou_Aoti_InCity,_202607.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Facade_of_Hangzhou_Aoti_InCity,_202607.jpg",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Facade_of_Hangzhou_Aoti_InCity%2C_202607.jpg/1280px-Facade_of_Hangzhou_Aoti_InCity%2C_202607.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Facade_of_Hangzhou_Aoti_InCity%2C_202607.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "author": "Benteds",
+        "license": "CC BY-SA 4.0；仅视觉参考，照片不写进GLB或仓库。",
+        "captureDate": "2026-07",
+        "dateEvidence": "Wikimedia Commons作者原创作品及描述中的实拍日期；2025组照片画面同时有原始日期时间水印。",
+        "cameraHeightAGLM": null,
+        "viewHeightEvidence": "街面或现场相机视角。没有精确相机离地高度记录，未宣称≤100m。",
+        "observation": "2026年7月：一号门连片白色波形斜缝外壳、深色斜玻璃开口、蓝色顶缘、两层高透明门厅。"
+      },
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:6F_of_Hangzhou_Aoti_InCity,_202606.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:6F_of_Hangzhou_Aoti_InCity,_202606.jpg",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/6F_of_Hangzhou_Aoti_InCity%2C_202606.jpg/960px-6F_of_Hangzhou_Aoti_InCity%2C_202606.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/6F_of_Hangzhou_Aoti_InCity%2C_202606.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "author": "Benteds",
+        "license": "CC BY-SA 4.0；仅视觉参考，照片不写进GLB或仓库。",
+        "captureDate": "2026-06",
+        "dateEvidence": "Wikimedia Commons作者原创作品及描述中的实拍日期；2025组照片画面同时有原始日期时间水印。",
+        "cameraHeightAGLM": null,
+        "viewHeightEvidence": "街面或现场相机视角。没有精确相机离地高度记录，未宣称≤100m。",
+        "observation": "2026年6月实景：从六层室内可见钢构双向玻璃采光顶与大尺度天窗。"
+      }
+    ],
+    "historicalPhotoReferences": [],
+    "referenceSources": [
+      "https://www.archina.com/index.php?a=show&g=works&id=4377&m=index",
+      "https://zzhz.zjol.com.cn/ycpd/zhwgrym/202109/t20210922_23129363.shtml",
+      "https://www.scpgroup.com/uploads/2022-01-11/61dd4387eb7b0.pdf#page=76",
+      "https://www.openstreetmap.org/way/992184074",
+      "https://www.openstreetmap.org/way/994290593",
+      "https://commons.wikimedia.org/wiki/File:Hangzhou_Olympic_Incity_04.jpg",
+      "https://commons.wikimedia.org/wiki/File:Hangzhou_Olympic_Incity_07.jpg",
+      "https://commons.wikimedia.org/wiki/File:Hangzhou_Olympic_Incity_10.jpg",
+      "https://commons.wikimedia.org/wiki/File:Facade_of_Hangzhou_Aoti_InCity,_202607.jpg",
+      "https://commons.wikimedia.org/wiki/File:6F_of_Hangzhou_Aoti_InCity,_202606.jpg"
+    ],
+    "coordinateAudit": {
+      "pivotWGS84": [
+        120.24836569462234,
+        30.225978210311112
+      ],
+      "sourceComponentIds": [
+        "992184074",
+        "994290593"
+      ],
+      "componentAreasM2": {
+        "992184074": 32625.62,
+        "994290593": 12707.66
+      },
+      "componentOutlinesXZ": {
+        "992184074": [
+          [
+            [
+              -123.56,
+              -24.43
+            ],
+            [
+              -117.38,
+              3.32
+            ],
+            [
+              -107.61,
+              -0.12
+            ],
+            [
+              -101.17,
+              27.03
+            ],
+            [
+              -89.48,
+              95.29
+            ],
+            [
+              40.65,
+              61.38
+            ],
+            [
+              45.81,
+              83.48
+            ],
+            [
+              63.38,
+              93.23
+            ],
+            [
+              85.06,
+              85.53
+            ],
+            [
+              94.87,
+              76.02
+            ],
+            [
+              100.55,
+              64.97
+            ],
+            [
+              106.76,
+              43.9
+            ],
+            [
+              100.24,
+              0.84
+            ],
+            [
+              92.49,
+              -26.49
+            ],
+            [
+              96.43,
+              -51.15
+            ],
+            [
+              90.49,
+              -78.39
+            ],
+            [
+              70.09,
+              -97.4
+            ],
+            [
+              39.37,
+              -99.27
+            ],
+            [
+              3.09,
+              -87.36
+            ],
+            [
+              -14.18,
+              -77.68
+            ],
+            [
+              -26.18,
+              -68.34
+            ],
+            [
+              -58.76,
+              -61.65
+            ],
+            [
+              -84.59,
+              -62.57
+            ],
+            [
+              -101.56,
+              -53.02
+            ],
+            [
+              -112.33,
+              -43.07
+            ],
+            [
+              -123.56,
+              -24.43
+            ]
+          ]
+        ],
+        "994290593": [
+          [
+            [
+              -107.61,
+              -0.12
+            ],
+            [
+              -101.17,
+              27.03
+            ],
+            [
+              -89.48,
+              95.29
+            ],
+            [
+              40.65,
+              61.38
+            ],
+            [
+              20.97,
+              -31.14
+            ],
+            [
+              -107.61,
+              -0.12
+            ]
+          ]
+        ]
+      },
+      "groundDatum": "冻结萧山共享DEM，基底取真实轮廓周边样本中位数。",
+      "baseAltM": 9.23,
+      "minimumModelY": -4.667,
+      "perimeterGroundM": [
+        7.3630430910649025,
+        11.83758474787078
+      ],
+      "cutoutRadiusM": 0,
+      "method": "直接转换冻结OSM矢量到ENU米制，实际不规则轮廓、独立物体和相邻足迹都保留。嵌套商户或同一复合体内部幢单独注明。"
+    },
     "nightLighting": {
-      "signature": "转角水晶圆柱中庭暖金光环 + 全四周商业橱窗繁华内透 + 广场庭院灯",
+      "signature": "根据可见真实入口商业/办公照明布局的暖色发光几何。永久灯光具体运作未知，季节性或节庆灯效为仿真。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
-      ],
-      "emissiveMaterials": [
-        "mat_facade_retail_podium",
-        "mat_led_accent_secondary",
-        "palace_luminaire_warm"
       ]
     },
-    "referenceSources": [
-      "OpenStreetMap Way 992184074 (奥体印象城 retail footprint)"
-    ]
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_foliage_canopy_lush",
+      "mat_glass_clear_structural",
+      "mat_led_accent_secondary",
+      "mat_metal_anodized_silver",
+      "occupied_room_luminaire"
+    ],
+    "photoReviewedSha256": "205546c10e142074292fd255c723ad34c1efdf2413312e3ab3b51119532fc265"
   },
   "modelArtifact": {
     "file": "landmarks/aoti-impression-city.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/aoti-impression-city.glb",
-    "sha256": "b3457b74881ffff59e6dbc1b6f7c0dc960bdff2a721c784769ec832a6c6b7bd6",
-    "bytes": 215184,
-    "vertices": 4868,
-    "triangles": 3474,
-    "primitives": 13,
+    "sha256": "205546c10e142074292fd255c723ad34c1efdf2413312e3ab3b51119532fc265",
+    "bytes": 2421660,
+    "vertices": 63467,
+    "triangles": 31465,
+    "primitives": 10,
     "materialSlots": [
-      "mat_facade_office_stone",
-      "mat_concrete_architectural",
-      "mat_granite_paving_plaza",
-      "mat_facade_retail_podium",
+      "mat_glass_clear_structural",
       "mat_glass_clear_structural",
       "mat_metal_anodized_silver",
-      "mat_metal_champagne_bronze",
-      "mat_steel_structural_dark",
-      "mat_shell_ptfe_perforated",
-      "mat_wood_timber_traditional",
-      "foliage_camphor_canopy",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural",
       "mat_led_accent_secondary",
-      "palace_luminaire_warm"
+      "mat_concrete_architectural",
+      "mat_foliage_canopy_lush",
+      "mat_concrete_architectural",
+      "occupied_room_luminaire"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+    "generator": "pipeline/build_xiaoshan_remaining_commercial.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:13:48Z"
+    "verifiedAt": "2027-01-01T02:09:19Z"
   }
 }

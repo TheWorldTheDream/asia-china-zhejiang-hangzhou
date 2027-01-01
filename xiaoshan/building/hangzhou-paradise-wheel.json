@@ -2,92 +2,76 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-hangzhou-paradise-wheel",
   "slug": "hangzhou-paradise-wheel",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "湘湖杭州乐园摩天轮与休博园广场",
-  "nameEn": "Hangzhou Paradise 88m Ferris Wheel & Xiubo Plaza",
+  "name": "杭州乐园幸福摩天轮（49米）",
+  "nameEn": "Hangzhou Paradise Happiness Ferris Wheel (49 m)",
   "category": "culture",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 120.24055,
-    "lat": 30.16165,
-    "baseAltM": 8.37,
-    "yawDeg": 22.0,
-    "cutoutRadiusM": 84,
-    "replacesOsmIds": [
-      "936539808",
-      "936539813",
-      "936614237",
-      "936614280",
-      "936614282"
-    ]
+    "lon": 120.2394991,
+    "lat": 30.1646359,
+    "baseAltM": 2.43,
+    "yawDeg": 22,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": []
   },
   "architecturalAudit": {
-    "officialName": "杭州乐园巨型观景摩天轮与湘湖休博园主题广场",
-    "officialNameEn": "Hangzhou Paradise Observation Wheel & World Leisure Expo Plaza",
-    "architect": "宋城演艺杭州乐园与世界休闲博览园主题景观工程",
-    "structuralHeightM": 87.6,
-    "architecturalHeightM": 88.0,
-    "floors": 3,
-    "structuralSystem": "四腿对称 A 字型大管径斜撑钢塔架 + 双层空间交叉桁架钢轮缘 + 辐射张拉索辐条 + 24 座重力铰接全景玻璃轿厢",
+    "officialName": "杭州乐园幸福摩天轮（49米）",
+    "officialNameEn": "Hangzhou Paradise Happiness Ferris Wheel (49 m)",
+    "architect": "未独立核实",
+    "structuralHeightM": 49.12,
+    "architecturalHeightM": 49.12,
+    "structuralSystem": "49米幸福摩天轮，直径45米、主轴26.5米、32座全封闭轿厢、八柱式无横撑支架。",
     "keyFeaturesVerified": [
-      "锚定于湘湖休博园杭州乐园实测平坦园区核心广场，彻底避开周边山脊地形高差",
-      "49.2m 高主轴由四根重型 A 字钢斜腿稳固支撑，双层桁架轮缘外挂 24 座独立三维透明观景太空舱",
-      "底部设圆形镜面喷泉水池、二层双楼梯登舱站台及两座白色张拉膜锥顶嘉年华检票亭"
+      "厂家浙江巨马文旅技术参数：49m总高、45m轮径、26.5m主轴、32座铝合金轿厢、8柱无横撑支架",
+      "2017年旧轮拆除，2019年全新幸福摩天轮开放；公开运营票务仍明确32舱",
+      "OSM node/8678678995 名称摩天轮，原资产偏位约347m，原替换五个游乐建筑全部撤销"
     ],
     "nightLighting": {
-      "signature": "摩天轮双面三重同心青蓝/鎏金霓虹光环 + 24 道辐射流星灯条 + 24 座太空舱暖光内透",
+      "signature": "参考当前模型的低强度窗面内透；无夜景证据，不标实景灯光。",
       "supportedModes": [
-        "daily",
-        "asian_games",
-        "golden_gala",
-        "cyber_pulse"
-      ],
-      "emissiveMaterials": [
-        "mat_led_accent_primary",
-        "mat_led_accent_secondary",
-        "palace_luminaire_warm"
+        "daily"
       ]
     },
     "referenceSources": [
-      "OpenStreetMap 杭州乐园主题游乐区实测设施群 (Ways 936539808-936614282)",
-      "杭州世界休闲博览园与杭州乐园规划景观档案"
-    ]
+      "https://www.openstreetmap.org/node/8678678995",
+      "https://www.chinajuma.com/cpxq/981556249073618944.html",
+      "https://photo.zjol.com.cn/yuanchuang/201707/t20170731_4687897.shtml",
+      "https://www.sohu.com/a/327104814_226388",
+      "https://piao.qunar.com/ticket/detail_219.html"
+    ],
+    "photoReferences": [],
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": false,
+    "modelLimitations": "轮面朝向沿用旧朝向22°，无独立测绘证据；厂家轮体规格可靠，未获证实2025年后实景照片及灯光状态。地面2.43m由本区DEM节点插值。"
   },
   "modelArtifact": {
     "file": "landmarks/hangzhou-paradise-wheel.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hangzhou-paradise-wheel.glb",
-    "sha256": "766692b80bf509ec2465a174c1c9199f86706f5c3288f1bea61267c02775fd03",
-    "bytes": 1067136,
-    "vertices": 26186,
-    "triangles": 17468,
-    "primitives": 15,
+    "sha256": "b7e29ab30937c47eb4e535261c5daf18b51f914cc1654ecc456d67ee60b59941",
+    "bytes": 667416,
+    "vertices": 17352,
+    "triangles": 8676,
+    "primitives": 6,
     "materialSlots": [
-      "mat_facade_office_stone",
-      "mat_concrete_architectural",
-      "mat_granite_paving_plaza",
-      "mat_facade_retail_podium",
-      "mat_glass_clear_structural",
       "mat_metal_anodized_silver",
-      "mat_metal_champagne_bronze",
-      "mat_steel_structural_dark",
-      "mat_shell_ptfe_perforated",
-      "mat_wood_timber_traditional",
-      "foliage_camphor_canopy",
-      "reflecting_water_mirror_pool",
-      "mat_led_accent_primary",
-      "mat_led_accent_secondary",
-      "palace_luminaire_warm"
+      "charcoal-metal",
+      "mat_glass_clear_structural",
+      "cabin-white-painted-aluminium",
+      "wheel-hub-painted-red",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+    "generator": "pipeline/refine_xiaoshan_civic_landmarks.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:13:48Z"
+    "verifiedAt": "2027-01-01T02:00:00Z"
   }
 }

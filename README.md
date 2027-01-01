@@ -1,22 +1,19 @@
 # Hangzhou 3D City Assets Submodule (`asia/china/zhejiang/hangzhou`)
 
-本仓库为 [TheWorld (@TheWorldTheDream)](https://github.com/TheWorldTheDream/TheWorldTheDream.github.io) 的 **杭州市（行政代码 `330100`）独立三维资产子仓库（Git Submodule）**，挂载路径为 `asia/china/zhejiang/hangzhou/`。
+本仓库为 [TheWorld 主仓](https://github.com/TheWorldTheDream/TheWorldTheDream.github.io) 的杭州市（330100）独立三维资产子仓，覆盖萧山、滨江、上城与西湖已编译片区。
 
-## 已点亮区县
+[打开杭州连片地图](https://theworldthedream.github.io/viewer.html?region=asia/china/zhejiang/hangzhou&lod=high&theme=day&lang=zh)
 
-- **`xiaoshan/`（萧山区 · `330109`）**：
-  - 28 km × 28 km 无缝钱塘江—湘湖三维山水基底（`terrain/` + `water/`）
-  - 2,277 条 PBR 沥青标线路网与动态车流/行道树/江轮航线（`roads/`）
-  - 2,096 栋十类风貌城市建筑（`buildings/low.glb` & `buildings/mid.glb`）
-  - 7 座考证级 LoD3 地标精模（`landmarks/`：奥体“大莲花”、310m 杭州之门、G20 国际博览中心、“小莲花”、1,680m 钱塘江双层跨江斜拉大桥、萧山行政中心、湘湖跨湖桥古建群）
-  - 区划自治 SHA-256 建筑溯源与街景风貌映射档案（`xiaoshan/building/`）
-  - 跨引擎直连清单（`tileset.json` OGC 3D Tiles 1.1 + `engine-manifest.json` Unity/UE5 坐标变换）
+## 已发布区块与照片核验统计
 
-## 虚位以待区县（欢迎 PR 认领）
+| 区块 | 有效建筑轮廓 | 独立登记模型 | 近期照片核验建筑 | 其他待核验模型 | 程序化增强模型 |
+|---|---:|---:|---:|---:|---:|
+| binjiang | 3,995 | 104 | 2 | 19 | 83 |
+| shangcheng | 6,348 | 121 | 0 | 40 | 81 |
+| xiaoshan | 3,912 | 1,242 | 14 | 19 | 1,207 |
+| xihu | 6,729 | 89 | 0 | 37 | 52 |
 
-- `binjiang/`（滨江区 · `330108`）
-- `shangcheng/`（上城区 · 钱江新城 `330102`）
-- `xihu/`（西湖区 · `330106`）
+萧山重点地标按真实位置、独立结构和近期照片复核；大莲花、小莲花迁入滨江真实区域；钱江三桥按2026年9月建设状态建模。各区水面按映射河岸、湖泊、局部水位和地形重新编译；实测数据和估算口径见 `manifest.json`。每区保留 `building/` SHA-256 档案、UE5/Unity 与 OGC 3D Tiles 清单。
 
 ## 开源许可
 

@@ -2,82 +2,73 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-xianghu-yuewang-pavilions",
   "slug": "xianghu-yuewang-pavilions",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "南宋官窑艺术馆 · 湘湖宋韵飞檐阁群",
-  "nameEn": "Southern Song Imperial Kiln Museum & Xianghu Pavilions",
+  "name": "萧山南宋官窑艺术馆",
+  "nameEn": "Xiaoshan Southern Song Imperial Kiln Art Museum",
   "category": "heritage",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.245323,
     "lat": 30.143511,
     "baseAltM": 8.37,
-    "yawDeg": -7.5,
-    "cutoutRadiusM": 64,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
       "1110789830"
     ]
   },
   "architecturalAudit": {
-    "officialName": "湘湖南宋官窑艺术馆与越王城山麓宋韵文化阁群",
-    "officialNameEn": "Xianghu Southern Song Imperial Kiln Art Museum & Heritage Compound",
-    "architect": "江南宋韵白墙黛瓦重檐歇山传统院落形制",
-    "structuralHeightM": 24.5,
-    "architecturalHeightM": 26.0,
-    "floors": 2,
-    "structuralSystem": "传统江南举折凹曲重檐歇山青瓦木构屋顶 + 白墙木格窗主阁 + 东西对称厢房合院",
+    "officialName": "萧山南宋官窑艺术馆",
+    "officialNameEn": "Xiaoshan Southern Song Imperial Kiln Art Museum",
+    "architect": "未独立核实",
+    "structuralHeightM": 8.9,
+    "architecturalHeightM": 8.9,
+    "structuralSystem": "依据单个实测建筑轮廓保守表达的展馆体量，具体外立面待实景核对。",
     "keyFeaturesVerified": [
-      "锚定 OSM Way 1110789830 (南宋官窑艺术馆) 湘湖东南麓实测院落坐标与地形基座",
-      "主楼采用宋代举折曲线二重檐小青瓦屋面、四隅起翘暗木戗脊、正脊鎏金吻兽与木构外廊柱",
-      "东西两侧对称布置白墙黛瓦江南配殿，全部翼角下悬挂暖黄发光宫灯，与湘湖山水浑然一体"
+      "艺术馆为叶国珍南宋官窑文化艺术展陈与工艺体验场所，OSM way/1110789830对应此点位",
+      "2025年10月及12月官方活动记录证实艺术馆运营"
     ],
     "nightLighting": {
-      "signature": "重檐翼角悬垂宫灯暖金光晕 + 木格花窗柔和内透 + 院落石阶庭院灯",
+      "signature": "参考当前模型的低强度窗面内透；无夜景证据，不标实景灯光。",
       "supportedModes": [
-        "daily",
-        "asian_games",
-        "golden_gala",
-        "cyber_pulse"
-      ],
-      "emissiveMaterials": [
-        "palace_luminaire_warm"
+        "daily"
       ]
     },
     "referenceSources": [
-      "OpenStreetMap Way 1110789830 (湘湖南宋官窑艺术馆实测坐标)",
-      "湘湖国家旅游度假区宋韵文化建筑营造规范"
-    ]
+      "https://www.openstreetmap.org/way/1110789830",
+      "https://www.hzzx.gov.cn/content/2025-06/09/content_9012739.htm",
+      "https://xsrb.xsnet.cn/resfile/2025-10-15/02/xsrb2025101502.pdf",
+      "https://m.thepaper.cn/baijiahao_32122699"
+    ],
+    "photoReferences": [],
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": false,
+    "modelLimitations": "未获得与本坐标同一建筑的可靠近期外景图。删除虚构的越王阁群、重檐宝顶、独立对称厢房；8.9m低层矩形模型为保守的足迹占位，外观尚未验证。"
   },
   "modelArtifact": {
     "file": "landmarks/xianghu-yuewang-pavilions.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/xianghu-yuewang-pavilions.glb",
-    "sha256": "282607a7dfc6be81fe40fff47438cb48d104fe0df5f6c88b4dc04f6fbdea5919",
-    "bytes": 371148,
-    "vertices": 8690,
-    "triangles": 6516,
-    "primitives": 11,
+    "sha256": "5bb9b6ae3cd9555cb656a87cbef9b67e00d57b0f1a7cf31334aac654afe1e47e",
+    "bytes": 138068,
+    "vertices": 3510,
+    "triangles": 1754,
+    "primitives": 3,
     "materialSlots": [
       "mat_concrete_architectural",
-      "mat_granite_paving_plaza",
-      "mat_facade_jiangnan_whitewall",
       "mat_glass_clear_structural",
-      "mat_metal_anodized_silver",
-      "mat_metal_champagne_bronze",
-      "mat_steel_structural_dark",
-      "mat_roof_clay_tile_jiangnan",
-      "mat_wood_timber_traditional",
-      "foliage_camphor_canopy",
-      "palace_luminaire_warm"
+      "charcoal-metal"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+    "generator": "pipeline/refine_xiaoshan_civic_landmarks.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:13:48Z"
+    "verifiedAt": "2027-01-01T02:00:00Z"
   }
 }

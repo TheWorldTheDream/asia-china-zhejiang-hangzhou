@@ -3,17 +3,17 @@
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "generatedAt": "2026-12-31T13:33:07Z",
   "summary": {
-    "totalOverrides": 1610,
+    "totalOverrides": 1634,
     "byArchetype": {
-      "modern_curtain_tower": 328,
+      "modern_curtain_tower": 332,
       "civic_arena_hub": 13,
       "jiangnan_heritage": 8,
       "residential_balcony_tower": 942,
       "academic_campus": 115,
       "financial_gold_tower": 17,
-      "industrial_depot": 149,
+      "industrial_depot": 168,
       "tech_headquarters": 11,
-      "commercial_mall": 27
+      "commercial_mall": 28
     }
   },
   "overrides": {
@@ -366,7 +366,11 @@
       "facadeMaterial": "mat_facade_residential_balcony",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "parapet_penthouse",
-      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy",
+      "heightM": 64.0,
+      "heightSource": "Conflicting OSM height=160 and building:levels=20: 8.0m per storey. Use 20 × 3.2m = 64m as conservative floor-count-based context estimate; architectural height not measured.",
+      "originalOsmHeightTag": "160",
+      "reference": "https://www.openstreetmap.org/way/478809905"
     },
     "483399390": {
       "osmId": "483399390",
@@ -537,7 +541,9 @@
       "facadeMaterial": "mat_glass_curtain_teal",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "stepped_parapet",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 218,
+      "heightSource": "https://www.newcenturygrandhangzhou.cn/Contact.html"
     },
     "544319784": {
       "osmId": "544319784",
@@ -781,7 +787,15 @@
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 150,
+      "heightSource": "https://www.openstreetmap.org/way/581734219",
+      "highRiseRefinement": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "floors": 38
+      },
+      "reference": "Separate 150 m commercial tower in OSM. Floor count, mullion spacing, glass colour and podium division are estimates."
     },
     "581734220": {
       "osmId": "581734220",
@@ -799,7 +813,9 @@
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 100,
+      "heightSource": "https://m.kan3721.com/show-1770.html and https://www.qianjiangdaguan.cn/ — estimated from 30 and 20 floors at 5 m per level."
     },
     "581811421": {
       "osmId": "581811421",
@@ -2428,7 +2444,9 @@
       "facadeMaterial": "mat_glass_curtain_gold",
       "roofMaterial": "mat_metal_champagne_bronze",
       "roofShape": "illuminated_crown",
-      "rationale": "Financial HQ / CBD tower -> warm champagne-gold reflective curtain wall + illuminated crown"
+      "rationale": "Financial HQ / CBD tower -> warm champagne-gold reflective curtain wall + illuminated crown",
+      "heightM": 155,
+      "heightSource": "Approximate main volume. Thirty-six 3.9 m upper levels plus a 13.5 m entrance and a small roof screen. https://www.goger.net/projects/nord-fortune-center-phase-1 and https://fdc.fang.com/news/2021-04-19/39401938.htm and https://www.taogongwei.com/building/detail/2351"
     },
     "581869890": {
       "osmId": "581869890",
@@ -2437,7 +2455,9 @@
       "facadeMaterial": "mat_glass_curtain_gold",
       "roofMaterial": "mat_metal_champagne_bronze",
       "roofShape": "illuminated_crown",
-      "rationale": "Financial HQ / CBD tower -> warm champagne-gold reflective curtain wall + illuminated crown"
+      "rationale": "Financial HQ / CBD tower -> warm champagne-gold reflective curtain wall + illuminated crown",
+      "heightM": 110,
+      "heightSource": "Approximate secondary volume scaled from the original OSM height ratio and photographs. Individual floor count is unconfirmed. https://www.goger.net/projects/nord-fortune-center-phase-1 and https://fdc.fang.com/news/2021-04-19/39401938.htm and https://www.taogongwei.com/building/detail/2351"
     },
     "581869891": {
       "osmId": "581869891",
@@ -2770,7 +2790,11 @@
       "facadeMaterial": "mat_facade_brick_academic",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "cornice_parapet",
-      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding",
+      "heightM": 64.6,
+      "heightSource": "The principal describes a 17-storey international exchange centre. The compact tower footprint is represented with 17 × 3.8m = 64.6m estimated height; its exact surveyed height and footprint-to-tower identity are unconfirmed.",
+      "originalOsmHeightTag": "100",
+      "reference": "https://www.eol.cn/zhejiang/zhejiang_news/201804/t20180418_1595952.shtml"
     },
     "604675383": {
       "osmId": "604675383",
@@ -2833,7 +2857,9 @@
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 279.7,
+      "heightSource": "https://www.skyscrapercenter.com/building/bodi-center-tower-c/15877"
     },
     "604681797": {
       "osmId": "604681797",
@@ -2842,7 +2868,9 @@
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 150.2,
+      "heightSource": "Both 150.2 m Bodi towers. The source IDs identify separate footprints. Letter assignment remains uncertain. https://www.skyscrapercenter.com/building/bodi-center-tower-a/15879 and https://www.skyscrapercenter.com/building/bodi-center-tower-b/15878"
     },
     "604681798": {
       "osmId": "604681798",
@@ -2851,7 +2879,9 @@
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 150.2,
+      "heightSource": "Both 150.2 m Bodi towers. The source IDs identify separate footprints. Letter assignment remains uncertain. https://www.skyscrapercenter.com/building/bodi-center-tower-a/15879 and https://www.skyscrapercenter.com/building/bodi-center-tower-b/15878"
     },
     "604681800": {
       "osmId": "604681800",
@@ -3103,7 +3133,9 @@
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 150,
+      "heightSource": "https://m.kan3721.com/show-1770.html and https://www.qianjiangdaguan.cn/ — estimated from 30 and 20 floors at 5 m per level."
     },
     "605026703": {
       "osmId": "605026703",
@@ -4563,7 +4595,11 @@
       "facadeMaterial": "mat_facade_residential_balcony",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "parapet_penthouse",
-      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy",
+      "heightM": 64.0,
+      "heightSource": "Conflicting OSM height=160 and building:levels=20: 8.0m per storey. Use 20 × 3.2m = 64m as conservative floor-count-based context estimate; architectural height not measured.",
+      "originalOsmHeightTag": "160",
+      "reference": "https://www.openstreetmap.org/way/627144998"
     },
     "627144999": {
       "osmId": "627144999",
@@ -4572,7 +4608,11 @@
       "facadeMaterial": "mat_facade_residential_balcony",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "parapet_penthouse",
-      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy",
+      "heightM": 64.0,
+      "heightSource": "Conflicting OSM height=160 and building:levels=20: 8.0m per storey. Use 20 × 3.2m = 64m as conservative floor-count-based context estimate; architectural height not measured.",
+      "originalOsmHeightTag": "160",
+      "reference": "https://www.openstreetmap.org/way/627144999"
     },
     "627145000": {
       "osmId": "627145000",
@@ -4581,7 +4621,11 @@
       "facadeMaterial": "mat_facade_residential_balcony",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "parapet_penthouse",
-      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy",
+      "heightM": 64.0,
+      "heightSource": "Conflicting OSM height=160 and building:levels=20: 8.0m per storey. Use 20 × 3.2m = 64m as conservative floor-count-based context estimate; architectural height not measured.",
+      "originalOsmHeightTag": "160",
+      "reference": "https://www.openstreetmap.org/way/627145000"
     },
     "627145001": {
       "osmId": "627145001",
@@ -9451,7 +9495,9 @@
       "facadeMaterial": "mat_glass_curtain_gold",
       "roofMaterial": "mat_metal_champagne_bronze",
       "roofShape": "illuminated_crown",
-      "rationale": "Financial HQ / CBD tower -> warm champagne-gold reflective curtain wall + illuminated crown"
+      "rationale": "Financial HQ / CBD tower -> warm champagne-gold reflective curtain wall + illuminated crown",
+      "heightM": 280,
+      "heightSource": "https://www.som.com/projects/one-century/"
     },
     "963352322": {
       "osmId": "963352322",
@@ -10038,7 +10084,9 @@
       "facadeMaterial": "mat_glass_curtain_gold",
       "roofMaterial": "mat_metal_champagne_bronze",
       "roofShape": "illuminated_crown",
-      "rationale": "Financial HQ / CBD tower -> warm champagne-gold reflective curtain wall + illuminated crown"
+      "rationale": "Financial HQ / CBD tower -> warm champagne-gold reflective curtain wall + illuminated crown",
+      "heightM": 223,
+      "heightSource": "https://www.skyscrapercenter.com/building/boya-times-center/42533"
     },
     "1011581692": {
       "osmId": "1011581692",
@@ -14533,6 +14581,252 @@
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "parapet_penthouse",
       "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "1160568072": {
+      "osmId": "1160568072",
+      "name": "",
+      "openShelter": true,
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "reference": "OSM building=carport. Open canopy over the original plan. Post spacing and panel depth are estimated."
+    },
+    "1165769211": {
+      "osmId": "1165769211",
+      "name": "杭州萧山国际机场凯悦酒店",
+      "supportFootprint": {
+        "osm": "relation/15686493",
+        "lon": 120.42934866612903,
+        "lat": 30.23675978387097,
+        "heightM": 6.4
+      },
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "reference": "OSM layer 5, ten levels, at least 99% above the layer 2 transit centre. Use a common estimated podium plane and retain top elevation from tagged storeys."
+    },
+    "1165769212": {
+      "osmId": "1165769212",
+      "name": "杭州萧山国际机场凯悦嘉轩酒店",
+      "supportFootprint": {
+        "osm": "relation/15686493",
+        "lon": 120.42934866612903,
+        "lat": 30.23675978387097,
+        "heightM": 6.4
+      },
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "reference": "OSM layer 5, ten levels, at least 99% above the layer 2 transit centre. Use a common estimated podium plane and retain top elevation from tagged storeys."
+    },
+    "1165769213": {
+      "osmId": "1165769213",
+      "name": "空港大厦C座",
+      "supportFootprint": {
+        "osm": "relation/15686493",
+        "lon": 120.42934866612903,
+        "lat": 30.23675978387097,
+        "heightM": 6.4
+      },
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "reference": "OSM layer 5, ten levels, at least 99% above the layer 2 transit centre. Use a common estimated podium plane and retain top elevation from tagged storeys."
+    },
+    "1165769214": {
+      "osmId": "1165769214",
+      "name": "空港大厦D座",
+      "supportFootprint": {
+        "osm": "relation/15686493",
+        "lon": 120.42934866612903,
+        "lat": 30.23675978387097,
+        "heightM": 6.4
+      },
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "reference": "OSM layer 5, ten levels, at least 99% above the layer 2 transit centre. Use a common estimated podium plane and retain top elevation from tagged storeys."
+    },
+    "1191856991": {
+      "osmId": "1191856991",
+      "name": "",
+      "openShelter": true,
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "reference": "OSM building=carport. Open canopy over the original plan. Post spacing and panel depth are estimated.",
+      "heightM": 3.65,
+      "heightSource": "Single-deck airport shelter clearance estimate from OSM use. No height survey available."
+    },
+    "1191856992": {
+      "osmId": "1191856992",
+      "name": "",
+      "openShelter": true,
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "reference": "OSM building=carport. Open canopy over the original plan. Post spacing and panel depth are estimated.",
+      "heightM": 3.65,
+      "heightSource": "Single-deck airport shelter clearance estimate from OSM use. No height survey available."
+    },
+    "1191856993": {
+      "osmId": "1191856993",
+      "name": "",
+      "openShelter": true,
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "reference": "OSM building=carport. Open canopy over the original plan. Post spacing and panel depth are estimated.",
+      "heightM": 3.65,
+      "heightSource": "Single-deck airport shelter clearance estimate from OSM use. No height survey available."
+    },
+    "15686493": {
+      "osmId": "15686493",
+      "name": "交通换乘中心",
+      "heightM": 6.4,
+      "heightSource": "Estimated 3.2 m per floor x 2 mapped levels, https://www.openstreetmap.org/relation/15686493",
+      "simpleSlab": true,
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "reference": "The transport centre occupies the first two levels beneath separately mapped hotel and commercial footprints."
+    },
+    "1209188394": {
+      "osmId": "1209188394",
+      "name": "",
+      "openShelter": true,
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "reference": "OSM building=roof. Open canopy over the original plan. Post spacing and panel depth are estimated.",
+      "heightM": 4.35,
+      "heightSource": "Single-deck airport shelter clearance estimate from OSM use. No height survey available."
+    },
+    "1275815248": {
+      "osmId": "1275815248",
+      "name": "",
+      "openShelter": true,
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "reference": "OSM building=roof. Open canopy over the original plan. Post spacing and panel depth are estimated.",
+      "heightM": 4.35,
+      "heightSource": "Single-deck airport shelter clearance estimate from OSM use. No height survey available."
+    },
+    "1286708079": {
+      "osmId": "1286708079",
+      "name": "",
+      "openShelter": true,
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "reference": "OSM building=roof. Open canopy over the original plan. Post spacing and panel depth are estimated.",
+      "heightM": 4.35,
+      "heightSource": "Single-deck airport shelter clearance estimate from OSM use. No height survey available."
+    },
+    "1458822359": {
+      "osmId": "1458822359",
+      "name": "",
+      "openShelter": true,
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "reference": "OSM building=roof. Open canopy over the original plan. Post spacing and panel depth are estimated.",
+      "heightM": 4.35,
+      "heightSource": "Single-deck airport shelter clearance estimate from OSM use. No height survey available."
+    },
+    "1458822360": {
+      "osmId": "1458822360",
+      "name": "",
+      "openShelter": true,
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "reference": "OSM building=roof. Open canopy over the original plan. Post spacing and panel depth are estimated.",
+      "heightM": 4.35,
+      "heightSource": "Single-deck airport shelter clearance estimate from OSM use. No height survey available."
+    },
+    "1458822361": {
+      "osmId": "1458822361",
+      "name": "",
+      "openShelter": true,
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "reference": "OSM building=roof. Open canopy over the original plan. Post spacing and panel depth are estimated.",
+      "heightM": 4.35,
+      "heightSource": "Single-deck airport shelter clearance estimate from OSM use. No height survey available."
+    },
+    "1458822362": {
+      "osmId": "1458822362",
+      "name": "",
+      "openShelter": true,
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "reference": "OSM building=roof. Open canopy over the original plan. Post spacing and panel depth are estimated.",
+      "heightM": 4.35,
+      "heightSource": "Single-deck airport shelter clearance estimate from OSM use. No height survey available."
+    },
+    "1458822364": {
+      "osmId": "1458822364",
+      "name": "",
+      "openShelter": true,
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "reference": "OSM building=roof. Open canopy over the original plan. Post spacing and panel depth are estimated.",
+      "heightM": 4.35,
+      "heightSource": "Single-deck airport shelter clearance estimate from OSM use. No height survey available."
+    },
+    "21937409": {
+      "osmId": "21937409",
+      "name": "",
+      "openShelter": true,
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "reference": "OSM building=roof. Open canopy over the original plan. Post spacing and panel depth are estimated."
+    },
+    "1576772106": {
+      "osmId": "1576772106",
+      "name": "",
+      "openShelter": true,
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "reference": "OSM building=roof. Open canopy over the original plan. Post spacing and panel depth are estimated."
+    },
+    "1587545709": {
+      "osmId": "1587545709",
+      "name": "",
+      "openShelter": true,
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "reference": "OSM building=roof. Open canopy over the original plan. Post spacing and panel depth are estimated.",
+      "heightM": 4.35,
+      "heightSource": "Single-deck airport shelter clearance estimate from OSM use. No height survey available."
+    },
+    "1587545710": {
+      "osmId": "1587545710",
+      "name": "",
+      "openShelter": true,
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "reference": "OSM building=roof. Open canopy over the original plan. Post spacing and panel depth are estimated.",
+      "heightM": 4.35,
+      "heightSource": "Single-deck airport shelter clearance estimate from OSM use. No height survey available."
+    },
+    "1587545711": {
+      "osmId": "1587545711",
+      "name": "",
+      "openShelter": true,
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "reference": "OSM building=roof. Open canopy over the original plan. Post spacing and panel depth are estimated.",
+      "heightM": 4.35,
+      "heightSource": "Single-deck airport shelter clearance estimate from OSM use. No height survey available."
+    },
+    "1587545712": {
+      "osmId": "1587545712",
+      "name": "",
+      "openShelter": true,
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "reference": "OSM building=roof. Open canopy over the original plan. Post spacing and panel depth are estimated.",
+      "heightM": 4.35,
+      "heightSource": "Single-deck airport shelter clearance estimate from OSM use. No height survey available."
+    },
+    "1587545713": {
+      "osmId": "1587545713",
+      "name": "",
+      "openShelter": true,
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "reference": "OSM building=roof. Open canopy over the original plan. Post spacing and panel depth are estimated.",
+      "heightM": 4.35,
+      "heightSource": "Single-deck airport shelter clearance estimate from OSM use. No height survey available."
     }
   }
 }

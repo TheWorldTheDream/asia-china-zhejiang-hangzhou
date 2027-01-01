@@ -3,6 +3,7 @@
   "buildingId": "cn-330109-hangzhou-gate",
   "slug": "hangzhou-gate",
   "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
   "name": "杭州之门 · 世纪中心双塔",
@@ -10,90 +11,190 @@
   "category": "tower",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 120.23258,
-    "lat": 30.22975,
-    "baseAltM": 10.08,
-    "yawDeg": 52,
-    "cutoutRadiusM": 138,
+    "lon": 120.23255673,
+    "lat": 30.22974485,
+    "baseAltM": 10.305,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
       "1015040645",
       "1015040647",
       "1015040646",
-      "1015040644",
       "1015040643",
-      "1034395930",
-      "1034395939",
-      "919127980",
-      "962239462",
-      "962239463"
+      "1015040644"
     ]
   },
   "architecturalAudit": {
-    "officialName": "绿地杭州世纪中心（杭州之门）",
-    "officialNameEn": "Greenland Hangzhou Century Center (The Gate of Hangzhou / Hangzhou Arch)",
-    "architect": "SOM (Skidmore, Owings & Merrill) + 华东建筑设计研究院 (ECADI)",
-    "structuralHeightM": 282.0,
+    "officialName": "杭州之门 · 世纪中心双塔",
+    "officialNameEn": "Hangzhou Gate Twin Towers (310m)",
+    "architect": "Skidmore, Owings & Merrill (SOM)",
     "architecturalHeightM": 310.0,
+    "modelMaximumY": 310.209,
     "floors": 64,
-    "clearSpanM": 60.0,
-    "archClearHeightM": 22.0,
-    "structuralSystem": "刚性钢筋混凝土核心筒双塔 + 底部 60m×22m 钢结构月洞门拱连桥 + 上方双曲马鞍面悬链线玻璃钢索垂幕（刚柔并济抗震体系）",
+    "structuralSystem": "双塔连续曲面幕墙；开放弧形连桥和悬链线钢索玻璃垂幕。",
     "keyFeaturesVerified": [
-      "64 层双塔结构高 282m，外侧展翅斜切塔冠升至 310m（呼应‘双峰插云’与杭州首字母 H）",
-      "双塔之间中央 60m 地面轴线完全敞开并设镜面水池，绝无实心裙房封堵门洞",
-      "底部跨度 60m、净高 22m 拱形钢连桥，下缘与水面倒影围合成江南传统‘月洞门’",
-      "连桥上方悬挂双曲马鞍面形悬链线玻璃与菱形钢索网格垂幕（非外部笨重交叉钢笼）",
-      "立面采用流畅竖向铝合金窗框肋条，内嵌连续竖向线性 LED 灯带直达 310m 塔冠"
+      "way/1015040645、1015040647两座真实建筑平面和连线；1015040646连接体独立源形状。",
+      "SOM官网310m、64层，双塔连续玻璃、圆润顶缘和嵌入竖向灯线。",
+      "开放月洞门拱桥，玻璃与钢材悬链线垂幕；商业裙房真实白色几何表皮及部分未完工框架来自2026年5月现场。"
     ],
+    "referenceSources": [
+      "https://www.somchina.cn/projects/绿地杭州世纪中心/",
+      "https://www.archiposition.com/items/20240606020748",
+      "https://www.openstreetmap.org/way/1015040645",
+      "https://www.openstreetmap.org/way/1015040647",
+      "https://zzhz.zjol.com.cn/ycpd/zhwgrym/202605/t20260529_31691544.shtml",
+      "https://pic.hangzhou.com.cn/hzyx/content/content_9072256.html"
+    ],
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": true,
+    "photoReferences": [
+      {
+        "title": "sunflower2025-3.jpg",
+        "descriptionUrl": "https://pic.hangzhou.com.cn/hzyx/content/content_9072256.html",
+        "imageUrl": "https://pic.hangzhou.com.cn/hzyx/images/2025-08/30/033a3b4b-d861-497d-989b-280c606666ef.jpg",
+        "artistHtml": "潮新闻记者 俞刘东 摄",
+        "license": "原版权方保留；公开照片仅供建筑事实核对，不随资产分发。",
+        "usage": "独立实图核查，无图像像素进入模型、贴图或分发资产。",
+        "captureDate": "2025-08-29",
+        "dateEvidence": "新闻正文明确记者8月29日到博奥路与奔竞大道交叉口东南侧实地拍摄；每图分别注明潮新闻记者俞刘东摄，次日发布。",
+        "observation": "花海后方双塔深蓝玻璃、连续竖向分格、柔和弧顶；相邻国博上盖楼体的波浪形金属屋面与深色玻璃横窗明确可见。",
+        "viewHeightEvidence": "地面花海视角，拍摄机位高度未测。",
+        "imageSha256": "0a7c8d327f927cb223463b2818a14ed8a01e261cdcb5b5cb4234b19a0f81a60f"
+      },
+      {
+        "title": "sunflower2025-8.jpg",
+        "descriptionUrl": "https://pic.hangzhou.com.cn/hzyx/content/content_9072256.html",
+        "imageUrl": "https://pic.hangzhou.com.cn/hzyx/images/2025-08/30/3c0736a6-3348-48c3-ad74-e4555568719a.jpg",
+        "artistHtml": "潮新闻记者 俞刘东 摄",
+        "license": "原版权方保留；公开照片仅供建筑事实核对，不随资产分发。",
+        "usage": "独立实图核查，无图像像素进入模型、贴图或分发资产。",
+        "captureDate": "2025-08-29",
+        "dateEvidence": "采访正文明确2025-08-29实地，图片逐张署记者俞刘东。",
+        "observation": "高位宽景同框定位双塔与国博一期多段长廊及上盖物业弧形高冠，确认各实体之间的空间关系与色调。",
+        "viewHeightEvidence": "高位或地面远视，实际AGL未公布。",
+        "imageSha256": "5523379450745aed53111d25fc5d90540ae7cb82e9822e83b01059a419b4f67e"
+      },
+      {
+        "title": "gate2026-actual-9.jpg",
+        "descriptionUrl": "https://zzhz.zjol.com.cn/ycpd/zhwgrym/202605/t20260529_31691544.shtml",
+        "imageUrl": "https://meizi-zjol-1577-pub.zjol.com.cn/ycpd/zhwgrym/202605/2060272456831918096_1280px.jpg",
+        "artistHtml": "住在杭州网 记者 詹慧雯",
+        "license": "原版权方保留；公开照片仅供建筑事实核对，不随资产分发。",
+        "usage": "独立实图核查，无图像像素进入模型、贴图或分发资产。",
+        "captureDate": "2026-05",
+        "dateEvidence": "2026-05-29新闻明确系记者当期实地调查，实拍双塔附近商业外立面仍在施工；照片路径202605，未公布拍摄日。",
+        "observation": "临街高层双塔呈圆润顶部及连续深蓝玻璃，裙房可见曲线屋顶钢架和玻璃幕墙工事。",
+        "viewHeightEvidence": "地面近景，AGL未测。",
+        "imageSha256": "a9bd48a67f41a7075c910b7fdbd9b8874c30e96d24f2c951602e7feafcbbe419",
+        "captureDateRange": [
+          "2026-05-01",
+          "2026-05-29"
+        ]
+      },
+      {
+        "title": "gate2026-actual-3.jpg",
+        "descriptionUrl": "https://zzhz.zjol.com.cn/ycpd/zhwgrym/202605/t20260529_31691544.shtml",
+        "imageUrl": "https://meizi-zjol-1577-pub.zjol.com.cn/ycpd/zhwgrym/202605/2060272456831918084_1280px.jpg",
+        "artistHtml": "住在杭州网 记者 詹慧雯",
+        "license": "原版权方保留；公开照片仅供建筑事实核对，不随资产分发。",
+        "usage": "独立实图核查，无图像像素进入模型、贴图或分发资产。",
+        "captureDate": "2026-05",
+        "dateEvidence": "2026-05-29同期现场实探，稿件逐图说明商场的在建状态；图片目录202605，无具体拍摄日。",
+        "observation": "AURA街面白色菱形表皮与背后的圆润玻璃塔身；实际临街尺度及金属几何。",
+        "viewHeightEvidence": "地面现场视图，AGL未测。",
+        "imageSha256": "de4dbec33180eeca8e77beb89bf907d9748e1c7f678a0e7d2949c96aac39881f",
+        "captureDateRange": [
+          "2026-05-01",
+          "2026-05-29"
+        ]
+      },
+      {
+        "title": "gate2026-actual-5.jpg",
+        "descriptionUrl": "https://zzhz.zjol.com.cn/ycpd/zhwgrym/202605/t20260529_31691544.shtml",
+        "imageUrl": "https://meizi-zjol-1577-pub.zjol.com.cn/ycpd/zhwgrym/202605/2060272456831918088_1280px.jpg",
+        "artistHtml": "住在杭州网 记者 詹慧雯",
+        "license": "原版权方保留；公开照片仅供建筑事实核对，不随资产分发。",
+        "usage": "独立实图核查，无图像像素进入模型、贴图或分发资产。",
+        "captureDate": "2026-05",
+        "dateEvidence": "同一2026-05-29实地调查稿件，内场二期裙房局部尚未完成幕墙和结构。",
+        "observation": "混凝土梁柱及部分裸露框架、已安装的局部钢结构雨棚；竣工细部不可由该照片推断。",
+        "viewHeightEvidence": "地面现场，AGL未测。",
+        "imageSha256": "2a2ab50855d469333e5f270a19115a3801dc9031c05a576ebc89845905949836",
+        "captureDateRange": [
+          "2026-05-01",
+          "2026-05-29"
+        ]
+      }
+    ],
+    "modelAssumptions": [
+      "两个塔楼基底各约2910㎡、真实中心点间距约110m；坐标轴线从源轮廓直接烘焙。上部收分、局部曲率和吊幕参数按照片比例与SOM结构说明近似。",
+      "2026年5月照片仅证实当时商业外立面阶段性工况；2027年当前最终完工比例未知。裙房以已见外形及部分裸露梁柱表达，无临时广告标语复制。",
+      "实际夜景竖线LED由SOM记录，模型中发光线的亮度、节目和具体每窗灯具数量是近似。"
+    ],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "1015040645",
+        "1015040647",
+        "1015040646",
+        "1015040643",
+        "1015040644"
+      ],
+      "pivotWGS84": [
+        120.23255673,
+        30.22974485
+      ],
+      "baseAltM": 10.305,
+      "yawDeg": 0,
+      "method": "真实OSM平面按本地ENU米制直接转换，各模型世界轴向烘焙于网格；地面来自当前区DEM，基础向下覆盖。"
+    },
     "nightLighting": {
-      "signature": "竖向幕墙窗框线性 LED 轮廓阵列 + 310m 斜切翼冠光带 + 悬链线垂幕与月洞门拱腹洗墙灯",
+      "signature": "垂直白青色嵌入灯线、桥下柔和暖色轮廓。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
-      ],
-      "emissiveMaterials": [
-        "mat_glass_curtain_sky",
-        "mat_led_accent_primary",
-        "mat_led_accent_secondary"
       ]
     },
-    "referenceSources": [
-      "SOM (Skidmore, Owings & Merrill) Hangzhou Century Center Project Monograph",
-      "CTBUH Skyscraper Center — Greenland Hangzhou Century Center (310m, 64F)",
-      "华东建筑设计研究院《绿地杭州世纪中心超限高层与悬链线垂幕结构设计》"
-    ]
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary",
+      "mat_metal_anodized_silver",
+      "mat_shell_ptfe_perforated",
+      "mat_stone_travertine_warm"
+    ],
+    "photoReviewedSha256": "110d312733be764b234e0e667b6926cf1e87a9002ef26e120cb968811fe97fd4"
   },
   "modelArtifact": {
     "file": "landmarks/hangzhou-gate.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hangzhou-gate.glb",
-    "sha256": "b7da088418ebda751d76332c6296771aeb002542848c8c9981ddf593bbeb4ee2",
-    "bytes": 3500252,
-    "vertices": 88109,
-    "triangles": 55450,
-    "primitives": 11,
+    "sha256": "110d312733be764b234e0e667b6926cf1e87a9002ef26e120cb968811fe97fd4",
+    "bytes": 7998856,
+    "vertices": 209586,
+    "triangles": 106603,
+    "primitives": 9,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_stone_travertine_warm",
       "mat_concrete_architectural",
-      "gate_mirror_pool",
-      "mat_glass_curtain_sky",
-      "mat_glass_clear_structural",
+      "mat_stone_travertine_warm",
+      "mat_shell_ptfe_perforated",
       "mat_metal_anodized_silver",
-      "mat_foliage_canopy_lush",
-      "gate_tree_bark",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
       "mat_led_accent_primary",
-      "mat_led_accent_secondary"
+      "mat_led_accent_secondary",
+      "mat_glass_clear_structural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/build_hangzhou_landmarks.py (v4 WebGPU-PBR)",
+    "generator": "pipeline/build_hangzhou_hero_2027.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:13:48Z"
+    "verifiedAt": "2027-01-01T00:00:00Z"
   }
 }

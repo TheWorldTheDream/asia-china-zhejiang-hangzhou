@@ -3,76 +3,85 @@
   "buildingId": "cn-330109-xianghu-water-gate",
   "slug": "xianghu-water-gate",
   "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "湘湖城山阁与跨湖桥古建群",
-  "nameEn": "Xianghu Vaulted Bridge & Pavilions",
+  "name": "湘湖新老跨湖桥",
+  "nameEn": "Xianghu Kuahuqiao Bridges",
   "category": "hub",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.22118,
     "lat": 30.14735,
-    "baseAltM": 9.79,
-    "yawDeg": -48,
-    "cutoutRadiusM": 88,
+    "baseAltM": 4.65,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": []
   },
   "architecturalAudit": {
-    "officialName": "湘湖城山阁与跨湖桥水岸古建群",
-    "officialNameEn": "Xianghu Vaulted Stone Bridge & Chengshan Jiangnan Pavilions",
-    "architect": "江南宋韵传统水岸石拱廊桥与重檐歇山楼阁",
-    "structuralHeightM": 33.0,
-    "architecturalHeightM": 36.0,
-    "floors": 3,
-    "structuralSystem": "五孔镂空圆拱石券古桥 + 汉白玉望柱石栏 + 中央三重檐与两侧二重檐飞檐翘角木构楼阁",
+    "officialName": "湘湖新老跨湖桥",
+    "officialNameEn": "Xianghu Kuahuqiao Bridges",
+    "architect": "未独立核实",
+    "structuralHeightM": 7.77,
+    "architecturalHeightM": 7.77,
+    "structuralSystem": "五孔通行石拱桥与临岸单孔仿古景观桥；石券、贯通拱洞、桥面、望柱栏杆。",
     "keyFeaturesVerified": [
-      "五座完全镂空贯通的半圆石拱桥洞（游船视线通透），桥面呈江南传统弧形拱背",
-      "屋面采用立体小青瓦法线贴图、四条暗木戗脊起翘与檐口斗拱，首层桥面中央穿堂敞开",
-      "每层翼角下悬挂传统暖黄宫灯，顶部设鎏金葫芦宝顶"
+      "2025-12-21都市快报现场摄影：老跨湖桥（左）与新跨湖桥（右），五孔通车桥和近岸单孔仿古桥并立",
+      "旧桥2016年依据1934年照片恢复单孔马蹄形拱桥，现为景观桥",
+      "OSM way/154443344 实际中轴线；文献桥长90.9m、宽7m"
     ],
     "nightLighting": {
-      "signature": "飞檐翼角悬垂宫灯暖金光晕 + 桥栏望柱夜航灯 + 楼阁花格木窗暖黄内透",
+      "signature": "参考当前模型的低强度窗面内透；无夜景证据，不标实景灯光。",
       "supportedModes": [
-        "daily",
-        "asian_games",
-        "golden_gala",
-        "cyber_pulse"
-      ],
-      "emissiveMaterials": [
-        "palace_lantern_warm"
+        "daily"
       ]
     },
     "referenceSources": [
-      "杭州萧山湘湖国家旅游度假区跨湖桥与城山阁传统江南营造形制参考"
-    ]
+      "https://hzdaily.hangzhou.com.cn/dskb/2025/12/21/article_detail_2_20251221A051.html",
+      "https://www.thepaper.cn/newsDetail_forward_17453510",
+      "https://www.china-qiao.com/ql15/hz_ql/hzvql170.htm",
+      "https://www.openstreetmap.org/way/154443344"
+    ],
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://hzdaily.hangzhou.com.cn/dskb/2025/12/21/article_detail_2_20251221A051.html",
+        "imageUrl": "https://fsnews.hangzhou.com.cn/group1/M00/7A/2C/rB4AiWlHDmiAXseXAAFcVrygCkE646.jpg",
+        "captureDate": "2025-12",
+        "dateEvidence": "2025-12-21都市快报记者近期实地采访及红杉时令现场摄影报道，图注明确两座实桥；无EXIF精确日。",
+        "observation": "实地新闻图注指示两桥，通车桥五孔、近岸单孔景观桥，无亭阁。",
+        "viewHeightEvidence": "空中俯瞰，AGL未知。",
+        "license": "公开可浏览，著作权归原作者；仅供参照，不复制照片到资产",
+        "reviewImageSha256": "6e14613fca6645add4dfbae6c4fe1650da14e12319e7a875a79440bd6545161d",
+        "reviewImageTransform": "本地审阅JPEG转换文件散列；源网页图片仅作视觉参考。"
+      }
+    ],
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": true,
+    "modelLimitations": "近岸旧桥精确轴线未单独测绘，依据现场照片在新桥西北端临水侧估计。桥拱、栏杆及净空估算；湘湖建模水位4.65m，桥面高程约11.5m与背景道路编译标高匹配。",
+    "photoReviewedSha256": "1a8852be1c1f1be90edbdcf7b1af82212e193a5cf4bc783e151343e468eec496"
   },
   "modelArtifact": {
     "file": "landmarks/xianghu-water-gate.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/xianghu-water-gate.glb",
-    "sha256": "b70a3f1e54b456760202cefe6559792eb5a44d18452b5f0042bd4072df960a0c",
-    "bytes": 1328840,
-    "vertices": 32258,
-    "triangles": 23728,
-    "primitives": 9,
+    "sha256": "1a8852be1c1f1be90edbdcf7b1af82212e193a5cf4bc783e151343e468eec496",
+    "bytes": 592864,
+    "vertices": 15456,
+    "triangles": 7728,
+    "primitives": 4,
     "materialSlots": [
-      "mat_stone_granite_plaza",
       "mat_stone_travertine_warm",
-      "jiangnan_vermilion_wood",
-      "jiangnan_carved_ebony",
-      "mat_roof_clay_tile_jiangnan",
-      "mat_metal_champagne_bronze",
-      "mat_foliage_canopy_lush",
-      "xianghu_tree_bark",
-      "palace_lantern_warm"
+      "mat_stone_travertine_warm",
+      "bridge-stone-roadway",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/build_hangzhou_landmarks.py (v4 WebGPU-PBR)",
+    "generator": "pipeline/refine_xiaoshan_civic_landmarks.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:13:48Z"
+    "verifiedAt": "2027-01-01T02:00:00Z"
   }
 }

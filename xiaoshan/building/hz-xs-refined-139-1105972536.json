@@ -2,12 +2,13 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-hz-xs-refined-139-1105972536",
   "slug": "hz-xs-refined-139-1105972536",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
   "name": "国家税务总局杭州市萧山区税务局临浦税务所办税服务厅",
-  "nameEn": "Xiaoshan Refined Urban Building #139 (22m)",
-  "category": "civic",
+  "nameEn": "Building 1105972536",
+  "category": "procedural_building",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.243516,
@@ -21,50 +22,66 @@
   },
   "architecturalAudit": {
     "officialName": "国家税务总局杭州市萧山区税务局临浦税务所办税服务厅",
-    "officialNameEn": "Xiaoshan Refined Urban Building #139 (22m)",
-    "architecturalHeightM": 22.0,
-    "keyFeaturesVerified": [
-      "萧山 30%+ 精修覆盖：OSM way/1105972536 1:1 基底校准"
+    "officialNameEn": "Building 1105972536",
+    "architect": "未核实",
+    "architecturalHeightM": 28.4,
+    "sourceFootprints": [
+      {
+        "sourceId": "1105972536",
+        "sourceUrl": "https://www.openstreetmap.org/way/1105972536",
+        "heightM": 28.4,
+        "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+        "baseAltM": 8.97,
+        "additionalSources": [],
+        "originalHeightTag": null,
+        "sourceLevels": null
+      }
     ],
+    "modelLocalTopM": 28.4,
+    "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+    "keyFeaturesVerified": [
+      "OSM way/1105972536 mapped exterior outline and any courtyard holes retained; height 28.40m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 8/8). Individual facade, roof type, entrances, structure and lighting are unverified."
+    ],
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/1105972536"
+    ],
+    "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
     "nightLighting": {
+      "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
       ]
-    },
-    "referenceSources": [
-      "OpenStreetMap way/1105972536"
-    ]
+    }
   },
   "modelArtifact": {
     "file": "landmarks/hz-xs-refined-139-1105972536.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-xs-refined-139-1105972536.glb",
-    "sha256": "d40edad3a7e9d5c3e261bdead8b5d1c11e46dbe1451996c37d256890e3edf040",
-    "bytes": 35104,
-    "vertices": 454,
-    "triangles": 518,
-    "primitives": 9,
+    "sha256": "7ffa04ed6137a5a776f4ac70663662430a9ea480cebdf493332b0ada494d768f",
+    "bytes": 33456,
+    "vertices": 684,
+    "triangles": 340,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_glass_clear_structural",
       "mat_metal_anodized_silver",
-      "mat_metal_champagne_bronze",
-      "mat_shell_ptfe_perforated",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_primary"
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+    "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:13:48Z"
+    "verifiedAt": "2027-01-01T02:09:19Z"
   }
 }

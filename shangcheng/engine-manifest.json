@@ -5498,8 +5498,8 @@
     },
     {
       "id": "hz-tall-shangcheng-001-627090473",
-      "name": "上城天际线高层建筑群 #01 (220m · 2栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #01 (220m · 2 Towers)",
+      "name": "上城建筑组 (2个源轮廓)",
+      "nameEn": "Shangcheng context building group (2 source outlines)",
       "file": "landmarks/hz-tall-shangcheng-001-627090473.glb",
       "wgs84": {
         "lon": 120.200961,
@@ -5563,8 +5563,8 @@
     },
     {
       "id": "hz-tall-shangcheng-002-293000743",
-      "name": "泛海国际中心等超高层建筑群 (2塔)",
-      "nameEn": "Shangcheng 泛海国际中心 (2 Towers)",
+      "name": "上城建筑组 (2个源轮廓)",
+      "nameEn": "Shangcheng context building group (2 source outlines)",
       "file": "landmarks/hz-tall-shangcheng-002-293000743.glb",
       "wgs84": {
         "lon": 120.206797,
@@ -5628,8 +5628,8 @@
     },
     {
       "id": "hz-tall-shangcheng-003-293132114",
-      "name": "迪凯国际中心等超高层建筑群 (2塔)",
-      "nameEn": "Shangcheng 迪凯国际中心 (2 Towers)",
+      "name": "上城建筑组 (2个源轮廓)",
+      "nameEn": "Shangcheng context building group (2 source outlines)",
       "file": "landmarks/hz-tall-shangcheng-003-293132114.glb",
       "wgs84": {
         "lon": 120.211882,
@@ -5694,7 +5694,7 @@
     {
       "id": "hz-tall-shangcheng-004-627124372",
       "name": "泛海国际中心",
-      "nameEn": "Shangcheng 泛海国际中心 (200m)",
+      "nameEn": "Building 627124372",
       "file": "landmarks/hz-tall-shangcheng-004-627124372.glb",
       "wgs84": {
         "lon": 120.206886,
@@ -5758,8 +5758,8 @@
     },
     {
       "id": "hz-tall-shangcheng-005-293132502",
-      "name": "上城天际线高层建筑群 #05 (160m · 1栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #05 (160m · 1 Towers)",
+      "name": "上城建筑 (293132502)",
+      "nameEn": "Building 293132502",
       "file": "landmarks/hz-tall-shangcheng-005-293132502.glb",
       "wgs84": {
         "lon": 120.220203,
@@ -5823,8 +5823,8 @@
     },
     {
       "id": "hz-tall-shangcheng-006-612729809",
-      "name": "东方润园会所等超高层建筑群 (5塔)",
-      "nameEn": "Shangcheng 东方润园会所 (5 Towers)",
+      "name": "上城建筑组 (5个源轮廓)",
+      "nameEn": "Shangcheng context building group (5 source outlines)",
       "file": "landmarks/hz-tall-shangcheng-006-612729809.glb",
       "wgs84": {
         "lon": 120.218259,
@@ -5888,8 +5888,8 @@
     },
     {
       "id": "hz-tall-shangcheng-007-627093792",
-      "name": "上城天际线高层建筑群 #07 (160m · 1栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #07 (160m · 1 Towers)",
+      "name": "上城建筑 (627093792)",
+      "nameEn": "Building 627093792",
       "file": "landmarks/hz-tall-shangcheng-007-627093792.glb",
       "wgs84": {
         "lon": 120.202441,
@@ -5953,8 +5953,8 @@
     },
     {
       "id": "hz-tall-shangcheng-008-895437247",
-      "name": "上城天际线高层建筑群 #08 (160m · 1栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #08 (160m · 1 Towers)",
+      "name": "上城建筑 (895437247)",
+      "nameEn": "Building 895437247",
       "file": "landmarks/hz-tall-shangcheng-008-895437247.glb",
       "wgs84": {
         "lon": 120.219392,
@@ -6019,7 +6019,7 @@
     {
       "id": "hz-tall-shangcheng-009-605335716",
       "name": "东杭大厦",
-      "nameEn": "Shangcheng 东杭大厦 (137m)",
+      "nameEn": "Building 605335716",
       "file": "landmarks/hz-tall-shangcheng-009-605335716.glb",
       "wgs84": {
         "lon": 120.205289,
@@ -6083,8 +6083,8 @@
     },
     {
       "id": "hz-tall-shangcheng-010-293132504",
-      "name": "上城天际线高层建筑群 #10 (120m · 2栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #10 (120m · 2 Towers)",
+      "name": "上城建筑组 (2个源轮廓)",
+      "nameEn": "Shangcheng context building group (2 source outlines)",
       "file": "landmarks/hz-tall-shangcheng-010-293132504.glb",
       "wgs84": {
         "lon": 120.218021,
@@ -6148,8 +6148,8 @@
     },
     {
       "id": "hz-tall-shangcheng-011-293132497",
-      "name": "上城天际线高层建筑群 #11 (220m · 2栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #11 (220m · 2 Towers)",
+      "name": "上城建筑组 (2个源轮廓)",
+      "nameEn": "Shangcheng context building group (2 source outlines)",
       "file": "landmarks/hz-tall-shangcheng-011-293132497.glb",
       "wgs84": {
         "lon": 120.218804,
@@ -6213,8 +6213,8 @@
     },
     {
       "id": "hz-tall-shangcheng-012-627148993",
-      "name": "上城天际线高层建筑群 #12 (220m · 9栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #12 (220m · 9 Towers)",
+      "name": "上城建筑组 (9个源轮廓)",
+      "nameEn": "Shangcheng context building group (9 source outlines)",
       "file": "landmarks/hz-tall-shangcheng-012-627148993.glb",
       "wgs84": {
         "lon": 120.209397,
@@ -6278,8 +6278,8 @@
     },
     {
       "id": "hz-tall-shangcheng-013-627149015",
-      "name": "上城天际线高层建筑群 #13 (220m · 5栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #13 (220m · 5 Towers)",
+      "name": "上城建筑组 (5个源轮廓)",
+      "nameEn": "Shangcheng context building group (5 source outlines)",
       "file": "landmarks/hz-tall-shangcheng-013-627149015.glb",
       "wgs84": {
         "lon": 120.205637,
@@ -6343,8 +6343,8 @@
     },
     {
       "id": "hz-tall-shangcheng-014-627149020",
-      "name": "上城天际线高层建筑群 #14 (220m · 1栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #14 (220m · 1 Towers)",
+      "name": "上城建筑 (627149020)",
+      "nameEn": "Building 627149020",
       "file": "landmarks/hz-tall-shangcheng-014-627149020.glb",
       "wgs84": {
         "lon": 120.206583,
@@ -6408,8 +6408,8 @@
     },
     {
       "id": "hz-tall-shangcheng-015-627149021",
-      "name": "上城天际线高层建筑群 #15 (220m · 1栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #15 (220m · 1 Towers)",
+      "name": "上城建筑 (627149021)",
+      "nameEn": "Building 627149021",
       "file": "landmarks/hz-tall-shangcheng-015-627149021.glb",
       "wgs84": {
         "lon": 120.209605,
@@ -6473,8 +6473,8 @@
     },
     {
       "id": "hz-tall-shangcheng-016-627104714",
-      "name": "上城天际线高层建筑群 #16 (180m · 5栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #16 (180m · 5 Towers)",
+      "name": "上城建筑组 (5个源轮廓)",
+      "nameEn": "Shangcheng context building group (5 source outlines)",
       "file": "landmarks/hz-tall-shangcheng-016-627104714.glb",
       "wgs84": {
         "lon": 120.195867,
@@ -6538,8 +6538,8 @@
     },
     {
       "id": "hz-tall-shangcheng-017-517711594",
-      "name": "上城天际线高层建筑群 #17 (140m · 2栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #17 (140m · 2 Towers)",
+      "name": "上城建筑组 (2个源轮廓)",
+      "nameEn": "Shangcheng context building group (2 source outlines)",
       "file": "landmarks/hz-tall-shangcheng-017-517711594.glb",
       "wgs84": {
         "lon": 120.166534,
@@ -6603,8 +6603,8 @@
     },
     {
       "id": "hz-tall-shangcheng-018-521052973",
-      "name": "上城天际线高层建筑群 #18 (120m · 7栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #18 (120m · 7 Towers)",
+      "name": "上城建筑组 (7个源轮廓)",
+      "nameEn": "Shangcheng context building group (7 source outlines)",
       "file": "landmarks/hz-tall-shangcheng-018-521052973.glb",
       "wgs84": {
         "lon": 120.161691,
@@ -6668,8 +6668,8 @@
     },
     {
       "id": "hz-tall-shangcheng-019-555039730",
-      "name": "上城天际线高层建筑群 #19 (120m · 5栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #19 (120m · 5 Towers)",
+      "name": "上城建筑组 (5个源轮廓)",
+      "nameEn": "Shangcheng context building group (5 source outlines)",
       "file": "landmarks/hz-tall-shangcheng-019-555039730.glb",
       "wgs84": {
         "lon": 120.200605,
@@ -6733,8 +6733,8 @@
     },
     {
       "id": "hz-tall-shangcheng-020-555039785",
-      "name": "上城天际线高层建筑群 #20 (120m · 1栋)",
-      "nameEn": "Shangcheng Skyline High-Rise Cluster #20 (120m · 1 Towers)",
+      "name": "上城建筑 (555039785)",
+      "nameEn": "Building 555039785",
       "file": "landmarks/hz-tall-shangcheng-020-555039785.glb",
       "wgs84": {
         "lon": 120.199035,
@@ -6798,8 +6798,8 @@
     },
     {
       "id": "hz-mega-shangcheng-001-611775872",
-      "name": "上城大型城市综合体 #01 (20,704㎡)",
-      "nameEn": "Shangcheng Mega Complex #01 (20,704 m²)",
+      "name": "上城建筑 (611775872)",
+      "nameEn": "Building 611775872",
       "file": "landmarks/hz-mega-shangcheng-001-611775872.glb",
       "wgs84": {
         "lon": 120.254171,
@@ -6863,8 +6863,8 @@
     },
     {
       "id": "hz-mega-shangcheng-002-1469988920",
-      "name": "上城大型城市综合体 #02 (17,269㎡)",
-      "nameEn": "Shangcheng Mega Complex #02 (17,269 m²)",
+      "name": "上城建筑 (1469988920)",
+      "nameEn": "Building 1469988920",
       "file": "landmarks/hz-mega-shangcheng-002-1469988920.glb",
       "wgs84": {
         "lon": 120.212921,
@@ -6928,8 +6928,8 @@
     },
     {
       "id": "hz-mega-shangcheng-003-533803783",
-      "name": "上城大型城市综合体 #03 (16,992㎡)",
-      "nameEn": "Shangcheng Mega Complex #03 (16,992 m²)",
+      "name": "上城建筑 (533803783)",
+      "nameEn": "Building 533803783",
       "file": "landmarks/hz-mega-shangcheng-003-533803783.glb",
       "wgs84": {
         "lon": 120.207196,
@@ -6993,8 +6993,8 @@
     },
     {
       "id": "hz-mega-shangcheng-004-611645479",
-      "name": "上城大型城市综合体 #04 (16,725㎡)",
-      "nameEn": "Shangcheng Mega Complex #04 (16,725 m²)",
+      "name": "上城建筑 (611645479)",
+      "nameEn": "Building 611645479",
       "file": "landmarks/hz-mega-shangcheng-004-611645479.glb",
       "wgs84": {
         "lon": 120.248745,
@@ -7059,7 +7059,7 @@
     {
       "id": "hz-mega-shangcheng-005-1497302780",
       "name": "杭州七堡花园城",
-      "nameEn": "Shangcheng 杭州七堡花园城",
+      "nameEn": "Building 1497302780",
       "file": "landmarks/hz-mega-shangcheng-005-1497302780.glb",
       "wgs84": {
         "lon": 120.238059,
@@ -7123,8 +7123,8 @@
     },
     {
       "id": "hz-mega-shangcheng-006-1498154486",
-      "name": "上城大型城市综合体 #06 (12,368㎡)",
-      "nameEn": "Shangcheng Mega Complex #06 (12,368 m²)",
+      "name": "上城建筑 (1498154486)",
+      "nameEn": "Building 1498154486",
       "file": "landmarks/hz-mega-shangcheng-006-1498154486.glb",
       "wgs84": {
         "lon": 120.182666,
@@ -7188,8 +7188,8 @@
     },
     {
       "id": "hz-mega-shangcheng-007-1468629792",
-      "name": "上城大型城市综合体 #07 (12,201㎡)",
-      "nameEn": "Shangcheng Mega Complex #07 (12,201 m²)",
+      "name": "上城建筑 (1468629792)",
+      "nameEn": "Building 1468629792",
       "file": "landmarks/hz-mega-shangcheng-007-1468629792.glb",
       "wgs84": {
         "lon": 120.221908,
@@ -7254,7 +7254,7 @@
     {
       "id": "hz-mega-shangcheng-008-613063889",
       "name": "杭州四季青面料市场",
-      "nameEn": "Shangcheng 杭州四季青面料市场",
+      "nameEn": "Building 613063889",
       "file": "landmarks/hz-mega-shangcheng-008-613063889.glb",
       "wgs84": {
         "lon": 120.197545,
@@ -7319,7 +7319,7 @@
     {
       "id": "hz-mega-shangcheng-009-292998657",
       "name": "杭州电视台／杭州广播电台",
-      "nameEn": "Shangcheng 杭州电视台／杭州广播电台",
+      "nameEn": "Building 292998657",
       "file": "landmarks/hz-mega-shangcheng-009-292998657.glb",
       "wgs84": {
         "lon": 120.195633,
@@ -7384,7 +7384,7 @@
     {
       "id": "hz-mega-shangcheng-010-888309132",
       "name": "杭州大勇招待所",
-      "nameEn": "Shangcheng 杭州大勇招待所",
+      "nameEn": "Building 888309132",
       "file": "landmarks/hz-mega-shangcheng-010-888309132.glb",
       "wgs84": {
         "lon": 120.191391,
@@ -7514,7 +7514,7 @@
     {
       "id": "hz-mega-shangcheng-012-529830175",
       "name": "杭州市公安局指挥大楼",
-      "nameEn": "Shangcheng 杭州市公安局指挥大楼",
+      "nameEn": "Building 529830175",
       "file": "landmarks/hz-mega-shangcheng-012-529830175.glb",
       "wgs84": {
         "lon": 120.193888,
@@ -7579,7 +7579,7 @@
     {
       "id": "hz-mega-shangcheng-013-611757907",
       "name": "欧亚达家居",
-      "nameEn": "Shangcheng 欧亚达家居",
+      "nameEn": "Building 611757907",
       "file": "landmarks/hz-mega-shangcheng-013-611757907.glb",
       "wgs84": {
         "lon": 120.197665,
@@ -7644,7 +7644,7 @@
     {
       "id": "hz-mega-shangcheng-014-546775127",
       "name": "杭州近江食品市场",
-      "nameEn": "Shangcheng 杭州近江食品市场",
+      "nameEn": "Building 546775127",
       "file": "landmarks/hz-mega-shangcheng-014-546775127.glb",
       "wgs84": {
         "lon": 120.191855,
@@ -7709,7 +7709,7 @@
     {
       "id": "hz-mega-shangcheng-015-611272083",
       "name": "1号楼",
-      "nameEn": "Shangcheng 1号楼",
+      "nameEn": "Building 611272083",
       "file": "landmarks/hz-mega-shangcheng-015-611272083.glb",
       "wgs84": {
         "lon": 120.194571,
@@ -7774,7 +7774,7 @@
     {
       "id": "hz-mega-shangcheng-016-8467511",
       "name": "杭州地铁七堡OCC/七堡车辆段DCC",
-      "nameEn": "Shangcheng 杭州地铁七堡OCC/七堡车辆段DCC",
+      "nameEn": "Building 8467511",
       "file": "landmarks/hz-mega-shangcheng-016-8467511.glb",
       "wgs84": {
         "lon": 120.239685,
@@ -7839,7 +7839,7 @@
     {
       "id": "hz-mega-shangcheng-017-516172072",
       "name": "乐购",
-      "nameEn": "Shangcheng 乐购",
+      "nameEn": "Building 516172072",
       "file": "landmarks/hz-mega-shangcheng-017-516172072.glb",
       "wgs84": {
         "lon": 120.202584,

@@ -2,12 +2,13 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330102-hz-mega-shangcheng-005-1497302780",
   "slug": "hz-mega-shangcheng-005-1497302780",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/zhejiang/hangzhou/shangcheng",
   "adcode": "330102",
   "name": "杭州七堡花园城",
-  "nameEn": "Shangcheng 杭州七堡花园城",
-  "category": "commercial",
+  "nameEn": "Building 1497302780",
+  "category": "procedural_building",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.238059,
@@ -21,50 +22,66 @@
   },
   "architecturalAudit": {
     "officialName": "杭州七堡花园城",
-    "officialNameEn": "Shangcheng 杭州七堡花园城",
-    "architecturalHeightM": 22.0,
-    "keyFeaturesVerified": [
-      "大截面单体实测轮廓精修: 1497302780"
+    "officialNameEn": "Building 1497302780",
+    "architect": "未核实",
+    "architecturalHeightM": 35.1,
+    "sourceFootprints": [
+      {
+        "sourceId": "1497302780",
+        "sourceUrl": "https://www.openstreetmap.org/way/1497302780",
+        "heightM": 35.1,
+        "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+        "baseAltM": 11.62,
+        "additionalSources": [],
+        "originalHeightTag": null,
+        "sourceLevels": null
+      }
     ],
+    "modelLocalTopM": 35.03,
+    "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+    "keyFeaturesVerified": [
+      "OSM way/1497302780 mapped exterior outline and any courtyard holes retained; height 35.10m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 5/10). Individual facade, roof type, entrances, structure and lighting are unverified."
+    ],
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/1497302780"
+    ],
+    "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
     "nightLighting": {
+      "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
       ]
-    },
-    "referenceSources": [
-      "OpenStreetMap (13,800 m²)"
-    ]
+    }
   },
   "modelArtifact": {
     "file": "landmarks/hz-mega-shangcheng-005-1497302780.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/hz-mega-shangcheng-005-1497302780.glb",
-    "sha256": "ea9f71f21de4953d2ac9b176686587a1a802522cc55fd80b10886991710eb0f1",
-    "bytes": 126984,
-    "vertices": 2857,
-    "triangles": 1742,
-    "primitives": 9,
+    "sha256": "4b2af11d032bf5c7dc32934e4fbfab48a918da40b88f6c56962768f3b9f7ce45",
+    "bytes": 99184,
+    "vertices": 2418,
+    "triangles": 1184,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_glass_curtain_gold",
+      "mat_metal_anodized_silver",
       "mat_glass_clear_structural",
-      "mat_metal_champagne_bronze",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_secondary"
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+    "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:14:12Z"
+    "verifiedAt": "2027-01-01T02:09:19Z"
   }
 }

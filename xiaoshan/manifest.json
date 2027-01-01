@@ -1,6 +1,6 @@
 {
   "schemaVersion": "theworld.region/v1",
-  "buildId": "v5-7899b7abd1c1",
+  "buildId": "hydro-111d14fc608a",
   "id": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
   "name": "杭州市萧山区（钱江世纪城 · 萧山国际机场 · 亚运村 · 湘湖 · 全域）",
@@ -81,26 +81,27 @@
     }
   },
   "stats": {
-    "buildingsCount": 3913,
-    "buildingsMidCount": 2567,
-    "landmarkCutouts": 1346,
-    "landmarksCount": 1245,
-    "landmarkBuildingsCount": 1244,
+    "buildingsCount": 3912,
+    "buildingsMidCount": 2620,
+    "landmarkCutouts": 1292,
+    "landmarksCount": 1242,
+    "landmarkBuildingsCount": 1238,
     "unmodeledOver100mCount": 0,
     "heightSources": {
-      "osm": 1533,
+      "osm": 1516,
       "dsm": 16,
-      "typology": 2364
+      "typology": 2347,
+      "reference": 33
     },
     "buildingArchetypes": {
-      "residential_balcony_tower": 1278,
-      "modern_curtain_tower": 679,
+      "residential_balcony_tower": 1281,
+      "modern_curtain_tower": 695,
       "academic_campus": 265,
-      "jiangnan_heritage": 119,
-      "financial_gold_tower": 67,
-      "tech_headquarters": 55,
-      "industrial_depot": 94,
-      "commercial_mall": 10
+      "jiangnan_heritage": 126,
+      "financial_gold_tower": 66,
+      "tech_headquarters": 58,
+      "industrial_depot": 113,
+      "commercial_mall": 16
     },
     "maxBuildingHeightM": 310.0,
     "elevationRangeM": [
@@ -108,21 +109,26 @@
       570.88
     ],
     "bytes": {
-      "terrainLow": 535136,
-      "terrainMid": 3773052,
+      "terrainLow": 1444348,
+      "terrainMid": 6076712,
       "water": 2996752,
       "roads": 6388908,
-      "buildingsLow": 5936292,
-      "buildingsMid": 10737500
+      "buildingsLow": 6393608,
+      "buildingsMid": 11943680
     },
     "triangles": {
-      "terrainLow": 15470,
-      "terrainMid": 110322,
+      "terrainLow": 42147,
+      "terrainMid": 178110,
       "water": 64704,
       "roads": 103926,
-      "buildingsLow": 62824,
-      "buildingsMid": 143128
-    }
+      "buildingsLow": 67420,
+      "buildingsMid": 157073
+    },
+    "footprintDuplicatesResolved": 1,
+    "recentPhotoVerifiedLandmarksCount": 16,
+    "recentPhotoVerifiedBuildingCount": 14,
+    "legacyPhotoAuditPendingCount": 19,
+    "proceduralLandmarksCount": 1207
   },
   "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
   "attribution": [
@@ -133,16 +139,37 @@
       "notes": "Building footprints, roads, water bodies, and waterways (WGS84)."
     },
     {
-      "name": "Copernicus DEM GLO-30 (ESA / DLR / Airbus)",
-      "license": "COP-DEM-GLO-30-F (Full, Free & Open)",
-      "url": "https://doi.org/10.5270/ESA-c5d3d65",
-      "notes": "30m elevation grid (EGM2008 orthometric height)."
+      "name": "Mapzen Terrain Tiles on AWS Open Data (Terrarium z13)",
+      "url": "https://registry.opendata.aws/terrain-tiles/",
+      "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/{x}/{y}.png",
+      "license": "Public domain (USGS SRTM and GMTED2010, NOAA ETOPO1)",
+      "licenseUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "zoom": 13,
+      "tilePixelSpacingApproxM": 16.53,
+      "gridSize": [
+        960,
+        800
+      ],
+      "gridSpacingApproxM": [
+        46.18,
+        46.42
+      ],
+      "verticalDatum": "Unverified for local tiles. No geoid or tide-datum transformation applied.",
+      "notes": "Global SRTM and GMTED2010 courtesy of USGS, ETOPO1 courtesy of NOAA. Source contributions vary by tile. Pixel spacing does not establish survey accuracy. Bilinear resampling at district cell centres and 3×3 outlier rejection. Input clipped to 0.4–950 m and rounded to 0.1 m. Ground estimated by smoothing, local low-percentile filtering, mapped water and bank constraints. Rendered terrain is an adaptive mesh. No surveyed building, bathymetry or tide heights inferred.",
+      "landCoverMethod": "Classification derived from OpenStreetMap water, roads and buildings, elevation and local vegetation rules. WorldCover is a limited overlay on the shared source grid."
     },
     {
-      "name": "ESA WorldCover 2021 v200",
+      "name": "ESA WorldCover 2021 v200 (Xiaoshan core only)",
       "license": "CC-BY-4.0",
       "url": "https://doi.org/10.5281/zenodo.7254221",
-      "notes": "10m global landcover classification used for biome terrain shading."
+      "bounds": [
+        120.2,
+        30.13,
+        120.32,
+        30.24
+      ],
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N30E120_Map.tif",
+      "notes": "© ESA WorldCover project 2021. Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. The 10 m product was sampled to 1 arcsecond within the indicated patch of the shared city grid, then resampled per district."
     },
     {
       "name": "TheWorld Contributors (LoD3 Procedural Landmarks)",
@@ -187,13 +214,44 @@
   ],
   "waterModel": {
     "source": "OpenStreetMap water polygons and open waterways (ODbL-1.0)",
-    "method": "Constrained triangulation of mapped banks and polygon holes; width-tagged streams and conservative river/canal buffers where banks are unmapped; no raster-cell water planes.",
-    "shorelineSimplificationM": {
-      "detailed": 3.0,
-      "context": 6.0
-    },
+    "method": "Union of mapped banks preserving holes. Missing open canal or river widths estimated along mapped lines. Raster classes never extend the water boundary.",
     "mappedAreaM2": 178850756.65,
     "surfaceAreaM2": 181691418.68,
-    "elevationMethod": "Local source DEM-derived hydraulic field and rendered terrain clearance; approximate, not surveyed water-level measurements."
+    "elevationMethod": "Local DEM estimates with gradient-limited connecting reaches. Level lake and reservoir stages use interior samples or a local fallback. TIN shoreline controls and triangle intersection constraints maintain 0.08 m minimum terrain clearance at both LODs. Not bathymetry or live tide.",
+    "stageReferences": {
+      "湘湖": 4.65,
+      "西湖": 7.15,
+      "钱塘江": {
+        "midTideM": {
+          "闻堰": 4.27,
+          "闸口": 4.205,
+          "七堡": 4.095
+        },
+        "stationPlacement": "Approximate centreline projections. Last measured reach slope extrapolated downstream.",
+        "source": "https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=ae20caad4d9c4378959f9030d7e4e10f.pdf#page=71"
+      },
+      "xianghuSource": "https://hznews.hangzhou.com.cn/chengshi/content/2011-08/01/content_3826033.htm",
+      "westLakeSource": "https://epb.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=ae20caad4d9c4378959f9030d7e4e10f.pdf#page=71"
+    },
+    "rangeM": [
+      0.4,
+      345.8477
+    ],
+    "datumNote": "Qiantang station mid-tides use the 1985 national datum. Yellow Sea lake levels use the published normal West Lake control and midpoint of the 4.5–4.8 m Xianghu Phase II range, extended across its mapped lake. Approximate alignment to terrain, no geoid conversion.",
+    "navigation": {
+      "points": 151,
+      "method": "One continuous mapped river, ferry or configured route using a nominal 52 m inward bank buffer. Heights sampled on the rendered triangles. Empty if no qualifying route."
+    },
+    "shorelineSimplificationM": {
+      "detailed": 3.0,
+      "context": 6.0,
+      "additional": 0.0
+    },
+    "contextMinimumAreaM2": 150
+  },
+  "lighting": {
+    "glassGain": 0.12,
+    "facadeGain": 0.65,
+    "roadGain": 0.45
   }
 }

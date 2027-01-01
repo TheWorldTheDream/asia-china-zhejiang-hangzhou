@@ -2125,7 +2125,8 @@
       "scale": 1.0,
       "cutoutRadiusM": 65.0,
       "replacesOsmIds": [
-        "559755370"
+        "559755370",
+        "559755369"
       ],
       "heightM": 30.0,
       "description": "基于 OpenStreetMap 实测轮廓 (way/559755370, 138m×94m, 朝向 19.0°) 精雕 曙光路双观·百花艺术中心 三维内凹立面、屋顶构件与街道门廊景观。",
@@ -2636,9 +2637,9 @@
     },
     {
       "id": "hz-mega-xihu-001-57179",
-      "name": "西湖大型城市综合体 #01 (30,556㎡)",
-      "nameEn": "Xihu Mega Complex #01 (30,556 m²)",
-      "category": "commercial",
+      "name": "西湖建筑 (57179)",
+      "nameEn": "Building 57179",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-xihu-001-57179.glb",
       "lon": 120.129159,
       "lat": 30.2666,
@@ -2649,44 +2650,72 @@
       "replacesOsmIds": [
         "57179"
       ],
-      "heightM": 36.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 30,556㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 76.1,
+      "description": "西湖建筑 (57179)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (30,556 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "西湖大型城市综合体 #01 (30,556㎡)",
-        "officialNameEn": "Xihu Mega Complex #01 (30,556 m²)",
-        "architecturalHeightM": 36.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 57179"
+        "officialName": "西湖建筑 (57179)",
+        "officialNameEn": "Building 57179",
+        "architect": "未核实",
+        "architecturalHeightM": 76.1,
+        "sourceFootprints": [
+          {
+            "sourceId": "57179",
+            "sourceUrl": "https://www.openstreetmap.org/relation/57179",
+            "heightM": 76.1,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 13.64,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 75.89,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM relation/57179 mapped exterior outline and any courtyard holes retained; height 76.10m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 1/20). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/relation/57179"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (30,556 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 3297,
-        "triangles": 1962,
-        "primitives": 9,
+        "vertices": 8394,
+        "triangles": 4068,
+        "primitives": 5,
         "textures": 28,
-        "bytes": 143696
-      }
+        "bytes": 325032
+      },
+      "extentRadiusM": 255.42,
+      "triangles": 4068,
+      "bytes": 325032,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 506.8,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-mega-xihu-002-1395445934",
-      "name": "西湖大型城市综合体 #02 (25,969㎡)",
-      "nameEn": "Xihu Mega Complex #02 (25,969 m²)",
-      "category": "stadium",
+      "name": "西湖建筑 (1395445934)",
+      "nameEn": "Building 1395445934",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-xihu-002-1395445934.glb",
       "lon": 120.06619,
       "lat": 30.285416,
@@ -2697,44 +2726,72 @@
       "replacesOsmIds": [
         "1395445934"
       ],
-      "heightM": 22.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 25,969㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 51.3,
+      "description": "西湖建筑 (1395445934)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (25,969 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "西湖大型城市综合体 #02 (25,969㎡)",
-        "officialNameEn": "Xihu Mega Complex #02 (25,969 m²)",
-        "architecturalHeightM": 22.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 1395445934"
+        "officialName": "西湖建筑 (1395445934)",
+        "officialNameEn": "Building 1395445934",
+        "architect": "未核实",
+        "architecturalHeightM": 51.3,
+        "sourceFootprints": [
+          {
+            "sourceId": "1395445934",
+            "sourceUrl": "https://www.openstreetmap.org/way/1395445934",
+            "heightM": 51.3,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 9.62,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 51.37,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/1395445934 mapped exterior outline and any courtyard holes retained; height 51.30m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 2/15). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/1395445934"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (25,969 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 1158,
-        "triangles": 1204,
-        "primitives": 8,
+        "vertices": 3742,
+        "triangles": 1818,
+        "primitives": 5,
         "textures": 23,
-        "bytes": 64116
-      }
+        "bytes": 149156
+      },
+      "extentRadiusM": 133.93,
+      "triangles": 1818,
+      "bytes": 149156,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 263.9,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-mega-xihu-003-1187987030",
       "name": "浙江金湖机电有限公司",
-      "nameEn": "Xihu 浙江金湖机电有限公司",
-      "category": "industrial",
+      "nameEn": "Building 1187987030",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-xihu-003-1187987030.glb",
       "lon": 120.085122,
       "lat": 30.290688,
@@ -2745,44 +2802,72 @@
       "replacesOsmIds": [
         "1187987030"
       ],
-      "heightM": 22.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 24,653㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 10.4,
+      "description": "浙江金湖机电有限公司按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (24,653 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "浙江金湖机电有限公司",
-        "officialNameEn": "Xihu 浙江金湖机电有限公司",
-        "architecturalHeightM": 22.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 1187987030"
+        "officialNameEn": "Building 1187987030",
+        "architect": "未核实",
+        "architecturalHeightM": 10.4,
+        "sourceFootprints": [
+          {
+            "sourceId": "1187987030",
+            "sourceUrl": "https://www.openstreetmap.org/way/1187987030",
+            "heightM": 10.4,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 9.64,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 10.42,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/1187987030 mapped exterior outline and any courtyard holes retained; height 10.40m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 2/2). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/1187987030"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (24,653 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 502,
-        "triangles": 338,
-        "primitives": 10,
+        "vertices": 556,
+        "triangles": 276,
+        "primitives": 5,
         "textures": 31,
-        "bytes": 36272
-      }
+        "bytes": 28652
+      },
+      "extentRadiusM": 148.85,
+      "triangles": 276,
+      "bytes": 28652,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 293.7,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-mega-xihu-004-674577859",
       "name": "浙江浙能燃料集团有限公司",
-      "nameEn": "Xihu 浙江浙能燃料集团有限公司",
-      "category": "industrial",
+      "nameEn": "Building 674577859",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-xihu-004-674577859.glb",
       "lon": 120.09281,
       "lat": 30.27029,
@@ -2793,44 +2878,72 @@
       "replacesOsmIds": [
         "674577859"
       ],
-      "heightM": 22.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 19,571㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 40.4,
+      "description": "浙江浙能燃料集团有限公司按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (19,571 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "浙江浙能燃料集团有限公司",
-        "officialNameEn": "Xihu 浙江浙能燃料集团有限公司",
-        "architecturalHeightM": 22.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 674577859"
+        "officialNameEn": "Building 674577859",
+        "architect": "未核实",
+        "architecturalHeightM": 40.4,
+        "sourceFootprints": [
+          {
+            "sourceId": "674577859",
+            "sourceUrl": "https://www.openstreetmap.org/way/674577859",
+            "heightM": 40.4,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 10.33,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 40.4,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/674577859 mapped exterior outline and any courtyard holes retained; height 40.40m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 12/12). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/674577859"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (19,571 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 502,
-        "triangles": 338,
-        "primitives": 10,
+        "vertices": 780,
+        "triangles": 388,
+        "primitives": 5,
         "textures": 31,
-        "bytes": 36240
-      }
+        "bytes": 37096
+      },
+      "extentRadiusM": 109.54,
+      "triangles": 388,
+      "bytes": 37096,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 215.1,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-mega-xihu-005-13114675",
       "name": "8号楼",
-      "nameEn": "Xihu 8号楼",
-      "category": "civic",
+      "nameEn": "Building 13114675",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-xihu-005-13114675.glb",
       "lon": 120.128844,
       "lat": 30.23695,
@@ -2841,44 +2954,72 @@
       "replacesOsmIds": [
         "13114675"
       ],
-      "heightM": 22.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 14,247㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 33.9,
+      "description": "8号楼按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (14,247 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "8号楼",
-        "officialNameEn": "Xihu 8号楼",
-        "architecturalHeightM": 22.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 13114675"
+        "officialNameEn": "Building 13114675",
+        "architect": "未核实",
+        "architecturalHeightM": 33.9,
+        "sourceFootprints": [
+          {
+            "sourceId": "13114675",
+            "sourceUrl": "https://www.openstreetmap.org/relation/13114675",
+            "heightM": 33.9,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 14.37,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 33.87,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM relation/13114675 mapped exterior outline and any courtyard holes retained; height 33.90m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 1/10). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/relation/13114675"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (14,247 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 1910,
-        "triangles": 1246,
-        "primitives": 10,
+        "vertices": 8190,
+        "triangles": 3966,
+        "primitives": 5,
         "textures": 31,
-        "bytes": 92224
-      }
+        "bytes": 317280
+      },
+      "extentRadiusM": 118.88,
+      "triangles": 3966,
+      "bytes": 317280,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 233.8,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-mega-xihu-006-29104516",
-      "name": "西湖大型城市综合体 #06 (13,460㎡)",
-      "nameEn": "Xihu Mega Complex #06 (13,460 m²)",
-      "category": "civic",
+      "name": "西湖建筑 (29104516)",
+      "nameEn": "Building 29104516",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-xihu-006-29104516.glb",
       "lon": 120.116517,
       "lat": 30.279997,
@@ -2889,44 +3030,72 @@
       "replacesOsmIds": [
         "29104516"
       ],
-      "heightM": 22.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 13,460㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 40.5,
+      "description": "西湖建筑 (29104516)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (13,460 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "西湖大型城市综合体 #06 (13,460㎡)",
-        "officialNameEn": "Xihu Mega Complex #06 (13,460 m²)",
-        "architecturalHeightM": 22.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 29104516"
+        "officialName": "西湖建筑 (29104516)",
+        "officialNameEn": "Building 29104516",
+        "architect": "未核实",
+        "architecturalHeightM": 40.5,
+        "sourceFootprints": [
+          {
+            "sourceId": "29104516",
+            "sourceUrl": "https://www.openstreetmap.org/way/29104516",
+            "heightM": 40.5,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 11.83,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 40.48,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/29104516 mapped exterior outline and any courtyard holes retained; height 40.50m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 12/12). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/29104516"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (13,460 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 1790,
-        "triangles": 1186,
-        "primitives": 11,
+        "vertices": 1374,
+        "triangles": 678,
+        "primitives": 5,
         "textures": 35,
-        "bytes": 89420
-      }
+        "bytes": 59660
+      },
+      "extentRadiusM": 121.71,
+      "triangles": 678,
+      "bytes": 59660,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 239.4,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-mega-xihu-007-1413025893",
       "name": "杭州市电信工程有限公司",
-      "nameEn": "Xihu 杭州市电信工程有限公司",
-      "category": "civic",
+      "nameEn": "Building 1413025893",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-xihu-007-1413025893.glb",
       "lon": 120.122079,
       "lat": 30.276036,
@@ -2937,44 +3106,72 @@
       "replacesOsmIds": [
         "1413025893"
       ],
-      "heightM": 22.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 9,798㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 44.4,
+      "description": "杭州市电信工程有限公司按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (9,798 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "杭州市电信工程有限公司",
-        "officialNameEn": "Xihu 杭州市电信工程有限公司",
-        "architecturalHeightM": 22.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 1413025893"
+        "officialNameEn": "Building 1413025893",
+        "architect": "未核实",
+        "architecturalHeightM": 44.4,
+        "sourceFootprints": [
+          {
+            "sourceId": "1413025893",
+            "sourceUrl": "https://www.openstreetmap.org/way/1413025893",
+            "heightM": 44.4,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 9.95,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 44.24,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/1413025893 mapped exterior outline and any courtyard holes retained; height 44.40m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 13/13). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/1413025893"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (9,798 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 1710,
-        "triangles": 1146,
-        "primitives": 10,
+        "vertices": 918,
+        "triangles": 456,
+        "primitives": 5,
         "textures": 31,
-        "bytes": 84612
-      }
+        "bytes": 42396
+      },
+      "extentRadiusM": 91.71,
+      "triangles": 456,
+      "bytes": 42396,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 179.4,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-mega-xihu-008-1175565204",
-      "name": "西湖大型城市综合体 #08 (9,382㎡)",
-      "nameEn": "Xihu Mega Complex #08 (9,382 m²)",
-      "category": "commercial",
+      "name": "西湖建筑 (1175565204)",
+      "nameEn": "Building 1175565204",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-xihu-008-1175565204.glb",
       "lon": 120.063839,
       "lat": 30.290211,
@@ -2985,44 +3182,72 @@
       "replacesOsmIds": [
         "1175565204"
       ],
-      "heightM": 36.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 9,382㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 64.1,
+      "description": "西湖建筑 (1175565204)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (9,382 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
-        "officialName": "西湖大型城市综合体 #08 (9,382㎡)",
-        "officialNameEn": "Xihu Mega Complex #08 (9,382 m²)",
-        "architecturalHeightM": 36.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 1175565204"
+        "officialName": "西湖建筑 (1175565204)",
+        "officialNameEn": "Building 1175565204",
+        "architect": "未核实",
+        "architecturalHeightM": 64.1,
+        "sourceFootprints": [
+          {
+            "sourceId": "1175565204",
+            "sourceUrl": "https://www.openstreetmap.org/way/1175565204",
+            "heightM": 64.1,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 6.78,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 64.26,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/1175565204 mapped exterior outline and any courtyard holes retained; height 64.10m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 11/17). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/1175565204"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (9,382 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 2857,
-        "triangles": 1742,
-        "primitives": 9,
+        "vertices": 1574,
+        "triangles": 776,
+        "primitives": 5,
         "textures": 28,
-        "bytes": 126948
-      }
+        "bytes": 67228
+      },
+      "extentRadiusM": 72.69,
+      "triangles": 776,
+      "bytes": 67228,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 141.4,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-mega-xihu-009-232500959",
       "name": "东6东7教学楼",
-      "nameEn": "Xihu 东6东7教学楼",
-      "category": "civic",
+      "nameEn": "Building 232500959",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-xihu-009-232500959.glb",
       "lon": 120.086351,
       "lat": 30.303191,
@@ -3033,44 +3258,72 @@
       "replacesOsmIds": [
         "232500959"
       ],
-      "heightM": 22.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 9,008㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 19.0,
+      "description": "东6东7教学楼按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (9,008 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "东6东7教学楼",
-        "officialNameEn": "Xihu 东6东7教学楼",
-        "architecturalHeightM": 22.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 232500959"
+        "officialNameEn": "Building 232500959",
+        "architect": "未核实",
+        "architecturalHeightM": 19.0,
+        "sourceFootprints": [
+          {
+            "sourceId": "232500959",
+            "sourceUrl": "https://www.openstreetmap.org/way/232500959",
+            "heightM": 19.0,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 4.78,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 18.98,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/232500959 mapped exterior outline and any courtyard holes retained; height 19.00m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 4/6). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/232500959"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (9,008 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 1870,
-        "triangles": 1226,
-        "primitives": 10,
+        "vertices": 2874,
+        "triangles": 1402,
+        "primitives": 5,
         "textures": 31,
-        "bytes": 90688
-      }
+        "bytes": 116372
+      },
+      "extentRadiusM": 102.06,
+      "triangles": 1402,
+      "bytes": 116372,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 200.1,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-mega-xihu-010-161393066",
       "name": "东4教学楼",
-      "nameEn": "Xihu 东4教学楼",
-      "category": "civic",
+      "nameEn": "Building 161393066",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-xihu-010-161393066.glb",
       "lon": 120.084197,
       "lat": 30.301544,
@@ -3081,44 +3334,72 @@
       "replacesOsmIds": [
         "161393066"
       ],
-      "heightM": 22.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 8,820㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 22.9,
+      "description": "东4教学楼按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (8,820 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "东4教学楼",
-        "officialNameEn": "Xihu 东4教学楼",
-        "architecturalHeightM": 22.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 161393066"
+        "officialNameEn": "Building 161393066",
+        "architect": "未核实",
+        "architecturalHeightM": 22.9,
+        "sourceFootprints": [
+          {
+            "sourceId": "161393066",
+            "sourceUrl": "https://www.openstreetmap.org/way/161393066",
+            "heightM": 22.9,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 6.52,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 22.79,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/161393066 mapped exterior outline and any courtyard holes retained; height 22.90m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 5/7). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/161393066"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (8,820 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 1790,
-        "triangles": 1186,
-        "primitives": 11,
+        "vertices": 2328,
+        "triangles": 1140,
+        "primitives": 5,
         "textures": 35,
-        "bytes": 89412
-      }
+        "bytes": 95752
+      },
+      "extentRadiusM": 112.52,
+      "triangles": 1140,
+      "bytes": 95752,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 221.0,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     },
     {
       "id": "hz-mega-xihu-011-255623998",
       "name": "周厚复楼（化学实验中心）",
       "nameEn": "Chemistry Experimental Center",
-      "category": "civic",
+      "category": "procedural_building",
       "file": "landmarks/hz-mega-xihu-011-255623998.glb",
       "lon": 120.078586,
       "lat": 30.301361,
@@ -3129,38 +3410,66 @@
       "replacesOsmIds": [
         "255623998"
       ],
-      "heightM": 22.0,
-      "description": "杭州大截面积单体建筑专项精修：单基底面积 8,649㎡，按真实轴线构建退台幕墙、采光穹顶/空间大屋盖与夜景泛光。",
+      "heightM": 37.9,
+      "description": "周厚复楼（化学实验中心）按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
       "descriptionEn": "Refined mega-footprint landmark (8,649 m² base area).",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
       "audit": {
         "officialName": "周厚复楼（化学实验中心）",
         "officialNameEn": "Chemistry Experimental Center",
-        "architecturalHeightM": 22.0,
-        "keyFeaturesVerified": [
-          "大截面单体实测轮廓精修: 255623998"
+        "architect": "未核实",
+        "architecturalHeightM": 37.9,
+        "sourceFootprints": [
+          {
+            "sourceId": "255623998",
+            "sourceUrl": "https://www.openstreetmap.org/way/255623998",
+            "heightM": 37.9,
+            "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+            "baseAltM": 4.94,
+            "additionalSources": [],
+            "originalHeightTag": null,
+            "sourceLevels": null
+          }
         ],
+        "modelLocalTopM": 38.04,
+        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+        "keyFeaturesVerified": [
+          "OSM way/255623998 mapped exterior outline and any courtyard holes retained; height 37.90m.",
+          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 11/11). Individual facade, roof type, entrances, structure and lighting are unverified."
+        ],
+        "photoReferences": [],
+        "recentPhotoVerified": false,
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/255623998"
+        ],
+        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
         "nightLighting": {
+          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
           "supportedModes": [
             "daily",
             "asian_games",
             "golden_gala",
             "cyber_pulse"
           ]
-        },
-        "referenceSources": [
-          "OpenStreetMap (8,649 m²)"
-        ]
+        }
       },
       "stats": {
-        "vertices": 1630,
-        "triangles": 1106,
-        "primitives": 10,
+        "vertices": 1132,
+        "triangles": 560,
+        "primitives": 5,
         "textures": 31,
-        "bytes": 81580
-      }
+        "bytes": 50496
+      },
+      "extentRadiusM": 85.01,
+      "triangles": 560,
+      "bytes": 50496,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 166.0,
+      "sourceFootprintCount": 1,
+      "heightSource": "See individual sourceFootprints records in architecturalAudit."
     }
   ]
 }

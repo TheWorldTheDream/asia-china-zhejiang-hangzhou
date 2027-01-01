@@ -1,0 +1,89 @@
+{
+  "schema": "theworld.landmark-components/v1",
+  "source": "raw-sources/hangzhou/shangcheng/osm.zip",
+  "sourceSHA256": "b3792d57e827a1502470a2bdd23f09e654b014f3f59e1d3f8fac5c108b3828f6",
+  "method": "Area and perimeter ratios compare each component to the original registered parent in the source grid. These in-building parts remain present in the low source layer and are represented by one landmark in the near view. They do not add to the landmark count. The specific division into floors and surface articulation are estimates.",
+  "landmarks": [
+    {
+      "id": "udc-times-plaza",
+      "replacesOsmIds": [
+        "600800342",
+        "600800340",
+        "600800341"
+      ],
+      "componentEvidence": [
+        {
+          "osmId": "600800340",
+          "areaFractionInsideParent": 1.0,
+          "perimeterFractionShared": 0.5
+        },
+        {
+          "osmId": "600800341",
+          "areaFractionInsideParent": 1.0,
+          "perimeterFractionShared": 0.5
+        }
+      ],
+      "reason": "Two shafts A and B on a single mapped podium 600800342. The GLB contains two separate 1,526 m² roof footprints above 138.6 m. These cover 79.9% and 78.4% of the corresponding shaft traces."
+    },
+    {
+      "id": "qiantang-aviation-tower",
+      "replacesOsmIds": [
+        "611958775",
+        "611958779",
+        "611958780",
+        "611958781",
+        "611958782",
+        "611958783",
+        "611958784"
+      ],
+      "componentEvidence": [
+        {
+          "osmId": "611958779",
+          "areaFractionInsideParent": 1.0,
+          "perimeterFractionShared": 0.0
+        },
+        {
+          "osmId": "611958780",
+          "areaFractionInsideParent": 1.0,
+          "perimeterFractionShared": 0.0
+        },
+        {
+          "osmId": "611958781",
+          "areaFractionInsideParent": 1.0,
+          "perimeterFractionShared": 0.0
+        },
+        {
+          "osmId": "611958782",
+          "areaFractionInsideParent": 1.0,
+          "perimeterFractionShared": 0.0
+        },
+        {
+          "osmId": "611958783",
+          "areaFractionInsideParent": 1.0,
+          "perimeterFractionShared": 0.0
+        },
+        {
+          "osmId": "611958784",
+          "areaFractionInsideParent": 1.0,
+          "perimeterFractionShared": 0.0
+        }
+      ],
+      "reason": "Two groups of three concentric roof traces with identical rounded areas of 156, 273 and 436 m² per group inside 611958775. Both groups are covered by the two connected shafts of the landmark at heights above 49 m."
+    },
+    {
+      "id": "grand-hyatt-hangzhou",
+      "replacesOsmIds": [
+        "28538110",
+        "548510277"
+      ],
+      "componentEvidence": [
+        {
+          "osmId": "548510277",
+          "areaFractionInsideParent": 0.0379,
+          "perimeterFractionShared": 0.0
+        }
+      ],
+      "reason": "The mapped two-storey circular hotel annex shares the named hotel, tourism tag and two wall intersection nodes with the main 28538110. This attached volume and the main wing are represented together. The modelled rotunda is approximate."
+    }
+  ]
+}

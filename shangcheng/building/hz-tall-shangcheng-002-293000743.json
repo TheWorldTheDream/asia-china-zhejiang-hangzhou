@@ -2,12 +2,13 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330102-hz-tall-shangcheng-002-293000743",
   "slug": "hz-tall-shangcheng-002-293000743",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/zhejiang/hangzhou/shangcheng",
   "adcode": "330102",
-  "name": "泛海国际中心等超高层建筑群 (2塔)",
-  "nameEn": "Shangcheng 泛海国际中心 (2 Towers)",
-  "category": "tower",
+  "name": "上城建筑组 (2个源轮廓)",
+  "nameEn": "Shangcheng context building group (2 source outlines)",
+  "category": "skyscraper",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.206797,
@@ -21,54 +22,82 @@
     ]
   },
   "architecturalAudit": {
-    "officialName": "泛海国际中心等超高层建筑群 (2塔)",
-    "officialNameEn": "Shangcheng 泛海国际中心 (2 Towers)",
+    "officialName": "上城建筑组 (2个源轮廓)",
+    "officialNameEn": "Shangcheng context building group (2 source outlines)",
+    "architect": "未核实",
     "architecturalHeightM": 200.0,
-    "keyFeaturesVerified": [
-      "OSM >100m 实测多塔校准: 293000743, 921144017"
+    "sourceFootprints": [
+      {
+        "sourceId": "293000743",
+        "sourceUrl": "https://www.openstreetmap.org/way/293000743",
+        "heightM": 200.0,
+        "heightSource": "OSM height tag; individual architectural measurement pending.",
+        "baseAltM": 10.26,
+        "additionalSources": [],
+        "originalHeightTag": "200",
+        "sourceLevels": null
+      },
+      {
+        "sourceId": "921144017",
+        "sourceUrl": "https://www.openstreetmap.org/way/921144017",
+        "heightM": 200.0,
+        "heightSource": "OSM height tag; individual architectural measurement pending.",
+        "baseAltM": 13.63,
+        "additionalSources": [],
+        "originalHeightTag": "200",
+        "sourceLevels": null
+      }
     ],
+    "modelLocalTopM": 202.45,
+    "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+    "keyFeaturesVerified": [
+      "OSM way/293000743 mapped exterior outline and any courtyard holes retained; height 200.00m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/53). Individual facade, roof type, entrances, structure and lighting are unverified.",
+      "OSM way/921144017 mapped exterior outline and any courtyard holes retained; height 200.00m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/59). Individual facade, roof type, entrances, structure and lighting are unverified."
+    ],
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/293000743",
+      "https://www.openstreetmap.org/way/921144017"
+    ],
+    "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
     "nightLighting": {
+      "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
       ]
-    },
-    "referenceSources": [
-      "OpenStreetMap (120.20680E, 30.24385N)"
-    ]
+    }
   },
   "modelArtifact": {
     "file": "landmarks/hz-tall-shangcheng-002-293000743.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/hz-tall-shangcheng-002-293000743.glb",
-    "sha256": "4828832562aab11fd755f415c1c7b15767287d2b9d783a039cb512c96292339c",
-    "bytes": 119476,
-    "vertices": 2112,
-    "triangles": 2748,
-    "primitives": 12,
+    "sha256": "ad7a23d6bdae4d3fdd89566a91a3efba8e77e964b9269d47f48d1229f08398e2",
+    "bytes": 116408,
+    "vertices": 2808,
+    "triangles": 1400,
+    "primitives": 7,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_glass_curtain_teal",
-      "mat_glass_curtain_gold",
-      "mat_glass_clear_structural",
       "mat_metal_anodized_silver",
-      "mat_metal_champagne_bronze",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_primary",
-      "mat_led_accent_secondary"
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+    "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:14:12Z"
+    "verifiedAt": "2027-01-01T02:09:19Z"
   }
 }

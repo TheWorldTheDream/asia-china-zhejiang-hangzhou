@@ -1,0 +1,29 @@
+{
+  "schema": "theworld.landmark-components/v1",
+  "source": "raw-sources/hangzhou/binjiang/osm.zip",
+  "sourceSHA256": "488b1a057fe631e1b8bd1d78301772f2fb4f4aee0817dffecd71311db4361077",
+  "method": "Area and perimeter ratios compare each component to the original registered parent in the source grid. These in-building parts remain present in the low source layer and are represented by one landmark in the near view. They do not add to the landmark count. The specific division into floors and surface articulation are estimates.",
+  "landmarks": [
+    {
+      "id": "hikvision-global-hq",
+      "replacesOsmIds": [
+        "541904560",
+        "541904564",
+        "541904565"
+      ],
+      "componentEvidence": [
+        {
+          "osmId": "541904564",
+          "areaFractionInsideParent": 1.0,
+          "perimeterFractionShared": 0.9212
+        },
+        {
+          "osmId": "541904565",
+          "areaFractionInsideParent": 1.0,
+          "perimeterFractionShared": 0.8891
+        }
+      ],
+      "reason": "Two opposite wings on one 541904560 podium. Each lies wholly inside the parent and shares over 88% of its outline with that parent. The GLB has two distinct upper volumes above 80 m, one on each wing. Their setbacks and the centre of each upper volume are approximate."
+    }
+  ]
+}

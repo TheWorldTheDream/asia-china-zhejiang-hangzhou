@@ -1,0 +1,22 @@
+{
+  "source": "raw-sources/hangzhou/xihu/osm.zip",
+  "sourceSHA256": "fdf0dba7f6b0deaa4b6988f4a9819807fe6cf06c9d01f8990394f76befc6fdd9",
+  "removed": [
+    {
+      "source": "way/583931296",
+      "reason": "member",
+      "retainedBy": "relation/9388743"
+    },
+    {
+      "source": "way/676045757",
+      "reason": "member",
+      "retainedBy": "relation/9388591"
+    },
+    {
+      "source": "way/1534919627",
+      "reason": "member",
+      "retainedBy": "relation/21060204"
+    }
+  ],
+  "command": "python pipeline/repair_china_footprints.py --district xihu --layers-only --apply"
+}

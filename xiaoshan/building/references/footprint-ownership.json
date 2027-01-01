@@ -1,0 +1,12 @@
+{
+  "source": "raw-sources/hangzhou/xiaoshan/osm.zip",
+  "sourceSHA256": "5b692d04d806e1b45ebeadc931d312f07ce8dab6e3d1a901066b54bfb034122e",
+  "removed": [
+    {
+      "source": "way/604681815",
+      "reason": "member",
+      "retainedBy": "way/604681796"
+    }
+  ],
+  "command": "python pipeline/repair_china_footprints.py --district xiaoshan --layers-only --apply"
+}

@@ -2,69 +2,116 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-hz-mega-xiaoshan-053-1159124176",
   "slug": "hz-mega-xiaoshan-053-1159124176",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "8号馆",
-  "nameEn": "Xiaoshan Mega Complex #53 (22,086 m²)",
+  "name": "杭州大会展中心8号馆",
+  "nameEn": "Hangzhou Grand Convention and Exhibition Center, Hall 8",
   "category": "civic",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.412644,
     "lat": 30.27487,
     "baseAltM": 9.83,
-    "yawDeg": 0.0,
-    "cutoutRadiusM": 6.0,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
       "1159124176"
     ]
   },
   "architecturalAudit": {
-    "officialName": "8号馆",
-    "officialNameEn": "Xiaoshan Mega Complex #53 (22,086 m²)",
-    "architecturalHeightM": 22.0,
+    "officialName": "杭州大会展中心8号馆",
+    "officialNameEn": "Hangzhou Grand Convention and Exhibition Center, Hall 8",
+    "architect": "中建四局施工项目公开资料",
+    "architecturalHeightM": 26.34,
+    "structuralSystem": "独立大跨度钢结构展馆，深浅色金属围护板、屋面压条、装卸区和卸货门。",
     "keyFeaturesVerified": [
-      "大截面单体实测轮廓精修 (way/1159124176, 22,086㎡)"
+      "一期共有八座钢结构展馆，分列中央通廊两侧。各馆使用独立 OSM 四边形，沿测绘角度放射状布置。"
     ],
+    "modelAssumptions": [
+      "当前未核实这座展馆蓝色金属屋面的独立近期航拍。现场照片仅能确认同期展会及入口，未用它们推断各馆的屋面现状。",
+      "高度、放射状色带、分格、装卸门和灯位均为近似。展馆编号按照 OSM 名称。"
+    ],
+    "referenceSources": [
+      "https://www.hzgcec.com/pc/cDetail/1978353792420024320.html?v=1",
+      "https://www.cscec.com.cn/xwzx_new/zqydt_new/202407/3798344.html",
+      "https://www.openstreetmap.org/way/1159124176"
+    ],
+    "photoReferences": [],
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": false,
     "nightLighting": {
+      "signature": "檐边蓝色轮廓及装卸门暖色工作灯为示意。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_glass_clear_structural",
+        "mat_led_accent_primary",
+        "mat_led_accent_secondary"
       ]
     },
-    "referenceSources": [
-      "OpenStreetMap way/1159124176"
-    ]
+    "historicalPhotoReferences": [
+      {
+        "descriptionUrl": "https://www.cscec.com.cn/xwzx_new/zqydt_new/202407/3798344.html",
+        "imageUrl": "https://www.cscec.com.cn/xwzx_new/zqydt_new/202407/W020240705387003130848.jpg",
+        "author": "中国建筑第四工程局",
+        "license": "仅作建筑考证，照片版权归原作者，未分发图像",
+        "captureDate": null,
+        "dateEvidence": "2024 年竣工交付报道的历史资料，不计入近两年核验。",
+        "viewHeightEvidence": "俯瞰全场，未提供离地高度。",
+        "observation": "八馆呈南北两排，以蓝色和银灰色金属屋面包覆，两排之间为中央廊道。"
+      }
+    ],
+    "unresolvedPhotoReferences": [
+      {
+        "descriptionUrl": "https://www.myanmaritv.com/news/5th-global-digital-trade-expo-focuses-new-technologies-scenarios-trends",
+        "imageUrl": "https://www.myanmaritv.com/sites/default/files/styles/news_detail_image/public/Global%20Digital%20Trade%20Expo%20%281%29.jpg?itok=DDWyXD2t",
+        "author": "Myanmar International TV",
+        "license": "仅考证，不分发照片",
+        "captureDate": null,
+        "dateEvidence": "2026-09-23 第五届数贸会开幕报道配图，照片可见当期入口布景，但缺少独立拍摄日及清晰日期标识。",
+        "viewHeightEvidence": "高位斜俯视，离地高度未确定。",
+        "observation": "馆群蓝银屋面由成排斜向板肋组成，侧墙为深浅灰错缝板，中央通廊入口是三峰折面。远处展馆部分遮挡。"
+      }
+    ],
+    "sourceFootprint": "way/1159124176",
+    "hallNumber": 8
   },
   "modelArtifact": {
     "file": "landmarks/hz-mega-xiaoshan-053-1159124176.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-mega-xiaoshan-053-1159124176.glb",
-    "sha256": "fc895d1b508d0b3c5eacc1d467da91417a59a7ca0b2311ada80656bcd6985b07",
-    "bytes": 35080,
-    "vertices": 454,
-    "triangles": 518,
-    "primitives": 9,
+    "sha256": "c05e44c5d75b459a3d00ab228e064b005cd9a61782414a51866c680d76873bc6",
+    "bytes": 2258552,
+    "vertices": 59060,
+    "triangles": 29528,
+    "primitives": 11,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_facade_office_stone",
-      "mat_concrete_architectural",
-      "mat_glass_clear_structural",
       "mat_metal_anodized_silver",
-      "mat_metal_champagne_bronze",
-      "mat_shell_ptfe_perforated",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_primary"
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+    "generator": "pipeline/build_xiaoshan_hubs_2027.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:13:48Z"
+    "verifiedAt": "2027-01-01T01:54:47.231850+00:00"
   }
 }

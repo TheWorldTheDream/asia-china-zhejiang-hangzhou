@@ -2,17 +2,18 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-hz-xs-refined-560-1448637885",
   "slug": "hz-xs-refined-560-1448637885",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
   "name": "莲花古寺",
-  "nameEn": "Xiaoshan Refined Urban Building #560 (22m)",
-  "category": "tower",
+  "nameEn": "Building 1448637885",
+  "category": "procedural_building",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.19512,
     "lat": 30.134031,
-    "baseAltM": 131.19,
+    "baseAltM": 131.18,
     "yawDeg": 0.0,
     "cutoutRadiusM": 4.0,
     "replacesOsmIds": [
@@ -21,52 +22,66 @@
   },
   "architecturalAudit": {
     "officialName": "莲花古寺",
-    "officialNameEn": "Xiaoshan Refined Urban Building #560 (22m)",
-    "architecturalHeightM": 22.0,
-    "keyFeaturesVerified": [
-      "萧山 30%+ 精修覆盖：OSM way/1448637885 1:1 基底校准"
+    "officialNameEn": "Building 1448637885",
+    "architect": "未核实",
+    "architecturalHeightM": 11.1,
+    "sourceFootprints": [
+      {
+        "sourceId": "1448637885",
+        "sourceUrl": "https://www.openstreetmap.org/way/1448637885",
+        "heightM": 11.1,
+        "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
+        "baseAltM": 131.19,
+        "additionalSources": [],
+        "originalHeightTag": null,
+        "sourceLevels": null
+      }
     ],
+    "modelLocalTopM": 11.11,
+    "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+    "keyFeaturesVerified": [
+      "OSM way/1448637885 mapped exterior outline and any courtyard holes retained; height 11.10m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 3/3). Individual facade, roof type, entrances, structure and lighting are unverified."
+    ],
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/1448637885"
+    ],
+    "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
     "nightLighting": {
+      "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
       ]
-    },
-    "referenceSources": [
-      "OpenStreetMap way/1448637885"
-    ]
+    }
   },
   "modelArtifact": {
     "file": "landmarks/hz-xs-refined-560-1448637885.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-xs-refined-560-1448637885.glb",
-    "sha256": "67e9f07cc9fe428637778b810383d4127575d8268ece196b9575a1704bd6e5fc",
-    "bytes": 40960,
-    "vertices": 602,
-    "triangles": 388,
-    "primitives": 11,
+    "sha256": "3ad5cb313b0e3aed8f57b3109731da1774dedda900ed083a09dd967643ac1d10",
+    "bytes": 29268,
+    "vertices": 572,
+    "triangles": 284,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_glass_curtain_charcoal",
-      "mat_glass_clear_structural",
       "mat_metal_anodized_silver",
-      "mat_metal_champagne_bronze",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_primary",
-      "mat_led_accent_secondary"
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+    "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:13:48Z"
+    "verifiedAt": "2027-01-01T02:09:19Z"
   }
 }

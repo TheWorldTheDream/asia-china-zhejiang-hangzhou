@@ -1,0 +1,17 @@
+{
+  "source": "raw-sources/hangzhou/shangcheng/osm.zip",
+  "sourceSHA256": "b3792d57e827a1502470a2bdd23f09e654b014f3f59e1d3f8fac5c108b3828f6",
+  "removed": [
+    {
+      "source": "way/109882474",
+      "reason": "border",
+      "retainedBy": "xihu"
+    },
+    {
+      "source": "way/1432228416",
+      "reason": "member",
+      "retainedBy": "relation/19639456"
+    }
+  ],
+  "command": "python pipeline/repair_china_footprints.py --district shangcheng --layers-only --apply"
+}

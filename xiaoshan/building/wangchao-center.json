@@ -3,37 +3,103 @@
   "buildingId": "cn-330109-wangchao-center",
   "slug": "wangchao-center",
   "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "望朝中心 (280m)",
-  "nameEn": "Wangchao Center Supertall (280m)",
+  "name": "望朝中心 · 极氪总部（280m）",
+  "nameEn": "Wangchao Center · ZEEKR Headquarters (280m)",
   "category": "tower",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 120.248782,
-    "lat": 30.239683,
-    "baseAltM": 11.14,
-    "yawDeg": 61.3,
-    "cutoutRadiusM": 46,
+    "lon": 120.2487832423254,
+    "lat": 30.239685163812826,
+    "baseAltM": 10.17,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
-      "962239468"
+      "962239468",
+      "1020171728"
     ]
   },
   "architecturalAudit": {
-    "officialName": "杭州望朝中心（钱江世纪城 280m 超高层商务地标）",
-    "officialNameEn": "Hangzhou Wangchao Center (280m)",
-    "architect": "SOM / 现代超高层商务综合体规范形制",
-    "structuralHeightM": 268.0,
+    "officialName": "望朝中心 · 极氪总部（280m）",
+    "officialNameEn": "Wangchao Center · ZEEKR Headquarters (280m)",
+    "architect": "Skidmore, Owings & Merrill (SOM)",
     "architecturalHeightM": 280.0,
-    "floors": 59,
-    "structuralSystem": "巨型框架-钢筋混凝土核心筒退台塔身 + 顶部多面晶钻玻璃塔冠与阻尼器机房",
+    "floors": 57,
+    "structuralSystem": "核心筒、八根斜向曲线巨柱及钢楼层体系；八角形剖面随高度连续收分、扩展。",
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": true,
     "keyFeaturesVerified": [
-      "严格匹配 OSM Way 962239468 实测 280m 高度、48.5m×47.0m 基底尺度与 61.3° 街区偏角",
-      "立面采用真 3D 0.44m 内凹天青色反射玻璃幕墙、银白铝竖梃与中段机械避难层环带",
-      "顶部收分为八角晶钻斜切采光塔冠并配天际线航标尖塔与街道级花岗岩门廊大台阶"
+      "连续两段波浪曲面、八根白色斜巨柱、层间银线和顶部平直会所层，另有十层配套楼。",
+      "SOM、CVU独立确认建筑高度280m，SOM项目资料57层、CVU54个主层，2026媒体288m口径不同。用同口径280m和SOM57层数。真实建筑没有虚构八角晶钻尖塔；建筑轮廓从公开立面图和目视照片推估，精确曲线截面和玻璃模块尺寸未实测。2025年9月实景图确认下部特征，2026年发布的高位全塔照拍摄日未知，后者只作补充参考。"
+    ],
+    "modelAssumptions": [
+      "SOM、CVU独立确认建筑高度280m，SOM项目资料57层、CVU54个主层，2026媒体288m口径不同。用同口径280m和SOM57层数。真实建筑没有虚构八角晶钻尖塔；建筑轮廓从公开立面图和目视照片推估，精确曲线截面和玻璃模块尺寸未实测。2025年9月实景图确认下部特征，2026年发布的高位全塔照拍摄日未知，后者只作补充参考。",
+      "使用本地原始OSM完整地面建筑轮廓与地形高度，ENU +X东、+Y高、-Z北，模型朝向已直接写入真实WGS84经纬坐标；yaw=0。窗框尺寸、屋面设备细节为照片视觉近似。"
+    ],
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://tidenews.com.cn/news.html?id=3264067",
+        "url": "https://tidenews.com.cn/news.html?id=3264067",
+        "imageUrl": "https://meizi-chao-pub.8531.cn/1972941753019113476_1280px.jpg",
+        "author": "潮新闻 / 钱江世纪城现场报道图片",
+        "license": "仅视觉资料参考；摄影者权利保留，图片未随资产重新发布。",
+        "captureDate": "2025-09",
+        "dateEvidence": "2025-09-30潮新闻当日报道H07公园近期完成改造并首次亮相。选取文中明确标记“改造后”的现场画面，可据同期报道定位2025年9月；确切拍摄日未公布。",
+        "cameraHeightAGLM": null,
+        "viewHeightEvidence": "地面实景或高位视角。相机拍摄高度未公布，未证实≤100m AGL。",
+        "observation": "改造后图明确可见望朝中心近地段连续弯曲八根浅色巨柱和深蓝玻璃幕墙，与SOM真实外观对应。"
+      }
+    ],
+    "historicalPhotoReferences": [
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:QianJiang_Century_City_04.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:QianJiang_Century_City_04.jpg",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/QianJiang_Century_City_04.jpg/960px-QianJiang_Century_City_04.jpg",
+        "author": "Huandy618",
+        "license": "CC0 1.0",
+        "captureDate": "2024-05-26",
+        "dateEvidence": "Wikimedia Commons 文件页作者注明的实际拍摄日期，而非上传日期。",
+        "cameraHeightAGLM": null,
+        "viewHeightEvidence": "街道视角，相机拍摄高度未公布，未证实≤100m AGL。",
+        "observation": "望朝塔的两次连续渐变八角截面、成对浅色斜巨柱与水平镶玻璃带。"
+      },
+      {
+        "descriptionUrl": "https://hao.cnyes.com/post/241941",
+        "url": "https://hao.cnyes.com/post/241941",
+        "imageUrl": "https://hao.cnyes.com/Upload/537dbd9143dd4bec890ba2a5866d728e.webp",
+        "author": "Hanbean Photography / 北风窗 4月11日2026转载",
+        "license": "仅视觉资料参考；摄影者权利保留，图片未随资产重新发布。",
+        "captureDate": null,
+        "dateEvidence": "待核验：网页未给出照片拍摄日期，不能以网页发布时间或图片上传路径替代实拍日期。",
+        "cameraHeightAGLM": null,
+        "viewHeightEvidence": "高位斜俯视，相机拍摄高度未公布，未证实≤100m AGL。",
+        "observation": "日景整座塔楼曲面截面、白色巨柱和陪衬十层配套楼。2026年4月11日报道发布，但确切拍摄时间未公布。"
+      },
+      {
+        "descriptionUrl": "https://hao.cnyes.com/post/241941",
+        "url": "https://hao.cnyes.com/post/241941",
+        "imageUrl": "https://hao.cnyes.com/Upload/58ba7c61d7f34a7790871265991d8ef4.webp",
+        "author": "Hanbean Photography / 北风窗",
+        "license": "仅视觉资料参考；摄影者权利保留，图片未随资产重新发布。",
+        "captureDate": null,
+        "dateEvidence": "待核验：网页未给出照片拍摄日期，不能以网页发布时间或图片上传路径替代实拍日期。",
+        "cameraHeightAGLM": null,
+        "viewHeightEvidence": "高位夜景，相机拍摄高度未公布，未证实≤100m AGL。",
+        "observation": "实景夜间内透灯光沿巨柱围合的变化曲面分布。"
+      }
+    ],
+    "referenceSources": [
+      "https://www.som.com/projects/one-century/",
+      "https://www.skyscrapercenter.com/building/hangzhou-wangchao-center/32891",
+      "https://www.gooood.cn/hangzhou-wangchao-center-china-by-som.htm",
+      "https://hao.cnyes.com/post/241941",
+      "https://www.openstreetmap.org/way/962239468",
+      "https://www.openstreetmap.org/way/1020171728"
     ],
     "nightLighting": {
-      "signature": "晶钻塔冠天际线光环 + 四角竖向冰蓝轮廓光带 + 商业裙房暖色洗墙灯",
+      "signature": "对应真实外观的室内窗光与局部轮廓灯；其余夜景模式是模拟可调效果，非实际逐晚亮灯记录。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,44 +107,37 @@
         "cyber_pulse"
       ],
       "emissiveMaterials": [
-        "mat_led_accent_primary",
-        "palace_luminaire_warm"
+        "mat_glass_clear_structural",
+        "mat_led_accent_secondary"
       ]
     },
-    "referenceSources": [
-      "OpenStreetMap Way 962239468 (望朝中心 height=280m 实测建筑轮廓)"
-    ]
+    "photoReviewedSha256": "857cf9f9da63c934220d45b93695022a44c5976a38a2e601c74fba73f529179d"
   },
   "modelArtifact": {
     "file": "landmarks/wangchao-center.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/wangchao-center.glb",
-    "sha256": "0f21bfc7a56397c260e8a48dfb32b8e6c9130e2f9a7610918a1f106434e45875",
-    "bytes": 456612,
-    "vertices": 11334,
-    "triangles": 6484,
-    "primitives": 12,
+    "sha256": "857cf9f9da63c934220d45b93695022a44c5976a38a2e601c74fba73f529179d",
+    "bytes": 6990556,
+    "vertices": 183714,
+    "triangles": 91846,
+    "primitives": 7,
     "materialSlots": [
-      "mat_facade_office_stone",
-      "mat_concrete_architectural",
-      "mat_granite_paving_plaza",
-      "mat_facade_retail_podium",
-      "mat_glass_curtain_sky",
+      "mat_glass_clear_structural",
       "mat_glass_clear_structural",
       "mat_metal_anodized_silver",
-      "mat_steel_structural_dark",
-      "mat_wood_timber_traditional",
-      "foliage_camphor_canopy",
-      "mat_led_accent_primary",
-      "palace_luminaire_warm"
+      "mat_concrete_architectural",
+      "mat_concrete_architectural",
+      "mat_led_accent_secondary",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
-    "author": "TheWorld Contributors",
-    "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_xiaoshan_reviewed_commercial.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:13:48Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

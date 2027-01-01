@@ -3,37 +3,59 @@
   "buildingId": "cn-330109-china-water-museum",
   "slug": "china-water-museum",
   "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "中国水利博物馆“塔馆合一”水晶宝塔",
-  "nameEn": "China Water Museum (13-Tier Crystal Glass Pagoda)",
+  "name": "中国水利博物馆",
+  "nameEn": "National Water Museum of China",
   "category": "museum",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 120.308,
-    "lat": 30.2345,
-    "baseAltM": 9.78,
-    "yawDeg": -3.4,
-    "cutoutRadiusM": 92,
+    "lon": 120.308042,
+    "lat": 30.261553,
+    "baseAltM": 2.13,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
       "486375229"
     ]
   },
   "architecturalAudit": {
-    "officialName": "中国水利博物馆（水博园核心塔馆合一建筑）",
-    "officialNameEn": "China Water Museum Crystal Pagoda",
-    "architect": "程泰宁院士主持（筑境设计 CCTN）",
-    "structuralHeightM": 108.4,
+    "officialName": "中国水利博物馆",
+    "officialNameEn": "National Water Museum of China",
+    "architect": "天津市建筑设计研究院有限公司项目资料",
     "architecturalHeightM": 128.9,
-    "floors": 15,
-    "structuralSystem": "方形水中漂浮巨石钢混展厅基座 + 十三层钢框架全玻幕墙四角飞檐宝塔 + 鎏金相轮塔刹",
+    "structuralSystem": "八角形玻璃塔、层叠出檐、环形退台低层展馆和尖细塔刹。",
     "keyFeaturesVerified": [
-      "践行‘塔馆合一、漂浮巨石’设计理念：四周 94m×94m 方形镜面水池环绕，四向设石桥通达",
-      "上部矗立完整 13 层方形退台水晶玻璃宝塔，每层均设四角起翘金属玻璃飞檐与翼角宫灯",
-      "宝塔顶部托举鎏金七重相轮宝刹直达 128.9m 制高点，夜间塔芯晶莹透亮"
+      "活动现场照片可见深绿色玻璃塔身及层叠浅色檐口，上段檐距较密，顶部收分至尖细刹杆。",
+      "中国水利报给出的塔馆总高度为 128.9 米。OSM 八角形塔芯位于水博园北部。"
     ],
+    "modelAssumptions": [
+      "2026 年活动照片中展馆下部被遮挡，低层环形半径、入口坡面、栏杆及内外分格按体量近似。檐口道数不等于开放楼层数。",
+      "航拍照片的上传路径含 2025 年 6 月，但未证实拍摄日期，单独存档，未作为近期核验依据。"
+    ],
+    "referenceSources": [
+      "https://www.chinawater.com.cn/ztgz/xwzt/2010srsz/7/201003/t20100322_132922.htm",
+      "https://www.archina.com/index.php?a=show&g=works&id=158637&m=index",
+      "https://tidenews.com.cn/news.html?id=3144493",
+      "https://www.openstreetmap.org/way/486375229"
+    ],
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://ori.hangzhou.com.cn/ornews/content/2026-05/18/content_9224851.htm",
+        "imageUrl": "https://ori.hangzhou.com.cn/ornews/images/2026-05/18/1c28ca0b-b028-431b-aa9e-597f6f4747a9.png",
+        "author": "杭州网、杭州通客户端",
+        "license": "仅作建筑考证，照片版权归原作者，未分发图像",
+        "captureDate": "2026-05-15",
+        "dateEvidence": "5 月 18 日报道明确说明 5 月 15 日举办主题活动，首图角标与师生活动名称相符。使用现场活动日。",
+        "viewHeightEvidence": "近岸石栏杆边的地面视角，离地高度未知。",
+        "observation": "背景可见完整塔身轮廓、绿色玻璃、上密下疏的飞檐及尖细顶饰。低层展馆被遮挡。"
+      }
+    ],
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": true,
     "nightLighting": {
-      "signature": "十三层水晶玻璃塔芯暖金内透 + 层间飞檐青蓝/金黄交替轮廓光带 + 128.9m 黄金宝刹辉光",
+      "signature": "玻璃塔身内透、层间檐口灯带和塔刹暖光，颜色与灯路为近似。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,49 +63,55 @@
         "cyber_pulse"
       ],
       "emissiveMaterials": [
-        "palace_luminaire_warm",
+        "mat_glass_clear_structural",
+        "mat_glass_clear_structural",
         "mat_led_accent_primary",
         "mat_led_accent_secondary"
       ]
     },
-    "referenceSources": [
-      "程泰宁院士建筑作品集《中国水利博物馆：现代水晶宝塔与传统塔馆形制》",
-      "萧山东部水博文化带地标考证档案"
-    ]
+    "floors": 11,
+    "unresolvedPhotoReferences": [
+      {
+        "descriptionUrl": "https://www.kinlong.com/wentijianzhu/55.html",
+        "imageUrl": "https://www.kinlong.com/uploads/upload/images/20250616/f7b53aeb34a44c64ef88633775c9bd0e.jpg",
+        "author": "坚朗建筑案例",
+        "license": "仅作建筑考证，照片版权归原作者，未分发图像",
+        "captureDate": null,
+        "dateEvidence": "图片上传日期无法证明拍摄日期。",
+        "viewHeightEvidence": "斜俯视，离地高度不明。",
+        "observation": "位于水面之间的环形裙房和扇形入口。"
+      }
+    ],
+    "photoReviewedSha256": "dd53d8e09f1f85388de563ea4094daff1105a9ceb6c6f625209a5d1c36f27e3e"
   },
   "modelArtifact": {
     "file": "landmarks/china-water-museum.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/china-water-museum.glb",
-    "sha256": "bac34e25b3150e530f6b79ed9e55480e5621eeced3205cb156ae1fdf6d197e31",
-    "bytes": 839532,
-    "vertices": 20391,
-    "triangles": 13968,
-    "primitives": 15,
+    "sha256": "dd53d8e09f1f85388de563ea4094daff1105a9ceb6c6f625209a5d1c36f27e3e",
+    "bytes": 3683472,
+    "vertices": 95680,
+    "triangles": 50666,
+    "primitives": 10,
     "materialSlots": [
-      "mat_facade_office_stone",
-      "mat_concrete_architectural",
-      "mat_granite_paving_plaza",
-      "mat_glass_curtain_sky",
-      "mat_glass_curtain_teal",
-      "mat_glass_clear_structural",
       "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
       "mat_metal_champagne_bronze",
-      "mat_steel_structural_dark",
-      "mat_wood_timber_traditional",
-      "foliage_camphor_canopy",
-      "reflecting_water_mirror_pool",
       "mat_led_accent_primary",
-      "mat_led_accent_secondary",
-      "palace_luminaire_warm"
+      "mat_led_accent_secondary"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+    "generator": "pipeline/build_xiaoshan_hubs_2027.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:13:48Z"
+    "verifiedAt": "2027-01-01T01:54:41.923605+00:00"
   }
 }

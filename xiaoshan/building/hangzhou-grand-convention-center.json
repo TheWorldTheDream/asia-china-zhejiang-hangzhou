@@ -3,36 +3,65 @@
   "buildingId": "cn-330109-hangzhou-grand-convention-center",
   "slug": "hangzhou-grand-convention-center",
   "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "杭州大会展中心（钱塘江风帆八馆）",
-  "nameEn": "Hangzhou Grand Convention & Exhibition Center",
+  "name": "杭州大会展中心东西登录厅及中央通廊",
+  "nameEn": "Hangzhou Grand Convention and Exhibition Center, entrance halls and concourse",
   "category": "civic",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 120.40745,
+    "lon": 120.41416,
     "lat": 30.27334,
-    "baseAltM": 9.34,
-    "yawDeg": 12.0,
-    "cutoutRadiusM": 210,
-    "replacesOsmIds": [
-      "776023296"
-    ]
+    "baseAltM": 9.99,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": []
   },
   "architecturalAudit": {
-    "officialName": "杭州大会展中心（全球数字贸易博览会永久场馆）",
-    "officialNameEn": "Hangzhou Grand Convention and Exhibition Center",
-    "architect": "法国 VP 建筑设计事务所 + 浙江省建筑设计研究院",
-    "structuralHeightM": 44.5,
-    "architecturalHeightM": 46.0,
-    "floors": 3,
-    "structuralSystem": "钱塘风帆双曲空间钢桁架索膜结构 + 中央玻璃长廊 + 八座大跨无柱展厅",
+    "officialName": "杭州大会展中心东西登录厅及中央通廊",
+    "officialNameEn": "Hangzhou Grand Convention and Exhibition Center, entrance halls and concourse",
+    "architect": "中建四局施工项目公开资料",
+    "architecturalHeightM": 47.29,
+    "structuralSystem": "贯通东西登录大厅的钢结构中央通廊、折板幕墙及双坡采光屋面。",
     "keyFeaturesVerified": [
-      "锚定 OSM Way 776023296 (杭州大会展中心) 钱塘江大江湾南岸实测坐标",
-      "主入口塑造扬帆起航双曲白色大挑篷，两侧对称排列八座无柱会展翼馆"
+      "第四届数贸会开幕照片展示木色格栅、白色分叉斜撑与通透采光面。",
+      "另一入口立面由深灰色竖向折面和白色矩形门框构成。"
     ],
+    "modelAssumptions": [
+      "OSM 776023296 是地下车站，不能代表会展中心。本体无地上独立轮廓，按 8 座真实展馆之间的空隙拟合廊道轴线。",
+      "地面照片可见主入口和折板玻璃，廊道横断面、宽度及玻璃采光带采用近似尺度。8 座独立展馆各自建模。"
+    ],
+    "referenceSources": [
+      "https://www.hzgcec.com/pc/cDetail/1978353792420024320.html?v=1",
+      "https://www.cscec.com.cn/xwzx_new/zqydt_new/202407/3798344.html"
+    ],
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://www.xinhuanet.com/photo/20250925/8fdecd81a9374b25b7772eecb3afcd0c/c.html",
+        "imageUrl": "https://www.xinhuanet.com/photo/20250925/8fdecd81a9374b25b7772eecb3afcd0c/202509258fdecd81a9374b25b7772eecb3afcd0c_202509251ede7d7ae0cc471a87ef1af35c1b89ba.jpg",
+        "author": "新华社记者 徐昱",
+        "license": "仅作建筑考证，照片版权归原作者，未分发图像",
+        "captureDate": "2025-09-25",
+        "dateEvidence": "新华社现场图第四帧明确注明拍摄于 9 月 25 日，画面为第四届全球数字贸易博览会入口。",
+        "viewHeightEvidence": "地面或步行平台视角，未提供离地高度。",
+        "observation": "白色分叉撑、木色板条和透光玻璃组成入口顶棚。"
+      },
+      {
+        "descriptionUrl": "https://tidenews.com.cn/tmh_news.html?id=68d9e082adfd1a0001e72a7f",
+        "imageUrl": "https://mc-gxlmmz-public.8531.cn/15806990295048.jpg?width=3648&height=1845&size=1935891",
+        "author": "潮客_lsw / 潮新闻",
+        "license": "仅作建筑考证，照片版权归原作者，未分发图像",
+        "captureDate": "2025-09-28",
+        "dateEvidence": "原照片 EXIF 为 2025-09-28 13:44:10，画面保留第四届数贸会标识。",
+        "viewHeightEvidence": "地面或步行平台视角，未提供离地高度。",
+        "observation": "灰蓝色竖向折板玻璃、浅色铺装和白色矩形入口框。"
+      }
+    ],
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": true,
     "nightLighting": {
-      "signature": "风帆挑篷漫反射泛光 + 八馆屋檐流光轮廓灯带",
+      "signature": "采光屋脊冷光和东西入口门楣暖光，未采集夜间灯路。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -40,41 +69,41 @@
         "cyber_pulse"
       ],
       "emissiveMaterials": [
-        "mat_led_accent_primary"
+        "mat_glass_clear_structural",
+        "mat_glass_clear_structural",
+        "mat_led_accent_primary",
+        "mat_led_accent_secondary"
       ]
     },
-    "referenceSources": [
-      "OpenStreetMap Way 776023296 (杭州大会展中心)"
-    ]
+    "photoReviewedSha256": "e0233e74b2555079536aed3c28886417b99b7b8c75ae957209152db1afacdd55"
   },
   "modelArtifact": {
     "file": "landmarks/hangzhou-grand-convention-center.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hangzhou-grand-convention-center.glb",
-    "sha256": "cb62cd7e4a062495738df9ae9288d1a61f5b80bc43b4b80267fcb605409627bc",
-    "bytes": 627640,
-    "vertices": 15428,
-    "triangles": 9994,
-    "primitives": 10,
+    "sha256": "e0233e74b2555079536aed3c28886417b99b7b8c75ae957209152db1afacdd55",
+    "bytes": 5438008,
+    "vertices": 142402,
+    "triangles": 72390,
+    "primitives": 9,
     "materialSlots": [
-      "mat_facade_office_stone",
-      "mat_concrete_architectural",
-      "mat_granite_paving_plaza",
-      "mat_glass_clear_structural",
       "mat_metal_anodized_silver",
-      "mat_metal_champagne_bronze",
-      "mat_shell_ptfe_perforated",
-      "mat_wood_timber_traditional",
-      "foliage_camphor_canopy",
-      "mat_led_accent_primary"
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary",
+      "mat_metal_champagne_bronze"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/build_xiaoshan_landmarks_v5.py (v5 WebGPU-PBR)",
+    "generator": "pipeline/build_xiaoshan_hubs_2027.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:13:48Z"
+    "verifiedAt": "2027-01-01T01:54:45.443462+00:00"
   }
 }

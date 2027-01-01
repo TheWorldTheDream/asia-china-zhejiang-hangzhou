@@ -4,8 +4,8 @@
   "tier": "LoD1+LoD2-Batch",
   "regionId": "asia/china/zhejiang/hangzhou/xihu",
   "adcode": "330106",
-  "name": "杭州市西湖区（西湖十景 · 灵隐群山 · 浙大黄龙 · 西溪） 6,732 栋开源矢量三维化建筑群",
-  "nameEn": "Xihu District, Hangzhou (West Lake World Heritage · Lingyin Hills · ZJU & Huanglong · Xixi) 6,732 Open-Data 3D Buildings (LoD1 & LoD2)",
+  "name": "杭州市西湖区（西湖十景 · 灵隐群山 · 浙大黄龙 · 西溪） 6,729 栋开源矢量三维化建筑群",
+  "nameEn": "Xihu District, Hangzhou (West Lake World Heritage · Lingyin Hills · ZJU & Huanglong · Xixi) 6,729 Open-Data 3D Buildings (LoD1 & LoD2)",
   "bounds": [
     120.062,
     30.195,
@@ -13,13 +13,13 @@
     30.305
   ],
   "buildingCounts": {
-    "lod1Total": 6732,
-    "lod2WithLandmarkCutouts": 6512,
-    "landmarkCutoutsExcluded": 220,
+    "lod1Total": 6729,
+    "lod2WithLandmarkCutouts": 6632,
+    "landmarkCutoutsExcluded": 97,
     "heightInferenceBreakdown": {
       "osm": 42,
       "dsm": 37,
-      "typology": 6653
+      "typology": 6650
     },
     "maxInferredHeightM": 78.0
   },
@@ -31,16 +31,37 @@
       "notes": "Building footprints, roads, water bodies, and waterways (WGS84)."
     },
     {
-      "name": "Copernicus DEM GLO-30 (ESA / DLR / Airbus)",
-      "license": "COP-DEM-GLO-30-F (Full, Free & Open)",
-      "url": "https://doi.org/10.5270/ESA-c5d3d65",
-      "notes": "30m elevation grid (EGM2008 orthometric height)."
+      "name": "Mapzen Terrain Tiles on AWS Open Data (Terrarium z13)",
+      "url": "https://registry.opendata.aws/terrain-tiles/",
+      "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/{x}/{y}.png",
+      "license": "Public domain (USGS SRTM and GMTED2010, NOAA ETOPO1)",
+      "licenseUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "zoom": 13,
+      "tilePixelSpacingApproxM": 16.51,
+      "gridSize": [
+        360,
+        396
+      ],
+      "gridSpacingApproxM": [
+        26.73,
+        30.79
+      ],
+      "verticalDatum": "Unverified for local tiles. No geoid or tide-datum transformation applied.",
+      "notes": "Global SRTM and GMTED2010 courtesy of USGS, ETOPO1 courtesy of NOAA. Source contributions vary by tile. Pixel spacing does not establish survey accuracy. Bilinear resampling at district cell centres and 3×3 outlier rejection. Input clipped to 0.4–950 m and rounded to 0.1 m. Ground estimated by smoothing, local low-percentile filtering, mapped water and bank constraints. Rendered terrain is an adaptive mesh. No surveyed building, bathymetry or tide heights inferred.",
+      "landCoverMethod": "Classification derived from OpenStreetMap water, roads and buildings, elevation and local vegetation rules. WorldCover is a limited overlay on the shared source grid."
     },
     {
-      "name": "ESA WorldCover 2021 v200",
+      "name": "ESA WorldCover 2021 v200 (Xiaoshan core only)",
       "license": "CC-BY-4.0",
       "url": "https://doi.org/10.5281/zenodo.7254221",
-      "notes": "10m global landcover classification used for biome terrain shading."
+      "bounds": [
+        120.2,
+        30.13,
+        120.32,
+        30.24
+      ],
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N30E120_Map.tif",
+      "notes": "© ESA WorldCover project 2021. Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. The 10 m product was sampled to 1 arcsecond within the indicated patch of the shared city grid, then resampled per district."
     },
     {
       "name": "TheWorld Contributors (LoD3 Procedural Landmarks)",
@@ -52,10 +73,10 @@
   "artifacts": {
     "lod1": {
       "file": "buildings/low.glb",
-      "sha256": "73867ddf7b3bfe474a549ac2f4850c7e73242f6a64b4fcd5fbb404c52ee1aee6",
-      "bytes": 9961312,
-      "vertices": 197685,
-      "triangles": 105147,
+      "sha256": "534f88c392e1c0e3ef4633e8a1ad637dc62306016e7e93d95a063ccbe3ac2599",
+      "bytes": 9956264,
+      "vertices": 197585,
+      "triangles": 105093,
       "primitives": 1,
       "materialSlots": [
         "buildings_lod1_massing"
@@ -64,10 +85,10 @@
     },
     "lod2": {
       "file": "buildings/mid.glb",
-      "sha256": "253e6ee50e9aa9b12fcaa56aec29372de7d0487616d7d03fdd013232a0e151c2",
-      "bytes": 24025912,
-      "vertices": 629728,
-      "triangles": 320420,
+      "sha256": "c30055fb3b1c5f5a828133e21f37efb4d52f4b9e11aaa1a001541756e7a5baf4",
+      "bytes": 24548708,
+      "vertices": 643412,
+      "triangles": 327526,
       "primitives": 17,
       "materialSlots": [
         "mat_glass_curtain_sky",
@@ -91,5 +112,5 @@
       "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
     }
   },
-  "verifiedAt": "2026-12-31T16:14:23Z"
+  "verifiedAt": "2027-01-01T02:09:19Z"
 }

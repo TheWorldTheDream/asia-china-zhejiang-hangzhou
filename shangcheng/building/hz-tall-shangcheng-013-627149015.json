@@ -2,12 +2,13 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330102-hz-tall-shangcheng-013-627149015",
   "slug": "hz-tall-shangcheng-013-627149015",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/zhejiang/hangzhou/shangcheng",
   "adcode": "330102",
-  "name": "上城天际线高层建筑群 #13 (220m · 5栋)",
-  "nameEn": "Shangcheng Skyline High-Rise Cluster #13 (220m · 5 Towers)",
-  "category": "tower",
+  "name": "上城建筑组 (5个源轮廓)",
+  "nameEn": "Shangcheng context building group (5 source outlines)",
+  "category": "skyscraper",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.205637,
@@ -24,53 +25,119 @@
     ]
   },
   "architecturalAudit": {
-    "officialName": "上城天际线高层建筑群 #13 (220m · 5栋)",
-    "officialNameEn": "Shangcheng Skyline High-Rise Cluster #13 (220m · 5 Towers)",
+    "officialName": "上城建筑组 (5个源轮廓)",
+    "officialNameEn": "Shangcheng context building group (5 source outlines)",
+    "architect": "未核实",
     "architecturalHeightM": 220.0,
-    "keyFeaturesVerified": [
-      "OSM >100m 实测多塔校准: 627149015, 627149016, 627149017, 627149018, 627149019"
+    "sourceFootprints": [
+      {
+        "sourceId": "627149015",
+        "sourceUrl": "https://www.openstreetmap.org/way/627149015",
+        "heightM": 220.0,
+        "heightSource": "OSM height tag; individual architectural measurement pending.",
+        "baseAltM": 14.25,
+        "additionalSources": [],
+        "originalHeightTag": "220",
+        "sourceLevels": null
+      },
+      {
+        "sourceId": "627149016",
+        "sourceUrl": "https://www.openstreetmap.org/way/627149016",
+        "heightM": 220.0,
+        "heightSource": "OSM height tag; individual architectural measurement pending.",
+        "baseAltM": 15.71,
+        "additionalSources": [],
+        "originalHeightTag": "220",
+        "sourceLevels": null
+      },
+      {
+        "sourceId": "627149017",
+        "sourceUrl": "https://www.openstreetmap.org/way/627149017",
+        "heightM": 220.0,
+        "heightSource": "OSM height tag; individual architectural measurement pending.",
+        "baseAltM": 15.45,
+        "additionalSources": [],
+        "originalHeightTag": "220",
+        "sourceLevels": null
+      },
+      {
+        "sourceId": "627149018",
+        "sourceUrl": "https://www.openstreetmap.org/way/627149018",
+        "heightM": 220.0,
+        "heightSource": "OSM height tag; individual architectural measurement pending.",
+        "baseAltM": 14.53,
+        "additionalSources": [],
+        "originalHeightTag": "220",
+        "sourceLevels": null
+      },
+      {
+        "sourceId": "627149019",
+        "sourceUrl": "https://www.openstreetmap.org/way/627149019",
+        "heightM": 220.0,
+        "heightSource": "OSM height tag; individual architectural measurement pending.",
+        "baseAltM": 14.87,
+        "additionalSources": [],
+        "originalHeightTag": "220",
+        "sourceLevels": null
+      }
     ],
+    "modelLocalTopM": 220.26,
+    "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+    "keyFeaturesVerified": [
+      "OSM way/627149015 mapped exterior outline and any courtyard holes retained; height 220.00m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/69). Individual facade, roof type, entrances, structure and lighting are unverified.",
+      "OSM way/627149016 mapped exterior outline and any courtyard holes retained; height 220.00m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/69). Individual facade, roof type, entrances, structure and lighting are unverified.",
+      "OSM way/627149017 mapped exterior outline and any courtyard holes retained; height 220.00m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/69). Individual facade, roof type, entrances, structure and lighting are unverified.",
+      "OSM way/627149018 mapped exterior outline and any courtyard holes retained; height 220.00m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/69). Individual facade, roof type, entrances, structure and lighting are unverified.",
+      "OSM way/627149019 mapped exterior outline and any courtyard holes retained; height 220.00m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/69). Individual facade, roof type, entrances, structure and lighting are unverified."
+    ],
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/627149015",
+      "https://www.openstreetmap.org/way/627149016",
+      "https://www.openstreetmap.org/way/627149017",
+      "https://www.openstreetmap.org/way/627149018",
+      "https://www.openstreetmap.org/way/627149019"
+    ],
+    "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
     "nightLighting": {
+      "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
       ]
-    },
-    "referenceSources": [
-      "OpenStreetMap (120.20564E, 30.26099N)"
-    ]
+    }
   },
   "modelArtifact": {
     "file": "landmarks/hz-tall-shangcheng-013-627149015.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/shangcheng/landmarks/hz-tall-shangcheng-013-627149015.glb",
-    "sha256": "a7655e89f87b136bb67ad853e277b4e30e576352739108923eb93a32266d75de",
-    "bytes": 141460,
-    "vertices": 3110,
-    "triangles": 1990,
-    "primitives": 11,
+    "sha256": "4b1f3db80682fee376da4ec58e0bc49537dfacc84761883b4d72ed791bd6487d",
+    "bytes": 274240,
+    "vertices": 7020,
+    "triangles": 3500,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_facade_residential_balcony",
-      "mat_facade_residential_modern",
-      "mat_glass_curtain_sky",
       "mat_metal_anodized_silver",
-      "mat_metal_champagne_bronze",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_secondary"
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/enrich_hangzhou_tall_and_mega_landmarks.py (v6 OSM-Exact LoD3)",
+    "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:14:12Z"
+    "verifiedAt": "2027-01-01T02:09:19Z"
   }
 }
