@@ -272,7 +272,49 @@
       "reviewStatus": "verified-recent",
       "constructionStatus": "existing",
       "notes": "一条 OSM 轮廓同时包含两段高区和一道窄连接段。按原折点分开塔身，统一登记一次，未将项目 A、B、C 编号强行绑定到单一高区。"
+    },
+    {
+      "rank": 120,
+      "district": "xiaoshan",
+      "name": "诺德财富中心 A 座",
+      "heightM": 155.0,
+      "heightUrl": "https://www.nd-cf.cn/index.html",
+      "sourceIds": [
+        "way/581869889"
+      ],
+      "landmarkId": "nuode-wealth-center",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按大堂跨三层分格、其上 34 层与约 9 米屋冠估算 155 米。以农场照片的视高核对，未采用地图 210 米标注。非竣工测量。"
+    },
+    {
+      "rank": 121,
+      "district": "xiaoshan",
+      "name": "华鸿都会中心东南塔",
+      "heightM": 102.0,
+      "heightUrl": "https://m.focus.cn/a/1063906662_121390772",
+      "sourceIds": [
+        "way/581869887"
+      ],
+      "landmarkId": "hz-tall-xiaoshan-015-581869887",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "项目资料载地上 27 层、标准层高约 3.4 米。以三层商业约 14.4 米、上部 24 层与曲面屏风估至约 102 米。未取得竣工高度，原 180 米标注偏高。"
+    },
+    {
+      "rank": 122,
+      "district": "xiaoshan",
+      "name": "华鸿都会中心西北塔",
+      "heightM": 102.0,
+      "heightUrl": "https://m.focus.cn/a/1063906662_121390772",
+      "sourceIds": [
+        "way/581869888"
+      ],
+      "landmarkId": "hz-tall-xiaoshan-016-581869888",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "项目资料载地上 27 层、标准层高约 3.4 米。以三层商业约 14.4 米、上部 24 层与曲面屏风估至约 102 米。未取得竣工高度，原 180 米标注偏高。"
     }
   ],
-  "count": 19
+  "count": 22
 }

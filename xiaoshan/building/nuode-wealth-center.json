@@ -2,132 +2,142 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-nuode-wealth-center",
   "slug": "nuode-wealth-center",
-  "tier": "LoD3-Unverified",
-  "qualityStatus": "legacy-unverified",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "诺德财富中心双塔（约155/110m，估算）",
-  "nameEn": "Nuode Wealth Center — twin towers (estimated 155/110m)",
-  "category": "tower",
+  "name": "诺德财富中心 A 座",
+  "nameEn": "Nuode Wealth Center A",
+  "category": "skyscraper",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 120.25043542694812,
-    "lat": 30.236301630682423,
-    "baseAltM": 10.475,
+    "lon": 120.250772891,
+    "lat": 30.236124655,
+    "baseAltM": 11.21,
     "yawDeg": 0,
     "cutoutRadiusM": 0,
     "replacesOsmIds": [
-      "581869889",
-      "581869890",
-      "1020171745"
+      "581869889"
     ]
   },
   "architecturalAudit": {
-    "officialName": "诺德财富中心双塔（约155/110m，估算）",
-    "officialNameEn": "Nuode Wealth Center — twin towers (estimated 155/110m)",
-    "architect": "未独立确认",
+    "officialName": "诺德财富中心 A 座",
+    "officialNameEn": "Nuode Wealth Center A",
+    "architect": null,
     "architecturalHeightM": 155.0,
+    "modelMaximumY": 155.0,
     "floors": 37,
-    "structuralSystem": "真实相邻高低玻璃幕墙双塔，银色层带与圆润波浪状边缘。",
-    "photoReviewDate": "2027-01-01",
-    "recentPhotoVerified": false,
+    "structuralSystem": "幕墙办公塔，弧形采光端与直线开间接合。承重体系未经结构图复核。",
     "keyFeaturesVerified": [
-      "两座真实轮廓定位的蓝玻双塔，圆润轮廓、连续弧形横带及地面商业配套。",
-      "运营商高格、安居客、淘工位和独立2021房天下市场报告相互支持主楼37层、标准层3.9m、入口13.5m。主楼以36×3.9+13.5≈153.9m并考虑未测顶屏，采用约155m估算。副塔约110m沿用原OSM两楼150/210相对比例及实照明显较低的体量，25层为拟合估算，均未经独立量测。原OSM绝对210/150m与楼层资料冲突，不当作已验证实高。照片确认蓝玻与曲线层带，去掉无依据的空中高连廊、停机坪和塔尖；低层连接部分基于独立GIS轮廓。近期照片未确认拍摄时间。"
+      "正凯集团项目资料列明钱江世纪城办公楼及酒店，楼宇资料载主楼 37 层、标准层高 3.9 米、大堂高 13.5 米。",
+      "东面圆弧玻璃和密排的深色窗间墙均可见。高处内退一道弧形屏风，保留办公楼名和集团名称。",
+      "入口玻璃雨棚可见吊杆、纵横格栅和旋转门，未使用波浪形外挑阳台的相邻项目照片。"
+    ],
+    "referenceSources": [
+      "https://www.nd-cf.cn/index.html",
+      "https://www.zhink.cc/index/industry_brand/project/cat_id/18.html",
+      "https://www.taogongwei.com/building/detail/2351",
+      "https://www.gooood.cn/huahong-metropolitan-center-by-mudo-architects-do-design-group.htm",
+      "https://www.openstreetmap.org/way/581869889"
     ],
     "modelAssumptions": [
-      "运营商高格、安居客、淘工位和独立2021房天下市场报告相互支持主楼37层、标准层3.9m、入口13.5m。主楼以36×3.9+13.5≈153.9m并考虑未测顶屏，采用约155m估算。副塔约110m沿用原OSM两楼150/210相对比例及实照明显较低的体量，25层为拟合估算，均未经独立量测。原OSM绝对210/150m与楼层资料冲突，不当作已验证实高。照片确认蓝玻与曲线层带，去掉无依据的空中高连廊、停机坪和塔尖；低层连接部分基于独立GIS轮廓。近期照片未确认拍摄时间。",
-      "使用本地原始OSM完整地面建筑轮廓与地形高度，ENU +X东、+Y高、-Z北，模型朝向已直接写入真实WGS84经纬坐标；yaw=0。窗框尺寸、屋面设备细节为照片视觉近似。"
+      "按大堂跨三层分格、其上 34 层与约 9 米屋冠估算 155 米。以农场照片的视高核对，未采用地图 210 米标注。非竣工测量。",
+      "首层和南侧竖框参照楼宇页面未标注日期的近照及华鸿改造项目历史街景。屋面屏风退距、非正面分格和门厅朝向近似。",
+      "保留原双楼条目对主楼的链接。酒店和低连廊各有独立源轮廓与模型，主楼不再同时占用三条轮廓。"
     ],
-    "photoReferences": [],
-    "historicalPhotoReferences": [],
-    "referenceSources": [
-      "https://www.nuodecaifu.cn/index.html",
-      "https://www.zhink.cc/index/industry_brand/project/cat_id/18.html",
-      "https://www.goger.net/projects/nord-fortune-center-phase-1",
-      "https://fdc.fang.com/news/2021-04-19/39401938.htm",
-      "https://www.taogongwei.com/building/detail/2351",
-      "https://tidenews.com.cn/news.html?id=3264067",
-      "https://www.openstreetmap.org/way/581869889",
-      "https://www.openstreetmap.org/way/581869890",
-      "https://www.openstreetmap.org/way/1020171745"
+    "recentPhotoVerified": true,
+    "photoReviewDate": "2027-01-01",
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Xiaoshan_Farm_CBD.jpg",
+        "dateEvidence": "Wikimedia Commons imageinfo.extmetadata.DateTimeOriginal: 2025-08-13 18:49:24",
+        "captureDate": "2025-08-13",
+        "author": "Takashishin / Wikimedia Commons (CC BY-SA 4.0)",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "萧山农场田埂地面视角，可见近处稻田及楼群相互遮挡。相机 AGL 未知。",
+        "sha256": "148bfe4473f98a8b82f3fbf603769cd81849e31f69f9693e98a95fefeb248ad3",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "稻田西侧天际线中，京港国际左后方可见被点亮的集团字样、深色竖带及弧形顶框，位置与主楼东端吻合。"
+      },
+      {
+        "descriptionUrl": "https://tidenews.com.cn/news.html?id=3595507",
+        "dateEvidence": "当季现场图片有收割机作业，报道明示本轮收割自 10 月 22 日开始，10 月 24 日发稿。",
+        "captureDate": "2026-10",
+        "author": "盈丰街道供图，潮新闻 章然",
+        "captureInterval": [
+          "2026-10-22",
+          "2026-10-24"
+        ],
+        "imageId": "2113934443918774272_1280px.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "可见收割机和稻田地面，近地向西拍摄。机位高度未公布。",
+        "sha256": "e62ba256e951eb5eeb5b3ddec419f35bd91740f7637a97e0682c4652deb2b3b3",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "双子楼与博地高楼之间，蓝色楼后方的暗色圆弧筒顶比两侧玻璃翼更高，顶部可辨一排白字。"
+      }
     ],
+    "supplementaryReferences": [],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "581869889"
+      ],
+      "pivotWGS84": [
+        120.250772891,
+        30.236124655
+      ],
+      "baseAltM": 11.21,
+      "yawDeg": 0,
+      "method": "保留原 OSM 平面与城市轴向，按地区 DEM 定位。仅按已核对的源轮廓编号替换，不用半径挖去邻楼。"
+    },
+    "constructionStatus": "existing",
     "nightLighting": {
-      "signature": "对应真实外观的室内窗光与局部轮廓灯；其余夜景模式是模拟可调效果，非实际逐晚亮灯记录。",
+      "signature": "保留照片所见屋顶字光，窗灯和入口照明为模拟。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
-      ],
-      "emissiveMaterials": [
-        "mat_glass_clear_structural",
-        "mat_led_accent_secondary"
       ]
     },
-    "heightEvidenceStatus": "estimated from independently cross-checked floors and typical floor height; no measured roof height",
-    "heightEstimateM": {
-      "mainTower": 155,
-      "secondaryTower": 110,
-      "secondaryEstimatedFloors": 25,
-      "legacyOsmNominalM": [
-        210,
-        150
-      ]
-    },
-    "unresolvedPhotoReferences": [
-      {
-        "descriptionUrl": "https://www.nuodecaifu.cn/index.html",
-        "url": "https://www.nuodecaifu.cn/index.html",
-        "imageUrl": "https://www.nuodecaifu.cn/images/0loupantu/1.jpg",
-        "author": "诺德财富中心办公租赁网页图",
-        "license": "仅视觉资料参考；摄影者权利保留，图片未随资产重新发布。",
-        "captureDate": null,
-        "dateEvidence": "待核验：网页未给出照片拍摄日期，不能以网页发布时间或图片上传路径替代实拍日期。",
-        "cameraHeightAGLM": null,
-        "viewHeightEvidence": "地面街道视角，相机拍摄高度未公布，未证实≤100m AGL。",
-        "observation": "现有两塔蓝色玻璃、层层银色弧形带、低部石材窗墙，无高空跨塔连廊证据。"
-      },
-      {
-        "descriptionUrl": "https://www.nuodecaifu.cn/index.html",
-        "url": "https://www.nuodecaifu.cn/index.html",
-        "imageUrl": "https://www.nuodecaifu.cn/images/0loupantu/2.jpg",
-        "author": "诺德财富中心办公租赁网页图",
-        "license": "仅视觉资料参考；摄影者权利保留，图片未随资产重新发布。",
-        "captureDate": null,
-        "dateEvidence": "待核验：网页未给出照片拍摄日期，不能以网页发布时间或图片上传路径替代实拍日期。",
-        "cameraHeightAGLM": null,
-        "viewHeightEvidence": "入口地面视角，相机拍摄高度未公布，未证实≤100m AGL。",
-        "observation": "真实矩形大堂和低部玻璃雨棚。"
-      }
-    ]
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver"
+    ],
+    "photoReviewedSha256": "b121127d3abf96459fd52462656f8c1fc1aa8096d1a391777c48ec8833f2ba5a"
   },
   "modelArtifact": {
     "file": "landmarks/nuode-wealth-center.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/nuode-wealth-center.glb",
-    "sha256": "979276b0a95cb88dda27820c8ace431a759408afd65b43c18cfad0c019b04b54",
-    "bytes": 5902364,
-    "vertices": 155058,
-    "triangles": 77500,
-    "primitives": 8,
+    "sha256": "b121127d3abf96459fd52462656f8c1fc1aa8096d1a391777c48ec8833f2ba5a",
+    "bytes": 2228916,
+    "vertices": 59042,
+    "triangles": 54106,
+    "primitives": 11,
     "materialSlots": [
       "mat_glass_clear_structural",
       "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
       "mat_metal_anodized_silver",
-      "mat_concrete_architectural",
-      "mat_concrete_architectural",
-      "mat_led_accent_secondary",
-      "mat_concrete_architectural",
-      "occupied_room_luminaire"
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
-    "author": "TheWorld Contributors (Codex)",
-    "generator": "pipeline/build_xiaoshan_reviewed_commercial.py",
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_hangzhou_shixin.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:54:51Z"
+    "verifiedAt": "2027-01-01T19:06:54Z"
   }
 }

@@ -2,86 +2,148 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-hz-tall-xiaoshan-015-581869887",
   "slug": "hz-tall-xiaoshan-015-581869887",
-  "tier": "LoD2-Enhanced",
-  "qualityStatus": "procedural",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "萧山建筑 (581869887)",
-  "nameEn": "Building 581869887",
+  "name": "华鸿都会中心东南塔",
+  "nameEn": "Huahong Metropolitan Center SE",
   "category": "skyscraper",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.250073,
     "lat": 30.235347,
     "baseAltM": 10.71,
-    "yawDeg": 0.0,
-    "cutoutRadiusM": 4.0,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
       "581869887"
     ]
   },
   "architecturalAudit": {
-    "officialName": "萧山建筑 (581869887)",
-    "officialNameEn": "Building 581869887",
-    "architect": "未核实",
-    "architecturalHeightM": 180.0,
-    "sourceFootprints": [
-      {
-        "sourceId": "581869887",
-        "sourceUrl": "https://www.openstreetmap.org/way/581869887",
-        "heightM": 180.0,
-        "heightSource": "OSM height tag; individual architectural measurement pending.",
-        "baseAltM": 10.72,
-        "additionalSources": [],
-        "originalHeightTag": "180",
-        "sourceLevels": null
-      }
-    ],
-    "modelLocalTopM": 180.01,
-    "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+    "officialName": "华鸿都会中心东南塔",
+    "officialNameEn": "Huahong Metropolitan Center SE",
+    "architect": "MUDO 墨度建筑 + 帝奥栖合（既有双塔改造）",
+    "architecturalHeightM": 102.0,
+    "modelMaximumY": 102.0,
+    "floors": 27,
+    "structuralSystem": "保留原有双塔结构主框架和设备挑台，外包弧形玻璃与金属幕墙，商业裙房局部调整。",
     "keyFeaturesVerified": [
-      "OSM way/581869887 mapped exterior outline and any courtyard holes retained; height 180.00m.",
-      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 10/56). Individual facade, roof type, entrances, structure and lighting are unverified."
+      "原万禹国际项目保留双塔结构，外立面更新由墨度建筑与帝奥栖合设计。原设备平台改造为立体花园。",
+      "项目设计资料可见三叶平面、三层裙楼、连续圆弧玻璃和各翼不同高度的悬挑平台。高层弧顶向连接处收低。",
+      "东南端三翼错层，沿街商业裙房与西北塔共用。院内入口可见竖向折板、双层通高玻璃与弧形雨棚。"
     ],
-    "photoReferences": [],
-    "recentPhotoVerified": false,
     "referenceSources": [
+      "https://m.focus.cn/a/1063906662_121390772",
+      "https://m.kan3721.com/show-2203.html",
+      "https://www.gooood.cn/huahong-metropolitan-center-by-mudo-architects-do-design-group.htm",
+      "https://mydesignplus.cn/Work_detail.asp?Comid=2013&ID=3160",
+      "https://hznews.hangzhou.com.cn/jingji/content/2020-10/27/content_7841297.htm",
       "https://www.openstreetmap.org/way/581869887"
     ],
-    "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
+    "modelAssumptions": [
+      "项目资料载地上 27 层、标准层高约 3.4 米。以三层商业约 14.4 米、上部 24 层与曲面屏风估至约 102 米。未取得竣工高度，原 180 米标注偏高。",
+      "近期相机证据集中在内院和两翼下段，不用于量测屋顶。上层悬挑、层间分格与屋顶花园参照设计方公开图纸和改造记录近似复原。2024 年影像不计入近期照片。",
+      "按实地相对方位命名。两枚 OSM 塔身分别定位，连接部没有独立源编号，作为东南塔附属部分仅建一次。植物为固定种植槽的概括表达。"
+    ],
+    "recentPhotoVerified": true,
+    "photoReviewDate": "2027-01-01",
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://mydesignplus.cn/Work_detail.asp?Comid=2013&ID=3160",
+        "dateEvidence": "Canon EOS R5 的 EXIF DateTimeOriginal 2025:01:06 17:20:58。",
+        "captureDate": "2025-01-06",
+        "author": "项目摄影署名胡义杰 + Daily、刘国威、墨度建筑，设计加刊载。",
+        "imageId": "2025040810099722972220.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "自入口水景前沿步道看两翼底部，近处水池台阶可见。未记录离地高度。",
+        "sha256": "29fb881c0743447fd7f29d87f425b9ff95caa8bffb7e678a6ad4b170aac8a580",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "面对共用庭院入口，画面左上可辨东南侧接入裙房的下段外墙和金属横边。中部竖向折板从下缘泛出暖光，玻璃门廊向内弯曲。"
+      },
+      {
+        "descriptionUrl": "https://mydesignplus.cn/Work_detail.asp?Comid=2013&ID=3160",
+        "dateEvidence": "刊载原图 202504081009 系列，Canon EOS R5 的 EXIF DateTimeOriginal 2025:01:06 17:24:34。",
+        "captureDate": "2025-01-06",
+        "author": "项目摄影署名胡义杰 + Daily、刘国威、墨度建筑，设计加刊载。",
+        "imageId": "2025040810093357335719.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "沿北侧入口水景向西北仰拍，可辨铺装及头顶入口雨棚。相机离地高度不详。",
+        "sha256": "107f397675d54f53d79aad9cf6fb08d9dfa256b0ef68b47f7f3ed43a6d242fc1",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "向西北看的同一入口，弧形金属雨棚下缘有两道暖色光带，转角与西北侧圆弧柱面合拢。"
+      }
+    ],
+    "supplementaryReferences": [],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "581869887"
+      ],
+      "pivotWGS84": [
+        120.250073,
+        30.235347
+      ],
+      "baseAltM": 10.71,
+      "yawDeg": 0,
+      "method": "保留原 OSM 平面与城市轴向，按地区 DEM 定位。仅按已核对的源轮廓编号替换，不用半径挖去邻楼。"
+    },
+    "constructionStatus": "existing",
     "nightLighting": {
-      "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
+      "signature": "按庭院相机照片还原折板和雨棚暖色灯带。楼层开灯分布仅为模拟。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
       ]
-    }
+    },
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_foliage_canopy_lush",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_stone_granite_plaza"
+    ],
+    "photoReviewedSha256": "60ed6bc75e78e55414ce749005d64eb9b933e2cf16751bfaf9a2b79dc1123bac"
   },
   "modelArtifact": {
     "file": "landmarks/hz-tall-xiaoshan-015-581869887.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-tall-xiaoshan-015-581869887.glb",
-    "sha256": "8da80cec61d77307c23cfe25754621d8d1751b610e9c7abe2b556e15388180d7",
-    "bytes": 69760,
-    "vertices": 1640,
-    "triangles": 808,
-    "primitives": 5,
+    "sha256": "60ed6bc75e78e55414ce749005d64eb9b933e2cf16751bfaf9a2b79dc1123bac",
+    "bytes": 3925376,
+    "vertices": 100828,
+    "triangles": 112771,
+    "primitives": 16,
     "materialSlots": [
-      "mat_concrete_architectural",
-      "mat_metal_anodized_silver",
       "mat_glass_clear_structural",
-      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_stone_granite_plaza",
+      "mat_foliage_canopy_lush",
       "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+    "generator": "pipeline/build_hangzhou_shixin.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2027-01-01T02:09:19Z"
+    "verifiedAt": "2027-01-01T19:19:21Z"
   }
 }

@@ -76,7 +76,7 @@
     "sceneHighRiseSourceCandidates": 842,
     "outsideSceneHighRiseSourceCandidates": 0,
     "sceneCandidatesWithoutRegisteredReplacement": 234,
-    "sceneCandidatesWithReportedRecentAsset": 28,
+    "sceneCandidatesWithReportedRecentAsset": 31,
     "sceneCandidateAdministrativeMemberships": {
       "330102": 122,
       "330105": 1,
@@ -120,17 +120,17 @@
       "50.0": 1
     },
     "registrationQualityCounts": {
-      "legacy-unverified": 114,
+      "legacy-unverified": 113,
       "procedural": 1427,
-      "verified-recent": 61
+      "verified-recent": 64
     },
-    "reportedRecentPhotoVerifiedBuildingAssets": 54,
-    "sharedRegistrationsNeedingTowerPartReview": 42,
-    "currentTaskConfirmedVerifiedIndependent100mTowers": 30,
+    "reportedRecentPhotoVerifiedBuildingAssets": 57,
+    "sharedRegistrationsNeedingTowerPartReview": 41,
+    "currentTaskConfirmedVerifiedIndependent100mTowers": 33,
     "confirmedTowersOutsideOsmHeightScreen": 14,
     "sceneCompiledFootprints": 51337,
     "newDetailedSceneMinimumRecentBuildingsAt5Percent": 2567,
-    "reportedRecentBuildingAssetsToSceneFootprintsPct": 0.105187,
+    "reportedRecentBuildingAssetsToSceneFootprintsPct": 0.111031,
     "newDetailedReleaseEligibility": "pending-refinement-and-evidence"
   },
   "detailedStoragePatchCoverage": [
@@ -175,9 +175,9 @@
         30.285
       ],
       "compiledFootprints": 3912,
-      "registeredAssets": 1251,
-      "reportedRecentBuildingAssets": 37,
-      "reportedRecentBuildingCoveragePct": 0.945808,
+      "registeredAssets": 1253,
+      "reportedRecentBuildingAssets": 40,
+      "reportedRecentBuildingCoveragePct": 1.022495,
       "targetRecentBuildingsAt5Percent": 196,
       "showcaseTargetAt30Percent": 1174,
       "scopeNote": "Compatibility storage/detailed patch, not a separate city production or navigation unit. Registered assets need independent physical-building review before strict tower counts."
@@ -1019,14 +1019,6 @@
       "candidateSourceIds": [
         "1015040645",
         "1015040647"
-      ],
-      "reviewStatus": "review-tower-parts-versus-shared-podium-before-counting"
-    },
-    {
-      "landmarkId": "nuode-wealth-center",
-      "candidateSourceIds": [
-        "581869889",
-        "581869890"
       ],
       "reviewStatus": "review-tower-parts-versus-shared-podium-before-counting"
     },
@@ -9969,26 +9961,28 @@
       "sourceMinimumHeightTag": null,
       "sourceLayer": null,
       "sourceLocation": null,
-      "independentArchitecturalHeightStatus": "pending-source-and-physical-tower-verification",
-      "physicalTowerAndPodiumStatus": "pending-review-do-not-merge-by-overlap-alone",
+      "independentArchitecturalHeightStatus": "confirmed-height-citation-and-independent-recent-model",
+      "physicalTowerAndPodiumStatus": "reviewed-independent-building-in-current-task-inventory",
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-015-581869887",
-          "name": "萧山建筑 (581869887)",
+          "name": "华鸿都会中心东南塔",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-015-581869887.glb",
-          "reportedQualityStatus": "procedural",
-          "reportedRecentPhotoVerified": false,
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 180.0,
-          "tallBuildingRank": null,
-          "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 180.0,
-          "reportedTriangles": 808,
+          "modelHeightM": 102.0,
+          "tallBuildingRank": 121,
+          "independentBuildingId": "hz-xs-581869887",
+          "recordedArchitecturalHeightM": 102.0,
+          "reportedTriangles": 112771,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-015-581869887.json"
         }
       ],
-      "numericReplacementIdMatchRequiresTypeReview": true,
-      "countsAsVerifiedIndependent100mTower": false
+      "numericReplacementIdMatchRequiresTypeReview": false,
+      "countsAsVerifiedIndependent100mTower": true,
+      "verifiedArchitecturalHeightM": 102.0,
+      "heightCitation": "https://m.focus.cn/a/1063906662_121390772"
     },
     {
       "sourceId": "w581869888",
@@ -10020,26 +10014,28 @@
       "sourceMinimumHeightTag": null,
       "sourceLayer": null,
       "sourceLocation": null,
-      "independentArchitecturalHeightStatus": "pending-source-and-physical-tower-verification",
-      "physicalTowerAndPodiumStatus": "pending-review-do-not-merge-by-overlap-alone",
+      "independentArchitecturalHeightStatus": "confirmed-height-citation-and-independent-recent-model",
+      "physicalTowerAndPodiumStatus": "reviewed-independent-building-in-current-task-inventory",
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-016-581869888",
-          "name": "万禹国际",
+          "name": "华鸿都会中心西北塔",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-016-581869888.glb",
-          "reportedQualityStatus": "procedural",
-          "reportedRecentPhotoVerified": false,
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 180.0,
-          "tallBuildingRank": null,
-          "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 180.0,
-          "reportedTriangles": 808,
+          "modelHeightM": 102.0,
+          "tallBuildingRank": 122,
+          "independentBuildingId": "hz-xs-581869888",
+          "recordedArchitecturalHeightM": 102.0,
+          "reportedTriangles": 79608,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-016-581869888.json"
         }
       ],
-      "numericReplacementIdMatchRequiresTypeReview": true,
-      "countsAsVerifiedIndependent100mTower": false
+      "numericReplacementIdMatchRequiresTypeReview": false,
+      "countsAsVerifiedIndependent100mTower": true,
+      "verifiedArchitecturalHeightM": 102.0,
+      "heightCitation": "https://m.focus.cn/a/1063906662_121390772"
     },
     {
       "sourceId": "w581869889",
@@ -10071,26 +10067,28 @@
       "sourceMinimumHeightTag": null,
       "sourceLayer": null,
       "sourceLocation": null,
-      "independentArchitecturalHeightStatus": "pending-source-and-physical-tower-verification",
-      "physicalTowerAndPodiumStatus": "pending-review-do-not-merge-by-overlap-alone",
+      "independentArchitecturalHeightStatus": "confirmed-height-citation-and-independent-recent-model",
+      "physicalTowerAndPodiumStatus": "reviewed-independent-building-in-current-task-inventory",
       "registrationMatches": [
         {
           "id": "nuode-wealth-center",
-          "name": "诺德财富中心双塔（约155/110m，估算）",
+          "name": "诺德财富中心 A 座",
           "storagePath": "xiaoshan/landmarks/nuode-wealth-center.glb",
-          "reportedQualityStatus": "legacy-unverified",
-          "reportedRecentPhotoVerified": false,
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
           "countsTowardBuildingCoverage": true,
           "modelHeightM": 155.0,
-          "tallBuildingRank": null,
-          "independentBuildingId": null,
+          "tallBuildingRank": 120,
+          "independentBuildingId": "hz-xs-581869889",
           "recordedArchitecturalHeightM": 155.0,
-          "reportedTriangles": 77500,
+          "reportedTriangles": 54106,
           "dossier": "xiaoshan/building/nuode-wealth-center.json"
         }
       ],
-      "numericReplacementIdMatchRequiresTypeReview": true,
-      "countsAsVerifiedIndependent100mTower": false
+      "numericReplacementIdMatchRequiresTypeReview": false,
+      "countsAsVerifiedIndependent100mTower": true,
+      "verifiedArchitecturalHeightM": 155.0,
+      "heightCitation": "https://www.nd-cf.cn/index.html"
     },
     {
       "sourceId": "w581869890",
@@ -10126,18 +10124,18 @@
       "physicalTowerAndPodiumStatus": "pending-review-do-not-merge-by-overlap-alone",
       "registrationMatches": [
         {
-          "id": "nuode-wealth-center",
-          "name": "诺德财富中心双塔（约155/110m，估算）",
-          "storagePath": "xiaoshan/landmarks/nuode-wealth-center.glb",
-          "reportedQualityStatus": "legacy-unverified",
+          "id": "nuode-wealth-center-nw",
+          "name": "诺德财富中心 B 座（希尔顿欢朋）",
+          "storagePath": "xiaoshan/landmarks/nuode-wealth-center-nw.glb",
+          "reportedQualityStatus": "procedural",
           "reportedRecentPhotoVerified": false,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 155.0,
+          "modelHeightM": 52.4,
           "tallBuildingRank": null,
           "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 155.0,
-          "reportedTriangles": 77500,
-          "dossier": "xiaoshan/building/nuode-wealth-center.json"
+          "recordedArchitecturalHeightM": 52.4,
+          "reportedTriangles": 2128,
+          "dossier": "xiaoshan/building/nuode-wealth-center-nw.json"
         }
       ],
       "numericReplacementIdMatchRequiresTypeReview": true,

@@ -3,7 +3,7 @@
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "generatedAt": "2026-12-31T13:33:07Z",
   "summary": {
-    "totalOverrides": 1647,
+    "totalOverrides": 1648,
     "byArchetype": {
       "modern_curtain_tower": 342,
       "civic_arena_hub": 13,
@@ -13,7 +13,7 @@
       "financial_gold_tower": 17,
       "industrial_depot": 168,
       "tech_headquarters": 11,
-      "commercial_mall": 31
+      "commercial_mall": 32
     }
   },
   "overrides": {
@@ -2421,43 +2421,50 @@
     },
     "581869887": {
       "osmId": "581869887",
-      "name": "",
+      "name": "华鸿都会中心东南塔",
       "archetype": "residential_balcony_tower",
       "facadeMaterial": "mat_facade_residential_balcony",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "parapet_penthouse",
-      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy",
+      "heightM": 102.0,
+      "heightSource": "https://m.focus.cn/a/1063906662_121390772",
+      "reviewedLandmark": "hz-tall-xiaoshan-015-581869887"
     },
     "581869888": {
       "osmId": "581869888",
-      "name": "万禹国际",
+      "name": "华鸿都会中心西北塔",
       "archetype": "financial_gold_tower",
       "facadeMaterial": "mat_glass_curtain_gold",
       "roofMaterial": "mat_metal_champagne_bronze",
       "roofShape": "illuminated_crown",
-      "rationale": "Financial HQ / CBD tower -> warm champagne-gold reflective curtain wall + illuminated crown"
+      "rationale": "Financial HQ / CBD tower -> warm champagne-gold reflective curtain wall + illuminated crown",
+      "heightM": 102.0,
+      "heightSource": "https://m.focus.cn/a/1063906662_121390772",
+      "reviewedLandmark": "hz-tall-xiaoshan-016-581869888"
     },
     "581869889": {
       "osmId": "581869889",
-      "name": "诺德财富中心",
+      "name": "诺德财富中心 A 座",
       "archetype": "financial_gold_tower",
       "facadeMaterial": "mat_glass_curtain_gold",
       "roofMaterial": "mat_metal_champagne_bronze",
       "roofShape": "illuminated_crown",
       "rationale": "Financial HQ / CBD tower -> warm champagne-gold reflective curtain wall + illuminated crown",
-      "heightM": 155,
-      "heightSource": "Approximate main volume. Thirty-six 3.9 m upper levels plus a 13.5 m entrance and a small roof screen. https://www.goger.net/projects/nord-fortune-center-phase-1 and https://fdc.fang.com/news/2021-04-19/39401938.htm and https://www.taogongwei.com/building/detail/2351"
+      "heightM": 155.0,
+      "heightSource": "https://www.nd-cf.cn/index.html",
+      "reviewedLandmark": "nuode-wealth-center"
     },
     "581869890": {
       "osmId": "581869890",
-      "name": "诺德财富中心",
+      "name": "诺德财富中心 B 座（希尔顿欢朋）",
       "archetype": "financial_gold_tower",
       "facadeMaterial": "mat_glass_curtain_gold",
       "roofMaterial": "mat_metal_champagne_bronze",
       "roofShape": "illuminated_crown",
       "rationale": "Financial HQ / CBD tower -> warm champagne-gold reflective curtain wall + illuminated crown",
-      "heightM": 110,
-      "heightSource": "Approximate secondary volume scaled from the original OSM height ratio and photographs. Individual floor count is unconfirmed. https://www.goger.net/projects/nord-fortune-center-phase-1 and https://fdc.fang.com/news/2021-04-19/39401938.htm and https://www.taogongwei.com/building/detail/2351"
+      "heightM": 52.4,
+      "heightSource": "https://sdlm.cn/Exhibition/Hotel/Detail/1238/1830"
     },
     "581869891": {
       "osmId": "581869891",
@@ -15091,6 +15098,14 @@
       "heightM": 150,
       "heightSource": "https://www.gangliwangjing.cn/",
       "reviewedLandmark": "hz-tall-xiaoshan-017-581869902"
+    },
+    "1020171745": {
+      "osmId": "1020171745",
+      "archetype": "commercial_mall",
+      "name": "诺德财富中心低区连接体",
+      "heightM": 13.5,
+      "heightSource": "https://www.nd-cf.cn/index.html",
+      "supportingPart": "nuode-wealth-podium"
     }
   }
 }

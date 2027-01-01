@@ -1,7 +1,7 @@
 {
   "schemaVersion": "theworld.metro-engine-export/v1",
   "regionId": "asia/china/zhejiang/hangzhou",
-  "buildId": "metro-3b44318a8e28",
+  "buildId": "metro-0180b64de533",
   "name": "杭州市 · 连续城区",
   "nameEn": "Hangzhou Continuous Urban Scene",
   "wgs84Origin": {
@@ -5162,70 +5162,6 @@
       }
     },
     {
-      "id": "nuode-wealth-center",
-      "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
-      "file": "../xiaoshan/landmarks/nuode-wealth-center.glb",
-      "name": "诺德财富中心双塔（约155/110m，估算）",
-      "nameEn": "Nuode Wealth Center — twin towers (estimated 155/110m)",
-      "wgs84": {
-        "lon": 120.25043542694812,
-        "lat": 30.236301630682423,
-        "baseAltM": 10.475
-      },
-      "threejs": {
-        "positionM": [
-          6300.609,
-          10.475,
-          -3469.97
-        ],
-        "rotationYDeg": 0,
-        "scale": [
-          0.999117395519,
-          1,
-          1.000013345489
-        ]
-      },
-      "unity": {
-        "positionM": [
-          -6300.609,
-          10.475,
-          -3469.97
-        ],
-        "worldEnuPositionM": [
-          6300.609,
-          10.475,
-          3469.97
-        ],
-        "rotationEulerDeg": [
-          0,
-          0,
-          0
-        ],
-        "scale": [
-          0.999117395519,
-          1,
-          1.000013345489
-        ]
-      },
-      "unreal": {
-        "locationCm": [
-          346997.0,
-          630060.86,
-          1047.5
-        ],
-        "rotationPYRDeg": [
-          0,
-          0,
-          0
-        ],
-        "scale": [
-          1.000013345489,
-          0.999117395519,
-          1
-        ]
-      }
-    },
-    {
       "id": "bodi-center",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/bodi-center.glb",
@@ -6893,8 +6829,8 @@
       "id": "hz-tall-xiaoshan-015-581869887",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-015-581869887.glb",
-      "name": "萧山建筑 (581869887)",
-      "nameEn": "Building 581869887",
+      "name": "华鸿都会中心东南塔",
+      "nameEn": "Huahong Metropolitan Center SE",
       "wgs84": {
         "lon": 120.250073,
         "lat": 30.235347,
@@ -6906,10 +6842,10 @@
           10.71,
           -3364.144
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -6926,12 +6862,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -6943,13 +6879,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -6957,8 +6893,8 @@
       "id": "hz-tall-xiaoshan-016-581869888",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-016-581869888.glb",
-      "name": "万禹国际",
-      "nameEn": "Building 581869888",
+      "name": "华鸿都会中心西北塔",
+      "nameEn": "Huahong Metropolitan Center NW",
       "wgs84": {
         "lon": 120.249555,
         "lat": 30.235845,
@@ -6970,10 +6906,10 @@
           10.96,
           -3419.35
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -6990,12 +6926,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -7007,13 +6943,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -84380,6 +84316,198 @@
           376111.48,
           628107.09,
           1260.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000013345489,
+          0.999117395519,
+          1
+        ]
+      }
+    },
+    {
+      "id": "nuode-wealth-center",
+      "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
+      "file": "../xiaoshan/landmarks/nuode-wealth-center.glb",
+      "name": "诺德财富中心 A 座",
+      "nameEn": "Nuode Wealth Center A",
+      "wgs84": {
+        "lon": 120.250772891,
+        "lat": 30.236124655,
+        "baseAltM": 11.21
+      },
+      "threejs": {
+        "positionM": [
+          6333.102,
+          11.21,
+          -3450.351
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -6333.102,
+          11.21,
+          -3450.351
+        ],
+        "worldEnuPositionM": [
+          6333.102,
+          11.21,
+          3450.351
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          345035.12,
+          633310.22,
+          1121.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000013345489,
+          0.999117395519,
+          1
+        ]
+      }
+    },
+    {
+      "id": "nuode-wealth-center-nw",
+      "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
+      "file": "../xiaoshan/landmarks/nuode-wealth-center-nw.glb",
+      "name": "诺德财富中心 B 座（希尔顿欢朋）",
+      "nameEn": "Nuode Wealth Center B · Hampton by Hilton",
+      "wgs84": {
+        "lon": 120.250026925,
+        "lat": 30.23643745,
+        "baseAltM": 11.56
+      },
+      "threejs": {
+        "positionM": [
+          6261.275,
+          11.56,
+          -3485.026
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -6261.275,
+          11.56,
+          -3485.026
+        ],
+        "worldEnuPositionM": [
+          6261.275,
+          11.56,
+          3485.026
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          348502.63,
+          626127.5,
+          1156.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000013345489,
+          0.999117395519,
+          1
+        ]
+      }
+    },
+    {
+      "id": "nuode-wealth-podium",
+      "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
+      "file": "../xiaoshan/landmarks/nuode-wealth-podium.glb",
+      "name": "诺德财富中心低区连接体",
+      "nameEn": "Nuode Wealth Center · low link",
+      "wgs84": {
+        "lon": 120.250421,
+        "lat": 30.23631147,
+        "baseAltM": 11.37
+      },
+      "threejs": {
+        "positionM": [
+          6299.219,
+          11.37,
+          -3471.061
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -6299.219,
+          11.37,
+          -3471.061
+        ],
+        "worldEnuPositionM": [
+          6299.219,
+          11.37,
+          3471.061
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          347106.07,
+          629921.95,
+          1137.0
         ],
         "rotationPYRDeg": [
           0,

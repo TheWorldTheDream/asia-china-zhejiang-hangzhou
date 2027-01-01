@@ -997,120 +997,6 @@
       "independentBuildingId": "hz-xs-1011581689"
     },
     {
-      "id": "nuode-wealth-center",
-      "name": "诺德财富中心双塔（约155/110m，估算）",
-      "nameEn": "Nuode Wealth Center — twin towers (estimated 155/110m)",
-      "category": "tower",
-      "file": "landmarks/nuode-wealth-center.glb",
-      "lon": 120.25043542694812,
-      "lat": 30.236301630682423,
-      "baseAltM": 10.475,
-      "yawDeg": 0,
-      "scale": 1,
-      "cutoutRadiusM": 0,
-      "replacesOsmIds": [
-        "581869889",
-        "581869890",
-        "1020171745"
-      ],
-      "heightM": 155.0,
-      "description": "两座真实轮廓定位的蓝玻双塔，圆润轮廓、连续弧形横带及地面商业配套。",
-      "descriptionEn": "Two independently positioned mapped blue-glass towers with softly curved floor edges, silver horizontal bands and low lobby.",
-      "author": "TheWorld Contributors (Codex)",
-      "generator": "pipeline/build_xiaoshan_reviewed_commercial.py",
-      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
-      "stats": {
-        "vertices": 155058,
-        "triangles": 77500,
-        "primitives": 8,
-        "textures": 10,
-        "bytes": 5902364
-      },
-      "audit": {
-        "officialName": "诺德财富中心双塔（约155/110m，估算）",
-        "officialNameEn": "Nuode Wealth Center — twin towers (estimated 155/110m)",
-        "architect": "未独立确认",
-        "architecturalHeightM": 155.0,
-        "floors": 37,
-        "structuralSystem": "真实相邻高低玻璃幕墙双塔，银色层带与圆润波浪状边缘。",
-        "photoReviewDate": "2027-01-01",
-        "recentPhotoVerified": false,
-        "keyFeaturesVerified": [
-          "两座真实轮廓定位的蓝玻双塔，圆润轮廓、连续弧形横带及地面商业配套。",
-          "运营商高格、安居客、淘工位和独立2021房天下市场报告相互支持主楼37层、标准层3.9m、入口13.5m。主楼以36×3.9+13.5≈153.9m并考虑未测顶屏，采用约155m估算。副塔约110m沿用原OSM两楼150/210相对比例及实照明显较低的体量，25层为拟合估算，均未经独立量测。原OSM绝对210/150m与楼层资料冲突，不当作已验证实高。照片确认蓝玻与曲线层带，去掉无依据的空中高连廊、停机坪和塔尖；低层连接部分基于独立GIS轮廓。近期照片未确认拍摄时间。"
-        ],
-        "modelAssumptions": [
-          "运营商高格、安居客、淘工位和独立2021房天下市场报告相互支持主楼37层、标准层3.9m、入口13.5m。主楼以36×3.9+13.5≈153.9m并考虑未测顶屏，采用约155m估算。副塔约110m沿用原OSM两楼150/210相对比例及实照明显较低的体量，25层为拟合估算，均未经独立量测。原OSM绝对210/150m与楼层资料冲突，不当作已验证实高。照片确认蓝玻与曲线层带，去掉无依据的空中高连廊、停机坪和塔尖；低层连接部分基于独立GIS轮廓。近期照片未确认拍摄时间。",
-          "使用本地原始OSM完整地面建筑轮廓与地形高度，ENU +X东、+Y高、-Z北，模型朝向已直接写入真实WGS84经纬坐标；yaw=0。窗框尺寸、屋面设备细节为照片视觉近似。"
-        ],
-        "photoReferences": [
-          {
-            "descriptionUrl": "https://www.nuodecaifu.cn/index.html",
-            "url": "https://www.nuodecaifu.cn/index.html",
-            "imageUrl": "https://www.nuodecaifu.cn/images/0loupantu/1.jpg",
-            "author": "诺德财富中心办公租赁网页图",
-            "license": "仅视觉资料参考；摄影者权利保留，图片未随资产重新发布。",
-            "captureDate": null,
-            "dateEvidence": "待核验：网页未给出照片拍摄日期，不能以网页发布时间或图片上传路径替代实拍日期。",
-            "cameraHeightAGLM": null,
-            "viewHeightEvidence": "地面街道视角，相机拍摄高度未公布，未证实≤100m AGL。",
-            "observation": "现有两塔蓝色玻璃、层层银色弧形带、低部石材窗墙，无高空跨塔连廊证据。"
-          },
-          {
-            "descriptionUrl": "https://www.nuodecaifu.cn/index.html",
-            "url": "https://www.nuodecaifu.cn/index.html",
-            "imageUrl": "https://www.nuodecaifu.cn/images/0loupantu/2.jpg",
-            "author": "诺德财富中心办公租赁网页图",
-            "license": "仅视觉资料参考；摄影者权利保留，图片未随资产重新发布。",
-            "captureDate": null,
-            "dateEvidence": "待核验：网页未给出照片拍摄日期，不能以网页发布时间或图片上传路径替代实拍日期。",
-            "cameraHeightAGLM": null,
-            "viewHeightEvidence": "入口地面视角，相机拍摄高度未公布，未证实≤100m AGL。",
-            "observation": "真实矩形大堂和低部玻璃雨棚。"
-          }
-        ],
-        "historicalPhotoReferences": [],
-        "referenceSources": [
-          "https://www.nuodecaifu.cn/index.html",
-          "https://www.zhink.cc/index/industry_brand/project/cat_id/18.html",
-          "https://www.goger.net/projects/nord-fortune-center-phase-1",
-          "https://fdc.fang.com/news/2021-04-19/39401938.htm",
-          "https://www.taogongwei.com/building/detail/2351",
-          "https://tidenews.com.cn/news.html?id=3264067",
-          "https://www.openstreetmap.org/way/581869889",
-          "https://www.openstreetmap.org/way/581869890",
-          "https://www.openstreetmap.org/way/1020171745"
-        ],
-        "nightLighting": {
-          "signature": "对应真实外观的室内窗光与局部轮廓灯；其余夜景模式是模拟可调效果，非实际逐晚亮灯记录。",
-          "supportedModes": [
-            "daily",
-            "asian_games",
-            "golden_gala",
-            "cyber_pulse"
-          ],
-          "emissiveMaterials": [
-            "mat_glass_clear_structural",
-            "mat_led_accent_secondary"
-          ]
-        },
-        "heightEvidenceStatus": "estimated from independently cross-checked floors and typical floor height; no measured roof height",
-        "heightEstimateM": {
-          "mainTower": 155,
-          "secondaryTower": 110,
-          "secondaryEstimatedFloors": 25,
-          "legacyOsmNominalM": [
-            210,
-            150
-          ]
-        }
-      },
-      "extentRadiusM": 81,
-      "focusDistanceM": 348.75,
-      "focusPitchDeg": 10,
-      "qualityTier": "provisional"
-    },
-    {
       "id": "bodi-center",
       "name": "博地中心东南侧150.2m塔楼（A/B）",
       "nameEn": "Bodi Center Southeast Tower (A/B, 150.2m)",
@@ -4164,155 +4050,125 @@
     },
     {
       "id": "hz-tall-xiaoshan-015-581869887",
-      "name": "萧山建筑 (581869887)",
-      "nameEn": "Building 581869887",
+      "name": "华鸿都会中心东南塔",
+      "nameEn": "Huahong Metropolitan Center SE",
       "category": "skyscraper",
       "file": "landmarks/hz-tall-xiaoshan-015-581869887.glb",
       "lon": 120.250073,
       "lat": 30.235347,
       "baseAltM": 10.71,
-      "yawDeg": 0.0,
-      "scale": 1.0,
-      "cutoutRadiusM": 4.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
       "replacesOsmIds": [
         "581869887"
       ],
-      "heightM": 180.0,
-      "description": "萧山建筑 (581869887)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
-      "descriptionEn": "Refined >100m Xiaoshan landmark (OSM way/581869887, 180m) with 3D facade articulation & night LED crown.",
+      "heightM": 102.0,
+      "description": "临皓月路的三叶形玻璃塔。三翼在不同高度出挑，低区与西北塔共用民和路商业裙房。",
+      "descriptionEn": "Three curved wings, staggered garden terraces, shallow balcony bands and a scalloped glass parapet.",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+      "generator": "pipeline/build_hangzhou_shixin.py",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
-      "audit": {
-        "officialName": "萧山建筑 (581869887)",
-        "officialNameEn": "Building 581869887",
-        "architect": "未核实",
-        "architecturalHeightM": 180.0,
-        "sourceFootprints": [
-          {
-            "sourceId": "581869887",
-            "sourceUrl": "https://www.openstreetmap.org/way/581869887",
-            "heightM": 180.0,
-            "heightSource": "OSM height tag; individual architectural measurement pending.",
-            "baseAltM": 10.72,
-            "additionalSources": [],
-            "originalHeightTag": "180",
-            "sourceLevels": null
-          }
-        ],
-        "modelLocalTopM": 180.01,
-        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
-        "keyFeaturesVerified": [
-          "OSM way/581869887 mapped exterior outline and any courtyard holes retained; height 180.00m.",
-          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 10/56). Individual facade, roof type, entrances, structure and lighting are unverified."
-        ],
-        "photoReferences": [],
-        "recentPhotoVerified": false,
-        "referenceSources": [
-          "https://www.openstreetmap.org/way/581869887"
-        ],
-        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
-        "nightLighting": {
-          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
-          "supportedModes": [
-            "daily",
-            "asian_games",
-            "golden_gala",
-            "cyber_pulse"
-          ]
-        }
-      },
       "stats": {
-        "vertices": 1640,
-        "triangles": 808,
-        "primitives": 5,
-        "textures": 28,
-        "bytes": 69760
+        "sha256": "60ed6bc75e78e55414ce749005d64eb9b933e2cf16751bfaf9a2b79dc1123bac",
+        "bytes": 3925376,
+        "vertices": 100828,
+        "triangles": 112771,
+        "primitives": 16,
+        "materialSlots": [
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_champagne_bronze",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_stone_granite_plaza",
+          "mat_foliage_canopy_lush",
+          "mat_concrete_architectural"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
       },
-      "extentRadiusM": 32.48,
-      "triangles": 808,
-      "bytes": 69760,
-      "qualityTier": "procedural-footprint",
-      "photoVerified": false,
-      "focusDistanceM": 342.0,
+      "extentRadiusM": 99.0,
+      "triangles": 112771,
+      "bytes": 3925376,
+      "qualityTier": "photo-reviewed",
+      "photoVerified": true,
+      "focusDistanceM": 163,
       "sourceFootprintCount": 1,
-      "heightSource": "See individual sourceFootprints records in architecturalAudit."
+      "heightSource": "https://m.focus.cn/a/1063906662_121390772",
+      "floors": 27,
+      "focusPitchDeg": 18,
+      "focusYawDeg": -47,
+      "countsTowardBuildingCoverage": true,
+      "constructionStatus": "existing",
+      "tallBuildingRank": 121,
+      "independentBuildingId": "hz-xs-581869887"
     },
     {
       "id": "hz-tall-xiaoshan-016-581869888",
-      "name": "万禹国际",
-      "nameEn": "Building 581869888",
+      "name": "华鸿都会中心西北塔",
+      "nameEn": "Huahong Metropolitan Center NW",
       "category": "skyscraper",
       "file": "landmarks/hz-tall-xiaoshan-016-581869888.glb",
       "lon": 120.249555,
       "lat": 30.235845,
       "baseAltM": 10.96,
-      "yawDeg": 0.0,
-      "scale": 1.0,
-      "cutoutRadiusM": 4.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
       "replacesOsmIds": [
         "581869888"
       ],
-      "heightM": 180.0,
-      "description": "万禹国际按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
-      "descriptionEn": "Refined >100m Xiaoshan landmark (OSM way/581869888, 180m) with 3D facade articulation & night LED crown.",
+      "heightM": 102.0,
+      "description": "靠近民和路的三叶形塔楼。北侧弧形楼板与玻璃面之间留有阳台，另一侧为错层种植槽和圆弧型玻璃转角。",
+      "descriptionEn": "Three curved wings, staggered garden terraces, shallow balcony bands and a scalloped glass parapet.",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+      "generator": "pipeline/build_hangzhou_shixin.py",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
-      "audit": {
-        "officialName": "万禹国际",
-        "officialNameEn": "Building 581869888",
-        "architect": "未核实",
-        "architecturalHeightM": 180.0,
-        "sourceFootprints": [
-          {
-            "sourceId": "581869888",
-            "sourceUrl": "https://www.openstreetmap.org/way/581869888",
-            "heightM": 180.0,
-            "heightSource": "OSM height tag; individual architectural measurement pending.",
-            "baseAltM": 10.97,
-            "additionalSources": [],
-            "originalHeightTag": "180",
-            "sourceLevels": null
-          }
-        ],
-        "modelLocalTopM": 180.01,
-        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
-        "keyFeaturesVerified": [
-          "OSM way/581869888 mapped exterior outline and any courtyard holes retained; height 180.00m.",
-          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 10/56). Individual facade, roof type, entrances, structure and lighting are unverified."
-        ],
-        "photoReferences": [],
-        "recentPhotoVerified": false,
-        "referenceSources": [
-          "https://www.openstreetmap.org/way/581869888"
-        ],
-        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
-        "nightLighting": {
-          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
-          "supportedModes": [
-            "daily",
-            "asian_games",
-            "golden_gala",
-            "cyber_pulse"
-          ]
-        }
-      },
       "stats": {
-        "vertices": 1640,
-        "triangles": 808,
-        "primitives": 5,
-        "textures": 24,
-        "bytes": 69756
+        "sha256": "65f15a46876650d38c61864457aae47baf4bcbf128de9c9a3c1c29d4f204e41a",
+        "bytes": 2744080,
+        "vertices": 70291,
+        "triangles": 79608,
+        "primitives": 12,
+        "materialSlots": [
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_stone_granite_plaza",
+          "mat_foliage_canopy_lush",
+          "mat_concrete_architectural"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
       },
-      "extentRadiusM": 32.46,
-      "triangles": 808,
-      "bytes": 69756,
-      "qualityTier": "procedural-footprint",
-      "photoVerified": false,
-      "focusDistanceM": 342.0,
+      "extentRadiusM": 42.0,
+      "triangles": 79608,
+      "bytes": 2744080,
+      "qualityTier": "photo-reviewed",
+      "photoVerified": true,
+      "focusDistanceM": 127,
       "sourceFootprintCount": 1,
-      "heightSource": "See individual sourceFootprints records in architecturalAudit."
+      "heightSource": "https://m.focus.cn/a/1063906662_121390772",
+      "floors": 27,
+      "focusPitchDeg": 19,
+      "focusYawDeg": -26,
+      "countsTowardBuildingCoverage": true,
+      "constructionStatus": "existing",
+      "tallBuildingRank": 122,
+      "independentBuildingId": "hz-xs-581869888"
     },
     {
       "id": "hz-tall-xiaoshan-017-581869902",
@@ -95987,6 +95843,167 @@
       "focusYawDeg": 195,
       "sourceFootprintCount": 1,
       "heightSource": "https://www.gooood.cn/integrarted-renewal-of-yuelang-road-block-by-original-design.htm",
+      "countsTowardBuildingCoverage": false,
+      "constructionStatus": "existing"
+    },
+    {
+      "id": "nuode-wealth-center",
+      "name": "诺德财富中心 A 座",
+      "nameEn": "Nuode Wealth Center A",
+      "category": "skyscraper",
+      "file": "landmarks/nuode-wealth-center.glb",
+      "lon": 120.250772891,
+      "lat": 30.236124655,
+      "baseAltM": 11.21,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        "581869889"
+      ],
+      "heightM": 155.0,
+      "floors": 37,
+      "description": "皓月路的正凯办公塔。东侧弧形玻璃从两道直角肩部之间伸出，南立面深色竖框一直延伸至楼名下方。",
+      "descriptionEn": "An exposed drum of glass between squared shoulders, dark piers and a curved roof screen.",
+      "author": "TheWorld Contributors",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "generator": "pipeline/build_hangzhou_shixin.py",
+      "stats": {
+        "sha256": "b121127d3abf96459fd52462656f8c1fc1aa8096d1a391777c48ec8833f2ba5a",
+        "bytes": 2228916,
+        "vertices": 59042,
+        "triangles": 54106,
+        "primitives": 11,
+        "materialSlots": [
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      },
+      "extentRadiusM": 39.0,
+      "triangles": 54106,
+      "bytes": 2228916,
+      "qualityTier": "photo-reviewed",
+      "photoVerified": true,
+      "focusDistanceM": 188,
+      "focusPitchDeg": 15,
+      "focusYawDeg": 47,
+      "sourceFootprintCount": 1,
+      "heightSource": "https://www.nd-cf.cn/index.html",
+      "countsTowardBuildingCoverage": true,
+      "constructionStatus": "existing",
+      "tallBuildingRank": 120,
+      "independentBuildingId": "hz-xs-581869889"
+    },
+    {
+      "id": "nuode-wealth-center-nw",
+      "name": "诺德财富中心 B 座（希尔顿欢朋）",
+      "nameEn": "Nuode Wealth Center B · Hampton by Hilton",
+      "category": "hotel",
+      "file": "landmarks/nuode-wealth-center-nw.glb",
+      "lon": 120.250026925,
+      "lat": 30.23643745,
+      "baseAltM": 11.56,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        "581869890"
+      ],
+      "heightM": 52.4,
+      "floors": 12,
+      "description": "临皓月路的酒店。按会务资料中的楼层数调整体量，立面尚待近期照片核对。",
+      "descriptionEn": "Twelve-storey hotel wing on Haoyue Road. Provisional massing.",
+      "author": "TheWorld Contributors",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "generator": "pipeline/build_hangzhou_shixin.py",
+      "stats": {
+        "sha256": "c0104cfe81353e623fb4e732211bf7c391c029cb6f2e954e64185b4bab116c37",
+        "bytes": 110140,
+        "vertices": 2725,
+        "triangles": 2128,
+        "primitives": 7,
+        "materialSlots": [
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      },
+      "extentRadiusM": 47.0,
+      "triangles": 2128,
+      "bytes": 110140,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 118,
+      "focusPitchDeg": 18,
+      "focusYawDeg": 29,
+      "sourceFootprintCount": 1,
+      "heightSource": "https://sdlm.cn/Exhibition/Hotel/Detail/1238/1830",
+      "countsTowardBuildingCoverage": true,
+      "constructionStatus": "existing"
+    },
+    {
+      "id": "nuode-wealth-podium",
+      "name": "诺德财富中心低区连接体",
+      "nameEn": "Nuode Wealth Center · low link",
+      "category": "podium",
+      "file": "landmarks/nuode-wealth-podium.glb",
+      "lon": 120.250421,
+      "lat": 30.23631147,
+      "baseAltM": 11.37,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        "1020171745"
+      ],
+      "heightM": 13.5,
+      "floors": null,
+      "description": "仅保留连接主楼和酒店的低层轮廓。",
+      "descriptionEn": "Low connector between the two buildings.",
+      "author": "TheWorld Contributors",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "generator": "pipeline/build_hangzhou_shixin.py",
+      "stats": {
+        "sha256": "c80ccb71ed8b5df6641dd0bb518c1efb8bc3d405d7ee7660e6074869fb1a3143",
+        "bytes": 58676,
+        "vertices": 1392,
+        "triangles": 872,
+        "primitives": 6,
+        "materialSlots": [
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      },
+      "extentRadiusM": 25.0,
+      "triangles": 872,
+      "bytes": 58676,
+      "qualityTier": "procedural-footprint",
+      "photoVerified": false,
+      "focusDistanceM": 66,
+      "focusPitchDeg": 21,
+      "focusYawDeg": 48,
+      "sourceFootprintCount": 1,
+      "heightSource": "https://www.nd-cf.cn/index.html",
       "countsTowardBuildingCoverage": false,
       "constructionStatus": "existing"
     }
