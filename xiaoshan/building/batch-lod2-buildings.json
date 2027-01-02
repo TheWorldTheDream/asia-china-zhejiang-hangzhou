@@ -17,10 +17,10 @@
     "lod2WithLandmarkCutouts": 2588,
     "landmarkCutoutsExcluded": 1324,
     "heightInferenceBreakdown": {
-      "osm": 1464,
+      "osm": 1460,
       "dsm": 16,
       "typology": 2317,
-      "reference": 115
+      "reference": 119
     },
     "maxInferredHeightM": 310.0
   },
@@ -80,13 +80,17 @@
   "artifacts": {
     "lod1": {
       "file": "buildings/low.glb",
-      "sha256": "7546c2a6c54c1c3354d426db5e3bd6e3ec684ce66417664896937e1c9ed6f52b",
-      "bytes": 6709160,
-      "vertices": 132518,
-      "triangles": 70679,
-      "primitives": 28,
+      "sha256": "229b967b7d319c69d3da01dac6257df1ff71f3b405fb740bd3efe20c493c15e1",
+      "bytes": 6926180,
+      "vertices": 136758,
+      "triangles": 72855,
+      "primitives": 32,
       "materialSlots": [
         "buildings_lod1_massing",
+        "landmark_proxy__hz-tall-xiaoshan-312-284653497",
+        "landmark_proxy__hz-tall-xiaoshan-313-284653498",
+        "landmark_proxy__hz-tall-xiaoshan-314-284653500",
+        "landmark_proxy__hz-tall-xiaoshan-147-284653501",
         "landmark_proxy__hz-tall-xiaoshan-150-628255363",
         "landmark_proxy__hz-tall-xiaoshan-247-628255364",
         "landmark_proxy__hz-tall-xiaoshan-255-628255375",
@@ -149,5 +153,5 @@
       "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
     }
   },
-  "verifiedAt": "2027-01-02T01:17:54Z"
+  "verifiedAt": "2027-01-02T01:34:26Z"
 }

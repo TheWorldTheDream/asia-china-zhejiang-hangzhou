@@ -2,86 +2,173 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-hz-tall-xiaoshan-147-284653501",
   "slug": "hz-tall-xiaoshan-147-284653501",
-  "tier": "LoD2-Enhanced",
-  "qualityStatus": "procedural",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "萧山建筑 (284653501)",
-  "nameEn": "Building 284653501",
-  "category": "skyscraper",
+  "name": "佳境天城临街复式楼（北端）",
+  "nameEn": "Jiajing Tiancheng lofts, north end",
+  "category": "residential",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.263521,
     "lat": 30.22193,
     "baseAltM": 10.82,
-    "yawDeg": 0.0,
-    "cutoutRadiusM": 4.0,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
       "284653501"
     ]
   },
   "architecturalAudit": {
-    "officialName": "萧山建筑 (284653501)",
-    "officialNameEn": "Building 284653501",
-    "architect": "未核实",
-    "architecturalHeightM": 150.0,
-    "sourceFootprints": [
-      {
-        "sourceId": "284653501",
-        "sourceUrl": "https://www.openstreetmap.org/way/284653501",
-        "heightM": 150.0,
-        "heightSource": "OSM height tag; individual architectural measurement pending.",
-        "baseAltM": 10.81,
-        "additionalSources": [],
-        "originalHeightTag": "150",
-        "sourceLevels": null
-      }
-    ],
-    "modelLocalTopM": 149.99,
-    "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+    "officialName": "佳境天城临街复式楼（北端）",
+    "officialNameEn": "Jiajing Tiancheng lofts, north end",
+    "architect": null,
+    "architecturalHeightM": 65.24,
+    "modelMaximumY": 65.24,
+    "floors": 11,
+    "structuralSystem": "白色水平分层构件、金属窗框和部分通高开口。承重体系待核。",
     "keyFeaturesVerified": [
-      "OSM way/284653501 mapped exterior outline and any courtyard holes retained; height 150.00m.",
-      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 18/47). Individual facade, roof type, entrances, structure and lighting are unverified."
+      "最北端。约第 2990 至 3385 列。东北角两跨大窗向右折入长立面，十道双层窗下是较暗的商业部分。窗下可辨出零散室外机。",
+      "同组早期实景可见双层通高窗、红褐色凹带、外框内的阳台和上部局部内退，底部为石材分隔的商铺。"
     ],
-    "photoReferences": [],
-    "recentPhotoVerified": false,
     "referenceSources": [
+      "https://hotels.ctrip.com/hotels/131301752.html",
+      "https://m.fang.com/xiaoqu/hz/2010087934.html",
+      "https://news.lianjia.com/hz/xiaoqu/1815525619446575.html",
+      "https://m.fang.com/esf/hz/8_1004077681.html?source_page=13",
       "https://www.openstreetmap.org/way/284653501"
     ],
-    "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
+    "modelAssumptions": [
+      "2025 年 7 月 23 日向南的原图 5260 × 3939。用港汇中心北塔和农业大厦两座高楼的可见顶角、基座及沿街次序校核透视。局部东、南坐标原点取 120.25°E、30.18°N，近似视点 (1402, −5026) 米，视线自东向南约 93.4°，等效画面焦距约 2912 像素。只用于判别遮挡和数量级。对照点误差可达约 60 像素，不将投影坐标作为测绘成果。",
+      "2025 年 7 月外景照片经过后期处理。只据建筑之间的前后关系、与道路的相对次序、立面比例和标识交叉辨认。照片中的无人机航向及位置无法精确复现透视，未用来移动建筑或认定实测高度。",
+      "由北向南四个独立折线轮廓依次投影。按当前尺寸推算，四个檐口约在原图第 2228–2256、2196–2210、2163–2183、2143–2152 行。末排仅用露出的屋檐和端部交叉辨认。楼名中的方位只用来区分四个模型，不代表正式幢号。",
+      "沿街一排与境合苑常见复式户型相符。公开资料有 11 层、层高 5.4 和 5.6 米两种说法。最北栋可数到十排复式窗。按十排各约 5.55 米，下部双层外观的商业基座约 8.3 米，加檐口和浅出屋面构件估约 65 米。旧图层的 120 或 150 米与沿街实拍不符。没有核实竣工高度、内部结构、各户有无夹层或每幢的层数差异。",
+      "折角保留各楼原轮廓。照片遮挡处按可见同组立面推算，特别是背街窗位、屋面小构件、室外机数量、底层开间及阳台进深。"
+    ],
+    "recentPhotoVerified": true,
+    "photoReviewDate": "2027-01-02",
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://hotels.ctrip.com/hotels/131301752.html",
+        "author": "全季酒店（杭州钱江世纪城振宁路地铁站店）／携程展示照片，摄影者未署名",
+        "sourceType": "camera-photo",
+        "viewType": "drone",
+        "viewHeightEvidence": "无人机 XMP RelativeAltitude 显示相对起飞点约 99.2 米，不能等同于当地地面净高。",
+        "captureDate": "2025-07-23",
+        "dateEvidence": "原图 5260 × 3939，L2D-20c 的 EXIF DateTimeOriginal 为 2025:07:23 19:16:46。该图经后期处理，以原始拍摄字段判定日期，未据导出或上线时间推算。",
+        "imageId": "1mc2512000n56tqax41C8.jpg",
+        "imageUrl": "https://dimg04.c-ctrip.com/images/1mc2512000n56tqax41C8.jpg",
+        "sha256": "5a80fd365e64385ae694c75ef48bbae7c22e7269fe426d94349a91714cf6fe5c",
+        "use": "仅核对建筑外观、楼层关系与可见构造，不嵌入、不分发原图。",
+        "observation": "最北端。约第 2990 至 3385 列。东北角两跨大窗向右折入长立面，十道双层窗下是较暗的商业部分。窗下可辨出零散室外机。"
+      }
+    ],
+    "supplementaryReferences": [
+      {
+        "descriptionUrl": "https://m.fang.com/xiaoqu/photo/hz/2010087934.html",
+        "dateEvidence": "照片相册路径含 2016 年，未注明拍摄日期。仅核对原有构造。",
+        "captureDate": "",
+        "author": "房天下 · 佳境天城小区实景",
+        "imageId": "wKgHFVeDCq-ICoXBAAKYrCnoemUAALMHACeON8AApjE411/1400x1050.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "从内院水池边仰视，近处两面都是复式的通高窗，底部可对照商业门楣。",
+        "sha256": "1addb74281689cee0a26435b1b432f3cc0ef368917600541534e591ae6aa4b36",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "院内水景两旁沿街复式楼的斜面有成组落地窗、窄竖槽和双横缝。临下方商铺有黑色水平百叶。"
+      },
+      {
+        "descriptionUrl": "https://m.fang.com/xiaoqu/photo/hz/2010087934.html",
+        "dateEvidence": "照片相册路径含 2016 年，未注明拍摄日期。仅核对原有构造。",
+        "captureDate": "",
+        "author": "房天下 · 佳境天城小区实景",
+        "imageId": "wKgHDVeDCrKIIzThAAJIjcXpSocAALMGgFh1HcAAkil347/1400x1050.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "elevated",
+        "viewHeightEvidence": "从上部平台俯看广场和临街数楼，实拍高度未注明。",
+        "sha256": "4b7b0d5e62c1f2583a86793a2bc11cfc256e1e28d9b6c15812c5476db2db8f79",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "从内院可见相对的错位端部，长窗旁为凹入的阳台和通高窄色带。"
+      },
+      {
+        "descriptionUrl": "https://mfang.58.com/hz/xinfang/xq100461328/",
+        "dateEvidence": "未注明拍摄日期，仅参照构造。",
+        "captureDate": "",
+        "author": "58 同城爱房 · 顺发佳境天城小区照片",
+        "imageId": "f3a9a226f717010e704f02f39f965df7/400x300.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "elevated",
+        "viewHeightEvidence": "越过商业平台，可见上部栏杆、凹入窗间和轻型顶框，拍摄层高不明。",
+        "sha256": "80df494cf20a4c76022bde70bf7c92dbe49e7ef8bd01022df0454137abc86292",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "平台上观察，顶层框架处局部退后，短边和长边的封闭墙面比例不同。"
+      }
+    ],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "284653501"
+      ],
+      "pivotWGS84": [
+        120.263521,
+        30.22193
+      ],
+      "baseAltM": 10.82,
+      "yawDeg": 0,
+      "method": "保留原 OSM 平面与城市轴向，按地区 DEM 定位。仅按已核对的源轮廓编号替换，不用半径挖去邻楼。"
+    },
+    "constructionStatus": "existing",
     "nightLighting": {
-      "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
+      "signature": "七月暮景中可见零散亮窗和明亮商铺。各户及商铺按窗组模拟，未加楼顶灯带。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
       ]
-    }
+    },
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm"
+    ],
+    "heightEstimated": true,
+    "photoReviewedSha256": "cfbafccc193c8a17ed4c59a4e9d24faae7b5ae7ae0f092d9e5542fd7b0a77cd7"
   },
   "modelArtifact": {
     "file": "landmarks/hz-tall-xiaoshan-147-284653501.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-tall-xiaoshan-147-284653501.glb",
-    "sha256": "f71698e6ca928efce5adafc545130d229c271f4a6f7beebcd399eab144b7ceb0",
-    "bytes": 64812,
-    "vertices": 1508,
-    "triangles": 748,
-    "primitives": 5,
+    "sha256": "cfbafccc193c8a17ed4c59a4e9d24faae7b5ae7ae0f092d9e5542fd7b0a77cd7",
+    "bytes": 2644180,
+    "vertices": 74811,
+    "triangles": 38644,
+    "primitives": 13,
     "materialSlots": [
       "mat_concrete_architectural",
+      "mat_stone_travertine_warm",
+      "mat_stone_granite_plaza",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
       "mat_metal_anodized_silver",
       "mat_glass_clear_structural",
-      "mat_concrete_architectural",
-      "mat_concrete_architectural"
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+    "generator": "pipeline/build_hangzhou_shixin.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2027-01-01T02:09:19Z"
+    "verifiedAt": "2027-01-02T01:34:26Z"
   }
 }

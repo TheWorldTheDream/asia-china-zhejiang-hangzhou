@@ -76,7 +76,7 @@
     "sceneHighRiseSourceCandidates": 842,
     "outsideSceneHighRiseSourceCandidates": 0,
     "sceneCandidatesWithoutRegisteredReplacement": 234,
-    "sceneCandidatesWithReportedRecentAsset": 48,
+    "sceneCandidatesWithReportedRecentAsset": 52,
     "sceneCandidateAdministrativeMemberships": {
       "330102": 122,
       "330105": 1,
@@ -121,16 +121,16 @@
     },
     "registrationQualityCounts": {
       "legacy-unverified": 112,
-      "procedural": 1411,
-      "verified-recent": 106
+      "procedural": 1407,
+      "verified-recent": 110
     },
-    "reportedRecentPhotoVerifiedBuildingAssets": 98,
+    "reportedRecentPhotoVerifiedBuildingAssets": 102,
     "sharedRegistrationsNeedingTowerPartReview": 42,
     "currentTaskConfirmedVerifiedIndependent100mTowers": 64,
     "confirmedTowersOutsideOsmHeightScreen": 31,
     "sceneCompiledFootprints": 51337,
     "newDetailedSceneMinimumRecentBuildingsAt5Percent": 2567,
-    "reportedRecentBuildingAssetsToSceneFootprintsPct": 0.190895,
+    "reportedRecentBuildingAssetsToSceneFootprintsPct": 0.198687,
     "newDetailedReleaseEligibility": "pending-refinement-and-evidence"
   },
   "detailedStoragePatchCoverage": [
@@ -176,8 +176,8 @@
       ],
       "compiledFootprints": 3912,
       "registeredAssets": 1278,
-      "reportedRecentBuildingAssets": 81,
-      "reportedRecentBuildingCoveragePct": 2.070552,
+      "reportedRecentBuildingAssets": 85,
+      "reportedRecentBuildingCoveragePct": 2.172802,
       "targetRecentBuildingsAt5Percent": 196,
       "showcaseTargetAt30Percent": 1174,
       "scopeNote": "Compatibility storage/detailed patch, not a separate city production or navigation unit. Registered assets need independent physical-building review before strict tower counts."
@@ -2673,16 +2673,16 @@
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-312-284653497",
-          "name": "萧山建筑 (284653497)",
+          "name": "佳境天城临街复式楼（南侧第二栋）",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-312-284653497.glb",
-          "reportedQualityStatus": "procedural",
-          "reportedRecentPhotoVerified": false,
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 120.0,
+          "modelHeightM": 65.24,
           "tallBuildingRank": null,
           "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 120.0,
-          "reportedTriangles": 748,
+          "recordedArchitecturalHeightM": 65.24,
+          "reportedTriangles": 43088,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-312-284653497.json"
         }
       ],
@@ -2724,16 +2724,16 @@
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-313-284653498",
-          "name": "萧山建筑 (284653498)",
+          "name": "佳境天城临街复式楼（南端）",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-313-284653498.glb",
-          "reportedQualityStatus": "procedural",
-          "reportedRecentPhotoVerified": false,
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 120.0,
+          "modelHeightM": 65.24,
           "tallBuildingRank": null,
           "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 120.0,
-          "reportedTriangles": 748,
+          "recordedArchitecturalHeightM": 65.24,
+          "reportedTriangles": 43400,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-313-284653498.json"
         }
       ],
@@ -2775,16 +2775,16 @@
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-314-284653500",
-          "name": "萧山建筑 (284653500)",
+          "name": "佳境天城临街复式楼（北侧第二栋）",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-314-284653500.glb",
-          "reportedQualityStatus": "procedural",
-          "reportedRecentPhotoVerified": false,
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 120.0,
+          "modelHeightM": 65.24,
           "tallBuildingRank": null,
           "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 120.0,
-          "reportedTriangles": 748,
+          "recordedArchitecturalHeightM": 65.24,
+          "reportedTriangles": 38572,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-314-284653500.json"
         }
       ],
@@ -2826,16 +2826,16 @@
       "registrationMatches": [
         {
           "id": "hz-tall-xiaoshan-147-284653501",
-          "name": "萧山建筑 (284653501)",
+          "name": "佳境天城临街复式楼（北端）",
           "storagePath": "xiaoshan/landmarks/hz-tall-xiaoshan-147-284653501.glb",
-          "reportedQualityStatus": "procedural",
-          "reportedRecentPhotoVerified": false,
+          "reportedQualityStatus": "verified-recent",
+          "reportedRecentPhotoVerified": true,
           "countsTowardBuildingCoverage": true,
-          "modelHeightM": 150.0,
+          "modelHeightM": 65.24,
           "tallBuildingRank": null,
           "independentBuildingId": null,
-          "recordedArchitecturalHeightM": 150.0,
-          "reportedTriangles": 748,
+          "recordedArchitecturalHeightM": 65.24,
+          "reportedTriangles": 38644,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-147-284653501.json"
         }
       ],

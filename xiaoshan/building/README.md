@@ -1,6 +1,6 @@
 # `asia/china/zhejiang/hangzhou/xiaoshan/building/` — 本行政区已 3D 化建筑物溯源与质量考证台账
 
-本目录随行政区块 `asia/china/zhejiang/hangzhou/xiaoshan`（行政区划代码 `330109`）自包含分发。已登记资产 1278 个，其中近期照片核验 85 个、历史待核验 16 个、程序化增强模型 1177 个。记录建筑原型资料、PBR 材质绑定、夜景灯效与 GLB SHA-256 校验摘要。
+本目录随行政区块 `asia/china/zhejiang/hangzhou/xiaoshan`（行政区划代码 `330109`）自包含分发。已登记资产 1278 个，其中近期照片核验 89 个、历史待核验 16 个、程序化增强模型 1173 个。记录建筑原型资料、PBR 材质绑定、夜景灯效与 GLB SHA-256 校验摘要。
 
 ## 文件清单
 
@@ -175,7 +175,7 @@
 - [`hz-tall-xiaoshan-144-627953861.json`](./hz-tall-xiaoshan-144-627953861.json) — **萧山建筑 (627953861)**（160.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-145-920617150.json`](./hz-tall-xiaoshan-145-920617150.json) — **奥体朝龙汇南塔**（150.0m · 29,432 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-146-920617151.json`](./hz-tall-xiaoshan-146-920617151.json) — **奥体朝龙汇北塔**（150.0m · 28,640 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`hz-tall-xiaoshan-147-284653501.json`](./hz-tall-xiaoshan-147-284653501.json) — **萧山建筑 (284653501)**（150.0m · 748 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`hz-tall-xiaoshan-147-284653501.json`](./hz-tall-xiaoshan-147-284653501.json) — **佳境天城临街复式楼（北端）**（65.24m · 38,644 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-148-581811417.json`](./hz-tall-xiaoshan-148-581811417.json) — **1**（150.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-149-581869873.json`](./hz-tall-xiaoshan-149-581869873.json) — **萧山建筑 (581869873)**（150.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-150-628255363.json`](./hz-tall-xiaoshan-150-628255363.json) — **江南明城金座**（110.62m · 27,776 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
@@ -340,9 +340,9 @@
 - [`hz-tall-xiaoshan-309-628255430.json`](./hz-tall-xiaoshan-309-628255430.json) — **萧山建筑 (628255430)**（125.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-310-628255431.json`](./hz-tall-xiaoshan-310-628255431.json) — **萧山建筑 (628255431)**（125.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-311-1012740473.json`](./hz-tall-xiaoshan-311-1012740473.json) — **萧山建筑 (1012740473)**（125.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`hz-tall-xiaoshan-312-284653497.json`](./hz-tall-xiaoshan-312-284653497.json) — **萧山建筑 (284653497)**（120.0m · 748 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`hz-tall-xiaoshan-313-284653498.json`](./hz-tall-xiaoshan-313-284653498.json) — **萧山建筑 (284653498)**（120.0m · 748 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`hz-tall-xiaoshan-314-284653500.json`](./hz-tall-xiaoshan-314-284653500.json) — **萧山建筑 (284653500)**（120.0m · 748 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`hz-tall-xiaoshan-312-284653497.json`](./hz-tall-xiaoshan-312-284653497.json) — **佳境天城临街复式楼（南侧第二栋）**（65.24m · 43,088 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`hz-tall-xiaoshan-313-284653498.json`](./hz-tall-xiaoshan-313-284653498.json) — **佳境天城临街复式楼（南端）**（65.24m · 43,400 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`hz-tall-xiaoshan-314-284653500.json`](./hz-tall-xiaoshan-314-284653500.json) — **佳境天城临街复式楼（北侧第二栋）**（65.24m · 38,572 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-315-581734220.json`](./hz-tall-xiaoshan-315-581734220.json) — **萧山建筑 (581734220)**（120.0m · 628 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-316-581808595.json`](./hz-tall-xiaoshan-316-581808595.json) — **传化大厦**（120.0m · 628 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-317-581811418.json`](./hz-tall-xiaoshan-317-581811418.json) — **4**（120.0m · 668 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）

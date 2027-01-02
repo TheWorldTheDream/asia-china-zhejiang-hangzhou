@@ -1,7 +1,7 @@
 {
   "schemaVersion": "theworld.metro-engine-export/v1",
   "regionId": "asia/china/zhejiang/hangzhou",
-  "buildId": "metro-531e87210bdb",
+  "buildId": "metro-84d5594643c1",
   "name": "杭州市 · 连续城区",
   "nameEn": "Hangzhou Continuous Urban Scene",
   "wgs84Origin": {
@@ -15213,8 +15213,8 @@
       "id": "hz-tall-xiaoshan-147-284653501",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-147-284653501.glb",
-      "name": "萧山建筑 (284653501)",
-      "nameEn": "Building 284653501",
+      "name": "佳境天城临街复式楼（北端）",
+      "nameEn": "Jiajing Tiancheng lofts, north end",
       "wgs84": {
         "lon": 120.263521,
         "lat": 30.22193,
@@ -15226,10 +15226,10 @@
           10.82,
           -1876.79
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -15246,12 +15246,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -15263,13 +15263,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -25773,8 +25773,8 @@
       "id": "hz-tall-xiaoshan-312-284653497",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-312-284653497.glb",
-      "name": "萧山建筑 (284653497)",
-      "nameEn": "Building 284653497",
+      "name": "佳境天城临街复式楼（南侧第二栋）",
+      "nameEn": "Jiajing Tiancheng lofts, second from south",
       "wgs84": {
         "lon": 120.263628,
         "lat": 30.220673,
@@ -25786,10 +25786,10 @@
           9.93,
           -1737.444
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -25806,12 +25806,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -25823,13 +25823,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -25837,8 +25837,8 @@
       "id": "hz-tall-xiaoshan-313-284653498",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-313-284653498.glb",
-      "name": "萧山建筑 (284653498)",
-      "nameEn": "Building 284653498",
+      "name": "佳境天城临街复式楼（南端）",
+      "nameEn": "Jiajing Tiancheng lofts, south end",
       "wgs84": {
         "lon": 120.263628,
         "lat": 30.219997,
@@ -25850,10 +25850,10 @@
           9.83,
           -1662.506
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -25870,12 +25870,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -25887,13 +25887,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -25901,8 +25901,8 @@
       "id": "hz-tall-xiaoshan-314-284653500",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-314-284653500.glb",
-      "name": "萧山建筑 (284653500)",
-      "nameEn": "Building 284653500",
+      "name": "佳境天城临街复式楼（北侧第二栋）",
+      "nameEn": "Jiajing Tiancheng lofts, second from north",
       "wgs84": {
         "lon": 120.263515,
         "lat": 30.221307,
@@ -25914,10 +25914,10 @@
           10.28,
           -1807.727
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -25934,12 +25934,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -25951,13 +25951,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },

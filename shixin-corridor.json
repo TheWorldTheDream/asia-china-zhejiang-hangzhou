@@ -55,8 +55,8 @@
     "footprints": 235,
     "candidates": 136,
     "supplementalModels": 3,
-    "currentModels": 67,
-    "pendingCandidateParts": 60,
+    "currentModels": 71,
+    "pendingCandidateParts": 56,
     "sourceHeightUnknown": 80
   },
   "footprints": [
@@ -1771,11 +1771,11 @@
       "name": null,
       "sourceHeightM": 150.0,
       "sourceFloors": null,
-      "modelHeightM": 150.0,
+      "modelHeightM": 65.24,
       "landmarkId": "hz-tall-xiaoshan-147-284653501",
-      "modelName": "萧山建筑 (284653501)",
+      "modelName": "佳境天城临街复式楼（北端）",
       "candidate": true,
-      "status": "model"
+      "status": "current"
     },
     {
       "sourceId": "way/628255312",
@@ -1839,11 +1839,11 @@
       "name": null,
       "sourceHeightM": 120.0,
       "sourceFloors": null,
-      "modelHeightM": 120.0,
+      "modelHeightM": 65.24,
       "landmarkId": "hz-tall-xiaoshan-314-284653500",
-      "modelName": "萧山建筑 (284653500)",
+      "modelName": "佳境天城临街复式楼（北侧第二栋）",
       "candidate": true,
-      "status": "model"
+      "status": "current"
     },
     {
       "sourceId": "way/628255310",
@@ -1924,11 +1924,11 @@
       "name": null,
       "sourceHeightM": 120.0,
       "sourceFloors": null,
-      "modelHeightM": 120.0,
+      "modelHeightM": 65.24,
       "landmarkId": "hz-tall-xiaoshan-312-284653497",
-      "modelName": "萧山建筑 (284653497)",
+      "modelName": "佳境天城临街复式楼（南侧第二栋）",
       "candidate": true,
-      "status": "model"
+      "status": "current"
     },
     {
       "sourceId": "way/628255365",
@@ -1992,11 +1992,11 @@
       "name": null,
       "sourceHeightM": 120.0,
       "sourceFloors": null,
-      "modelHeightM": 120.0,
+      "modelHeightM": 65.24,
       "landmarkId": "hz-tall-xiaoshan-313-284653498",
-      "modelName": "萧山建筑 (284653498)",
+      "modelName": "佳境天城临街复式楼（南端）",
       "candidate": true,
-      "status": "model"
+      "status": "current"
     },
     {
       "sourceId": "way/285190629",

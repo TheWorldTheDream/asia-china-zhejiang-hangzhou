@@ -4,7 +4,7 @@
   "name": "杭州市",
   "nameEn": "Hangzhou, Zhejiang, China",
   "adcode": "330100",
-  "updatedAt": "2027-01-02T01:17:02.335Z",
+  "updatedAt": "2027-01-02T01:34:58.621Z",
   "districts": [
     {
       "id": "asia/china/zhejiang/hangzhou/binjiang",
@@ -224,16 +224,16 @@
         "landmarkBuildingsCount": 1260,
         "unmodeledOver100mCount": 0,
         "heightSources": {
-          "osm": 1464,
+          "osm": 1460,
           "dsm": 16,
           "typology": 2317,
-          "reference": 115
+          "reference": 119
         },
         "buildingArchetypes": {
           "residential_balcony_tower": 1265,
           "modern_curtain_tower": 681,
           "academic_campus": 265,
-          "landmark": 26,
+          "landmark": 30,
           "jiangnan_heritage": 126,
           "financial_gold_tower": 66,
           "tech_headquarters": 56,
@@ -250,7 +250,7 @@
           "terrainMid": 5601508,
           "water": 2996752,
           "roads": 7381360,
-          "buildingsLow": 6709160,
+          "buildingsLow": 6926180,
           "buildingsMid": 11683956,
           "airfield": 1406088
         },
@@ -259,17 +259,17 @@
           "terrainMid": 186136,
           "water": 64704,
           "roads": 146958,
-          "buildingsLow": 70679,
+          "buildingsLow": 72855,
           "buildingsMid": 153573,
           "airfield": 30941
         },
         "footprintDuplicatesResolved": 1,
-        "recentPhotoVerifiedLandmarksCount": 85,
-        "recentPhotoVerifiedBuildingCount": 81,
+        "recentPhotoVerifiedLandmarksCount": 89,
+        "recentPhotoVerifiedBuildingCount": 85,
         "legacyPhotoAuditPendingCount": 16,
-        "proceduralLandmarksCount": 1177,
-        "silhouetteSourceCount": 26,
-        "landmarkSilhouettes": 27
+        "proceduralLandmarksCount": 1173,
+        "silhouetteSourceCount": 30,
+        "landmarkSilhouettes": 31
       },
       "tags": [
         "threejs",

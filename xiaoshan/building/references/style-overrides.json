@@ -100,39 +100,51 @@
     },
     "284653497": {
       "osmId": "284653497",
-      "name": "",
+      "name": "佳境天城临街复式楼（南侧第二栋）",
       "archetype": "residential_balcony_tower",
       "facadeMaterial": "mat_facade_residential_balcony",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "parapet_penthouse",
-      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy",
+      "heightM": 65.24,
+      "heightSource": "https://hotels.ctrip.com/hotels/131301752.html",
+      "reviewedLandmark": "hz-tall-xiaoshan-312-284653497"
     },
     "284653498": {
       "osmId": "284653498",
-      "name": "",
+      "name": "佳境天城临街复式楼（南端）",
       "archetype": "residential_balcony_tower",
       "facadeMaterial": "mat_facade_residential_balcony",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "parapet_penthouse",
-      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy",
+      "heightM": 65.24,
+      "heightSource": "https://hotels.ctrip.com/hotels/131301752.html",
+      "reviewedLandmark": "hz-tall-xiaoshan-313-284653498"
     },
     "284653500": {
       "osmId": "284653500",
-      "name": "",
+      "name": "佳境天城临街复式楼（北侧第二栋）",
       "archetype": "residential_balcony_tower",
       "facadeMaterial": "mat_facade_residential_balcony",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "parapet_penthouse",
-      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy",
+      "heightM": 65.24,
+      "heightSource": "https://hotels.ctrip.com/hotels/131301752.html",
+      "reviewedLandmark": "hz-tall-xiaoshan-314-284653500"
     },
     "284653501": {
       "osmId": "284653501",
-      "name": "",
+      "name": "佳境天城临街复式楼（北端）",
       "archetype": "residential_balcony_tower",
       "facadeMaterial": "mat_facade_residential_balcony",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "parapet_penthouse",
-      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy",
+      "heightM": 65.24,
+      "heightSource": "https://hotels.ctrip.com/hotels/131301752.html",
+      "reviewedLandmark": "hz-tall-xiaoshan-147-284653501"
     },
     "285190625": {
       "osmId": "285190625",
