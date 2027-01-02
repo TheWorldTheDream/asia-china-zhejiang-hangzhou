@@ -31,7 +31,8 @@
     "keyFeaturesVerified": [
       "临街左塔两面依次错开的石框在西南角汇合，窗槽里有向外上悬的开启扇。右侧深蓝玻璃直接折转。",
       "第 296 至 326 列，西北塔从中间的高肋逐级降到两端较低的玻璃转角。最高点约在第 294 行，右侧约在第 303 行。",
-      "左后靠市心路的高楼，两侧大窗夹在红褐墙带之间。"
+      "左后靠市心路的高楼，两侧大窗夹在红褐墙带之间。",
+      "画面左侧西北塔，市心北路大窗上方为低檐。五片浅棕色墙肢从左向右抬高，墙肢贯通至一层店面上沿。"
     ],
     "referenceSources": [
       "https://www.xiaoshannongye.cn/",
@@ -39,10 +40,12 @@
       "https://apiv4.cst123.cn/cst/news/shareDetail?id=1109144347359576064",
       "https://www.bxh8.com/show.php?id=2352",
       "https://hz.fang.anjuke.com/loupan/518451.html",
+      "https://hotels.ctrip.com/hotels/131301752.html",
       "https://www.openstreetmap.org/way/605017677"
     ],
     "modelAssumptions": [
       "楼宇资料列 29 层，标准层约 3.4 米，未分栋列竣工高度。根据全景顶边和格架高度，模型按地上 29 层、含顶框约 110.65 米估算。",
+      "2025 年 7 月外景照片经过后期处理。只据建筑之间的前后关系、与道路的相对次序、立面比例和标识交叉辨认。照片中的无人机航向及位置无法精确复现透视，未用来移动建筑或认定实测高度。",
       "李忠 2025 年 5 月 19 日航拍全景 20250519154258319.jpg，原图 1600 × 795。以原图 GPS 和港汇双塔校核，西北、东、南三塔在镜头正西以南约 48、52、53 度，距镜头约 876、861、928 米。按轮廓投影区分前后排。高度估算受全景拼接、遮挡、地坪及相机起飞点误差影响。",
       "保留各自 OSM 外轮廓，方位名用于找楼，不指认门牌幢号。上悬窗分布、石材分缝、格架间距和机电细部为近似。构造参考街景和早期到访照片，未据历史照片认证现状。"
     ],
@@ -61,6 +64,34 @@
         "sha256": "0c1ea7116747e702e84e9b1781a13f5c034526fd168f1a6235f542fea4da7733",
         "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
         "observation": "第 296 至 326 列，西北塔从中间的高肋逐级降到两端较低的玻璃转角。最高点约在第 294 行，右侧约在第 303 行。"
+      },
+      {
+        "descriptionUrl": "https://hotels.ctrip.com/hotels/131301752.html",
+        "author": "全季酒店（杭州钱江世纪城振宁路地铁站店）／携程展示照片，摄影者未署名",
+        "sourceType": "camera-photo",
+        "viewType": "drone",
+        "viewHeightEvidence": "无人机 XMP RelativeAltitude 显示相对起飞点约 60.7 米，不能等同于当地地面净高。",
+        "captureDate": "2025-07-23",
+        "dateEvidence": "原图 5264 × 3942，L2D-20c 的 EXIF DateTimeOriginal 为 2025:07:23 19:14:03。该图经后期处理，以原始拍摄字段判定日期，未据导出或上线时间推算。",
+        "imageId": "1mc3u12000n56t6hf796C.jpg",
+        "imageUrl": "https://dimg04.c-ctrip.com/images/1mc3u12000n56t6hf796C.jpg",
+        "sha256": "6f51b384f60fec9b3fc26c9ea3fdb9dd3df6ab1c76f3e6fa3264770e218a2912",
+        "use": "仅核对建筑外观、楼层关系与可见构造，不嵌入、不分发原图。",
+        "observation": "画面左侧西北塔，市心北路大窗上方为低檐。五片浅棕色墙肢从左向右抬高，墙肢贯通至一层店面上沿。"
+      },
+      {
+        "descriptionUrl": "https://hotels.ctrip.com/hotels/131301752.html",
+        "author": "全季酒店（杭州钱江世纪城振宁路地铁站店）／携程展示照片，摄影者未署名",
+        "sourceType": "camera-photo",
+        "viewType": "drone",
+        "viewHeightEvidence": "无人机 XMP RelativeAltitude 显示相对起飞点约 99.2 米，不能等同于当地地面净高。",
+        "captureDate": "2025-07-23",
+        "dateEvidence": "原图 5260 × 3939，L2D-20c 的 EXIF DateTimeOriginal 为 2025:07:23 19:16:46。该图经后期处理，以原始拍摄字段判定日期，未据导出或上线时间推算。",
+        "imageId": "1mc2512000n56tqax41C8.jpg",
+        "imageUrl": "https://dimg04.c-ctrip.com/images/1mc2512000n56tqax41C8.jpg",
+        "sha256": "5a80fd365e64385ae694c75ef48bbae7c22e7269fe426d94349a91714cf6fe5c",
+        "use": "仅核对建筑外观、楼层关系与可见构造，不嵌入、不分发原图。",
+        "observation": "紧贴市心北路的右塔。可辨三道逐次降低的外凸石框，端部玻璃窗与石框后方有一道连续的高檐。"
       }
     ],
     "supplementaryReferences": [
@@ -121,7 +152,7 @@
     },
     "constructionStatus": "existing",
     "nightLighting": {
-      "signature": "模拟局部办公室和底层店面亮灯，无证据的楼顶不设泛光。",
+      "signature": "模拟局部办公室和底层店面亮灯。未设置屋顶泛光。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -137,15 +168,15 @@
       "mat_stone_travertine_warm"
     ],
     "heightEstimated": true,
-    "photoReviewedSha256": "c1744ed15f110a05a2894fab3e7f2cdeb9345af3da28598208b6ba6eb74f6c32"
+    "photoReviewedSha256": "eb919d8f7e81ca9675e09932d59cec1f8685d2f01391491bb88bc32a72fdc318"
   },
   "modelArtifact": {
     "file": "landmarks/xiaoshan-agriculture-northwest.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/xiaoshan-agriculture-northwest.glb",
-    "sha256": "c1744ed15f110a05a2894fab3e7f2cdeb9345af3da28598208b6ba6eb74f6c32",
-    "bytes": 4825020,
-    "vertices": 129433,
-    "triangles": 70731,
+    "sha256": "eb919d8f7e81ca9675e09932d59cec1f8685d2f01391491bb88bc32a72fdc318",
+    "bytes": 4469152,
+    "vertices": 120225,
+    "triangles": 64119,
     "primitives": 13,
     "materialSlots": [
       "mat_stone_travertine_warm",
@@ -170,6 +201,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2027-01-02T00:31:10Z"
+    "verifiedAt": "2027-01-02T00:54:10Z"
   }
 }

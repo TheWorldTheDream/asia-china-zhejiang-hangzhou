@@ -196,9 +196,9 @@
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "stepped_parapet",
       "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
-      "heightM": 14.82,
+      "heightM": 20.84,
       "heightSource": "https://www.xiaoshannongye.cn/",
-      "supportingPart": "hz-xs-refined-003-285385168"
+      "reviewedLandmark": "hz-xs-refined-003-285385168"
     },
     "289495233": {
       "osmId": "289495233",

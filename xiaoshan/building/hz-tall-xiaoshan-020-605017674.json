@@ -38,6 +38,7 @@
       "https://www.ganghui-zhongxin.cn/",
       "https://hangzhourentals.com/compound.aspx?id=240&lang=zh",
       "https://apiv4.cst123.cn/cst/news/shareDetail?id=1109144347359576064",
+      "https://hotels.ctrip.com/hotels/131301752.html",
       "https://www.openstreetmap.org/way/605017674"
     ],
     "modelAssumptions": [
@@ -47,7 +48,7 @@
       "在主照片观察方向未辨出南塔固定字牌，保留原有幕墙节奏。"
     ],
     "recentPhotoVerified": true,
-    "photoReviewDate": "2027-01-01",
+    "photoReviewDate": "2027-01-02",
     "photoReferences": [
       {
         "descriptionUrl": "https://apiv4.cst123.cn/cst/news/shareDetail?id=1109144347359576064",
@@ -61,6 +62,20 @@
         "sha256": "0c1ea7116747e702e84e9b1781a13f5c034526fd168f1a6235f542fea4da7733",
         "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
         "observation": "约第 366 至 391 像素，左侧较远的一幢，右边缘被带字的近塔挡住。屋顶约在第 270 行。密竖肋及两道深色横带在前塔左边仍然清楚，相对高度与近楼一致。"
+      },
+      {
+        "descriptionUrl": "https://hotels.ctrip.com/hotels/131301752.html",
+        "author": "全季酒店（杭州钱江世纪城振宁路地铁站店）／携程展示照片，摄影者未署名",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "从人行道路面平视，镜头高度未标。",
+        "captureDate": "2025-07-24",
+        "dateEvidence": "原图 9495 × 6330，ILCE-7RM5 的 EXIF DateTimeOriginal 为 2025:07:24 19:30:19。该图经后期处理，以原始拍摄字段判定日期，未据导出或上线时间推算。",
+        "imageId": "1mc4o12000n56soo8EE12.jpg",
+        "imageUrl": "https://dimg04.c-ctrip.com/images/1mc4o12000n56soo8EE12.jpg",
+        "sha256": "b1992a4b083b4c18dbe2c9f0fc38e6165189f8590a028fd1c9af2b874db474ee",
+        "use": "仅核对建筑外观、楼层关系与可见构造，不嵌入、不分发原图。",
+        "observation": "从农业大厦南侧巷道看向市心北路对面，左前方较近的南塔为蓝色玻璃，顶端有一圈深色格栅，右侧露出北塔字牌的一部分。"
       }
     ],
     "supplementaryReferences": [

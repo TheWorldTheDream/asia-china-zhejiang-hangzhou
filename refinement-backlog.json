@@ -121,8 +121,8 @@
     },
     "registrationQualityCounts": {
       "legacy-unverified": 112,
-      "procedural": 1415,
-      "verified-recent": 102
+      "procedural": 1414,
+      "verified-recent": 103
     },
     "reportedRecentPhotoVerifiedBuildingAssets": 95,
     "sharedRegistrationsNeedingTowerPartReview": 42,
@@ -12064,7 +12064,7 @@
           "tallBuildingRank": 143,
           "independentBuildingId": "hz-xs-605017672",
           "recordedArchitecturalHeightM": 175.8,
-          "reportedTriangles": 33142,
+          "reportedTriangles": 34202,
           "dossier": "xiaoshan/building/hz-tall-xiaoshan-116-605017672.json"
         }
       ],

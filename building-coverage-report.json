@@ -297,7 +297,7 @@
     "status": "passed",
     "renderedLowBuildingPolygonParts": 51337,
     "contextTiles": 48,
-    "metroBuildId": "metro-1577b67a670b",
-    "metroManifestSha256": "05657b0462c03e89cf521506b74f4805a6323da584262372727e949d84d9db98"
+    "metroBuildId": "metro-9b24a4ea0c3e",
+    "metroManifestSha256": "c87ac7db134d328fce39da504e9cd9cdae6b537320a0fda2d3f07002db19c6e4"
   }
 }

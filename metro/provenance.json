@@ -3781,9 +3781,9 @@
     "landmarkBuildingsCount": 1604,
     "landmarkCutouts": 1884,
     "recentPhotoVerifiedBuildingCount": 95,
-    "recentPhotoVerifiedLandmarksCount": 102,
+    "recentPhotoVerifiedLandmarksCount": 103,
     "legacyPhotoAuditPendingCount": 112,
-    "proceduralLandmarksCount": 1415,
+    "proceduralLandmarksCount": 1414,
     "siteSurfacesCount": 1
   },
   "artifacts": {
@@ -3804,8 +3804,8 @@
       "sha256": "580ebdb5edd7b4e14c04f76341fe3c03773b493f5e29679487a7e7efb1ad4036"
     },
     "metro/districts/xiaoshan-low.glb": {
-      "bytes": 5736416,
-      "sha256": "3c529c0722b321a4dd317d9b005baa22e3f869bb0ed60acdcb0c9087457a895c"
+      "bytes": 5736848,
+      "sha256": "83a79c7392e8bcc582c8f0d5a5cd1421b86f7724dd865a60b78fa7432be42488"
     },
     "metro/districts/xiaoshan-mid.glb": {
       "bytes": 11146604,
@@ -4236,8 +4236,8 @@
       "sha256": "74f42f3e7a2779ec9829d49ea39bfcfe7c2d7afbfb052ca9fd0e2d3fd4d8e1ff"
     },
     "metro/r2c4/buildings/low.glb": {
-      "bytes": 8288452,
-      "sha256": "677f78320c2cdbf86b23f9d54c95b07821c3f3a01d8b52537412dabc892dc910"
+      "bytes": 8288888,
+      "sha256": "ee9e0349afbffdfac7d08ff03dc8a990f727a693da8c0b4747f88b5ed94077a5"
     },
     "metro/r2c4/buildings/mid.glb": {
       "bytes": 715576,
@@ -4814,6 +4814,6 @@
   },
   "contextEncodingAudit": {
     "file": "metro/context-color-encoding.json",
-    "sha256": "a9ec1e6078974256dcca867c42479a7163ade4427835c8f588835d166b5b6e94"
+    "sha256": "6ea3b2b10f7492ddd39b98fbabbcb109cae97a0afc909ec79204859b0335f2e1"
   }
 }

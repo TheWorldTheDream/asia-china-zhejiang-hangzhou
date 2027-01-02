@@ -80,10 +80,10 @@
   "artifacts": {
     "lod1": {
       "file": "buildings/low.glb",
-      "sha256": "af7f2b50d7ea13b5a2703791b6f1b341c131932b74358abc90445cdbd78e5d7d",
-      "bytes": 6621056,
-      "vertices": 130861,
-      "triangles": 69683,
+      "sha256": "185476b10a29bcd244e39e6b9870dd5be2191f2544e37a7bbf727646605cdf6c",
+      "bytes": 6621616,
+      "vertices": 130872,
+      "triangles": 69689,
       "primitives": 25,
       "materialSlots": [
         "buildings_lod1_massing",
@@ -146,5 +146,5 @@
       "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
     }
   },
-  "verifiedAt": "2027-01-02T00:31:10Z"
+  "verifiedAt": "2027-01-02T00:54:10Z"
 }

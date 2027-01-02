@@ -1,6 +1,6 @@
 # `asia/china/zhejiang/hangzhou/xiaoshan/building/` — 本行政区已 3D 化建筑物溯源与质量考证台账
 
-本目录随行政区块 `asia/china/zhejiang/hangzhou/xiaoshan`（行政区划代码 `330109`）自包含分发。已登记资产 1278 个，其中近期照片核验 81 个、历史待核验 16 个、程序化增强模型 1181 个。记录建筑原型资料、PBR 材质绑定、夜景灯效与 GLB SHA-256 校验摘要。
+本目录随行政区块 `asia/china/zhejiang/hangzhou/xiaoshan`（行政区划代码 `330109`）自包含分发。已登记资产 1278 个，其中近期照片核验 82 个、历史待核验 16 个、程序化增强模型 1180 个。记录建筑原型资料、PBR 材质绑定、夜景灯效与 GLB SHA-256 校验摘要。
 
 ## 文件清单
 
@@ -144,7 +144,7 @@
 - [`hz-tall-xiaoshan-113-581869872.json`](./hz-tall-xiaoshan-113-581869872.json) — **浙江民营企业发展大厦-A**（160.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-114-581869911.json`](./hz-tall-xiaoshan-114-581869911.json) — **萧山建筑 (581869911)**（160.0m · 748 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-115-605016068.json`](./hz-tall-xiaoshan-115-605016068.json) — **15**（160.0m · 740 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`hz-tall-xiaoshan-116-605017672.json`](./hz-tall-xiaoshan-116-605017672.json) — **绿都港汇中心北塔**（175.8m · 33,142 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`hz-tall-xiaoshan-116-605017672.json`](./hz-tall-xiaoshan-116-605017672.json) — **绿都港汇中心北塔**（175.8m · 34,202 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-117-626860232.json`](./hz-tall-xiaoshan-117-626860232.json) — **南区5号楼**（160.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-118-627144978.json`](./hz-tall-xiaoshan-118-627144978.json) — **萧山建筑 (627144978)**（160.0m · 728 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-119-627144980.json`](./hz-tall-xiaoshan-119-627144980.json) — **萧山建筑 (627144980)**（160.0m · 866 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
@@ -630,7 +630,7 @@
 - [`hz-mega-xiaoshan-187-1161576343.json`](./hz-mega-xiaoshan-187-1161576343.json) — **杭州办事综合自助终端机(党湾镇勤联村)**（48.9m · 466 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-xs-refined-001-604675382.json`](./hz-xs-refined-001-604675382.json) — **学军中学附属文渊中学**（64.6m · 536 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-xs-refined-002-895384502.json`](./hz-xs-refined-002-895384502.json) — **11**（70.0m · 748 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`hz-xs-refined-003-285385168.json`](./hz-xs-refined-003-285385168.json) — **萧山农业大厦商业裙房**（14.82m · 14,126 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`hz-xs-refined-003-285385168.json`](./hz-xs-refined-003-285385168.json) — **萧山农业大厦商业裙房**（20.84m · 17,452 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-xs-refined-004-1021974960.json`](./hz-xs-refined-004-1021974960.json) — **浙江长龙航空有限公司总部大楼**（54.4m · 420 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-xs-refined-005-1322429255.json`](./hz-xs-refined-005-1322429255.json) — **10幢**（45.6m · 588 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-xs-refined-006-769660206.json`](./hz-xs-refined-006-769660206.json) — **O纪元**（52.4m · 420 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
@@ -1280,9 +1280,9 @@
 - [`wanhe-residence-court.json`](./wanhe-residence-court.json) — **万和国际住宅 · 南排东侧**（100.5m · 105,034 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`wanhe-residence-east.json`](./wanhe-residence-east.json) — **万和国际住宅 · 北排东侧**（103.46m · 108,230 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`wanhe-residence-north.json`](./wanhe-residence-north.json) — **万和国际住宅 · 北排西侧**（103.46m · 108,690 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`xiaoshan-agriculture-northwest.json`](./xiaoshan-agriculture-northwest.json) — **萧山农业大厦西北塔**（110.65m · 70,731 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`xiaoshan-agriculture-east.json`](./xiaoshan-agriculture-east.json) — **萧山农业大厦东塔**（111.35m · 82,144 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`xiaoshan-agriculture-south.json`](./xiaoshan-agriculture-south.json) — **萧山农业大厦南塔**（72.85m · 43,889 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`xiaoshan-agriculture-northwest.json`](./xiaoshan-agriculture-northwest.json) — **萧山农业大厦西北塔**（110.65m · 64,119 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`xiaoshan-agriculture-east.json`](./xiaoshan-agriculture-east.json) — **萧山农业大厦东塔**（111.35m · 79,250 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`xiaoshan-agriculture-south.json`](./xiaoshan-agriculture-south.json) — **萧山农业大厦南塔**（72.85m · 49,053 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`batch-lod2-buildings.json`](./batch-lod2-buildings.json) — 本区块 3,912 栋 OSM+DSM 批量三维化建筑溯源档案
 
 全局规范详见仓库 [`docs/BUILDING_PROVENANCE.md`](../../../../../../docs/BUILDING_PROVENANCE.md)。

@@ -38,16 +38,17 @@
       "https://www.ganghui-zhongxin.cn/",
       "https://hangzhourentals.com/compound.aspx?id=240&lang=zh",
       "https://apiv4.cst123.cn/cst/news/shareDetail?id=1109144347359576064",
+      "https://hotels.ctrip.com/hotels/131301752.html",
       "https://www.openstreetmap.org/way/605017672"
     ],
     "modelAssumptions": [
       "公开报道引述的设计高度为 149.8 米，顶部构架及平台另计 26 米。两座都按 175.8 米完成外轮廓。层数字段为资料所列地上 33 层，顶部另见立面分格，无法从外部确认内部用途或实际使用层数。",
       "李忠 2025 年 5 月 19 日航拍全景 20250519154258319.jpg。原图 1600 × 795，以左上角为原点。由原图 GPS 计算两楼中心在正西以南约 38.6° 和 40.7°，至镜头约 958 米和 1023 米。以飞虹路两小区、瑰郦和博地的相对次序核对全景，不将全景图等同单一透视投影。前后关系、横带、近塔字牌和顶高可辨，构件细节另看实景近照。",
       "按两处可见横带在立面中的位置估算标高。入口和屋顶设备按照片可见的形状近似，未核实现场尺寸或设备型号。",
-      "北塔正面采用照片可读的楼名，自绘笔画。背面招牌仅作近似，未复制商标和不确定的广告。"
+      "北面白字和东面红字据 7 月航拍自绘笔画，未复制图形商标。南向字牌按 5 月图及北面字形近似。"
     ],
     "recentPhotoVerified": true,
-    "photoReviewDate": "2027-01-01",
+    "photoReviewDate": "2027-01-02",
     "photoReferences": [
       {
         "descriptionUrl": "https://apiv4.cst123.cn/cst/news/shareDetail?id=1109144347359576064",
@@ -61,6 +62,20 @@
         "sha256": "0c1ea7116747e702e84e9b1781a13f5c034526fd168f1a6235f542fea4da7733",
         "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
         "observation": "约第 386 至 417 像素，右侧近塔的两片幕墙在字牌下折转。顶边约在第 264 行，两圈深色横带约在第 300、331 行。"
+      },
+      {
+        "descriptionUrl": "https://hotels.ctrip.com/hotels/131301752.html",
+        "author": "全季酒店（杭州钱江世纪城振宁路地铁站店）／携程展示照片，摄影者未署名",
+        "sourceType": "camera-photo",
+        "viewType": "drone",
+        "viewHeightEvidence": "无人机 XMP RelativeAltitude 显示相对起飞点约 99.2 米，不能等同于当地地面净高。",
+        "captureDate": "2025-07-23",
+        "dateEvidence": "原图 5260 × 3939，L2D-20c 的 EXIF DateTimeOriginal 为 2025:07:23 19:16:46。该图经后期处理，以原始拍摄字段判定日期，未据导出或上线时间推算。",
+        "imageId": "1mc2512000n56tqax41C8.jpg",
+        "imageUrl": "https://dimg04.c-ctrip.com/images/1mc2512000n56tqax41C8.jpg",
+        "sha256": "5a80fd365e64385ae694c75ef48bbae7c22e7269fe426d94349a91714cf6fe5c",
+        "use": "仅核对建筑外观、楼层关系与可见构造，不嵌入、不分发原图。",
+        "observation": "市心路右侧前塔。北面可读白字 GEC 港汇中心，迎向市心路的东面为红字绿都控股。两个方向字牌同高，顶部为一排通透的等宽玻璃单元。"
       }
     ],
     "supplementaryReferences": [
@@ -119,7 +134,7 @@
     },
     "constructionStatus": "existing",
     "nightLighting": {
-      "signature": "分组模拟办公室亮灯和入口顶光。楼名为柔白发光字。",
+      "signature": "分组模拟办公室亮灯和入口顶光。楼名为白色发光字，朝道路的一面为红字。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -133,16 +148,16 @@
       "mat_metal_anodized_silver",
       "mat_stone_granite_plaza"
     ],
-    "photoReviewedSha256": "7b19e5ae7f533e90b3d86ca517876857feac8879fde961785e99cb0619a5a481"
+    "photoReviewedSha256": "782888b25fbacc04f38f1853bef8c15b4017f4913d0573adc53373cc93112382"
   },
   "modelArtifact": {
     "file": "landmarks/hz-tall-xiaoshan-116-605017672.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-tall-xiaoshan-116-605017672.glb",
-    "sha256": "7b19e5ae7f533e90b3d86ca517876857feac8879fde961785e99cb0619a5a481",
-    "bytes": 2124060,
-    "vertices": 59570,
-    "triangles": 33142,
-    "primitives": 14,
+    "sha256": "782888b25fbacc04f38f1853bef8c15b4017f4913d0573adc53373cc93112382",
+    "bytes": 2204952,
+    "vertices": 61862,
+    "triangles": 34202,
+    "primitives": 15,
     "materialSlots": [
       "mat_glass_clear_structural",
       "mat_glass_clear_structural",
@@ -157,6 +172,7 @@
       "mat_concrete_architectural",
       "mat_stone_granite_plaza",
       "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
       "mat_metal_anodized_silver"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
@@ -167,6 +183,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2027-01-01T23:39:00Z"
+    "verifiedAt": "2027-01-02T00:54:10Z"
   }
 }
