@@ -21395,7 +21395,7 @@
                 2.099050506,
                 0.527507091,
                 -20.0,
-                81.65
+                55.07
               ]
             },
             "geometricError": 0.0,
@@ -43485,6 +43485,108 @@
             ],
             "content": {
               "uri": "landmarks/wanhe-residence-north.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.099005591,
+                0.527470957,
+                2.099047479,
+                0.527512845,
+                -20.0,
+                150.9
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -9602.406,
+              11701.751,
+              10.25,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/xiaoshan-agriculture-northwest.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.099013186,
+                0.527467638,
+                2.099055074,
+                0.527509526,
+                -20.0,
+                151.6
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -9560.47,
+              11680.673,
+              10.25,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/xiaoshan-agriculture-east.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.099010344,
+                0.527457272,
+                2.099052232,
+                0.52749916,
+                -20.0,
+                113.1
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -9576.161,
+              11614.83,
+              10.25,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/xiaoshan-agriculture-south.glb"
             }
           }
         ]

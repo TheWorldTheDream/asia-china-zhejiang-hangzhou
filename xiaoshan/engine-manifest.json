@@ -40666,8 +40666,8 @@
     },
     {
       "id": "hz-xs-refined-003-285385168",
-      "name": "农业大厦",
-      "nameEn": "Building 285385168",
+      "name": "萧山农业大厦商业裙房",
+      "nameEn": "Xiaoshan Agriculture Building shops",
       "file": "landmarks/hz-xs-refined-003-285385168.glb",
       "wgs84": {
         "lon": 120.265535,
@@ -82901,6 +82901,201 @@
           1307070.16,
           -1087457.93,
           755.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "xiaoshan-agriculture-northwest",
+      "name": "萧山农业大厦西北塔",
+      "nameEn": "Xiaoshan Agriculture Building Northwest",
+      "file": "landmarks/xiaoshan-agriculture-northwest.glb",
+      "wgs84": {
+        "lon": 120.26536154,
+        "lat": 30.22305964,
+        "baseAltM": 10.25
+      },
+      "threejs": {
+        "positionM": [
+          -9602.406,
+          10.25,
+          -11701.751
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          9602.406,
+          10.25,
+          -11701.751
+        ],
+        "worldEnuPositionM": [
+          -9602.406,
+          10.25,
+          11701.751
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1170175.11,
+          -960240.56,
+          1025.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "xiaoshan-agriculture-east",
+      "name": "萧山农业大厦东塔",
+      "nameEn": "Xiaoshan Agriculture Building East",
+      "file": "landmarks/xiaoshan-agriculture-east.glb",
+      "wgs84": {
+        "lon": 120.265796683,
+        "lat": 30.2228695,
+        "baseAltM": 10.25
+      },
+      "threejs": {
+        "positionM": [
+          -9560.47,
+          10.25,
+          -11680.673
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          9560.47,
+          10.25,
+          -11680.673
+        ],
+        "worldEnuPositionM": [
+          -9560.47,
+          10.25,
+          11680.673
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1168067.32,
+          -956046.98,
+          1025.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "xiaoshan-agriculture-south",
+      "name": "萧山农业大厦南塔",
+      "nameEn": "Xiaoshan Agriculture Building South",
+      "file": "landmarks/xiaoshan-agriculture-south.glb",
+      "wgs84": {
+        "lon": 120.26563386,
+        "lat": 30.22227554,
+        "baseAltM": 10.25
+      },
+      "threejs": {
+        "positionM": [
+          -9576.161,
+          10.25,
+          -11614.83
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          9576.161,
+          10.25,
+          -11614.83
+        ],
+        "worldEnuPositionM": [
+          -9576.161,
+          10.25,
+          11614.83
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1161483.01,
+          -957616.15,
+          1025.0
         ],
         "rotationPYRDeg": [
           0.0,

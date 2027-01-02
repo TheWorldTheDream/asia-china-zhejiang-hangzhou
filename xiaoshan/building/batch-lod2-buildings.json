@@ -14,13 +14,13 @@
   ],
   "buildingCounts": {
     "lod1Total": 3912,
-    "lod2WithLandmarkCutouts": 2590,
-    "landmarkCutoutsExcluded": 1322,
+    "lod2WithLandmarkCutouts": 2588,
+    "landmarkCutoutsExcluded": 1324,
     "heightInferenceBreakdown": {
       "osm": 1467,
       "dsm": 16,
-      "typology": 2321,
-      "reference": 108
+      "typology": 2317,
+      "reference": 112
     },
     "maxInferredHeightM": 310.0
   },
@@ -80,13 +80,17 @@
   "artifacts": {
     "lod1": {
       "file": "buildings/low.glb",
-      "sha256": "01f80bb01f95f4d4b43323fe63a048cc108fa0f4f2713a4ac3a307bc06c6be62",
-      "bytes": 6559356,
-      "vertices": 129716,
-      "triangles": 69099,
-      "primitives": 21,
+      "sha256": "af7f2b50d7ea13b5a2703791b6f1b341c131932b74358abc90445cdbd78e5d7d",
+      "bytes": 6621056,
+      "vertices": 130861,
+      "triangles": 69683,
+      "primitives": 25,
       "materialSlots": [
         "buildings_lod1_massing",
+        "landmark_proxy__hz-xs-refined-003-285385168",
+        "landmark_proxy__xiaoshan-agriculture-northwest",
+        "landmark_proxy__xiaoshan-agriculture-east",
+        "landmark_proxy__xiaoshan-agriculture-south",
         "landmark_proxy__wanhe-residence-court",
         "landmark_proxy__wanhe-residence-east",
         "landmark_proxy__wanhe-residence-north",
@@ -112,10 +116,10 @@
     },
     "lod2": {
       "file": "buildings/mid.glb",
-      "sha256": "72a9b87fb0a81283ef6b07498f62eab4f379a1d7a6da3d5ec3925b72550faa80",
-      "bytes": 11694252,
-      "vertices": 301905,
-      "triangles": 153711,
+      "sha256": "87db7fa55f2423d454d1ca451a2acbd03b64c74b735f020fdf1d6c114fe0a5cd",
+      "bytes": 11683956,
+      "vertices": 301635,
+      "triangles": 153573,
       "primitives": 20,
       "materialSlots": [
         "mat_glass_curtain_sky",
@@ -142,5 +146,5 @@
       "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
     }
   },
-  "verifiedAt": "2027-01-01T23:57:02Z"
+  "verifiedAt": "2027-01-02T00:31:10Z"
 }

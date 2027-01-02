@@ -190,12 +190,15 @@
     },
     "285385168": {
       "osmId": "285385168",
-      "name": "农业大厦",
+      "name": "萧山农业大厦商业裙房",
       "archetype": "modern_curtain_tower",
       "facadeMaterial": "mat_glass_curtain_teal",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "stepped_parapet",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 14.82,
+      "heightSource": "https://www.xiaoshannongye.cn/",
+      "supportingPart": "hz-xs-refined-003-285385168"
     },
     "289495233": {
       "osmId": "289495233",
@@ -3223,30 +3226,39 @@
     },
     "605017677": {
       "osmId": "605017677",
-      "name": "",
+      "name": "萧山农业大厦西北塔",
       "archetype": "modern_curtain_tower",
       "facadeMaterial": "mat_glass_curtain_teal",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "stepped_parapet",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 110.65,
+      "heightSource": "https://www.xiaoshannongye.cn/",
+      "reviewedLandmark": "xiaoshan-agriculture-northwest"
     },
     "605017678": {
       "osmId": "605017678",
-      "name": "",
+      "name": "萧山农业大厦东塔",
       "archetype": "modern_curtain_tower",
       "facadeMaterial": "mat_glass_curtain_teal",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "stepped_parapet",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 111.35,
+      "heightSource": "https://www.xiaoshannongye.cn/",
+      "reviewedLandmark": "xiaoshan-agriculture-east"
     },
     "605017680": {
       "osmId": "605017680",
-      "name": "",
+      "name": "萧山农业大厦南塔",
       "archetype": "modern_curtain_tower",
       "facadeMaterial": "mat_glass_curtain_teal",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "stepped_parapet",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 72.85,
+      "heightSource": "https://www.xiaoshannongye.cn/",
+      "reviewedLandmark": "xiaoshan-agriculture-south"
     },
     "605026694": {
       "osmId": "605026694",

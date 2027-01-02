@@ -722,7 +722,37 @@
       "constructionStatus": "existing",
       "notes": "按约 33 层估算。首层约 4.1 米，标准层约 2.96 米，屋面突出部分约 4.6 米，模型高 103.46 米。原 OSM 标 90 米，与层数和透视比对有差距。无竣工标高，误差可达数米，百米临界值待复核。",
       "heightEstimated": true
+    },
+    {
+      "rank": 151,
+      "district": "xiaoshan",
+      "name": "萧山农业大厦西北塔",
+      "heightM": 110.65,
+      "heightUrl": "https://www.xiaoshannongye.cn/",
+      "sourceIds": [
+        "way/605017677"
+      ],
+      "landmarkId": "xiaoshan-agriculture-northwest",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "楼宇资料列 29 层，标准层约 3.4 米，未分栋列竣工高度。根据全景顶边和格架高度，模型按地上 29 层、含顶框约 110.65 米估算。",
+      "heightEstimated": true
+    },
+    {
+      "rank": 152,
+      "district": "xiaoshan",
+      "name": "萧山农业大厦东塔",
+      "heightM": 111.35,
+      "heightUrl": "https://www.xiaoshannongye.cn/",
+      "sourceIds": [
+        "way/605017678"
+      ],
+      "landmarkId": "xiaoshan-agriculture-east",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "楼宇资料列 29 层，标准层约 3.4 米，未分栋列竣工高度。根据全景顶边和格架高度，模型按地上 29 层、含顶框约 111.35 米估算。",
+      "heightEstimated": true
     }
   ],
-  "count": 50
+  "count": 52
 }

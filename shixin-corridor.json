@@ -18,7 +18,7 @@
     "市心北路": {
       "segments": 31,
       "footprints": 176,
-      "candidates": 123,
+      "candidates": 126,
       "supplementalModels": 0
     },
     "市心中路": {
@@ -53,11 +53,11 @@
   },
   "summary": {
     "footprints": 235,
-    "candidates": 133,
+    "candidates": 136,
     "supplementalModels": 3,
-    "currentModels": 61,
+    "currentModels": 64,
     "pendingCandidateParts": 63,
-    "sourceHeightUnknown": 84
+    "sourceHeightUnknown": 80
   },
   "footprints": [
     {
@@ -1669,11 +1669,11 @@
       "name": null,
       "sourceHeightM": null,
       "sourceFloors": null,
-      "modelHeightM": null,
-      "landmarkId": null,
-      "modelName": null,
-      "candidate": false,
-      "status": "height"
+      "modelHeightM": 110.65,
+      "landmarkId": "xiaoshan-agriculture-northwest",
+      "modelName": "萧山农业大厦西北塔",
+      "candidate": true,
+      "status": "current"
     },
     {
       "sourceId": "way/605017674",
@@ -1703,11 +1703,11 @@
       "name": null,
       "sourceHeightM": null,
       "sourceFloors": null,
-      "modelHeightM": 41.4,
-      "landmarkId": "hz-xs-refined-003-285385168",
-      "modelName": "农业大厦",
-      "candidate": false,
-      "status": "height"
+      "modelHeightM": 111.35,
+      "landmarkId": "xiaoshan-agriculture-east",
+      "modelName": "萧山农业大厦东塔",
+      "candidate": true,
+      "status": "current"
     },
     {
       "sourceId": "way/285385168",
@@ -1720,11 +1720,11 @@
       "name": "农业大厦",
       "sourceHeightM": null,
       "sourceFloors": null,
-      "modelHeightM": 41.4,
+      "modelHeightM": 14.82,
       "landmarkId": "hz-xs-refined-003-285385168",
-      "modelName": "农业大厦",
+      "modelName": "萧山农业大厦商业裙房",
       "candidate": false,
-      "status": "height"
+      "status": "support"
     },
     {
       "sourceId": "way/605017680",
@@ -1737,11 +1737,11 @@
       "name": null,
       "sourceHeightM": null,
       "sourceFloors": null,
-      "modelHeightM": null,
-      "landmarkId": null,
-      "modelName": null,
-      "candidate": false,
-      "status": "height"
+      "modelHeightM": 72.85,
+      "landmarkId": "xiaoshan-agriculture-south",
+      "modelName": "萧山农业大厦南塔",
+      "candidate": true,
+      "status": "current"
     },
     {
       "sourceId": "way/628255304",

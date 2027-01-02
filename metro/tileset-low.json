@@ -2,7 +2,7 @@
   "asset": {
     "version": "1.1",
     "generator": "TheWorld Hangzhou Metro",
-    "tilesetVersion": "metro-96c6ae1d2dc3"
+    "tilesetVersion": "metro-1577b67a670b"
   },
   "geometricError": 1200,
   "root": {

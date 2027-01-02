@@ -6,83 +6,158 @@
   "qualityStatus": "procedural",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "农业大厦",
-  "nameEn": "Building 285385168",
-  "category": "procedural_building",
+  "name": "萧山农业大厦商业裙房",
+  "nameEn": "Xiaoshan Agriculture Building shops",
+  "category": "commercial",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.265535,
     "lat": 30.22273,
     "baseAltM": 10.25,
-    "yawDeg": 0.0,
-    "cutoutRadiusM": 4.0,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
-      "285385168",
-      "605017678"
+      "285385168"
     ]
   },
   "architecturalAudit": {
-    "officialName": "农业大厦",
-    "officialNameEn": "Building 285385168",
-    "architect": "未核实",
-    "architecturalHeightM": 41.4,
-    "sourceFootprints": [
-      {
-        "sourceId": "285385168",
-        "sourceUrl": "https://www.openstreetmap.org/way/285385168",
-        "heightM": 41.4,
-        "heightSource": "Local DSM/terrain compiler typology estimate; individually surveyed architectural height missing.",
-        "baseAltM": 10.23,
-        "additionalSources": [],
-        "originalHeightTag": null,
-        "sourceLevels": null
-      }
-    ],
-    "modelLocalTopM": 41.38,
-    "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+    "officialName": "萧山农业大厦商业裙房",
+    "officialNameEn": "Xiaoshan Agriculture Building shops",
+    "architect": null,
+    "architecturalHeightM": 14.82,
+    "modelMaximumY": 14.826,
+    "floors": 3,
+    "structuralSystem": null,
     "keyFeaturesVerified": [
-      "OSM way/285385168 mapped exterior outline and any courtyard holes retained; height 41.40m.",
-      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 9/11). Individual facade, roof type, entrances, structure and lighting are unverified."
+      "临街照片显示低层棕色墙面、楼名、带窗和退入的店面，三座塔各有独立外墙。"
     ],
-    "photoReferences": [],
-    "recentPhotoVerified": false,
     "referenceSources": [
+      "https://www.xiaoshannongye.cn/",
+      "https://hz.sydc.anjuke.com/shangban/loupan/l3455207687094788/",
+      "https://apiv4.cst123.cn/cst/news/shareDetail?id=1109144347359576064",
       "https://www.openstreetmap.org/way/285385168"
     ],
-    "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
+    "modelAssumptions": [
+      "街道层被高架遮挡。三层及女儿墙高度按补充照片推定，回转门按配图近似置于沿街入口，未核门位及机型。只作配套，不计独立楼栋。"
+    ],
+    "recentPhotoVerified": false,
+    "photoReviewDate": "2027-01-02",
+    "photoReferences": [],
+    "supplementaryReferences": [
+      {
+        "descriptionUrl": "https://hz.sydc.anjuke.com/shangban/loupan/l3455207687094788/",
+        "dateEvidence": "无可核实拍摄日期，仅作沿街构造参考。",
+        "captureDate": "",
+        "author": "安居客商办",
+        "imageId": "a3f39840-a92d-11e9-a462-9cb654b19560.cover.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "从人行道沿街仰拍，近处可见低栏及铺装。",
+        "sha256": "1962640121197e92759ef9821b2755ede6f5cfd81851b7f482e7cf94484071c9",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "金色立体字位于两道横窗的上方，店面在外墙内侧。"
+      },
+      {
+        "descriptionUrl": "https://www.xiaoshannongye.cn/",
+        "dateEvidence": "未给拍摄时间。仅核对沿街构造。",
+        "captureDate": "",
+        "author": "杭州写字楼信息网",
+        "imageId": "1.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "从市心北路侧仰看，树冠、商业檐口及三栋塔楼均可见，无拍摄高度记录。",
+        "sha256": "b2d9201140b4ec38791f2c423fcc2cf0c4cb2e7115d25c7b0898b63ab5bba786",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "三座楼以宽墙裙和商业入口衔接。"
+      },
+      {
+        "descriptionUrl": "https://wapbaike.baidu.com/item/%E5%86%9C%E4%B8%9A%E5%A4%A7%E5%8E%A6/22966603",
+        "dateEvidence": "照片未列拍摄时间，未用来判定近期外观。",
+        "captureDate": "",
+        "author": "农业大厦词条所载局部近照",
+        "imageId": "35a85edf8db1cb134954c31e6104414e9258d109dd27",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "沿外墙向上取景，未见离地高度记录。",
+        "sha256": "9c107a202f36ab185150cfcc45a7b5a8fcb56b91273212402946460ccac855c4",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "屋面以下为方形石材分块，四个金字紧挨上方带窗，可见隔扇下部的小窗。"
+      },
+      {
+        "descriptionUrl": "https://www.xiaoshannongye.cn/",
+        "dateEvidence": "无拍摄日期，用于判断入口形式。",
+        "captureDate": "",
+        "author": "杭州写字楼信息网",
+        "imageId": "2.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "大堂入口外向内拍摄，能识别回转门，顶棚下的分片灯面和侧门可见。",
+        "sha256": "8aaf5edcd66c94c17e41db1d1acfed339a9013b489384a621ca6dc4cf6ced973",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "玻璃门厅中央为圆弧回转门，浅色檐底有多片横梁和嵌灯，门两侧有金属边框。"
+      }
+    ],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "285385168"
+      ],
+      "pivotWGS84": [
+        120.265535,
+        30.22273
+      ],
+      "baseAltM": 10.25,
+      "yawDeg": 0,
+      "method": "保留原 OSM 平面与城市轴向，按地区 DEM 定位。仅按已核对的源轮廓编号替换，不用半径挖去邻楼。"
+    },
+    "constructionStatus": "existing",
     "nightLighting": {
-      "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
+      "signature": "模拟商铺暖光和楼名金色光泽。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
       ]
-    }
+    },
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_stone_granite_plaza"
+    ],
+    "heightEstimated": true
   },
   "modelArtifact": {
     "file": "landmarks/hz-xs-refined-003-285385168.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-xs-refined-003-285385168.glb",
-    "sha256": "4938e620ed39a879039cd4f2350796c79f530631e2a9516e2f6b4b33e073405b",
-    "bytes": 76256,
-    "vertices": 1812,
-    "triangles": 892,
-    "primitives": 5,
+    "sha256": "2d893c6c6d565c6209c6728bee59b5b4a421234a132f6f33b5ba045a907f0689",
+    "bytes": 903976,
+    "vertices": 25086,
+    "triangles": 14126,
+    "primitives": 12,
     "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_concrete_architectural",
       "mat_concrete_architectural",
       "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
       "mat_glass_clear_structural",
-      "mat_concrete_architectural",
-      "mat_concrete_architectural"
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+    "generator": "pipeline/build_hangzhou_shixin.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2027-01-01T02:09:19Z"
+    "verifiedAt": "2027-01-02T00:31:10Z"
   }
 }

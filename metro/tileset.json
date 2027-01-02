@@ -2,7 +2,7 @@
   "asset": {
     "version": "1.1",
     "generator": "TheWorld Hangzhou Metro",
-    "tilesetVersion": "metro-96c6ae1d2dc3"
+    "tilesetVersion": "metro-1577b67a670b"
   },
   "geometricError": 1200,
   "root": {
@@ -32006,18 +32006,18 @@
       {
         "boundingVolume": {
           "box": [
-            5.15527,
-            -7.72076,
-            19.18,
-            52.54317,
+            -17.34203,
+            -14.38077,
+            6.1595,
+            32.85606,
             0.0,
             0.0,
             0.0,
-            64.18079,
+            51.33878,
             0.0,
             0.0,
             0.0,
-            22.3
+            8.7665
           ]
         },
         "transform": [
@@ -58001,6 +58001,126 @@
         "geometricError": 0,
         "content": {
           "uri": "../xiaoshan/landmarks/wanhe-residence-north.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            -3.16446,
+            0.09404,
+            54.08,
+            22.37739,
+            0.0,
+            0.0,
+            0.0,
+            20.19416,
+            0.0,
+            0.0,
+            0.0,
+            56.67
+          ]
+        },
+        "transform": [
+          0.999117395519,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.000013345489,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          7737.806,
+          2002.017,
+          10.25,
+          1.0
+        ],
+        "geometricError": 0,
+        "content": {
+          "uri": "../xiaoshan/landmarks/xiaoshan-agriculture-northwest.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            5.38462,
+            0.93935,
+            54.43,
+            27.49346,
+            0.0,
+            0.0,
+            0.0,
+            24.05366,
+            0.0,
+            0.0,
+            0.0,
+            57.02
+          ]
+        },
+        "transform": [
+          0.999117395519,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.000013345489,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          7779.704,
+          1980.939,
+          10.25,
+          1.0
+        ],
+        "geometricError": 0,
+        "content": {
+          "uri": "../xiaoshan/landmarks/xiaoshan-agriculture-east.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            0.14014,
+            -3.77686,
+            35.18,
+            26.13457,
+            0.0,
+            0.0,
+            0.0,
+            19.55619,
+            0.0,
+            0.0,
+            0.0,
+            37.77
+          ]
+        },
+        "transform": [
+          0.999117395519,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.000013345489,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          7764.027,
+          1915.095,
+          10.25,
+          1.0
+        ],
+        "geometricError": 0,
+        "content": {
+          "uri": "../xiaoshan/landmarks/xiaoshan-agriculture-south.glb"
         }
       },
       {
