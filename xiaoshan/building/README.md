@@ -1,6 +1,6 @@
 # `asia/china/zhejiang/hangzhou/xiaoshan/building/` — 本行政区已 3D 化建筑物溯源与质量考证台账
 
-本目录随行政区块 `asia/china/zhejiang/hangzhou/xiaoshan`（行政区划代码 `330109`）自包含分发。已登记资产 1278 个，其中近期照片核验 82 个、历史待核验 16 个、程序化增强模型 1180 个。记录建筑原型资料、PBR 材质绑定、夜景灯效与 GLB SHA-256 校验摘要。
+本目录随行政区块 `asia/china/zhejiang/hangzhou/xiaoshan`（行政区划代码 `330109`）自包含分发。已登记资产 1278 个，其中近期照片核验 85 个、历史待核验 16 个、程序化增强模型 1177 个。记录建筑原型资料、PBR 材质绑定、夜景灯效与 GLB SHA-256 校验摘要。
 
 ## 文件清单
 
@@ -178,7 +178,7 @@
 - [`hz-tall-xiaoshan-147-284653501.json`](./hz-tall-xiaoshan-147-284653501.json) — **萧山建筑 (284653501)**（150.0m · 748 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-148-581811417.json`](./hz-tall-xiaoshan-148-581811417.json) — **1**（150.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-149-581869873.json`](./hz-tall-xiaoshan-149-581869873.json) — **萧山建筑 (581869873)**（150.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`hz-tall-xiaoshan-150-628255363.json`](./hz-tall-xiaoshan-150-628255363.json) — **萧山建筑 (628255363)**（150.0m · 770 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`hz-tall-xiaoshan-150-628255363.json`](./hz-tall-xiaoshan-150-628255363.json) — **江南明城金座**（110.62m · 27,776 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-151-627139650.json`](./hz-tall-xiaoshan-151-627139650.json) — **萧山建筑 (627139650)**（140.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-152-627953865.json`](./hz-tall-xiaoshan-152-627953865.json) — **萧山建筑 (627953865)**（140.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-153-627953866.json`](./hz-tall-xiaoshan-153-627953866.json) — **萧山建筑 (627953866)**（140.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
@@ -275,7 +275,7 @@
 - [`hz-tall-xiaoshan-244-628255360.json`](./hz-tall-xiaoshan-244-628255360.json) — **萧山建筑 (628255360)**（125.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-245-628255361.json`](./hz-tall-xiaoshan-245-628255361.json) — **萧山建筑 (628255361)**（125.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-246-628255362.json`](./hz-tall-xiaoshan-246-628255362.json) — **萧山建筑 (628255362)**（125.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`hz-tall-xiaoshan-247-628255364.json`](./hz-tall-xiaoshan-247-628255364.json) — **萧山建筑 (628255364)**（125.0m · 752 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`hz-tall-xiaoshan-247-628255364.json`](./hz-tall-xiaoshan-247-628255364.json) — **江南明城北排西楼**（63.74m · 41,918 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-248-628255365.json`](./hz-tall-xiaoshan-248-628255365.json) — **萧山建筑 (628255365)**（125.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-249-628255366.json`](./hz-tall-xiaoshan-249-628255366.json) — **萧山建筑 (628255366)**（125.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-250-628255367.json`](./hz-tall-xiaoshan-250-628255367.json) — **萧山建筑 (628255367)**（125.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
@@ -283,7 +283,7 @@
 - [`hz-tall-xiaoshan-252-628255369.json`](./hz-tall-xiaoshan-252-628255369.json) — **萧山建筑 (628255369)**（125.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-253-628255370.json`](./hz-tall-xiaoshan-253-628255370.json) — **萧山建筑 (628255370)**（125.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-254-628255371.json`](./hz-tall-xiaoshan-254-628255371.json) — **萧山建筑 (628255371)**（125.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
-- [`hz-tall-xiaoshan-255-628255375.json`](./hz-tall-xiaoshan-255-628255375.json) — **萧山建筑 (628255375)**（125.0m · 700 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`hz-tall-xiaoshan-255-628255375.json`](./hz-tall-xiaoshan-255-628255375.json) — **江南明城北排中楼**（54.32m · 30,350 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-256-628255376.json`](./hz-tall-xiaoshan-256-628255376.json) — **萧山建筑 (628255376)**（125.0m · 764 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-257-628255377.json`](./hz-tall-xiaoshan-257-628255377.json) — **萧山建筑 (628255377)**（125.0m · 748 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`hz-tall-xiaoshan-258-628255378.json`](./hz-tall-xiaoshan-258-628255378.json) — **萧山建筑 (628255378)**（125.0m · 724 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）

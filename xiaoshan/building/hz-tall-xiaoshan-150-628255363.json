@@ -2,86 +2,188 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-330109-hz-tall-xiaoshan-150-628255363",
   "slug": "hz-tall-xiaoshan-150-628255363",
-  "tier": "LoD2-Enhanced",
-  "qualityStatus": "procedural",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
   "regionId": "asia/china/zhejiang/hangzhou/xiaoshan",
   "adcode": "330109",
-  "name": "萧山建筑 (628255363)",
-  "nameEn": "Building 628255363",
+  "name": "江南明城金座",
+  "nameEn": "Jiangnan Mingcheng Gold Tower",
   "category": "skyscraper",
   "location": {
     "crs": "EPSG:4326",
     "lon": 120.26546,
     "lat": 30.22068,
     "baseAltM": 9.9,
-    "yawDeg": 0.0,
-    "cutoutRadiusM": 4.0,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
     "replacesOsmIds": [
       "628255363"
     ]
   },
   "architecturalAudit": {
-    "officialName": "萧山建筑 (628255363)",
-    "officialNameEn": "Building 628255363",
-    "architect": "未核实",
-    "architecturalHeightM": 150.0,
-    "sourceFootprints": [
-      {
-        "sourceId": "628255363",
-        "sourceUrl": "https://www.openstreetmap.org/way/628255363",
-        "heightM": 150.0,
-        "heightSource": "OSM height tag; individual architectural measurement pending.",
-        "baseAltM": 9.89,
-        "additionalSources": [],
-        "originalHeightTag": "150",
-        "sourceLevels": null
-      }
-    ],
-    "modelLocalTopM": 149.99,
-    "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
+    "officialName": "江南明城金座",
+    "officialNameEn": "Jiangnan Mingcheng Gold Tower",
+    "architect": null,
+    "architecturalHeightM": 110.62,
+    "modelMaximumY": 110.62,
+    "floors": 29,
+    "structuralSystem": "浅色外墙分格，深色窗间板，转角竖向玻璃幕墙与外包石材圆角墙垛。主体结构体系待核。",
     "keyFeaturesVerified": [
-      "OSM way/628255363 mapped exterior outline and any courtyard holes retained; height 150.00m.",
-      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 16/47). Individual facade, roof type, entrances, structure and lighting are unverified."
+      "振宁路方向看，农业大厦右缘后方可见浅色顶框和西北角玻璃槽，顶层横带下为多组竖向双窗。",
+      "沿西立面可数到七组双窗，顶部另有一圈大开间，裙房与主体的材质和窗宽不同。",
+      "西北入口朝向路口，金属挑檐由斜拉杆悬吊，两翼沿原有外墙折转。"
     ],
-    "photoReferences": [],
-    "recentPhotoVerified": false,
     "referenceSources": [
+      "https://house.leju.com/hz/102005/xinxi/",
+      "https://m.focus.cn/xtopic/TURBd09URTVPRE0w?anchor=xiangqing",
+      "https://hz.jiwu.com/loupan/192878.html",
+      "https://hotels.ctrip.com/hotels/131301752.html",
       "https://www.openstreetmap.org/way/628255363"
     ],
-    "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
+    "modelAssumptions": [
+      "项目资料将金座列为 1 号楼，总计 29 层。按外观分为 3 层商业立面、23 排标准窗和上部 3 层大窗。屋顶轮廓在航拍约第 1894 行。综合邻楼投影与层高，含屋面竖井估算约 111 米，未采纳未经证实的 150 米标注。",
+      "2025 年 7 月 23 日向南的原图 5260 × 3939。用港汇中心北塔和农业大厦两座高楼的可见顶角、基座及沿街次序校核透视。局部东、南坐标原点取 120.25°E、30.18°N，近似视点 (1402, −5026) 米，视线自东向南约 93.4°，等效画面焦距约 2912 像素。只用于判别遮挡和数量级。对照点误差可达约 60 像素，不将投影坐标作为测绘成果。",
+      "2025 年 7 月外景照片经过后期处理。只据建筑之间的前后关系、与道路的相对次序、立面比例和标识交叉辨认。照片中的无人机航向及位置无法精确复现透视，未用来移动建筑或认定实测高度。",
+      "以原底图西北角内退构成转角入口。大窗、石材分缝、空调、檐口及小屋面宽深按照片估算。没有把销售时期的巨幅招租条幅、临时广告或历史楼顶字牌放入现状模型。未核实主体承重结构、设计单位和竣工总高。"
+    ],
+    "recentPhotoVerified": true,
+    "photoReviewDate": "2027-01-02",
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://hotels.ctrip.com/hotels/131301752.html",
+        "author": "全季酒店（杭州钱江世纪城振宁路地铁站店）／携程展示照片，摄影者未署名",
+        "sourceType": "camera-photo",
+        "viewType": "drone",
+        "viewHeightEvidence": "无人机 XMP RelativeAltitude 显示相对起飞点约 99.2 米，不能等同于当地地面净高。",
+        "captureDate": "2025-07-23",
+        "dateEvidence": "原图 5260 × 3939，L2D-20c 的 EXIF DateTimeOriginal 为 2025:07:23 19:16:46。该图经后期处理，以原始拍摄字段判定日期，未据导出或上线时间推算。",
+        "imageId": "1mc2512000n56tqax41C8.jpg",
+        "imageUrl": "https://dimg04.c-ctrip.com/images/1mc2512000n56tqax41C8.jpg",
+        "sha256": "5a80fd365e64385ae694c75ef48bbae7c22e7269fe426d94349a91714cf6fe5c",
+        "use": "仅核对建筑外观、楼层关系与可见构造，不嵌入、不分发原图。",
+        "observation": "振宁路方向看，农业大厦右缘后方可见浅色顶框和西北角玻璃槽，顶层横带下为多组竖向双窗。第 1780 至 2040 列。右端有一列短红光，北排较矮的浅色楼遮住其下部，楼顶有高低不同的机房。"
+      }
+    ],
+    "supplementaryReferences": [
+      {
+        "descriptionUrl": "https://hz.jiwu.com/loupan/192878.html",
+        "dateEvidence": "销售期旧照片，外墙有招租或售楼广告。无可靠拍摄日期，仅交叉核对开间、面材与入口。",
+        "captureDate": "",
+        "author": "杭州吉屋网 · 江南明城金座楼盘相册",
+        "imageId": "17557024_m.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "路口仰拍，门前汽车和底层店面可见。",
+        "sha256": "a6ee1842336daff73c68498c8fda1bd8def724767d81bea69f00b6b5710babb6",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "路口仰看，转角玻璃前缘有暖色金属弧檐和通高圆角柱身，石材立缝连续。"
+      },
+      {
+        "descriptionUrl": "https://hz.jiwu.com/loupan/192878.html",
+        "dateEvidence": "销售期旧照片，外墙有招租或售楼广告。无可靠拍摄日期，仅交叉核对开间、面材与入口。",
+        "captureDate": "",
+        "author": "杭州吉屋网 · 江南明城金座楼盘相册",
+        "imageId": "17557027_m.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "近距离沿外立面上仰，未标注机位高度。",
+        "sha256": "e5665fbbdb1cc4a5c16aa75860db51c149d9a1ec5a583d125270f9537a606950",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "临街正面上方有四个大框，标准层为成对的七跨窗格，局部窗扇向外开启。"
+      },
+      {
+        "descriptionUrl": "https://hz.jiwu.com/loupan/192878.html",
+        "dateEvidence": "销售期旧照片，外墙有招租或售楼广告。无可靠拍摄日期，仅交叉核对开间、面材与入口。",
+        "captureDate": "",
+        "author": "杭州吉屋网 · 江南明城金座楼盘相册",
+        "imageId": "17557026_m.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "从小区侧道路斜望，能看到外墙短边与相邻小区。",
+        "sha256": "f340e591dd40d759a65f4ab53f82173e61ec4315c6f3eba70fd661ebbca5cf8c",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "另一面中间有深色窄窗槽，端墙开间小于主立面，短边退后。"
+      },
+      {
+        "descriptionUrl": "https://hz.jiwu.com/loupan/192878.html",
+        "dateEvidence": "销售期旧照片，外墙有招租或售楼广告。无可靠拍摄日期，仅交叉核对开间、面材与入口。",
+        "captureDate": "",
+        "author": "杭州吉屋网 · 江南明城金座楼盘相册",
+        "imageId": "17557032_m.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "viewHeightEvidence": "从路面正对转角拍摄，入口广场及挑檐清晰。",
+        "sha256": "578d91d20d8998997ae199236bc6a3ae9c6fdfe87b72b2145fc408447f8477c0",
+        "use": "仅用于核对建筑外观和空间关系，不分发或烘焙原照片。",
+        "observation": "售楼期正面照片可核对转角店面、两侧石柱、广告框与玻璃雨棚。"
+      }
+    ],
+    "coordinateAudit": {
+      "sourceDistrict": "xiaoshan",
+      "sourceOsmIds": [
+        "628255363"
+      ],
+      "pivotWGS84": [
+        120.26546,
+        30.22068
+      ],
+      "baseAltM": 9.9,
+      "yawDeg": 0,
+      "method": "保留原 OSM 平面与城市轴向，按地区 DEM 定位。仅按已核对的源轮廓编号替换，不用半径挖去邻楼。"
+    },
+    "constructionStatus": "existing",
     "nightLighting": {
-      "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
+      "signature": "窗组分开亮灯。西北槽上部有短红光和弧檐暖光，强弱与亮灯时间为模拟。",
       "supportedModes": [
         "daily",
         "asian_games",
         "golden_gala",
         "cyber_pulse"
       ]
-    }
+    },
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm"
+    ],
+    "heightEstimated": true,
+    "photoReviewedSha256": "1ab4f4069c899c941651e72cf8aa79d5c33bb38f84d3c57c1039e85b36af37f4"
   },
   "modelArtifact": {
     "file": "landmarks/hz-tall-xiaoshan-150-628255363.glb",
     "regionPath": "asia/china/zhejiang/hangzhou/xiaoshan/landmarks/hz-tall-xiaoshan-150-628255363.glb",
-    "sha256": "29e833856301c547a4e44616f81dd87b17c8ce750a24d3a5f00add8f17676f52",
-    "bytes": 66548,
-    "vertices": 1554,
-    "triangles": 770,
-    "primitives": 5,
+    "sha256": "1ab4f4069c899c941651e72cf8aa79d5c33bb38f84d3c57c1039e85b36af37f4",
+    "bytes": 1766080,
+    "vertices": 49336,
+    "triangles": 27776,
+    "primitives": 15,
     "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_stone_granite_plaza",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
       "mat_concrete_architectural",
       "mat_metal_anodized_silver",
-      "mat_glass_clear_structural",
-      "mat_concrete_architectural",
-      "mat_concrete_architectural"
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Contributors",
-    "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+    "generator": "pipeline/build_hangzhou_shixin.py",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2027-01-01T02:09:19Z"
+    "verifiedAt": "2027-01-02T01:16:26Z"
   }
 }

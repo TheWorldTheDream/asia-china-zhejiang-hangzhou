@@ -1,7 +1,7 @@
 {
   "schemaVersion": "theworld.metro-engine-export/v1",
   "regionId": "asia/china/zhejiang/hangzhou",
-  "buildId": "metro-9b24a4ea0c3e",
+  "buildId": "metro-531e87210bdb",
   "name": "杭州市 · 连续城区",
   "nameEn": "Hangzhou Continuous Urban Scene",
   "wgs84Origin": {
@@ -15405,8 +15405,8 @@
       "id": "hz-tall-xiaoshan-150-628255363",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-150-628255363.glb",
-      "name": "萧山建筑 (628255363)",
-      "nameEn": "Building 628255363",
+      "name": "江南明城金座",
+      "nameEn": "Jiangnan Mingcheng Gold Tower",
       "wgs84": {
         "lon": 120.26546,
         "lat": 30.22068,
@@ -15418,10 +15418,10 @@
           9.9,
           -1738.22
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -15438,12 +15438,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -15455,13 +15455,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -21613,8 +21613,8 @@
       "id": "hz-tall-xiaoshan-247-628255364",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-247-628255364.glb",
-      "name": "萧山建筑 (628255364)",
-      "nameEn": "Building 628255364",
+      "name": "江南明城北排西楼",
+      "nameEn": "Jiangnan Mingcheng north row west",
       "wgs84": {
         "lon": 120.265515,
         "lat": 30.221584,
@@ -21626,10 +21626,10 @@
           10.1,
           -1838.434
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -21646,12 +21646,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -21663,13 +21663,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },
@@ -22125,8 +22125,8 @@
       "id": "hz-tall-xiaoshan-255-628255375",
       "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
       "file": "../xiaoshan/landmarks/hz-tall-xiaoshan-255-628255375.glb",
-      "name": "萧山建筑 (628255375)",
-      "nameEn": "Building 628255375",
+      "name": "江南明城北排中楼",
+      "nameEn": "Jiangnan Mingcheng north row centre",
       "wgs84": {
         "lon": 120.266536,
         "lat": 30.221384,
@@ -22138,10 +22138,10 @@
           10.58,
           -1816.263
         ],
-        "rotationYDeg": 0.0,
+        "rotationYDeg": 0,
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -22158,12 +22158,12 @@
         ],
         "rotationEulerDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           0.999117395519,
-          1.0,
+          1,
           1.000013345489
         ]
       },
@@ -22175,13 +22175,13 @@
         ],
         "rotationPYRDeg": [
           0,
-          -0.0,
+          0,
           0
         ],
         "scale": [
           1.000013345489,
           0.999117395519,
-          1.0
+          1
         ]
       }
     },

@@ -691,7 +691,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 129,
-      "independentBuildingId": "hz-xs-544319782"
+      "independentBuildingId": "hz-xs-544319782",
+      "focusSpanM": 140
     },
     {
       "id": "hangzhou-paradise-wheel",
@@ -944,7 +945,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 111,
-      "independentBuildingId": "hz-xs-1011581689"
+      "independentBuildingId": "hz-xs-1011581689",
+      "focusSpanM": 122
     },
     {
       "id": "bodi-center",
@@ -3111,7 +3113,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 102,
-      "independentBuildingId": "hz-xs-920617152"
+      "independentBuildingId": "hz-xs-920617152",
+      "focusSpanM": 78
     },
     {
       "id": "hz-tall-xiaoshan-003-581869870",
@@ -3248,7 +3251,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 118,
-      "independentBuildingId": "hz-xs-581869904"
+      "independentBuildingId": "hz-xs-581869904",
+      "focusSpanM": 71
     },
     {
       "id": "hz-tall-xiaoshan-005-628255432",
@@ -3616,7 +3620,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 101,
-      "independentBuildingId": "hz-xs-581811453"
+      "independentBuildingId": "hz-xs-581811453",
+      "focusSpanM": 142
     },
     {
       "id": "hz-tall-xiaoshan-010-581869865",
@@ -4059,7 +4064,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 121,
-      "independentBuildingId": "hz-xs-581869887"
+      "independentBuildingId": "hz-xs-581869887",
+      "focusSpanM": 63
     },
     {
       "id": "hz-tall-xiaoshan-016-581869888",
@@ -4118,7 +4124,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 122,
-      "independentBuildingId": "hz-xs-581869888"
+      "independentBuildingId": "hz-xs-581869888",
+      "focusSpanM": 49
     },
     {
       "id": "hz-tall-xiaoshan-017-581869902",
@@ -4178,7 +4185,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 119,
-      "independentBuildingId": "hz-xs-581869902"
+      "independentBuildingId": "hz-xs-581869902",
+      "focusSpanM": 104
     },
     {
       "id": "hz-tall-xiaoshan-018-604681797",
@@ -4352,7 +4360,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 144,
-      "independentBuildingId": "hz-xs-605017674"
+      "independentBuildingId": "hz-xs-605017674",
+      "focusSpanM": 61
     },
     {
       "id": "hz-tall-xiaoshan-021-626860226",
@@ -9123,7 +9132,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 103,
-      "independentBuildingId": "hz-xs-920617153"
+      "independentBuildingId": "hz-xs-920617153",
+      "focusSpanM": 65
     },
     {
       "id": "hz-tall-xiaoshan-084-1444652631",
@@ -9249,7 +9259,8 @@
       "focusPitchDeg": 25,
       "focusYawDeg": 220,
       "countsTowardBuildingCoverage": false,
-      "constructionStatus": "existing"
+      "constructionStatus": "existing",
+      "focusSpanM": 50
     },
     {
       "id": "hz-tall-xiaoshan-086-581869903",
@@ -9306,7 +9317,8 @@
       "focusPitchDeg": 15,
       "focusYawDeg": 25,
       "countsTowardBuildingCoverage": true,
-      "constructionStatus": "existing"
+      "constructionStatus": "existing",
+      "focusSpanM": 72
     },
     {
       "id": "hz-tall-xiaoshan-087-628255342",
@@ -11572,7 +11584,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 143,
-      "independentBuildingId": "hz-xs-605017672"
+      "independentBuildingId": "hz-xs-605017672",
+      "focusSpanM": 60
     },
     {
       "id": "hz-tall-xiaoshan-117-626860232",
@@ -13761,7 +13774,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 125,
-      "independentBuildingId": "hz-xs-920617150"
+      "independentBuildingId": "hz-xs-920617150",
+      "focusSpanM": 44
     },
     {
       "id": "hz-tall-xiaoshan-146-920617151",
@@ -13822,7 +13836,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 126,
-      "independentBuildingId": "hz-xs-920617151"
+      "independentBuildingId": "hz-xs-920617151",
+      "focusSpanM": 55
     },
     {
       "id": "hz-tall-xiaoshan-147-284653501",
@@ -14054,79 +14069,67 @@
     },
     {
       "id": "hz-tall-xiaoshan-150-628255363",
-      "name": "萧山建筑 (628255363)",
-      "nameEn": "Building 628255363",
+      "name": "江南明城金座",
+      "nameEn": "Jiangnan Mingcheng Gold Tower",
       "category": "skyscraper",
       "file": "landmarks/hz-tall-xiaoshan-150-628255363.glb",
       "lon": 120.26546,
       "lat": 30.22068,
       "baseAltM": 9.9,
-      "yawDeg": 0.0,
-      "scale": 1.0,
-      "cutoutRadiusM": 4.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
       "replacesOsmIds": [
         "628255363"
       ],
-      "heightM": 150.0,
-      "description": "萧山建筑 (628255363)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
-      "descriptionEn": "Refined >100m Xiaoshan landmark (OSM way/628255363, 150m) with 3D facade articulation & night LED crown.",
+      "heightM": 110.62,
+      "description": "市心北路和利华路交叉口东南侧。圆角石柱夹住斜向玻璃转角，上方有金属弧檐。",
+      "descriptionEn": "Chamfered entrance, glazed recess between radiused stone piers and a deep cornice over the upper offices.",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+      "generator": "pipeline/build_hangzhou_shixin.py",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
-      "audit": {
-        "officialName": "萧山建筑 (628255363)",
-        "officialNameEn": "Building 628255363",
-        "architect": "未核实",
-        "architecturalHeightM": 150.0,
-        "sourceFootprints": [
-          {
-            "sourceId": "628255363",
-            "sourceUrl": "https://www.openstreetmap.org/way/628255363",
-            "heightM": 150.0,
-            "heightSource": "OSM height tag; individual architectural measurement pending.",
-            "baseAltM": 9.89,
-            "additionalSources": [],
-            "originalHeightTag": "150",
-            "sourceLevels": null
-          }
-        ],
-        "modelLocalTopM": 149.99,
-        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
-        "keyFeaturesVerified": [
-          "OSM way/628255363 mapped exterior outline and any courtyard holes retained; height 150.00m.",
-          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 16/47). Individual facade, roof type, entrances, structure and lighting are unverified."
-        ],
-        "photoReferences": [],
-        "recentPhotoVerified": false,
-        "referenceSources": [
-          "https://www.openstreetmap.org/way/628255363"
-        ],
-        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
-        "nightLighting": {
-          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
-          "supportedModes": [
-            "daily",
-            "asian_games",
-            "golden_gala",
-            "cyber_pulse"
-          ]
-        }
-      },
       "stats": {
-        "vertices": 1554,
-        "triangles": 770,
-        "primitives": 5,
-        "textures": 31,
-        "bytes": 66548
+        "sha256": "1ab4f4069c899c941651e72cf8aa79d5c33bb38f84d3c57c1039e85b36af37f4",
+        "bytes": 1766080,
+        "vertices": 49336,
+        "triangles": 27776,
+        "primitives": 15,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_stone_granite_plaza",
+          "mat_metal_anodized_silver",
+          "mat_concrete_architectural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
       },
-      "extentRadiusM": 32.12,
-      "triangles": 770,
-      "bytes": 66548,
-      "qualityTier": "procedural-footprint",
-      "photoVerified": false,
-      "focusDistanceM": 285.0,
+      "extentRadiusM": 33.0,
+      "triangles": 27776,
+      "bytes": 1766080,
+      "qualityTier": "photo-reviewed",
+      "photoVerified": true,
+      "focusDistanceM": 181,
       "sourceFootprintCount": 1,
-      "heightSource": "See individual sourceFootprints records in architecturalAudit."
+      "heightSource": "https://house.leju.com/hz/102005/xinxi/",
+      "floors": 29,
+      "focusPitchDeg": 12,
+      "focusSpanM": 67,
+      "focusYawDeg": 225,
+      "countsTowardBuildingCoverage": true,
+      "constructionStatus": "existing",
+      "tallBuildingRank": 153,
+      "independentBuildingId": "hz-xs-628255363",
+      "heightEstimated": true
     },
     {
       "id": "hz-tall-xiaoshan-151-627139650",
@@ -15315,7 +15318,8 @@
       "focusPitchDeg": 33,
       "focusYawDeg": 72,
       "countsTowardBuildingCoverage": false,
-      "constructionStatus": "existing"
+      "constructionStatus": "existing",
+      "focusSpanM": 80
     },
     {
       "id": "hz-tall-xiaoshan-167-627953797",
@@ -21399,79 +21403,64 @@
     },
     {
       "id": "hz-tall-xiaoshan-247-628255364",
-      "name": "萧山建筑 (628255364)",
-      "nameEn": "Building 628255364",
-      "category": "skyscraper",
+      "name": "江南明城北排西楼",
+      "nameEn": "Jiangnan Mingcheng north row west",
+      "category": "residential",
       "file": "landmarks/hz-tall-xiaoshan-247-628255364.glb",
       "lon": 120.265515,
       "lat": 30.221584,
       "baseAltM": 10.1,
-      "yawDeg": 0.0,
-      "scale": 1.0,
-      "cutoutRadiusM": 4.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
       "replacesOsmIds": [
         "628255364"
       ],
-      "heightM": 125.0,
-      "description": "萧山建筑 (628255364)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
-      "descriptionEn": "Refined >100m Xiaoshan landmark (OSM way/628255364, 125m) with 3D facade articulation & night LED crown.",
+      "heightM": 63.74,
+      "description": "利华路北侧，两层外观的商业基座之上为浅色楼身。市心北路一侧的西端墙有两纵列空调室外机，中间是横窗，北面有阳台和分段突出的玻璃窗。",
+      "descriptionEn": "A stepped light masonry slab with grouped windows, balcony returns and separate rooftop enclosures.",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+      "generator": "pipeline/build_hangzhou_shixin.py",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
-      "audit": {
-        "officialName": "萧山建筑 (628255364)",
-        "officialNameEn": "Building 628255364",
-        "architect": "未核实",
-        "architecturalHeightM": 125.0,
-        "sourceFootprints": [
-          {
-            "sourceId": "628255364",
-            "sourceUrl": "https://www.openstreetmap.org/way/628255364",
-            "heightM": 125.0,
-            "heightSource": "OSM height tag; individual architectural measurement pending.",
-            "baseAltM": 10.11,
-            "additionalSources": [],
-            "originalHeightTag": "125",
-            "sourceLevels": null
-          }
-        ],
-        "modelLocalTopM": 125.01,
-        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
-        "keyFeaturesVerified": [
-          "OSM way/628255364 mapped exterior outline and any courtyard holes retained; height 125.00m.",
-          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 25/39). Individual facade, roof type, entrances, structure and lighting are unverified."
-        ],
-        "photoReferences": [],
-        "recentPhotoVerified": false,
-        "referenceSources": [
-          "https://www.openstreetmap.org/way/628255364"
-        ],
-        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
-        "nightLighting": {
-          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
-          "supportedModes": [
-            "daily",
-            "asian_games",
-            "golden_gala",
-            "cyber_pulse"
-          ]
-        }
-      },
       "stats": {
-        "vertices": 1512,
-        "triangles": 752,
-        "primitives": 5,
-        "textures": 28,
-        "bytes": 64988
+        "sha256": "6453690b14f867142492ae6c6dd4620e9cd2c411a24cf5f95217e2f886bcf70b",
+        "bytes": 2679716,
+        "vertices": 75272,
+        "triangles": 41918,
+        "primitives": 14,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_stone_granite_plaza",
+          "mat_metal_anodized_silver",
+          "mat_concrete_architectural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
       },
-      "extentRadiusM": 49.75,
-      "triangles": 752,
-      "bytes": 64988,
-      "qualityTier": "procedural-footprint",
-      "photoVerified": false,
-      "focusDistanceM": 237.5,
+      "extentRadiusM": 52.0,
+      "triangles": 41918,
+      "bytes": 2679716,
+      "qualityTier": "photo-reviewed",
+      "photoVerified": true,
+      "focusDistanceM": 127,
       "sourceFootprintCount": 1,
-      "heightSource": "See individual sourceFootprints records in architecturalAudit."
+      "heightSource": "https://hotels.ctrip.com/hotels/131301752.html",
+      "floors": 17,
+      "focusPitchDeg": 15,
+      "focusSpanM": 49,
+      "focusYawDeg": 315,
+      "countsTowardBuildingCoverage": true,
+      "constructionStatus": "existing",
+      "heightEstimated": true
     },
     {
       "id": "hz-tall-xiaoshan-248-628255365",
@@ -22007,79 +21996,64 @@
     },
     {
       "id": "hz-tall-xiaoshan-255-628255375",
-      "name": "萧山建筑 (628255375)",
-      "nameEn": "Building 628255375",
-      "category": "skyscraper",
+      "name": "江南明城北排中楼",
+      "nameEn": "Jiangnan Mingcheng north row centre",
+      "category": "residential",
       "file": "landmarks/hz-tall-xiaoshan-255-628255375.glb",
       "lon": 120.266536,
       "lat": 30.221384,
       "baseAltM": 10.58,
-      "yawDeg": 0.0,
-      "scale": 1.0,
-      "cutoutRadiusM": 4.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
       "replacesOsmIds": [
         "628255375"
       ],
-      "heightM": 125.0,
-      "description": "萧山建筑 (628255375)按实际OSM足迹和来源高度建立的程序化上下文建筑，照片未个别核验。",
-      "descriptionEn": "Refined >100m Xiaoshan landmark (OSM way/628255375, 125m) with 3D facade articulation & night LED crown.",
+      "heightM": 54.32,
+      "description": "利华路北侧，两层外观的商业基座之上为浅色楼身。靠街高楼左后方的第二座长楼低一截，临巷一面可见多组竖向窗格、凸出的端间和退后的屋顶层。",
+      "descriptionEn": "A stepped light masonry slab with grouped windows, balcony returns and separate rooftop enclosures.",
       "author": "TheWorld Contributors",
-      "generator": "pipeline/rebuild_hangzhou_procedural_landmarks.py (source polygon LoD2+)",
+      "generator": "pipeline/build_hangzhou_shixin.py",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
-      "audit": {
-        "officialName": "萧山建筑 (628255375)",
-        "officialNameEn": "Building 628255375",
-        "architect": "未核实",
-        "architecturalHeightM": 125.0,
-        "sourceFootprints": [
-          {
-            "sourceId": "628255375",
-            "sourceUrl": "https://www.openstreetmap.org/way/628255375",
-            "heightM": 125.0,
-            "heightSource": "OSM height tag; individual architectural measurement pending.",
-            "baseAltM": 10.58,
-            "additionalSources": [],
-            "originalHeightTag": "125",
-            "sourceLevels": null
-          }
-        ],
-        "modelLocalTopM": 125.0,
-        "structuralSystem": "按实际源建筑轮廓、地面和来源高度生成的程序化背景，原型结构未核实。",
-        "keyFeaturesVerified": [
-          "OSM way/628255375 mapped exterior outline and any courtyard holes retained; height 125.00m.",
-          "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 37/39). Individual facade, roof type, entrances, structure and lighting are unverified."
-        ],
-        "photoReferences": [],
-        "recentPhotoVerified": false,
-        "referenceSources": [
-          "https://www.openstreetmap.org/way/628255375"
-        ],
-        "modelingNotes": "程序化窗条、凹入玻璃、真实足迹与孔洞。按源建筑类型进行紧凑立面处理，屋面类型、幕墙、出入口、结构和照明须逐栋照片核验。多足迹组中的各建筑体量和高度分别建模。",
-        "nightLighting": {
-          "signature": "近似低强度窗面光感，建筑真实夜景尚未核验。",
-          "supportedModes": [
-            "daily",
-            "asian_games",
-            "golden_gala",
-            "cyber_pulse"
-          ]
-        }
-      },
       "stats": {
-        "vertices": 1404,
-        "triangles": 700,
-        "primitives": 5,
-        "textures": 28,
-        "bytes": 60792
+        "sha256": "ff7ff3fe3a12c75c3d44d22ad12e8db1fd66d53fd9e612871009408389045744",
+        "bytes": 1921856,
+        "vertices": 53759,
+        "triangles": 30350,
+        "primitives": 14,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_stone_granite_plaza",
+          "mat_metal_anodized_silver",
+          "mat_concrete_architectural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
       },
-      "extentRadiusM": 36.53,
-      "triangles": 700,
-      "bytes": 60792,
-      "qualityTier": "procedural-footprint",
-      "photoVerified": false,
-      "focusDistanceM": 237.5,
+      "extentRadiusM": 39.0,
+      "triangles": 30350,
+      "bytes": 1921856,
+      "qualityTier": "photo-reviewed",
+      "photoVerified": true,
+      "focusDistanceM": 111,
       "sourceFootprintCount": 1,
-      "heightSource": "See individual sourceFootprints records in architecturalAudit."
+      "heightSource": "https://hotels.ctrip.com/hotels/131301752.html",
+      "floors": 15,
+      "focusPitchDeg": 16,
+      "focusSpanM": 43,
+      "focusYawDeg": 205,
+      "countsTowardBuildingCoverage": true,
+      "constructionStatus": "existing",
+      "heightEstimated": true
     },
     {
       "id": "hz-tall-xiaoshan-256-628255376",
@@ -27082,7 +27056,8 @@
       "tallBuildingRank": 137,
       "independentBuildingId": "hz-xs-581848018",
       "heightEstimated": true,
-      "metroBaseAltM": 10.29
+      "metroBaseAltM": 10.29,
+      "focusSpanM": 57
     },
     {
       "id": "hz-tall-xiaoshan-322-581848019",
@@ -27134,7 +27109,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "heightEstimated": true,
-      "metroBaseAltM": 10.49
+      "metroBaseAltM": 10.49,
+      "focusSpanM": 53
     },
     {
       "id": "hz-tall-xiaoshan-323-581848020",
@@ -27197,7 +27173,8 @@
       "tallBuildingRank": 138,
       "independentBuildingId": "hz-xs-581848020",
       "heightEstimated": true,
-      "metroBaseAltM": 10.26
+      "metroBaseAltM": 10.26,
+      "focusSpanM": 59
     },
     {
       "id": "hz-tall-xiaoshan-324-581848021",
@@ -27260,7 +27237,8 @@
       "tallBuildingRank": 139,
       "independentBuildingId": "hz-xs-581848021",
       "heightEstimated": true,
-      "metroBaseAltM": 10.68
+      "metroBaseAltM": 10.68,
+      "focusSpanM": 59
     },
     {
       "id": "hz-tall-xiaoshan-325-581848022",
@@ -27323,7 +27301,8 @@
       "tallBuildingRank": 140,
       "independentBuildingId": "hz-xs-581848022",
       "heightEstimated": true,
-      "metroBaseAltM": 10.43
+      "metroBaseAltM": 10.43,
+      "focusSpanM": 58
     },
     {
       "id": "hz-tall-xiaoshan-326-581848023",
@@ -27386,7 +27365,8 @@
       "tallBuildingRank": 141,
       "independentBuildingId": "hz-xs-581848023",
       "heightEstimated": true,
-      "metroBaseAltM": 9.89
+      "metroBaseAltM": 9.89,
+      "focusSpanM": 59
     },
     {
       "id": "hz-tall-xiaoshan-327-581848024",
@@ -27438,7 +27418,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "heightEstimated": true,
-      "metroBaseAltM": 10.56
+      "metroBaseAltM": 10.56,
+      "focusSpanM": 64
     },
     {
       "id": "hz-tall-xiaoshan-328-581848025",
@@ -27490,7 +27471,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "heightEstimated": true,
-      "metroBaseAltM": 9.72
+      "metroBaseAltM": 9.72,
+      "focusSpanM": 64
     },
     {
       "id": "hz-tall-xiaoshan-329-581848026",
@@ -27554,7 +27536,8 @@
       "tallBuildingRank": 142,
       "independentBuildingId": "hz-xs-581848026",
       "heightEstimated": true,
-      "metroBaseAltM": 10.79
+      "metroBaseAltM": 10.79,
+      "focusSpanM": 80
     },
     {
       "id": "hz-tall-xiaoshan-331-581869839",
@@ -28300,7 +28283,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 123,
-      "independentBuildingId": "hz-xs-581869886"
+      "independentBuildingId": "hz-xs-581869886",
+      "focusSpanM": 56
     },
     {
       "id": "hz-tall-xiaoshan-341-581869891",
@@ -28362,7 +28346,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 113,
-      "independentBuildingId": "hz-xs-581869891"
+      "independentBuildingId": "hz-xs-581869891",
+      "focusSpanM": 57
     },
     {
       "id": "hz-tall-xiaoshan-342-581869892",
@@ -28423,7 +28408,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 115,
-      "independentBuildingId": "hz-xs-581869892"
+      "independentBuildingId": "hz-xs-581869892",
+      "focusSpanM": 57
     },
     {
       "id": "hz-tall-xiaoshan-343-581869893",
@@ -28484,7 +28470,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 114,
-      "independentBuildingId": "hz-xs-581869893"
+      "independentBuildingId": "hz-xs-581869893",
+      "focusSpanM": 34
     },
     {
       "id": "hz-tall-xiaoshan-344-581869908",
@@ -28546,7 +28533,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 117,
-      "independentBuildingId": "hz-xs-581869908"
+      "independentBuildingId": "hz-xs-581869908",
+      "focusSpanM": 66
     },
     {
       "id": "hz-tall-xiaoshan-345-581869909",
@@ -28608,7 +28596,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 116,
-      "independentBuildingId": "hz-xs-581869909"
+      "independentBuildingId": "hz-xs-581869909",
+      "focusSpanM": 60
     },
     {
       "id": "hz-tall-xiaoshan-346-604681800",
@@ -28671,7 +28660,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 110,
-      "independentBuildingId": "hz-xs-604681800"
+      "independentBuildingId": "hz-xs-604681800",
+      "focusSpanM": 85
     },
     {
       "id": "hz-tall-xiaoshan-347-605026695",
@@ -28797,7 +28787,8 @@
       "focusPitchDeg": 16,
       "focusYawDeg": 332,
       "countsTowardBuildingCoverage": false,
-      "constructionStatus": "existing"
+      "constructionStatus": "existing",
+      "focusSpanM": 57
     },
     {
       "id": "hz-tall-xiaoshan-349-605026701",
@@ -28858,7 +28849,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 130,
-      "independentBuildingId": "hz-xs-605026701"
+      "independentBuildingId": "hz-xs-605026701",
+      "focusSpanM": 84
     },
     {
       "id": "hz-tall-xiaoshan-350-605026702",
@@ -28919,7 +28911,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 131,
-      "independentBuildingId": "hz-xs-605026702"
+      "independentBuildingId": "hz-xs-605026702",
+      "focusSpanM": 65
     },
     {
       "id": "hz-tall-xiaoshan-351-627139614",
@@ -35736,7 +35729,8 @@
       "focusPitchDeg": 26,
       "focusYawDeg": 208,
       "countsTowardBuildingCoverage": false,
-      "constructionStatus": "under-construction"
+      "constructionStatus": "under-construction",
+      "focusSpanM": 132
     },
     {
       "id": "hz-mega-xiaoshan-028-1169779403",
@@ -47812,7 +47806,8 @@
       "focusPitchDeg": 22,
       "focusYawDeg": 205,
       "countsTowardBuildingCoverage": false,
-      "constructionStatus": "existing"
+      "constructionStatus": "existing",
+      "focusSpanM": 70
     },
     {
       "id": "hz-mega-xiaoshan-185-1110482333",
@@ -48249,15 +48244,16 @@
       "bytes": 1122528,
       "qualityTier": "photo-reviewed",
       "photoVerified": true,
-      "focusDistanceM": 136,
+      "focusDistanceM": 151,
       "sourceFootprintCount": 1,
       "heightSource": "https://www.xiaoshannongye.cn/",
       "floors": 4,
-      "focusPitchDeg": 13,
-      "focusYawDeg": 269,
+      "focusPitchDeg": 10,
+      "focusYawDeg": 309,
       "countsTowardBuildingCoverage": false,
       "constructionStatus": "existing",
-      "heightEstimated": true
+      "heightEstimated": true,
+      "focusSpanM": 59
     },
     {
       "id": "hz-xs-refined-004-1021974960",
@@ -49221,7 +49217,8 @@
       "focusPitchDeg": 17,
       "focusYawDeg": 200,
       "countsTowardBuildingCoverage": false,
-      "constructionStatus": "existing"
+      "constructionStatus": "existing",
+      "focusSpanM": 71
     },
     {
       "id": "hz-xs-refined-017-564564915",
@@ -53235,7 +53232,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 145,
-      "independentBuildingId": "hz-xs-581848042"
+      "independentBuildingId": "hz-xs-581848042",
+      "focusSpanM": 42
     },
     {
       "id": "hz-xs-refined-070-581814538",
@@ -65651,7 +65649,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 124,
-      "independentBuildingId": "hz-xs-581869885"
+      "independentBuildingId": "hz-xs-581869885",
+      "focusSpanM": 45
     },
     {
       "id": "hz-xs-refined-233-1158365371",
@@ -73157,7 +73156,8 @@
       "focusPitchDeg": 17,
       "focusYawDeg": 59,
       "countsTowardBuildingCoverage": true,
-      "constructionStatus": "existing"
+      "constructionStatus": "existing",
+      "focusSpanM": 62
     },
     {
       "id": "hz-xs-refined-332-1001055789",
@@ -73521,7 +73521,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 112,
-      "independentBuildingId": "hz-xs-604681804"
+      "independentBuildingId": "hz-xs-604681804",
+      "focusSpanM": 80
     },
     {
       "id": "hz-xs-refined-337-1162010812",
@@ -78827,7 +78828,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 132,
-      "independentBuildingId": "hz-xs-605026698"
+      "independentBuildingId": "hz-xs-605026698",
+      "focusSpanM": 56
     },
     {
       "id": "hz-xs-refined-407-1111036264",
@@ -79569,7 +79571,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 133,
-      "independentBuildingId": "hz-xs-605026697"
+      "independentBuildingId": "hz-xs-605026697",
+      "focusSpanM": 56
     },
     {
       "id": "hz-xs-refined-417-1169779300",
@@ -94906,7 +94909,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 104,
-      "independentBuildingId": "hz-xs-1089987750"
+      "independentBuildingId": "hz-xs-1089987750",
+      "focusSpanM": 164
     },
     {
       "id": "guili-center-south",
@@ -94966,7 +94970,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 105,
-      "independentBuildingId": "hz-xs-1089987749"
+      "independentBuildingId": "hz-xs-1089987749",
+      "focusSpanM": 74
     },
     {
       "id": "hangzhou-skp-b",
@@ -95025,7 +95030,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "under-construction",
       "tallBuildingRank": 106,
-      "independentBuildingId": "hz-xs-1444652622"
+      "independentBuildingId": "hz-xs-1444652622",
+      "focusSpanM": 71
     },
     {
       "id": "hangzhou-skp-c",
@@ -95082,7 +95088,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "under-construction",
       "tallBuildingRank": 107,
-      "independentBuildingId": "hz-xs-1444652621"
+      "independentBuildingId": "hz-xs-1444652621",
+      "focusSpanM": 54
     },
     {
       "id": "hangzhou-skp-d",
@@ -95139,7 +95146,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "under-construction",
       "tallBuildingRank": 108,
-      "independentBuildingId": "hz-xs-1444652620"
+      "independentBuildingId": "hz-xs-1444652620",
+      "focusSpanM": 54
     },
     {
       "id": "hangzhou-skp-e",
@@ -95196,7 +95204,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "under-construction",
       "tallBuildingRank": 109,
-      "independentBuildingId": "hz-xs-1444652619"
+      "independentBuildingId": "hz-xs-1444652619",
+      "focusSpanM": 67
     },
     {
       "id": "dongfang-zhizun-nw",
@@ -95254,7 +95263,8 @@
       "sourceFootprintCount": 1,
       "heightSource": "https://www.openstreetmap.org/way/581869906",
       "countsTowardBuildingCoverage": true,
-      "constructionStatus": "existing"
+      "constructionStatus": "existing",
+      "focusSpanM": 54
     },
     {
       "id": "dongfang-zhizun-se",
@@ -95312,7 +95322,8 @@
       "sourceFootprintCount": 1,
       "heightSource": "https://www.openstreetmap.org/way/581869907",
       "countsTowardBuildingCoverage": true,
-      "constructionStatus": "existing"
+      "constructionStatus": "existing",
+      "focusSpanM": 54
     },
     {
       "id": "dongfang-zhizun-base",
@@ -95362,7 +95373,8 @@
       "sourceFootprintCount": 1,
       "heightSource": "https://www.gooood.cn/integrarted-renewal-of-yuelang-road-block-by-original-design.htm",
       "countsTowardBuildingCoverage": false,
-      "constructionStatus": "existing"
+      "constructionStatus": "existing",
+      "focusSpanM": 51
     },
     {
       "id": "nuode-wealth-center",
@@ -95420,7 +95432,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 120,
-      "independentBuildingId": "hz-xs-581869889"
+      "independentBuildingId": "hz-xs-581869889",
+      "focusSpanM": 73
     },
     {
       "id": "nuode-wealth-center-nw",
@@ -95472,7 +95485,8 @@
       "sourceFootprintCount": 1,
       "heightSource": "https://sdlm.cn/Exhibition/Hotel/Detail/1238/1830",
       "countsTowardBuildingCoverage": true,
-      "constructionStatus": "existing"
+      "constructionStatus": "existing",
+      "focusSpanM": 46
     },
     {
       "id": "nuode-wealth-podium",
@@ -95523,7 +95537,8 @@
       "sourceFootprintCount": 1,
       "heightSource": "https://www.nd-cf.cn/index.html",
       "countsTowardBuildingCoverage": false,
-      "constructionStatus": "existing"
+      "constructionStatus": "existing",
+      "focusSpanM": 25
     },
     {
       "id": "zhaolonghui-d-park",
@@ -95578,7 +95593,8 @@
       "sourceFootprintCount": 1,
       "heightSource": "https://www.zlhui.cn/",
       "countsTowardBuildingCoverage": false,
-      "constructionStatus": "existing"
+      "constructionStatus": "existing",
+      "focusSpanM": 50
     },
     {
       "id": "lvdu-world-trade-west",
@@ -95640,7 +95656,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 127,
-      "independentBuildingId": "hz-xs-1010851633"
+      "independentBuildingId": "hz-xs-1010851633",
+      "focusSpanM": 68
     },
     {
       "id": "lvdu-world-trade-east",
@@ -95703,7 +95720,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "tallBuildingRank": 128,
-      "independentBuildingId": "hz-xs-1010851634"
+      "independentBuildingId": "hz-xs-1010851634",
+      "focusSpanM": 68
     },
     {
       "id": "boee-retail-north",
@@ -95756,7 +95774,8 @@
       "sourceFootprintCount": 1,
       "heightSource": "https://www.bao-yi.cn/index.html",
       "countsTowardBuildingCoverage": false,
-      "constructionStatus": "existing"
+      "constructionStatus": "existing",
+      "focusSpanM": 36
     },
     {
       "id": "boee-retail-south",
@@ -95809,7 +95828,8 @@
       "sourceFootprintCount": 1,
       "heightSource": "https://www.bao-yi.cn/index.html",
       "countsTowardBuildingCoverage": false,
-      "constructionStatus": "existing"
+      "constructionStatus": "existing",
+      "focusSpanM": 36
     },
     {
       "id": "blossom-century-b",
@@ -95862,7 +95882,8 @@
       "sourceFootprintCount": 1,
       "heightSource": "https://www.focus.cn/a/1040029998_121484367",
       "countsTowardBuildingCoverage": true,
-      "constructionStatus": "existing"
+      "constructionStatus": "existing",
+      "focusSpanM": 46
     },
     {
       "id": "tailong-bank-base",
@@ -95912,7 +95933,8 @@
       "sourceFootprintCount": 1,
       "heightSource": "https://zjrb.zjol.com.cn/html/2018-06/21/content_3145614.htm",
       "countsTowardBuildingCoverage": false,
-      "constructionStatus": "existing"
+      "constructionStatus": "existing",
+      "focusSpanM": 42
     },
     {
       "id": "inlong-tower-a",
@@ -95974,7 +95996,8 @@
       "independentBuildingId": "hz-xs-inlong-tower-a",
       "metroBaseAltM": 12.73,
       "footprintSource": "photo-estimate",
-      "heightEstimated": true
+      "heightEstimated": true,
+      "focusSpanM": 63
     },
     {
       "id": "inlong-tower-b",
@@ -96036,7 +96059,8 @@
       "independentBuildingId": "hz-xs-inlong-tower-b",
       "metroBaseAltM": 13.08,
       "footprintSource": "photo-estimate",
-      "heightEstimated": true
+      "heightEstimated": true,
+      "focusSpanM": 61
     },
     {
       "id": "wangjiaocheng-gold",
@@ -96098,7 +96122,8 @@
       "independentBuildingId": "hz-xs-wangjiaocheng-gold",
       "metroBaseAltM": 12.56,
       "footprintSource": "photo-estimate",
-      "heightEstimated": true
+      "heightEstimated": true,
+      "focusSpanM": 52
     },
     {
       "id": "jiangnan-lijin-10",
@@ -96159,7 +96184,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "heightEstimated": true,
-      "metroBaseAltM": 10.5
+      "metroBaseAltM": 10.5,
+      "focusSpanM": 45
     },
     {
       "id": "jiangnan-lijin-11",
@@ -96220,7 +96246,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "heightEstimated": true,
-      "metroBaseAltM": 10.49
+      "metroBaseAltM": 10.49,
+      "focusSpanM": 39
     },
     {
       "id": "jiangnan-lijin-12",
@@ -96283,7 +96310,8 @@
       "tallBuildingRank": 134,
       "independentBuildingId": "hz-xs-581848012",
       "heightEstimated": true,
-      "metroBaseAltM": 10.49
+      "metroBaseAltM": 10.49,
+      "focusSpanM": 45
     },
     {
       "id": "jiangnan-lijin-13",
@@ -96346,7 +96374,8 @@
       "tallBuildingRank": 135,
       "independentBuildingId": "hz-xs-581848013",
       "heightEstimated": true,
-      "metroBaseAltM": 10.48
+      "metroBaseAltM": 10.48,
+      "focusSpanM": 45
     },
     {
       "id": "jiangnan-lijin-14",
@@ -96407,7 +96436,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "heightEstimated": true,
-      "metroBaseAltM": 10.5
+      "metroBaseAltM": 10.5,
+      "focusSpanM": 46
     },
     {
       "id": "jiangnan-lijin-16",
@@ -96468,7 +96498,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "heightEstimated": true,
-      "metroBaseAltM": 10.52
+      "metroBaseAltM": 10.52,
+      "focusSpanM": 46
     },
     {
       "id": "jiangnan-lijin-17",
@@ -96531,7 +96562,8 @@
       "tallBuildingRank": 136,
       "independentBuildingId": "hz-xs-581848017",
       "heightEstimated": true,
-      "metroBaseAltM": 10.51
+      "metroBaseAltM": 10.51,
+      "focusSpanM": 52
     },
     {
       "id": "ganghui-retail",
@@ -96587,7 +96619,8 @@
       "heightSource": "https://www.ganghui-zhongxin.cn/",
       "countsTowardBuildingCoverage": false,
       "constructionStatus": "existing",
-      "heightEstimated": true
+      "heightEstimated": true,
+      "focusSpanM": 53
     },
     {
       "id": "yunzhen-northwest",
@@ -96652,7 +96685,8 @@
       "tallBuildingRank": 146,
       "independentBuildingId": "hz-xs-1089987752",
       "heightEstimated": true,
-      "metroBaseAltM": 11.26
+      "metroBaseAltM": 11.26,
+      "focusSpanM": 61
     },
     {
       "id": "yunzhen-southeast",
@@ -96717,7 +96751,8 @@
       "tallBuildingRank": 147,
       "independentBuildingId": "hz-xs-1089987753",
       "heightEstimated": true,
-      "metroBaseAltM": 11.16
+      "metroBaseAltM": 11.16,
+      "focusSpanM": 33
     },
     {
       "id": "wanhe-residence-court",
@@ -96780,7 +96815,8 @@
       "tallBuildingRank": 148,
       "independentBuildingId": "hz-xs-581869876",
       "heightEstimated": true,
-      "metroBaseAltM": 11.81
+      "metroBaseAltM": 11.81,
+      "focusSpanM": 28
     },
     {
       "id": "wanhe-residence-east",
@@ -96843,7 +96879,8 @@
       "tallBuildingRank": 149,
       "independentBuildingId": "hz-xs-581869877",
       "heightEstimated": true,
-      "metroBaseAltM": 12.11
+      "metroBaseAltM": 12.11,
+      "focusSpanM": 28
     },
     {
       "id": "wanhe-residence-north",
@@ -96907,7 +96944,8 @@
       "tallBuildingRank": 150,
       "independentBuildingId": "hz-xs-581869878",
       "heightEstimated": true,
-      "metroBaseAltM": 11.86
+      "metroBaseAltM": 11.86,
+      "focusSpanM": 42
     },
     {
       "id": "xiaoshan-agriculture-northwest",
@@ -96969,7 +97007,8 @@
       "tallBuildingRank": 151,
       "independentBuildingId": "hz-xs-605017677",
       "heightEstimated": true,
-      "metroBaseAltM": 10.25
+      "metroBaseAltM": 10.25,
+      "focusSpanM": 66
     },
     {
       "id": "xiaoshan-agriculture-east",
@@ -97031,7 +97070,8 @@
       "tallBuildingRank": 152,
       "independentBuildingId": "hz-xs-605017678",
       "heightEstimated": true,
-      "metroBaseAltM": 10.25
+      "metroBaseAltM": 10.25,
+      "focusSpanM": 69
     },
     {
       "id": "xiaoshan-agriculture-south",
@@ -97094,7 +97134,8 @@
       "countsTowardBuildingCoverage": true,
       "constructionStatus": "existing",
       "heightEstimated": true,
-      "metroBaseAltM": 10.25
+      "metroBaseAltM": 10.25,
+      "focusSpanM": 46
     }
   ]
 }

@@ -3,9 +3,9 @@
   "method": "FLOAT RGB to core glTF normalized RGBA8, alpha 255. All non-colour buffer views and mesh topology are asserted byte-identical; no geometry or footprint is removed.",
   "maximumAllowedLinearColorError": 0.00196078431372549,
   "maximumLinearColorError": 0.0019607828236093694,
-  "inputBytes": 606258096,
-  "outputBytes": 530563440,
-  "bytesSaved": 75694656,
+  "inputBytes": 606420688,
+  "outputBytes": 530699808,
+  "bytesSaved": 75720880,
   "artifacts": {
     "metro/districts/binjiang-low.glb": {
       "status": "converted",
@@ -536,150 +536,168 @@
         {
           "accessor": 3,
           "bufferView": 3,
-          "vertices": 129272,
+          "vertices": 129177,
           "maximumLinearColorError": 0.0019607723927965726
         },
         {
           "accessor": 8,
           "bufferView": 8,
-          "vertices": 98,
-          "maximumLinearColorError": 0.0017450966087041997
+          "vertices": 347,
+          "maximumLinearColorError": 0.0017058798495460936
         },
         {
           "accessor": 13,
           "bufferView": 13,
-          "vertices": 364,
-          "maximumLinearColorError": 0.001901960665104424
+          "vertices": 760,
+          "maximumLinearColorError": 0.001784310387630078
         },
         {
           "accessor": 18,
           "bufferView": 18,
-          "vertices": 448,
-          "maximumLinearColorError": 0.001901960665104424
+          "vertices": 634,
+          "maximumLinearColorError": 0.001784310387630078
         },
         {
           "accessor": 23,
           "bufferView": 23,
-          "vertices": 406,
-          "maximumLinearColorError": 0.001901960665104424
+          "vertices": 98,
+          "maximumLinearColorError": 0.0017450966087041997
         },
         {
           "accessor": 28,
           "bufferView": 28,
-          "vertices": 127,
-          "maximumLinearColorError": 0.0016470681218540006
+          "vertices": 364,
+          "maximumLinearColorError": 0.001901960665104424
         },
         {
           "accessor": 33,
           "bufferView": 33,
-          "vertices": 127,
-          "maximumLinearColorError": 0.0016470681218540006
+          "vertices": 448,
+          "maximumLinearColorError": 0.001901960665104424
         },
         {
           "accessor": 38,
           "bufferView": 38,
-          "vertices": 127,
-          "maximumLinearColorError": 0.0016470681218540006
+          "vertices": 406,
+          "maximumLinearColorError": 0.001901960665104424
         },
         {
           "accessor": 43,
           "bufferView": 43,
-          "vertices": 131,
-          "maximumLinearColorError": 0.0018823537756414987
+          "vertices": 127,
+          "maximumLinearColorError": 0.0016470681218540006
         },
         {
           "accessor": 48,
           "bufferView": 48,
-          "vertices": 112,
-          "maximumLinearColorError": 0.0018823537756414987
+          "vertices": 127,
+          "maximumLinearColorError": 0.0016470681218540006
         },
         {
           "accessor": 53,
           "bufferView": 53,
-          "vertices": 105,
-          "maximumLinearColorError": 0.001941183384727041
+          "vertices": 127,
+          "maximumLinearColorError": 0.0016470681218540006
         },
         {
           "accessor": 58,
           "bufferView": 58,
-          "vertices": 112,
-          "maximumLinearColorError": 0.0019411655033336195
+          "vertices": 131,
+          "maximumLinearColorError": 0.0018823537756414987
         },
         {
           "accessor": 63,
           "bufferView": 63,
           "vertices": 112,
-          "maximumLinearColorError": 0.0019411655033336195
+          "maximumLinearColorError": 0.0018823537756414987
         },
         {
           "accessor": 68,
           "bufferView": 68,
-          "vertices": 36,
-          "maximumLinearColorError": 0.0009803861963982863
+          "vertices": 105,
+          "maximumLinearColorError": 0.001941183384727041
         },
         {
           "accessor": 73,
           "bufferView": 73,
-          "vertices": 1504,
-          "maximumLinearColorError": 0.0019019517244077688
+          "vertices": 112,
+          "maximumLinearColorError": 0.0019411655033336195
         },
         {
           "accessor": 78,
           "bufferView": 78,
-          "vertices": 198,
-          "maximumLinearColorError": 0.001941183384727041
+          "vertices": 112,
+          "maximumLinearColorError": 0.0019411655033336195
         },
         {
           "accessor": 83,
           "bufferView": 83,
-          "vertices": 27,
+          "vertices": 36,
           "maximumLinearColorError": 0.0009803861963982863
         },
         {
           "accessor": 88,
           "bufferView": 88,
-          "vertices": 288,
-          "maximumLinearColorError": 0.0013725448472827195
+          "vertices": 1504,
+          "maximumLinearColorError": 0.0019019517244077688
         },
         {
           "accessor": 93,
           "bufferView": 93,
-          "vertices": 37,
-          "maximumLinearColorError": 0.0009803861963982863
+          "vertices": 198,
+          "maximumLinearColorError": 0.001941183384727041
         },
         {
           "accessor": 98,
           "bufferView": 98,
-          "vertices": 331,
-          "maximumLinearColorError": 0.0018431191350899434
+          "vertices": 27,
+          "maximumLinearColorError": 0.0009803861963982863
         },
         {
           "accessor": 103,
           "bufferView": 103,
-          "vertices": 346,
-          "maximumLinearColorError": 0.0018235122456270458
+          "vertices": 288,
+          "maximumLinearColorError": 0.0013725448472827195
         },
         {
           "accessor": 108,
           "bufferView": 108,
-          "vertices": 426,
-          "maximumLinearColorError": 0.0018235122456270458
+          "vertices": 37,
+          "maximumLinearColorError": 0.0009803861963982863
         },
         {
           "accessor": 113,
           "bufferView": 113,
-          "vertices": 104,
-          "maximumLinearColorError": 0.0017647124388638635
+          "vertices": 331,
+          "maximumLinearColorError": 0.0018431191350899434
         },
         {
           "accessor": 118,
           "bufferView": 118,
-          "vertices": 126,
-          "maximumLinearColorError": 0.0017647124388638635
+          "vertices": 346,
+          "maximumLinearColorError": 0.0018235122456270458
         },
         {
           "accessor": 123,
           "bufferView": 123,
+          "vertices": 426,
+          "maximumLinearColorError": 0.0018235122456270458
+        },
+        {
+          "accessor": 128,
+          "bufferView": 128,
+          "vertices": 104,
+          "maximumLinearColorError": 0.0017647124388638635
+        },
+        {
+          "accessor": 133,
+          "bufferView": 133,
+          "vertices": 126,
+          "maximumLinearColorError": 0.0017647124388638635
+        },
+        {
+          "accessor": 138,
+          "bufferView": 138,
           "vertices": 113,
           "maximumLinearColorError": 0.001627479113784469
         }
@@ -689,253 +707,253 @@
       "unchangedNonColourPayloads": [
         {
           "bufferView": 0,
-          "bytes": 1551264,
-          "sha256": "d97a12b46377db8971f19cad096d89c8584c2362bf575ab590daf4c66967b840"
+          "bytes": 1550124,
+          "sha256": "05be61861043a494051355a4814f39f00b1bcdafe15b91bb511e6cc3689f3ce5"
         },
         {
           "bufferView": 1,
-          "bytes": 1551264,
-          "sha256": "0834181c250e3860a9d8ace2594f400b2e7049531cac4ed788dd277948989732"
+          "bytes": 1550124,
+          "sha256": "ca984ab9f2bce38803b68a7ebcdffbdfc0987ecfde936e19a90635088227efcb"
         },
         {
           "bufferView": 2,
-          "bytes": 1034176,
-          "sha256": "de68d1b63e6ed70d490d2baedc39f00085f0edbda193ff0aa74571c6d74b2a08"
+          "bytes": 1033416,
+          "sha256": "1742706eb20eee6cdceeb729cce536a5c66d28e919f7380ad09d0c666626e31d"
         },
         {
           "bufferView": 4,
-          "bytes": 827472,
-          "sha256": "6b95f017706efcf6710d4711a8b761e53ed87ab6ed5311cf948d98e6c8755fcf"
+          "bytes": 826860,
+          "sha256": "0db997923a5cdf3772dba5d321e25ce620931207900a8a7907c8d89b67e50de0"
         },
         {
           "bufferView": 5,
+          "bytes": 4164,
+          "sha256": "75aa8bc77983982ef8ea27358a2a17d886fcad6d9bdd3f0e1e0c668878f1cdfd"
+        },
+        {
+          "bufferView": 6,
+          "bytes": 4164,
+          "sha256": "26e62f9a7fab4f9942e857ff61b9efedcef78d6025961f619193be9977caebb0"
+        },
+        {
+          "bufferView": 7,
+          "bytes": 2776,
+          "sha256": "750432eed067048b25e6b9c15dce5f4c19e9013f955b5dcb509ed46078b1cc57"
+        },
+        {
+          "bufferView": 9,
+          "bytes": 1134,
+          "sha256": "a1585df660b001e0e007ce4a828cf864d460f23883ba172a9f54ddf5548032ca"
+        },
+        {
+          "bufferView": 10,
+          "bytes": 9120,
+          "sha256": "b738d36709fea1f5849d19b5d9cf267261580c2d5934548664110f6e01462273"
+        },
+        {
+          "bufferView": 11,
+          "bytes": 9120,
+          "sha256": "16bc3548e6d16289500a46b9ad61a0ab30d60603a08217b38477d3bfe1ed4388"
+        },
+        {
+          "bufferView": 12,
+          "bytes": 6080,
+          "sha256": "0c6540cd9dacc14f3fcaadaf369bc9cf032abce993b77e5fdc6bbd48a7ea2b41"
+        },
+        {
+          "bufferView": 14,
+          "bytes": 2772,
+          "sha256": "d03e085656572fb9fd5f6c9fe719009f2edefd550bb36d6b7f8a4f66459b4037"
+        },
+        {
+          "bufferView": 15,
+          "bytes": 7608,
+          "sha256": "be7c4d0a5b4e4cbb329e38b64c0d9e4bdef2f7d42fcde05b231bc9b42cef3205"
+        },
+        {
+          "bufferView": 16,
+          "bytes": 7608,
+          "sha256": "f6fd4309a2a81619311bef510619bac796a8bc5d30eb78960e732113dc8df7ae"
+        },
+        {
+          "bufferView": 17,
+          "bytes": 5072,
+          "sha256": "3eb82b900640ab25533dc4397fb6d86708ad0abe34b2729c64702cb42d505bdd"
+        },
+        {
+          "bufferView": 19,
+          "bytes": 2340,
+          "sha256": "318e957bc0e9dc926ec0cfbe1d3dd5bf5c3aa662ee9a2e517cba3cec0ae52f60"
+        },
+        {
+          "bufferView": 20,
           "bytes": 1176,
           "sha256": "a324a21f16440917dec729f96a77427605c2e3ded584a2c114642fc3f25fc685"
         },
         {
-          "bufferView": 6,
+          "bufferView": 21,
           "bytes": 1176,
           "sha256": "d8c7e2cea111ebe78bc8674f153ab8fbf681fd3eb4ecbcbe89a0161ec500818b"
         },
         {
-          "bufferView": 7,
+          "bufferView": 22,
           "bytes": 784,
           "sha256": "0c37ddc45244523ca3b841e3ea85e147a1d35c6ae1cd767e8c30dabf057516fd"
         },
         {
-          "bufferView": 9,
+          "bufferView": 24,
           "bytes": 324,
           "sha256": "e39165893fec9070844b20db089cddd0609fd9e719a160d837874ea8c351b3bb"
         },
         {
-          "bufferView": 10,
+          "bufferView": 25,
           "bytes": 4368,
           "sha256": "62fa7a813eaba1b71da8d0c985d2bc00bb558610fc065512362991d9309ad2b7"
         },
         {
-          "bufferView": 11,
+          "bufferView": 26,
           "bytes": 4368,
           "sha256": "65fda01a5db89ee4f3518aebb7b87722bd70690701f942cf397b19bbf2a5cb68"
         },
         {
-          "bufferView": 12,
+          "bufferView": 27,
           "bytes": 2912,
           "sha256": "f4ce85408b2dab5393970481191d34b816e4b70021a8e62ed9e1f90b635b2891"
         },
         {
-          "bufferView": 14,
+          "bufferView": 29,
           "bytes": 1116,
           "sha256": "0a33f6111b4345c99943c9ffd1d176c3a043becb390b5b0902933870f446b05b"
         },
         {
-          "bufferView": 15,
+          "bufferView": 30,
           "bytes": 5376,
           "sha256": "740e7f70e95e701cc0594446a6bb341b5c28557d2328fbc4313106d45fa85458"
         },
         {
-          "bufferView": 16,
+          "bufferView": 31,
           "bytes": 5376,
           "sha256": "f3444b70f422f2f1ccb8becf94f8ae1d9dd011dca587ddadcc21244c3bf6c885"
         },
         {
-          "bufferView": 17,
+          "bufferView": 32,
           "bytes": 3584,
           "sha256": "6cf1b57d59e7111bc218dfb01dda93ac0f776715599a1c69f89035bd20c16a10"
         },
         {
-          "bufferView": 19,
+          "bufferView": 34,
           "bytes": 1380,
           "sha256": "4c38405b469bab7f8c2d0a0e7ee5f457ab9f72dfcd3fb86008d44793c0abee82"
         },
         {
-          "bufferView": 20,
+          "bufferView": 35,
           "bytes": 4872,
           "sha256": "0f18fa365213f8f4145c73ebe273feb609bcf148573d8c4c24c2a40e1e46a924"
         },
         {
-          "bufferView": 21,
+          "bufferView": 36,
           "bytes": 4872,
           "sha256": "923eeaf179bd8e11722ed9dcb547223b6d2f14824ed9c2af42c9d42cbbfef493"
         },
         {
-          "bufferView": 22,
+          "bufferView": 37,
           "bytes": 3248,
           "sha256": "7c7feb1b66eab39cc2769380ce3d92b72cc0f6650b53885004a7fb6aa91062b7"
         },
         {
-          "bufferView": 24,
+          "bufferView": 39,
           "bytes": 1248,
           "sha256": "0b52eae74e08f3287b0effad2a416db759d48251b49a36f8ddb8e97c36ebfb8c"
         },
         {
-          "bufferView": 25,
+          "bufferView": 40,
           "bytes": 1524,
           "sha256": "d099313fa9926d8fa7b9182efbcc6baa1734c0c559c3d27178f7e66d4bc39d5c"
         },
         {
-          "bufferView": 26,
+          "bufferView": 41,
           "bytes": 1524,
           "sha256": "cf2ddbb6af73c6c4d2f7448247938ab2d2518a51f6ed3248e8db8a9b89f4b9f0"
         },
         {
-          "bufferView": 27,
+          "bufferView": 42,
           "bytes": 1016,
           "sha256": "5817bc65840cf706e658b883fc8a08c91551deb915ac9f5844e0cf807cf0b705"
         },
         {
-          "bufferView": 29,
+          "bufferView": 44,
           "bytes": 390,
           "sha256": "fb73a841b55d948291d199a635a6e891a6cc18a348d2dfae1bd1efb940abda70"
         },
         {
-          "bufferView": 30,
+          "bufferView": 45,
           "bytes": 1524,
           "sha256": "e76e3078c3274375e2c876a89d880ce65314d8b9ea26d39eb1dbc0589886800e"
         },
         {
-          "bufferView": 31,
+          "bufferView": 46,
           "bytes": 1524,
           "sha256": "949936dd0be4d25de7cc2699a421e75a47db470be2605c682c8a3af2caf130ad"
         },
         {
-          "bufferView": 32,
+          "bufferView": 47,
           "bytes": 1016,
           "sha256": "5817bc65840cf706e658b883fc8a08c91551deb915ac9f5844e0cf807cf0b705"
         },
         {
-          "bufferView": 34,
+          "bufferView": 49,
           "bytes": 390,
           "sha256": "fb73a841b55d948291d199a635a6e891a6cc18a348d2dfae1bd1efb940abda70"
         },
         {
-          "bufferView": 35,
+          "bufferView": 50,
           "bytes": 1524,
           "sha256": "fa777d7281629636b2a0de490cbbd7936a8e4ca1852ab7c549a8fd8ea542cbd9"
         },
         {
-          "bufferView": 36,
+          "bufferView": 51,
           "bytes": 1524,
           "sha256": "738adfaf8e207a2349db4abc7f52c414d5b64befc09819640726787f165a8eac"
         },
         {
-          "bufferView": 37,
+          "bufferView": 52,
           "bytes": 1016,
           "sha256": "5817bc65840cf706e658b883fc8a08c91551deb915ac9f5844e0cf807cf0b705"
         },
         {
-          "bufferView": 39,
+          "bufferView": 54,
           "bytes": 390,
           "sha256": "fb73a841b55d948291d199a635a6e891a6cc18a348d2dfae1bd1efb940abda70"
         },
         {
-          "bufferView": 40,
+          "bufferView": 55,
           "bytes": 1572,
           "sha256": "ee4aa6db9169d714ef0369d4f444f0bd010de16f28f7ebb4eb3b06c35443907e"
         },
         {
-          "bufferView": 41,
+          "bufferView": 56,
           "bytes": 1572,
           "sha256": "24c25fc33260a5835d96b2cd5db3e1a68505fa629558785ef35f9cbac47d0b58"
         },
         {
-          "bufferView": 42,
+          "bufferView": 57,
           "bytes": 1048,
           "sha256": "de2ca1d3d1c0862b06e5e5e33aefe44a2d0290e4ef6228128a1e797e35d3457c"
         },
         {
-          "bufferView": 44,
+          "bufferView": 59,
           "bytes": 468,
           "sha256": "644347eed8c6252df2f071b70d424396b36080b24ebdc437779f6ffe282b85e0"
         },
         {
-          "bufferView": 45,
+          "bufferView": 60,
           "bytes": 1344,
           "sha256": "f700f556f6423809c4a4471b5104fd35771122aa65508d21d0c122852b00fddb"
         },
         {
-          "bufferView": 46,
-          "bytes": 1344,
-          "sha256": "08dc3a738360de4eb54d243bdf0b7bb5b2c92c44846e0da93e5074fe0e668236"
-        },
-        {
-          "bufferView": 47,
-          "bytes": 896,
-          "sha256": "d54f02b97ed5bc2a642756268b41d4b8f7a077e73224e1580d22436834a14db5"
-        },
-        {
-          "bufferView": 49,
-          "bytes": 408,
-          "sha256": "be496472d82b189c8b012917c88f7216a3823fceb03ec82f33152a137e15b87b"
-        },
-        {
-          "bufferView": 50,
-          "bytes": 1260,
-          "sha256": "3bcfdee4397f1aeb6f9af18d2ca195f7dd100976b790bb81bb1c49241dd5c9b9"
-        },
-        {
-          "bufferView": 51,
-          "bytes": 1260,
-          "sha256": "2153dd8f0908b3ff672804d88c002567ed83e7319d576145fbdca3eec51c7ba7"
-        },
-        {
-          "bufferView": 52,
-          "bytes": 840,
-          "sha256": "16d0edc8b7ad7705b23a14058f366ff1c0dfa16a0ad14f741924c308754cf8d1"
-        },
-        {
-          "bufferView": 54,
-          "bytes": 348,
-          "sha256": "d5e9d7803783146e0bd04eca43aa2c794d382607e41eeac2f1e97d995200e714"
-        },
-        {
-          "bufferView": 55,
-          "bytes": 1344,
-          "sha256": "b20d85a2d6b5c281a55d4bb7746424a6a62372827fb05420fa341d4aa9d3611e"
-        },
-        {
-          "bufferView": 56,
-          "bytes": 1344,
-          "sha256": "332106ff3fcd41b2a52459fda34349c6c9247aebc61912ff5dee4a6b7ad3cdc7"
-        },
-        {
-          "bufferView": 57,
-          "bytes": 896,
-          "sha256": "d54f02b97ed5bc2a642756268b41d4b8f7a077e73224e1580d22436834a14db5"
-        },
-        {
-          "bufferView": 59,
-          "bytes": 420,
-          "sha256": "6acdcf7d393a6049ddfbec2ccc5e9a07e97eb2e722a7f26307564b1b97ba0c84"
-        },
-        {
-          "bufferView": 60,
-          "bytes": 1344,
-          "sha256": "24887d0b2c2ac616c50e9d4e3b9f24df86f517a64a7c49918653d1e364421730"
-        },
-        {
           "bufferView": 61,
           "bytes": 1344,
-          "sha256": "c9dbf716c40fd00d77a17e37585503b9f6c1006b4fa44a22fb299a1262d5f43f"
+          "sha256": "08dc3a738360de4eb54d243bdf0b7bb5b2c92c44846e0da93e5074fe0e668236"
         },
         {
           "bufferView": 62,
@@ -944,255 +962,315 @@
         },
         {
           "bufferView": 64,
+          "bytes": 408,
+          "sha256": "be496472d82b189c8b012917c88f7216a3823fceb03ec82f33152a137e15b87b"
+        },
+        {
+          "bufferView": 65,
+          "bytes": 1260,
+          "sha256": "3bcfdee4397f1aeb6f9af18d2ca195f7dd100976b790bb81bb1c49241dd5c9b9"
+        },
+        {
+          "bufferView": 66,
+          "bytes": 1260,
+          "sha256": "2153dd8f0908b3ff672804d88c002567ed83e7319d576145fbdca3eec51c7ba7"
+        },
+        {
+          "bufferView": 67,
+          "bytes": 840,
+          "sha256": "16d0edc8b7ad7705b23a14058f366ff1c0dfa16a0ad14f741924c308754cf8d1"
+        },
+        {
+          "bufferView": 69,
+          "bytes": 348,
+          "sha256": "d5e9d7803783146e0bd04eca43aa2c794d382607e41eeac2f1e97d995200e714"
+        },
+        {
+          "bufferView": 70,
+          "bytes": 1344,
+          "sha256": "b20d85a2d6b5c281a55d4bb7746424a6a62372827fb05420fa341d4aa9d3611e"
+        },
+        {
+          "bufferView": 71,
+          "bytes": 1344,
+          "sha256": "332106ff3fcd41b2a52459fda34349c6c9247aebc61912ff5dee4a6b7ad3cdc7"
+        },
+        {
+          "bufferView": 72,
+          "bytes": 896,
+          "sha256": "d54f02b97ed5bc2a642756268b41d4b8f7a077e73224e1580d22436834a14db5"
+        },
+        {
+          "bufferView": 74,
           "bytes": 420,
           "sha256": "6acdcf7d393a6049ddfbec2ccc5e9a07e97eb2e722a7f26307564b1b97ba0c84"
         },
         {
-          "bufferView": 65,
+          "bufferView": 75,
+          "bytes": 1344,
+          "sha256": "24887d0b2c2ac616c50e9d4e3b9f24df86f517a64a7c49918653d1e364421730"
+        },
+        {
+          "bufferView": 76,
+          "bytes": 1344,
+          "sha256": "c9dbf716c40fd00d77a17e37585503b9f6c1006b4fa44a22fb299a1262d5f43f"
+        },
+        {
+          "bufferView": 77,
+          "bytes": 896,
+          "sha256": "d54f02b97ed5bc2a642756268b41d4b8f7a077e73224e1580d22436834a14db5"
+        },
+        {
+          "bufferView": 79,
+          "bytes": 420,
+          "sha256": "6acdcf7d393a6049ddfbec2ccc5e9a07e97eb2e722a7f26307564b1b97ba0c84"
+        },
+        {
+          "bufferView": 80,
           "bytes": 432,
           "sha256": "8481ea42d6db19dcd94e89429d3c1a67043db032e47a107815853dbd954ad18c"
         },
         {
-          "bufferView": 66,
+          "bufferView": 81,
           "bytes": 432,
           "sha256": "c94e11605b5d6461d472c5004dc00f8dec77fb8569a15359dc1dcddc82bf531c"
         },
         {
-          "bufferView": 67,
+          "bufferView": 82,
           "bytes": 288,
           "sha256": "2d5565fb483d8ea4525a7a9229677d1038ad34b6e22c8d5152e1d7f7b9817597"
         },
         {
-          "bufferView": 69,
+          "bufferView": 84,
           "bytes": 132,
           "sha256": "2e8bb78e58a72a96a080344a78fd04329cd11444814acefb0d47239614f34d77"
         },
         {
-          "bufferView": 70,
+          "bufferView": 85,
           "bytes": 18048,
           "sha256": "04ffd3304bc56feed0500f3914272aa9f153f868ca844633bbc6ce11d55c3394"
         },
         {
-          "bufferView": 71,
+          "bufferView": 86,
           "bytes": 18048,
           "sha256": "40bb9fd29513ef5b733b6c7f816f7d1d8c2e982d8c1432f301ff12d473e882ef"
         },
         {
-          "bufferView": 72,
+          "bufferView": 87,
           "bytes": 12032,
           "sha256": "12a42cfe372b164bdba3fcaf9084fc39b2032c8aec11bdf0c2acb46a6b614fb7"
         },
         {
-          "bufferView": 74,
+          "bufferView": 89,
           "bytes": 4524,
           "sha256": "714961b11fb041c8f44d6cbb6bc32449cfc1b6474e52a2f23a15ceb710bd02a6"
         },
         {
-          "bufferView": 75,
+          "bufferView": 90,
           "bytes": 2376,
           "sha256": "bdca4131a7ccf8192d804086127abb447a0e66aee0cbf73fb683d7293b27bcda"
         },
         {
-          "bufferView": 76,
+          "bufferView": 91,
           "bytes": 2376,
           "sha256": "9943c57652a92207ba45d4c41784117148b47546ad9581ada9625d48bdae08bd"
         },
         {
-          "bufferView": 77,
+          "bufferView": 92,
           "bytes": 1584,
           "sha256": "c87499548f9efbd98c824a95a664af38f414efb1c9eede544e55e019473d6b24"
         },
         {
-          "bufferView": 79,
+          "bufferView": 94,
           "bytes": 996,
           "sha256": "1f50067fb5c32779dec96ce7e5d2a9befcce8d5d2817fde1c7749bdb4c634c5e"
         },
         {
-          "bufferView": 80,
+          "bufferView": 95,
           "bytes": 324,
           "sha256": "994fe03befae14fb69a5142f19fcbac846feaff42abced5244454cbc4b843af8"
         },
         {
-          "bufferView": 81,
+          "bufferView": 96,
           "bytes": 324,
           "sha256": "2c799aae4b945f3fe33db49649d841b90fd9a8100fd14e79d8aecd90b09eb34b"
         },
         {
-          "bufferView": 82,
+          "bufferView": 97,
           "bytes": 216,
           "sha256": "a5645e7a3fa0866cde8842c4dab96567507c3d1a3c028b816bc63f6966367b70"
         },
         {
-          "bufferView": 84,
+          "bufferView": 99,
           "bytes": 96,
           "sha256": "e8bca3781a4e57097a30d314415799297487d9708607e497cff2a869901f9d5d"
         },
         {
-          "bufferView": 85,
+          "bufferView": 100,
           "bytes": 3456,
           "sha256": "5ca57823ff4b1a4d25b3e9a2e398d7390df17da43e2d98a47c3f0b395a638cb2"
         },
         {
-          "bufferView": 86,
+          "bufferView": 101,
           "bytes": 3456,
           "sha256": "d71dcd8e8e557333d99f3c35b3d9d861f0b09495dfbe5ebe457c29fd02922f6f"
         },
         {
-          "bufferView": 87,
+          "bufferView": 102,
           "bytes": 2304,
           "sha256": "cfc335996cfae29fdf14fd2db7ea853366d350a5d387aa3c322616e81dacd56b"
         },
         {
-          "bufferView": 89,
+          "bufferView": 104,
           "bytes": 1044,
           "sha256": "d31b58ce60fd87214347e794ee76f488444b102c82d8e1427dd879f4acef58ee"
         },
         {
-          "bufferView": 90,
+          "bufferView": 105,
           "bytes": 444,
           "sha256": "a2209bf6a4417c86396e27333ea293b6499fe82989f04b1b807617305915bf70"
         },
         {
-          "bufferView": 91,
+          "bufferView": 106,
           "bytes": 444,
           "sha256": "002749360996183e5b721e25fa42d59879cd50ec4209e65af63d82a88a4340ef"
         },
         {
-          "bufferView": 92,
+          "bufferView": 107,
           "bytes": 296,
           "sha256": "250f52cb2d6f1966a29f6ac771fa1cd185b8f8531396c8a4026c0fe635617e0c"
         },
         {
-          "bufferView": 94,
+          "bufferView": 109,
           "bytes": 132,
           "sha256": "96d31478ef3fd5743c265100cb2cf84019393bf6ebb09273387ee5f9312179d0"
         },
         {
-          "bufferView": 95,
+          "bufferView": 110,
           "bytes": 3972,
           "sha256": "9f0eefab51079d6f2f2119330c657f4bb0e1c90a44db27609bd590d2be7b412b"
         },
         {
-          "bufferView": 96,
+          "bufferView": 111,
           "bytes": 3972,
           "sha256": "771b49c4e84f8a844442eb3ce8ce852cbb3a5c229145512cf49069feea223740"
         },
         {
-          "bufferView": 97,
+          "bufferView": 112,
           "bytes": 2648,
           "sha256": "f6176f908d8529bf9a99ad50f3d0c0c7c1d106fa040c3d64600620de0095c0d4"
         },
         {
-          "bufferView": 99,
+          "bufferView": 114,
           "bytes": 1362,
           "sha256": "bc888c2eec82386791ea973f9b86a6a0d1186d0a55c2b1b32e8385bc9dc071e0"
         },
         {
-          "bufferView": 100,
+          "bufferView": 115,
           "bytes": 4152,
           "sha256": "ba678a329ab41903d7bcac763248bc3af91ff76b85a17fa09fca0995bbb5d232"
         },
         {
-          "bufferView": 101,
+          "bufferView": 116,
           "bytes": 4152,
           "sha256": "9d15103688cd9da211911af4ea2551a451a858bce8ca4e080eedf0499e852938"
         },
         {
-          "bufferView": 102,
+          "bufferView": 117,
           "bytes": 2768,
           "sha256": "ec5e098511f8ba7b974422f9bfa76e3f1fe350ccb70401174671c5eb5e50b74e"
         },
         {
-          "bufferView": 104,
+          "bufferView": 119,
           "bytes": 1092,
           "sha256": "98f80258627921ac143d311ff583a207ecee2564d0bcd6948a894a9916691535"
         },
         {
-          "bufferView": 105,
+          "bufferView": 120,
           "bytes": 5112,
           "sha256": "5811811ad327c692ade0ccb475b11e368907a5719eb2dcd5854c755814481b66"
         },
         {
-          "bufferView": 106,
+          "bufferView": 121,
           "bytes": 5112,
           "sha256": "9a2fdc973496de7168e389045964062cd6e67546243e666226d51b8ec9e67311"
         },
         {
-          "bufferView": 107,
+          "bufferView": 122,
           "bytes": 3408,
           "sha256": "b14366c44ff17f7eb4cb7b06bcea230765a6368ea3faed76c41c419cbcb3c83d"
         },
         {
-          "bufferView": 109,
+          "bufferView": 124,
           "bytes": 1392,
           "sha256": "f7d87f46a1429d580910aeccba5f10db27b7932fe7079b34e21dfcfda6960dee"
         },
         {
-          "bufferView": 110,
+          "bufferView": 125,
           "bytes": 1248,
           "sha256": "36911768f9d8745af8d408b9d814dbd1270a7a06e8deac5fcf1ec1ae89a78a75"
         },
         {
-          "bufferView": 111,
+          "bufferView": 126,
           "bytes": 1248,
           "sha256": "fff73c422fce54c92b19550faa9c89bffb44aae6850bcc7b4f923ace4ff4822d"
         },
         {
-          "bufferView": 112,
+          "bufferView": 127,
           "bytes": 832,
           "sha256": "e0084b66cb4a03e2aba6cc7342eead6a91610ad915d66f9ae2c734f99b772ac7"
         },
         {
-          "bufferView": 114,
+          "bufferView": 129,
           "bytes": 336,
           "sha256": "ba73d1dd74f20005139c8e6242316364ee3136043ac5e6f91f95761c7ec2bc24"
         },
         {
-          "bufferView": 115,
+          "bufferView": 130,
           "bytes": 1512,
           "sha256": "914f985faa66693bb0d141d12ebc809d01919e6086625eb65911b25bfff37146"
         },
         {
-          "bufferView": 116,
+          "bufferView": 131,
           "bytes": 1512,
           "sha256": "06386470f8063707fa7403272f9d97a76bbc7905166b9f64580d985c9c7e5411"
         },
         {
-          "bufferView": 117,
+          "bufferView": 132,
           "bytes": 1008,
           "sha256": "a9e080790cc3b9e7a988324b4ec1cc1432a8f43cf897c78318943a0670f171f6"
         },
         {
-          "bufferView": 119,
+          "bufferView": 134,
           "bytes": 408,
           "sha256": "a3fd87b4bf2b988347793c3845c7b68b6bd3a960b7f3c75e556ed19261c17541"
         },
         {
-          "bufferView": 120,
+          "bufferView": 135,
           "bytes": 1356,
           "sha256": "19513f0286cc8ec4e91e1cdde8272a035a36a36566fb2132e022b7497dfa2efc"
         },
         {
-          "bufferView": 121,
+          "bufferView": 136,
           "bytes": 1356,
           "sha256": "eb7019bd3520ef45871fe47dbfa279123449bc60e5898b37dd1e6f5174801258"
         },
         {
-          "bufferView": 122,
+          "bufferView": 137,
           "bytes": 904,
           "sha256": "cc401ce5099578287fd15c062a92893754851bdb7ca3c1fe742bbff85e2281c2"
         },
         {
-          "bufferView": 124,
+          "bufferView": 139,
           "bytes": 408,
           "sha256": "052c31b0ae4f3bb485ed02dc8a3c54b48904e033a8723ce7a944eec0adecd563"
         }
       ],
-      "inputSha256": "aae4fc01aadcc9a5831bf0c18a8aaa5494449c01f84d00d02208fb7db96d3580",
-      "outputSha256": "83a79c7392e8bcc582c8f0d5a5cd1421b86f7724dd865a60b78fa7432be42488",
-      "inputBytes": 6817032,
-      "outputBytes": 5736848,
-      "bytesSaved": 1080184
+      "inputSha256": "3d8b6ee087d81a26e18b06d4f6cb7e7f1af784e770c8a94a6936a933caa2ba82",
+      "outputSha256": "edee2d5253e9b189ab3d4ab6e6ff795b493c2db0a09aad7ca6853083cdc6f870",
+      "inputBytes": 6898324,
+      "outputBytes": 5805032,
+      "bytesSaved": 1093292
     },
     "metro/districts/xiaoshan-mid.glb": {
       "status": "converted",
@@ -6667,114 +6745,132 @@
         {
           "accessor": 3,
           "bufferView": 3,
-          "vertices": 190815,
+          "vertices": 190720,
           "maximumLinearColorError": 0.0019607723927965726
         },
         {
           "accessor": 8,
           "bufferView": 8,
-          "vertices": 98,
-          "maximumLinearColorError": 0.0017450966087041997
+          "vertices": 347,
+          "maximumLinearColorError": 0.0017058798495460936
         },
         {
           "accessor": 13,
           "bufferView": 13,
-          "vertices": 364,
-          "maximumLinearColorError": 0.001901960665104424
+          "vertices": 760,
+          "maximumLinearColorError": 0.001784310387630078
         },
         {
           "accessor": 18,
           "bufferView": 18,
-          "vertices": 448,
-          "maximumLinearColorError": 0.001901960665104424
+          "vertices": 634,
+          "maximumLinearColorError": 0.001784310387630078
         },
         {
           "accessor": 23,
           "bufferView": 23,
-          "vertices": 406,
-          "maximumLinearColorError": 0.001901960665104424
+          "vertices": 98,
+          "maximumLinearColorError": 0.0017450966087041997
         },
         {
           "accessor": 28,
           "bufferView": 28,
-          "vertices": 127,
-          "maximumLinearColorError": 0.0016470681218540006
+          "vertices": 364,
+          "maximumLinearColorError": 0.001901960665104424
         },
         {
           "accessor": 33,
           "bufferView": 33,
-          "vertices": 127,
-          "maximumLinearColorError": 0.0016470681218540006
+          "vertices": 448,
+          "maximumLinearColorError": 0.001901960665104424
         },
         {
           "accessor": 38,
           "bufferView": 38,
-          "vertices": 127,
-          "maximumLinearColorError": 0.0016470681218540006
+          "vertices": 406,
+          "maximumLinearColorError": 0.001901960665104424
         },
         {
           "accessor": 43,
           "bufferView": 43,
-          "vertices": 131,
-          "maximumLinearColorError": 0.0018823537756414987
+          "vertices": 127,
+          "maximumLinearColorError": 0.0016470681218540006
         },
         {
           "accessor": 48,
           "bufferView": 48,
-          "vertices": 112,
-          "maximumLinearColorError": 0.0018823537756414987
+          "vertices": 127,
+          "maximumLinearColorError": 0.0016470681218540006
         },
         {
           "accessor": 53,
           "bufferView": 53,
-          "vertices": 105,
-          "maximumLinearColorError": 0.001941183384727041
+          "vertices": 127,
+          "maximumLinearColorError": 0.0016470681218540006
         },
         {
           "accessor": 58,
           "bufferView": 58,
-          "vertices": 112,
-          "maximumLinearColorError": 0.0019411655033336195
+          "vertices": 131,
+          "maximumLinearColorError": 0.0018823537756414987
         },
         {
           "accessor": 63,
           "bufferView": 63,
           "vertices": 112,
-          "maximumLinearColorError": 0.0019411655033336195
+          "maximumLinearColorError": 0.0018823537756414987
         },
         {
           "accessor": 68,
           "bufferView": 68,
-          "vertices": 36,
-          "maximumLinearColorError": 0.0009803861963982863
+          "vertices": 105,
+          "maximumLinearColorError": 0.001941183384727041
         },
         {
           "accessor": 73,
           "bufferView": 73,
-          "vertices": 1504,
-          "maximumLinearColorError": 0.0019019517244077688
+          "vertices": 112,
+          "maximumLinearColorError": 0.0019411655033336195
         },
         {
           "accessor": 78,
           "bufferView": 78,
-          "vertices": 198,
-          "maximumLinearColorError": 0.001941183384727041
+          "vertices": 112,
+          "maximumLinearColorError": 0.0019411655033336195
         },
         {
           "accessor": 83,
           "bufferView": 83,
-          "vertices": 27,
+          "vertices": 36,
           "maximumLinearColorError": 0.0009803861963982863
         },
         {
           "accessor": 88,
           "bufferView": 88,
-          "vertices": 288,
-          "maximumLinearColorError": 0.0013725448472827195
+          "vertices": 1504,
+          "maximumLinearColorError": 0.0019019517244077688
         },
         {
           "accessor": 93,
           "bufferView": 93,
+          "vertices": 198,
+          "maximumLinearColorError": 0.001941183384727041
+        },
+        {
+          "accessor": 98,
+          "bufferView": 98,
+          "vertices": 27,
+          "maximumLinearColorError": 0.0009803861963982863
+        },
+        {
+          "accessor": 103,
+          "bufferView": 103,
+          "vertices": 288,
+          "maximumLinearColorError": 0.0013725448472827195
+        },
+        {
+          "accessor": 108,
+          "bufferView": 108,
           "vertices": 37,
           "maximumLinearColorError": 0.0009803861963982863
         }
@@ -6784,253 +6880,253 @@
       "unchangedNonColourPayloads": [
         {
           "bufferView": 0,
-          "bytes": 2289780,
-          "sha256": "8cd2b906fff93fcd9355ea000ac6e1c094bda17316a7ad6b087ccbf4653d5bff"
+          "bytes": 2288640,
+          "sha256": "4d4b550beac3043fc6d744eaee7e6fd4f68e6995c609ccdcb2640aab728d3feb"
         },
         {
           "bufferView": 1,
-          "bytes": 2289780,
-          "sha256": "3ee07658ba77a4e9dce68ee54ea330fbc7431138f7a24afddf339b0acce32ab4"
+          "bytes": 2288640,
+          "sha256": "e687e92f475d3160c52d9541ecfb97eb9e01b4f0592c50be5d887320d346b63a"
         },
         {
           "bufferView": 2,
-          "bytes": 1526520,
-          "sha256": "bbb2b5fd43dbc60a79106965a2a8a8deaf3a1c85e947f35711f923aa2d93978e"
+          "bytes": 1525760,
+          "sha256": "6910e01618181a0dee32bf699b0541998d9e845e5179fd6295dfb2bc82981b8c"
         },
         {
           "bufferView": 4,
-          "bytes": 1227516,
-          "sha256": "43ed07cf7587631cf873a379e6239cbfe25dabd3cf8341cf3d6f0a45b0edea38"
+          "bytes": 1226904,
+          "sha256": "d97710fe2e8bc772c83ce34babc967e455317a50562a7be5140f55168414e84b"
         },
         {
           "bufferView": 5,
+          "bytes": 4164,
+          "sha256": "846e34a7b87e894a4080b7ffe71850a0d369ad2c70277a5203f6c2ec5925094e"
+        },
+        {
+          "bufferView": 6,
+          "bytes": 4164,
+          "sha256": "0cc0d32f5301855b9e7fe210c1866fed902febe7b64a9a7771694a4d6d3c2d0a"
+        },
+        {
+          "bufferView": 7,
+          "bytes": 2776,
+          "sha256": "750432eed067048b25e6b9c15dce5f4c19e9013f955b5dcb509ed46078b1cc57"
+        },
+        {
+          "bufferView": 9,
+          "bytes": 1134,
+          "sha256": "a1585df660b001e0e007ce4a828cf864d460f23883ba172a9f54ddf5548032ca"
+        },
+        {
+          "bufferView": 10,
+          "bytes": 9120,
+          "sha256": "9abf297ba0e01776c0c89486225c77ac18fcb71b8c5eb0175b2c9bfe25d4e708"
+        },
+        {
+          "bufferView": 11,
+          "bytes": 9120,
+          "sha256": "5b8055fa73c4b65bbfad8769e258aefaabd7675f15bf7409d5a1d62e058630e3"
+        },
+        {
+          "bufferView": 12,
+          "bytes": 6080,
+          "sha256": "0c6540cd9dacc14f3fcaadaf369bc9cf032abce993b77e5fdc6bbd48a7ea2b41"
+        },
+        {
+          "bufferView": 14,
+          "bytes": 2772,
+          "sha256": "d03e085656572fb9fd5f6c9fe719009f2edefd550bb36d6b7f8a4f66459b4037"
+        },
+        {
+          "bufferView": 15,
+          "bytes": 7608,
+          "sha256": "3bf87e8bd87cf4215f5ace98e5cd531e32d809ae707255a6a203fa55f92deecc"
+        },
+        {
+          "bufferView": 16,
+          "bytes": 7608,
+          "sha256": "1245e02e8acb7aaca5933b3642f7f391bc74c73311483e312be6099fdf90f039"
+        },
+        {
+          "bufferView": 17,
+          "bytes": 5072,
+          "sha256": "3eb82b900640ab25533dc4397fb6d86708ad0abe34b2729c64702cb42d505bdd"
+        },
+        {
+          "bufferView": 19,
+          "bytes": 2340,
+          "sha256": "318e957bc0e9dc926ec0cfbe1d3dd5bf5c3aa662ee9a2e517cba3cec0ae52f60"
+        },
+        {
+          "bufferView": 20,
           "bytes": 1176,
           "sha256": "410f15c3d514097f887c1c67db1bb93c7c46318084d5e223811c1d50133c89dc"
         },
         {
-          "bufferView": 6,
+          "bufferView": 21,
           "bytes": 1176,
           "sha256": "bce14cd69ebcef703f16c0e76d8e457a50d8065ced969e8f7638c4b037aa6efa"
         },
         {
-          "bufferView": 7,
+          "bufferView": 22,
           "bytes": 784,
           "sha256": "0c37ddc45244523ca3b841e3ea85e147a1d35c6ae1cd767e8c30dabf057516fd"
         },
         {
-          "bufferView": 9,
+          "bufferView": 24,
           "bytes": 324,
           "sha256": "e39165893fec9070844b20db089cddd0609fd9e719a160d837874ea8c351b3bb"
         },
         {
-          "bufferView": 10,
+          "bufferView": 25,
           "bytes": 4368,
           "sha256": "26d486358acccdca50bd392ba465e57a26ec149e9f01020a3bb88629ae35c396"
         },
         {
-          "bufferView": 11,
+          "bufferView": 26,
           "bytes": 4368,
           "sha256": "8651e258dbf775ac05f2b2edd639ab6aaedfa595b7594650376dbe39b606b645"
         },
         {
-          "bufferView": 12,
+          "bufferView": 27,
           "bytes": 2912,
           "sha256": "f4ce85408b2dab5393970481191d34b816e4b70021a8e62ed9e1f90b635b2891"
         },
         {
-          "bufferView": 14,
+          "bufferView": 29,
           "bytes": 1116,
           "sha256": "0a33f6111b4345c99943c9ffd1d176c3a043becb390b5b0902933870f446b05b"
         },
         {
-          "bufferView": 15,
+          "bufferView": 30,
           "bytes": 5376,
           "sha256": "787f6d7780be0b2d61eaa89c98a8266b12b4460ac4045c039821aa819abf0109"
         },
         {
-          "bufferView": 16,
+          "bufferView": 31,
           "bytes": 5376,
           "sha256": "8a5afa3f5d8010ce08991856b9eb8521c38d50b7f8ed7bf2457af3fad72fbd42"
         },
         {
-          "bufferView": 17,
+          "bufferView": 32,
           "bytes": 3584,
           "sha256": "6cf1b57d59e7111bc218dfb01dda93ac0f776715599a1c69f89035bd20c16a10"
         },
         {
-          "bufferView": 19,
+          "bufferView": 34,
           "bytes": 1380,
           "sha256": "4c38405b469bab7f8c2d0a0e7ee5f457ab9f72dfcd3fb86008d44793c0abee82"
         },
         {
-          "bufferView": 20,
+          "bufferView": 35,
           "bytes": 4872,
           "sha256": "a14d5ad64a995a65784da741fb0846b605d18cafaeaa696adfe3eb3c3d115d8d"
         },
         {
-          "bufferView": 21,
+          "bufferView": 36,
           "bytes": 4872,
           "sha256": "4f726143180cbf456bfe6b045f7b3b50941b1237f6dc69811e91b59c2e296c72"
         },
         {
-          "bufferView": 22,
+          "bufferView": 37,
           "bytes": 3248,
           "sha256": "7c7feb1b66eab39cc2769380ce3d92b72cc0f6650b53885004a7fb6aa91062b7"
         },
         {
-          "bufferView": 24,
+          "bufferView": 39,
           "bytes": 1248,
           "sha256": "0b52eae74e08f3287b0effad2a416db759d48251b49a36f8ddb8e97c36ebfb8c"
         },
         {
-          "bufferView": 25,
+          "bufferView": 40,
           "bytes": 1524,
           "sha256": "796c21c4ae764cb3327b2b88321422e7b5c685fdd703eab41e37e6a89a739a6c"
         },
         {
-          "bufferView": 26,
+          "bufferView": 41,
           "bytes": 1524,
           "sha256": "05de17df2b88ff37ca008b31a6793181020cc7fb2fc5118191cbc3623f348859"
         },
         {
-          "bufferView": 27,
+          "bufferView": 42,
           "bytes": 1016,
           "sha256": "5817bc65840cf706e658b883fc8a08c91551deb915ac9f5844e0cf807cf0b705"
         },
         {
-          "bufferView": 29,
+          "bufferView": 44,
           "bytes": 390,
           "sha256": "fb73a841b55d948291d199a635a6e891a6cc18a348d2dfae1bd1efb940abda70"
         },
         {
-          "bufferView": 30,
+          "bufferView": 45,
           "bytes": 1524,
           "sha256": "31d00334ad767c918132723b9f517e03925fcc19dcc4b83b56ec44de7b24fa49"
         },
         {
-          "bufferView": 31,
+          "bufferView": 46,
           "bytes": 1524,
           "sha256": "7bdf6b70ed381d87bebc3cb36b513b186c7d03a7586abaaa4b947ff15d6d78e3"
         },
         {
-          "bufferView": 32,
+          "bufferView": 47,
           "bytes": 1016,
           "sha256": "5817bc65840cf706e658b883fc8a08c91551deb915ac9f5844e0cf807cf0b705"
         },
         {
-          "bufferView": 34,
+          "bufferView": 49,
           "bytes": 390,
           "sha256": "fb73a841b55d948291d199a635a6e891a6cc18a348d2dfae1bd1efb940abda70"
         },
         {
-          "bufferView": 35,
+          "bufferView": 50,
           "bytes": 1524,
           "sha256": "78f9e99c1a2c0a9b330ad07fe848b9681bf9ebd76ed263886928048ad02c6f82"
         },
         {
-          "bufferView": 36,
+          "bufferView": 51,
           "bytes": 1524,
           "sha256": "aeef3d24cef5067f46f26fecb3f05b42a24d0775960099a44809fa3cc6944689"
         },
         {
-          "bufferView": 37,
+          "bufferView": 52,
           "bytes": 1016,
           "sha256": "5817bc65840cf706e658b883fc8a08c91551deb915ac9f5844e0cf807cf0b705"
         },
         {
-          "bufferView": 39,
+          "bufferView": 54,
           "bytes": 390,
           "sha256": "fb73a841b55d948291d199a635a6e891a6cc18a348d2dfae1bd1efb940abda70"
         },
         {
-          "bufferView": 40,
+          "bufferView": 55,
           "bytes": 1572,
           "sha256": "3e2f7088167f0e7d96cfc2a1ed1d5d308d8ab86ca682ac5a58cb2025dbba6a77"
         },
         {
-          "bufferView": 41,
+          "bufferView": 56,
           "bytes": 1572,
           "sha256": "0fd129a7a0189f32b6c74bf153c5750bc73d6412bb37831d30fa896a68174ddb"
         },
         {
-          "bufferView": 42,
+          "bufferView": 57,
           "bytes": 1048,
           "sha256": "de2ca1d3d1c0862b06e5e5e33aefe44a2d0290e4ef6228128a1e797e35d3457c"
         },
         {
-          "bufferView": 44,
+          "bufferView": 59,
           "bytes": 468,
           "sha256": "644347eed8c6252df2f071b70d424396b36080b24ebdc437779f6ffe282b85e0"
         },
         {
-          "bufferView": 45,
+          "bufferView": 60,
           "bytes": 1344,
           "sha256": "d21cfbda930843bd4a522cd970b7054a9657ecaf9e13d5d922483d660602c41f"
         },
         {
-          "bufferView": 46,
-          "bytes": 1344,
-          "sha256": "2270cbf38e36bf1c4ee1d4c9b96cce049419291a1eb56549b547d9f5b0ec6f2d"
-        },
-        {
-          "bufferView": 47,
-          "bytes": 896,
-          "sha256": "d54f02b97ed5bc2a642756268b41d4b8f7a077e73224e1580d22436834a14db5"
-        },
-        {
-          "bufferView": 49,
-          "bytes": 408,
-          "sha256": "be496472d82b189c8b012917c88f7216a3823fceb03ec82f33152a137e15b87b"
-        },
-        {
-          "bufferView": 50,
-          "bytes": 1260,
-          "sha256": "81d5c74d34283dae2b0f3393f3da7028d8dca69c10196fc4b70030ac6d5cff89"
-        },
-        {
-          "bufferView": 51,
-          "bytes": 1260,
-          "sha256": "b896ff457dd4c8eae0b189103970f8e273014c778e6fb61e3c82a04133b20aa5"
-        },
-        {
-          "bufferView": 52,
-          "bytes": 840,
-          "sha256": "16d0edc8b7ad7705b23a14058f366ff1c0dfa16a0ad14f741924c308754cf8d1"
-        },
-        {
-          "bufferView": 54,
-          "bytes": 348,
-          "sha256": "d5e9d7803783146e0bd04eca43aa2c794d382607e41eeac2f1e97d995200e714"
-        },
-        {
-          "bufferView": 55,
-          "bytes": 1344,
-          "sha256": "042fd029e706a53deaa8b99ef49d1047905e63aa255417e71436a769069786e2"
-        },
-        {
-          "bufferView": 56,
-          "bytes": 1344,
-          "sha256": "5a8496ae69062e6265f6305b57913cd9fb79f9d20961ab2e5cf5f8409c1c0061"
-        },
-        {
-          "bufferView": 57,
-          "bytes": 896,
-          "sha256": "d54f02b97ed5bc2a642756268b41d4b8f7a077e73224e1580d22436834a14db5"
-        },
-        {
-          "bufferView": 59,
-          "bytes": 420,
-          "sha256": "6acdcf7d393a6049ddfbec2ccc5e9a07e97eb2e722a7f26307564b1b97ba0c84"
-        },
-        {
-          "bufferView": 60,
-          "bytes": 1344,
-          "sha256": "4d3912484346844ad7bf85ebd0f83a53dc1ee22fad2aa91836aba892d0a84f9d"
-        },
-        {
           "bufferView": 61,
           "bytes": 1344,
-          "sha256": "229a3725a6422ea8e0a2f690ca8b9b15e036fa430806bb2eb7bfe397cf15f4f2"
+          "sha256": "2270cbf38e36bf1c4ee1d4c9b96cce049419291a1eb56549b547d9f5b0ec6f2d"
         },
         {
           "bufferView": 62,
@@ -7039,135 +7135,195 @@
         },
         {
           "bufferView": 64,
+          "bytes": 408,
+          "sha256": "be496472d82b189c8b012917c88f7216a3823fceb03ec82f33152a137e15b87b"
+        },
+        {
+          "bufferView": 65,
+          "bytes": 1260,
+          "sha256": "81d5c74d34283dae2b0f3393f3da7028d8dca69c10196fc4b70030ac6d5cff89"
+        },
+        {
+          "bufferView": 66,
+          "bytes": 1260,
+          "sha256": "b896ff457dd4c8eae0b189103970f8e273014c778e6fb61e3c82a04133b20aa5"
+        },
+        {
+          "bufferView": 67,
+          "bytes": 840,
+          "sha256": "16d0edc8b7ad7705b23a14058f366ff1c0dfa16a0ad14f741924c308754cf8d1"
+        },
+        {
+          "bufferView": 69,
+          "bytes": 348,
+          "sha256": "d5e9d7803783146e0bd04eca43aa2c794d382607e41eeac2f1e97d995200e714"
+        },
+        {
+          "bufferView": 70,
+          "bytes": 1344,
+          "sha256": "042fd029e706a53deaa8b99ef49d1047905e63aa255417e71436a769069786e2"
+        },
+        {
+          "bufferView": 71,
+          "bytes": 1344,
+          "sha256": "5a8496ae69062e6265f6305b57913cd9fb79f9d20961ab2e5cf5f8409c1c0061"
+        },
+        {
+          "bufferView": 72,
+          "bytes": 896,
+          "sha256": "d54f02b97ed5bc2a642756268b41d4b8f7a077e73224e1580d22436834a14db5"
+        },
+        {
+          "bufferView": 74,
           "bytes": 420,
           "sha256": "6acdcf7d393a6049ddfbec2ccc5e9a07e97eb2e722a7f26307564b1b97ba0c84"
         },
         {
-          "bufferView": 65,
+          "bufferView": 75,
+          "bytes": 1344,
+          "sha256": "4d3912484346844ad7bf85ebd0f83a53dc1ee22fad2aa91836aba892d0a84f9d"
+        },
+        {
+          "bufferView": 76,
+          "bytes": 1344,
+          "sha256": "229a3725a6422ea8e0a2f690ca8b9b15e036fa430806bb2eb7bfe397cf15f4f2"
+        },
+        {
+          "bufferView": 77,
+          "bytes": 896,
+          "sha256": "d54f02b97ed5bc2a642756268b41d4b8f7a077e73224e1580d22436834a14db5"
+        },
+        {
+          "bufferView": 79,
+          "bytes": 420,
+          "sha256": "6acdcf7d393a6049ddfbec2ccc5e9a07e97eb2e722a7f26307564b1b97ba0c84"
+        },
+        {
+          "bufferView": 80,
           "bytes": 432,
           "sha256": "79769e35f47272684a68e51fc49aaa65d160b9f5f96300eee38ffe45e76ae039"
         },
         {
-          "bufferView": 66,
+          "bufferView": 81,
           "bytes": 432,
           "sha256": "7c48d75e5d811b45edcc5918465947a59f7ff53ec35d88f06f0cc17f262353d5"
         },
         {
-          "bufferView": 67,
+          "bufferView": 82,
           "bytes": 288,
           "sha256": "2d5565fb483d8ea4525a7a9229677d1038ad34b6e22c8d5152e1d7f7b9817597"
         },
         {
-          "bufferView": 69,
+          "bufferView": 84,
           "bytes": 132,
           "sha256": "2e8bb78e58a72a96a080344a78fd04329cd11444814acefb0d47239614f34d77"
         },
         {
-          "bufferView": 70,
+          "bufferView": 85,
           "bytes": 18048,
           "sha256": "1ebed98c6c15916b6b077e172865df9c3ba86c4eb5266cf8a3496067303e3b10"
         },
         {
-          "bufferView": 71,
+          "bufferView": 86,
           "bytes": 18048,
           "sha256": "ebe4c20113da9b91aebfde01ba7a55a462aa101b497008dbc2fc76b1e67d8850"
         },
         {
-          "bufferView": 72,
+          "bufferView": 87,
           "bytes": 12032,
           "sha256": "12a42cfe372b164bdba3fcaf9084fc39b2032c8aec11bdf0c2acb46a6b614fb7"
         },
         {
-          "bufferView": 74,
+          "bufferView": 89,
           "bytes": 4524,
           "sha256": "714961b11fb041c8f44d6cbb6bc32449cfc1b6474e52a2f23a15ceb710bd02a6"
         },
         {
-          "bufferView": 75,
+          "bufferView": 90,
           "bytes": 2376,
           "sha256": "f4cebe8e66a9c71e5cdbf1426f070450c8ee6b4b3495683f7962f8c44c59b421"
         },
         {
-          "bufferView": 76,
+          "bufferView": 91,
           "bytes": 2376,
           "sha256": "65b6af89a1436473368a5e03747700d0bced83166d5f3f402d4f662a4c761721"
         },
         {
-          "bufferView": 77,
+          "bufferView": 92,
           "bytes": 1584,
           "sha256": "c87499548f9efbd98c824a95a664af38f414efb1c9eede544e55e019473d6b24"
         },
         {
-          "bufferView": 79,
+          "bufferView": 94,
           "bytes": 996,
           "sha256": "1f50067fb5c32779dec96ce7e5d2a9befcce8d5d2817fde1c7749bdb4c634c5e"
         },
         {
-          "bufferView": 80,
+          "bufferView": 95,
           "bytes": 324,
           "sha256": "db46b60a24afdca8afafac65bc4400c678dd5d728c74b221fb3d634bab69b23f"
         },
         {
-          "bufferView": 81,
+          "bufferView": 96,
           "bytes": 324,
           "sha256": "b306d32fa96c66b1c6dde0d9f82c43a04d0749a7cbd581357dbec6660a2e9306"
         },
         {
-          "bufferView": 82,
+          "bufferView": 97,
           "bytes": 216,
           "sha256": "a5645e7a3fa0866cde8842c4dab96567507c3d1a3c028b816bc63f6966367b70"
         },
         {
-          "bufferView": 84,
+          "bufferView": 99,
           "bytes": 96,
           "sha256": "e8bca3781a4e57097a30d314415799297487d9708607e497cff2a869901f9d5d"
         },
         {
-          "bufferView": 85,
+          "bufferView": 100,
           "bytes": 3456,
           "sha256": "c464b8d02db3a5c8f1f9dd24205107e12977d46b55daababbc78b94d04e42ebb"
         },
         {
-          "bufferView": 86,
+          "bufferView": 101,
           "bytes": 3456,
           "sha256": "0b8fb5f13d279830fd354a56b64f6bc007ef8b4d7dc5b4ae88e1930a94fca89b"
         },
         {
-          "bufferView": 87,
+          "bufferView": 102,
           "bytes": 2304,
           "sha256": "cfc335996cfae29fdf14fd2db7ea853366d350a5d387aa3c322616e81dacd56b"
         },
         {
-          "bufferView": 89,
+          "bufferView": 104,
           "bytes": 1044,
           "sha256": "d31b58ce60fd87214347e794ee76f488444b102c82d8e1427dd879f4acef58ee"
         },
         {
-          "bufferView": 90,
+          "bufferView": 105,
           "bytes": 444,
           "sha256": "cd5e7dbf9c59a2e136981ac197726bf6b57005a536237597dd27f08fcdb36205"
         },
         {
-          "bufferView": 91,
+          "bufferView": 106,
           "bytes": 444,
           "sha256": "7829edabbcd400065539b0bc29d2392c5b15da8d3eb827868f888aa22317609c"
         },
         {
-          "bufferView": 92,
+          "bufferView": 107,
           "bytes": 296,
           "sha256": "250f52cb2d6f1966a29f6ac771fa1cd185b8f8531396c8a4026c0fe635617e0c"
         },
         {
-          "bufferView": 94,
+          "bufferView": 109,
           "bytes": 132,
           "sha256": "96d31478ef3fd5743c265100cb2cf84019393bf6ebb09273387ee5f9312179d0"
         }
       ],
-      "inputSha256": "c96a40bd8b02749a64f2813aa3e2702efa64edc9c928a5b14bfd10d8e6c27656",
-      "outputSha256": "ee9e0349afbffdfac7d08ff03dc8a990f727a693da8c0b4747f88b5ed94077a5",
-      "inputBytes": 9849948,
-      "outputBytes": 8288888,
-      "bytesSaved": 1561060
+      "inputSha256": "4865f287d0612d5fa4631a5dff57c6ddb408e5b44dbd6feb91465dfb8f286ddd",
+      "outputSha256": "9460ae8d2b227c2a68c5138e361ee312c17b60537b00a05bbeab496456908f21",
+      "inputBytes": 9931248,
+      "outputBytes": 8357072,
+      "bytesSaved": 1574176
     },
     "metro/r2c4/buildings/mid.glb": {
       "status": "converted",

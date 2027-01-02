@@ -5,7 +5,7 @@
   "name": "杭州市 · 连续城区",
   "nameEn": "Hangzhou Continuous Urban Scene",
   "description": "统一加载余杭、萧山、西湖及相邻城区的真实 OSM 建筑、地形、路网和水系。此范围为声明矩形内的连续城区，不代表整个杭州市行政域。",
-  "buildId": "metro-9b24a4ea0c3e",
+  "buildId": "metro-531e87210bdb",
   "contextColourEncoding": "normalized-rgba8",
   "origin": {
     "lon": 120.185,
@@ -124,8 +124,8 @@
         "buildingsCount": 3912,
         "buildingsMidCount": 2588,
         "landmarkCutouts": 1324,
-        "silhouetteSourceCount": 23,
-        "landmarkSilhouettes": 24
+        "silhouetteSourceCount": 26,
+        "landmarkSilhouettes": 27
       }
     },
     "xihu": {
@@ -4036,20 +4036,20 @@
         "contextBuildingsCount": 629,
         "roadSegments": 8227,
         "heightSources": {
-          "osm": 1645,
+          "osm": 1642,
           "dsm": 14,
           "typology": 4369,
-          "reference": 89
+          "reference": 92
         },
         "maxBuildingHeightM": 310.0,
         "triangles": {
-          "low": 104664,
+          "low": 105654,
           "mid": 9677,
           "roads": 145264,
           "water": 3905
         },
-        "silhouetteSourceCount": 19,
-        "landmarkSilhouettes": 18
+        "silhouetteSourceCount": 22,
+        "landmarkSilhouettes": 21
       }
     },
     {
@@ -5268,20 +5268,20 @@
     "landmarksCount": 1629,
     "landmarkBuildingsCount": 1604,
     "landmarkCutouts": 1884,
-    "recentPhotoVerifiedBuildingCount": 95,
-    "recentPhotoVerifiedLandmarksCount": 103,
+    "recentPhotoVerifiedBuildingCount": 98,
+    "recentPhotoVerifiedLandmarksCount": 106,
     "legacyPhotoAuditPendingCount": 112,
-    "proceduralLandmarksCount": 1414,
+    "proceduralLandmarksCount": 1411,
     "siteSurfacesCount": 1,
     "heightSources": {
-      "osm": 3572,
+      "osm": 3569,
       "dsm": 845,
       "typology": 46793,
-      "reference": 127
+      "reference": 130
     },
-    "cityBuildingLandmarkRatio": 0.0018505171708514327,
-    "detailedBuildingLandmarkRatio": 0.003287766049489531,
+    "cityBuildingLandmarkRatio": 0.0019089545551941095,
+    "detailedBuildingLandmarkRatio": 0.0033915902405260425,
     "maxBuildingHeightM": 320.0,
-    "contextBytes": 532392708
+    "contextBytes": 532529076
   }
 }

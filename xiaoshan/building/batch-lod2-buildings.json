@@ -17,10 +17,10 @@
     "lod2WithLandmarkCutouts": 2588,
     "landmarkCutoutsExcluded": 1324,
     "heightInferenceBreakdown": {
-      "osm": 1467,
+      "osm": 1464,
       "dsm": 16,
       "typology": 2317,
-      "reference": 112
+      "reference": 115
     },
     "maxInferredHeightM": 310.0
   },
@@ -80,13 +80,16 @@
   "artifacts": {
     "lod1": {
       "file": "buildings/low.glb",
-      "sha256": "185476b10a29bcd244e39e6b9870dd5be2191f2544e37a7bbf727646605cdf6c",
-      "bytes": 6621616,
-      "vertices": 130872,
-      "triangles": 69689,
-      "primitives": 25,
+      "sha256": "7546c2a6c54c1c3354d426db5e3bd6e3ec684ce66417664896937e1c9ed6f52b",
+      "bytes": 6709160,
+      "vertices": 132518,
+      "triangles": 70679,
+      "primitives": 28,
       "materialSlots": [
         "buildings_lod1_massing",
+        "landmark_proxy__hz-tall-xiaoshan-150-628255363",
+        "landmark_proxy__hz-tall-xiaoshan-247-628255364",
+        "landmark_proxy__hz-tall-xiaoshan-255-628255375",
         "landmark_proxy__hz-xs-refined-003-285385168",
         "landmark_proxy__xiaoshan-agriculture-northwest",
         "landmark_proxy__xiaoshan-agriculture-east",
@@ -146,5 +149,5 @@
       "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
     }
   },
-  "verifiedAt": "2027-01-02T00:54:10Z"
+  "verifiedAt": "2027-01-02T01:17:54Z"
 }

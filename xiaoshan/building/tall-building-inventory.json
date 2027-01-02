@@ -752,7 +752,22 @@
       "constructionStatus": "existing",
       "notes": "楼宇资料列 29 层，标准层约 3.4 米，未分栋列竣工高度。根据全景顶边和格架高度，模型按地上 29 层、含顶框约 111.35 米估算。",
       "heightEstimated": true
+    },
+    {
+      "rank": 153,
+      "district": "xiaoshan",
+      "name": "江南明城金座",
+      "heightM": 110.62,
+      "heightUrl": "https://house.leju.com/hz/102005/xinxi/",
+      "sourceIds": [
+        "way/628255363"
+      ],
+      "landmarkId": "hz-tall-xiaoshan-150-628255363",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "项目资料将金座列为 1 号楼，总计 29 层。按外观分为 3 层商业立面、23 排标准窗和上部 3 层大窗。屋顶轮廓在航拍约第 1894 行。综合邻楼投影与层高，含屋面竖井估算约 111 米，未采纳未经证实的 150 米标注。",
+      "heightEstimated": true
     }
   ],
-  "count": 52
+  "count": 53
 }

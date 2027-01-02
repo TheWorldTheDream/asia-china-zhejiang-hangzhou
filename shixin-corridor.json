@@ -55,8 +55,8 @@
     "footprints": 235,
     "candidates": 136,
     "supplementalModels": 3,
-    "currentModels": 64,
-    "pendingCandidateParts": 63,
+    "currentModels": 67,
+    "pendingCandidateParts": 60,
     "sourceHeightUnknown": 80
   },
   "footprints": [
@@ -1805,11 +1805,11 @@
       "name": null,
       "sourceHeightM": 125.0,
       "sourceFloors": null,
-      "modelHeightM": 125.0,
+      "modelHeightM": 63.74,
       "landmarkId": "hz-tall-xiaoshan-247-628255364",
-      "modelName": "萧山建筑 (628255364)",
+      "modelName": "江南明城北排西楼",
       "candidate": true,
-      "status": "model"
+      "status": "current"
     },
     {
       "sourceId": "way/628255375",
@@ -1822,11 +1822,11 @@
       "name": null,
       "sourceHeightM": 125.0,
       "sourceFloors": null,
-      "modelHeightM": 125.0,
+      "modelHeightM": 54.32,
       "landmarkId": "hz-tall-xiaoshan-255-628255375",
-      "modelName": "萧山建筑 (628255375)",
+      "modelName": "江南明城北排中楼",
       "candidate": true,
-      "status": "model"
+      "status": "current"
     },
     {
       "sourceId": "way/284653500",
@@ -1907,11 +1907,11 @@
       "name": null,
       "sourceHeightM": 150.0,
       "sourceFloors": null,
-      "modelHeightM": 150.0,
+      "modelHeightM": 110.62,
       "landmarkId": "hz-tall-xiaoshan-150-628255363",
-      "modelName": "萧山建筑 (628255363)",
+      "modelName": "江南明城金座",
       "candidate": true,
-      "status": "model"
+      "status": "current"
     },
     {
       "sourceId": "way/284653497",

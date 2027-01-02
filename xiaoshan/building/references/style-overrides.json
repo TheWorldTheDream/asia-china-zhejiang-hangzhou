@@ -7823,21 +7823,27 @@
     },
     "628255363": {
       "osmId": "628255363",
-      "name": "",
+      "name": "江南明城金座",
       "archetype": "residential_balcony_tower",
       "facadeMaterial": "mat_facade_residential_balcony",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "parapet_penthouse",
-      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy",
+      "heightM": 110.62,
+      "heightSource": "https://house.leju.com/hz/102005/xinxi/",
+      "reviewedLandmark": "hz-tall-xiaoshan-150-628255363"
     },
     "628255364": {
       "osmId": "628255364",
-      "name": "",
+      "name": "江南明城北排西楼",
       "archetype": "residential_balcony_tower",
       "facadeMaterial": "mat_facade_residential_balcony",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "parapet_penthouse",
-      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy",
+      "heightM": 63.74,
+      "heightSource": "https://hotels.ctrip.com/hotels/131301752.html",
+      "reviewedLandmark": "hz-tall-xiaoshan-247-628255364"
     },
     "628255365": {
       "osmId": "628255365",
@@ -7904,12 +7910,15 @@
     },
     "628255375": {
       "osmId": "628255375",
-      "name": "",
+      "name": "江南明城北排中楼",
       "archetype": "residential_balcony_tower",
       "facadeMaterial": "mat_facade_residential_balcony",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "parapet_penthouse",
-      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy",
+      "heightM": 54.32,
+      "heightSource": "https://hotels.ctrip.com/hotels/131301752.html",
+      "reviewedLandmark": "hz-tall-xiaoshan-255-628255375"
     },
     "628255376": {
       "osmId": "628255376",
