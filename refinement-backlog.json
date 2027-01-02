@@ -122,15 +122,15 @@
     "registrationQualityCounts": {
       "legacy-unverified": 112,
       "procedural": 1415,
-      "verified-recent": 96
+      "verified-recent": 99
     },
-    "reportedRecentPhotoVerifiedBuildingAssets": 89,
+    "reportedRecentPhotoVerifiedBuildingAssets": 92,
     "sharedRegistrationsNeedingTowerPartReview": 42,
-    "currentTaskConfirmedVerifiedIndependent100mTowers": 58,
-    "confirmedTowersOutsideOsmHeightScreen": 26,
+    "currentTaskConfirmedVerifiedIndependent100mTowers": 61,
+    "confirmedTowersOutsideOsmHeightScreen": 29,
     "sceneCompiledFootprints": 51337,
     "newDetailedSceneMinimumRecentBuildingsAt5Percent": 2567,
-    "reportedRecentBuildingAssetsToSceneFootprintsPct": 0.173364,
+    "reportedRecentBuildingAssetsToSceneFootprintsPct": 0.179208,
     "newDetailedReleaseEligibility": "pending-refinement-and-evidence"
   },
   "detailedStoragePatchCoverage": [
@@ -175,9 +175,9 @@
         30.285
       ],
       "compiledFootprints": 3912,
-      "registeredAssets": 1272,
-      "reportedRecentBuildingAssets": 72,
-      "reportedRecentBuildingCoveragePct": 1.840491,
+      "registeredAssets": 1275,
+      "reportedRecentBuildingAssets": 75,
+      "reportedRecentBuildingCoveragePct": 1.917178,
       "targetRecentBuildingsAt5Percent": 196,
       "showcaseTargetAt30Percent": 1174,
       "scopeNote": "Compatibility storage/detailed patch, not a separate city production or navigation unit. Registered assets need independent physical-building review before strict tower counts."
@@ -40844,6 +40844,54 @@
       "reviewStatus": "verified-recent",
       "constructionStatus": "existing",
       "notes": "按 22 层、标准层 4.2 米估算。以同一画面中的 100 米闽商大厦校正两处实拍的屋顶投影，高度约 103 米。无竣工实测数据，可能相差数米，暂列入百米盘点。商业两层共约 12 米，屋顶围护按约 6.5 米处理。",
+      "heightEstimated": true,
+      "screeningReason": "osm-height-and-levels-below-screening-threshold-or-missing"
+    },
+    {
+      "rank": 148,
+      "district": "xiaoshan",
+      "name": "万和国际住宅 · 南排东侧",
+      "heightM": 100.5,
+      "heightUrl": "https://www.kan3721.com/newhouse/show-768.html",
+      "sourceIds": [
+        "way/581869876"
+      ],
+      "landmarkId": "wanhe-residence-court",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按约 32 层估算。首层约 4.1 米，标准层约 2.96 米，屋面突出部分约 4.6 米，模型高 100.5 米。原 OSM 标 90 米，与层数和透视比对有差距。无竣工标高，误差可达数米，百米临界值待复核。",
+      "heightEstimated": true,
+      "screeningReason": "osm-height-and-levels-below-screening-threshold-or-missing"
+    },
+    {
+      "rank": 149,
+      "district": "xiaoshan",
+      "name": "万和国际住宅 · 北排东侧",
+      "heightM": 103.46,
+      "heightUrl": "https://www.kan3721.com/newhouse/show-768.html",
+      "sourceIds": [
+        "way/581869877"
+      ],
+      "landmarkId": "wanhe-residence-east",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按约 33 层估算。首层约 4.1 米，标准层约 2.96 米，屋面突出部分约 4.6 米，模型高 103.46 米。原 OSM 标 90 米，与层数和透视比对有差距。无竣工标高，误差可达数米，百米临界值待复核。",
+      "heightEstimated": true,
+      "screeningReason": "osm-height-and-levels-below-screening-threshold-or-missing"
+    },
+    {
+      "rank": 150,
+      "district": "xiaoshan",
+      "name": "万和国际住宅 · 北排西侧",
+      "heightM": 103.46,
+      "heightUrl": "https://www.kan3721.com/newhouse/show-768.html",
+      "sourceIds": [
+        "way/581869878"
+      ],
+      "landmarkId": "wanhe-residence-north",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按约 33 层估算。首层约 4.1 米，标准层约 2.96 米，屋面突出部分约 4.6 米，模型高 103.46 米。原 OSM 标 90 米，与层数和透视比对有差距。无竣工标高，误差可达数米，百米临界值待复核。",
       "heightEstimated": true,
       "screeningReason": "osm-height-and-levels-below-screening-threshold-or-missing"
     },

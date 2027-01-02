@@ -82718,6 +82718,201 @@
           1.0
         ]
       }
+    },
+    {
+      "id": "wanhe-residence-court",
+      "name": "万和国际住宅 · 南排东侧",
+      "nameEn": "Wanhe Residences · Court",
+      "file": "landmarks/wanhe-residence-court.glb",
+      "wgs84": {
+        "lon": 120.25223095,
+        "lat": 30.23486075,
+        "baseAltM": 7.3
+      },
+      "threejs": {
+        "positionM": [
+          -10867.833,
+          7.3,
+          -13009.956
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          10867.833,
+          7.3,
+          -13009.956
+        ],
+        "worldEnuPositionM": [
+          -10867.833,
+          7.3,
+          13009.956
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1300995.61,
+          -1086783.32,
+          730.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "wanhe-residence-east",
+      "name": "万和国际住宅 · 北排东侧",
+      "nameEn": "Wanhe Residences · East",
+      "file": "landmarks/wanhe-residence-east.glb",
+      "wgs84": {
+        "lon": 120.25264255,
+        "lat": 30.2353517,
+        "baseAltM": 6.46
+      },
+      "threejs": {
+        "positionM": [
+          -10828.166,
+          6.46,
+          -13064.38
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          10828.166,
+          6.46,
+          -13064.38
+        ],
+        "worldEnuPositionM": [
+          -10828.166,
+          6.46,
+          13064.38
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1306438.01,
+          -1082816.63,
+          646.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "wanhe-residence-north",
+      "name": "万和国际住宅 · 北排西侧",
+      "nameEn": "Wanhe Residences · North",
+      "file": "landmarks/wanhe-residence-north.glb",
+      "wgs84": {
+        "lon": 120.25216095,
+        "lat": 30.235408725,
+        "baseAltM": 7.55
+      },
+      "threejs": {
+        "positionM": [
+          -10874.579,
+          7.55,
+          -13070.702
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          10874.579,
+          7.55,
+          -13070.702
+        ],
+        "worldEnuPositionM": [
+          -10874.579,
+          7.55,
+          13070.702
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1307070.16,
+          -1087457.93,
+          755.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
     }
   ]
 }

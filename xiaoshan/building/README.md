@@ -1,6 +1,6 @@
 # `asia/china/zhejiang/hangzhou/xiaoshan/building/` — 本行政区已 3D 化建筑物溯源与质量考证台账
 
-本目录随行政区块 `asia/china/zhejiang/hangzhou/xiaoshan`（行政区划代码 `330109`）自包含分发。已登记资产 1272 个，其中近期照片核验 75 个、历史待核验 16 个、程序化增强模型 1181 个。记录建筑原型资料、PBR 材质绑定、夜景灯效与 GLB SHA-256 校验摘要。
+本目录随行政区块 `asia/china/zhejiang/hangzhou/xiaoshan`（行政区划代码 `330109`）自包含分发。已登记资产 1275 个，其中近期照片核验 78 个、历史待核验 16 个、程序化增强模型 1181 个。记录建筑原型资料、PBR 材质绑定、夜景灯效与 GLB SHA-256 校验摘要。
 
 ## 文件清单
 
@@ -1277,6 +1277,9 @@
 - [`ganghui-retail.json`](./ganghui-retail.json) — **绿都港汇中心商业裙房**（20.88m · 11,020 tris · `procedural` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`yunzhen-northwest.json`](./yunzhen-northwest.json) — **云臻铭座（立泰中心）西北塔**（103.0m · 47,220 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`yunzhen-southeast.json`](./yunzhen-southeast.json) — **云臻铭座（立泰中心）东南塔**（103.0m · 44,420 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`wanhe-residence-court.json`](./wanhe-residence-court.json) — **万和国际住宅 · 南排东侧**（100.5m · 105,034 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`wanhe-residence-east.json`](./wanhe-residence-east.json) — **万和国际住宅 · 北排东侧**（103.46m · 108,230 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
+- [`wanhe-residence-north.json`](./wanhe-residence-north.json) — **万和国际住宅 · 北排西侧**（103.46m · 108,690 tris · `verified-recent` · `TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)`）
 - [`batch-lod2-buildings.json`](./batch-lod2-buildings.json) — 本区块 3,912 栋 OSM+DSM 批量三维化建筑溯源档案
 
 全局规范详见仓库 [`docs/BUILDING_PROVENANCE.md`](../../../../../../docs/BUILDING_PROVENANCE.md)。

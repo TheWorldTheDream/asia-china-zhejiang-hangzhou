@@ -55,8 +55,8 @@
     "footprints": 235,
     "candidates": 133,
     "supplementalModels": 3,
-    "currentModels": 58,
-    "pendingCandidateParts": 66,
+    "currentModels": 61,
+    "pendingCandidateParts": 63,
     "sourceHeightUnknown": 84
   },
   "footprints": [
@@ -1125,11 +1125,11 @@
       "name": null,
       "sourceHeightM": 90.0,
       "sourceFloors": null,
-      "modelHeightM": null,
-      "landmarkId": null,
-      "modelName": null,
+      "modelHeightM": 103.46,
+      "landmarkId": "wanhe-residence-north",
+      "modelName": "万和国际住宅 · 北排西侧",
       "candidate": true,
-      "status": "source"
+      "status": "current"
     },
     {
       "sourceId": "way/581872065",
@@ -1159,11 +1159,11 @@
       "name": null,
       "sourceHeightM": 90.0,
       "sourceFloors": null,
-      "modelHeightM": null,
-      "landmarkId": null,
-      "modelName": null,
+      "modelHeightM": 103.46,
+      "landmarkId": "wanhe-residence-east",
+      "modelName": "万和国际住宅 · 北排东侧",
       "candidate": true,
-      "status": "source"
+      "status": "current"
     },
     {
       "sourceId": "way/581869876",
@@ -1176,11 +1176,11 @@
       "name": null,
       "sourceHeightM": 90.0,
       "sourceFloors": null,
-      "modelHeightM": null,
-      "landmarkId": null,
-      "modelName": null,
+      "modelHeightM": 100.5,
+      "landmarkId": "wanhe-residence-court",
+      "modelName": "万和国际住宅 · 南排东侧",
       "candidate": true,
-      "status": "source"
+      "status": "current"
     },
     {
       "sourceId": "way/1089987750",

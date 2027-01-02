@@ -1,7 +1,7 @@
 {
   "schemaVersion": "theworld.metro-engine-export/v1",
   "regionId": "asia/china/zhejiang/hangzhou",
-  "buildId": "metro-846c84faf35d",
+  "buildId": "metro-96c6ae1d2dc3",
   "name": "杭州市 · 连续城区",
   "nameEn": "Hangzhou Continuous Urban Scene",
   "wgs84Origin": {
@@ -85724,6 +85724,198 @@
           310513.15,
           702037.38,
           833.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000013345489,
+          0.999117395519,
+          1
+        ]
+      }
+    },
+    {
+      "id": "wanhe-residence-court",
+      "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
+      "file": "../xiaoshan/landmarks/wanhe-residence-court.glb",
+      "name": "万和国际住宅 · 南排东侧",
+      "nameEn": "Wanhe Residences · Court",
+      "wgs84": {
+        "lon": 120.25223095,
+        "lat": 30.23486075,
+        "baseAltM": 7.3
+      },
+      "threejs": {
+        "positionM": [
+          6473.495,
+          7.3,
+          -3310.24
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -6473.495,
+          7.3,
+          -3310.24
+        ],
+        "worldEnuPositionM": [
+          6473.495,
+          7.3,
+          3310.24
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          331023.99,
+          647349.49,
+          730.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000013345489,
+          0.999117395519,
+          1
+        ]
+      }
+    },
+    {
+      "id": "wanhe-residence-east",
+      "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
+      "file": "../xiaoshan/landmarks/wanhe-residence-east.glb",
+      "name": "万和国际住宅 · 北排东侧",
+      "nameEn": "Wanhe Residences · East",
+      "wgs84": {
+        "lon": 120.25264255,
+        "lat": 30.2353517,
+        "baseAltM": 6.46
+      },
+      "threejs": {
+        "positionM": [
+          6513.127,
+          6.46,
+          -3364.665
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -6513.127,
+          6.46,
+          -3364.665
+        ],
+        "worldEnuPositionM": [
+          6513.127,
+          6.46,
+          3364.665
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          336466.45,
+          651312.68,
+          646.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000013345489,
+          0.999117395519,
+          1
+        ]
+      }
+    },
+    {
+      "id": "wanhe-residence-north",
+      "districtId": "asia/china/zhejiang/hangzhou/xiaoshan",
+      "file": "../xiaoshan/landmarks/wanhe-residence-north.glb",
+      "name": "万和国际住宅 · 北排西侧",
+      "nameEn": "Wanhe Residences · North",
+      "wgs84": {
+        "lon": 120.25216095,
+        "lat": 30.235408725,
+        "baseAltM": 7.55
+      },
+      "threejs": {
+        "positionM": [
+          6466.755,
+          7.55,
+          -3370.986
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -6466.755,
+          7.55,
+          -3370.986
+        ],
+        "worldEnuPositionM": [
+          6466.755,
+          7.55,
+          3370.986
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999117395519,
+          1,
+          1.000013345489
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          337098.61,
+          646675.48,
+          755.0
         ],
         "rotationPYRDeg": [
           0,

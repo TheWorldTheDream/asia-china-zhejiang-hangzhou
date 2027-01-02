@@ -2,7 +2,7 @@
   "asset": {
     "version": "1.1",
     "generator": "TheWorld Hangzhou Metro",
-    "tilesetVersion": "metro-846c84faf35d"
+    "tilesetVersion": "metro-96c6ae1d2dc3"
   },
   "geometricError": 1200,
   "root": {
@@ -57881,6 +57881,126 @@
         "geometricError": 0,
         "content": {
           "uri": "../xiaoshan/landmarks/yunzhen-southeast.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            0.0,
+            0.05485,
+            48.93,
+            18.4524,
+            0.0,
+            0.0,
+            0.0,
+            12.89654,
+            0.0,
+            0.0,
+            0.0,
+            51.67
+          ]
+        },
+        "transform": [
+          0.999117395519,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.000013345489,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          6473.495,
+          3310.24,
+          7.3,
+          1.0
+        ],
+        "geometricError": 0,
+        "content": {
+          "uri": "../xiaoshan/landmarks/wanhe-residence-court.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            0.0,
+            0.05485,
+            50.41,
+            18.4524,
+            0.0,
+            0.0,
+            0.0,
+            12.89656,
+            0.0,
+            0.0,
+            0.0,
+            53.15
+          ]
+        },
+        "transform": [
+          0.999117395519,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.000013345489,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          6513.127,
+          3364.665,
+          6.46,
+          1.0
+        ],
+        "geometricError": 0,
+        "content": {
+          "uri": "../xiaoshan/landmarks/wanhe-residence-east.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            0.0,
+            0.05487,
+            50.41,
+            18.45317,
+            0.0,
+            0.0,
+            0.0,
+            12.9007,
+            0.0,
+            0.0,
+            0.0,
+            53.15
+          ]
+        },
+        "transform": [
+          0.999117395519,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.000013345489,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          6466.755,
+          3370.986,
+          7.55,
+          1.0
+        ],
+        "geometricError": 0,
+        "content": {
+          "uri": "../xiaoshan/landmarks/wanhe-residence-north.glb"
         }
       },
       {

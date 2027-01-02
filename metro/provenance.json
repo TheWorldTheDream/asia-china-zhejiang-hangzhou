@@ -717,10 +717,10 @@
       },
       "stats": {
         "buildingsCount": 3912,
-        "buildingsMidCount": 2593,
-        "landmarkCutouts": 1319,
-        "silhouetteSourceCount": 16,
-        "landmarkSilhouettes": 17
+        "buildingsMidCount": 2590,
+        "landmarkCutouts": 1322,
+        "silhouetteSourceCount": 19,
+        "landmarkSilhouettes": 20
       }
     },
     "xihu": {
@@ -3776,12 +3776,12 @@
     "inputFootprints": 51337,
     "districtFootprints": 28895,
     "districtDuplicatesRemoved": 0,
-    "districtBuildingsMidCount": 27016,
-    "landmarksCount": 1623,
-    "landmarkBuildingsCount": 1599,
-    "landmarkCutouts": 1879,
-    "recentPhotoVerifiedBuildingCount": 89,
-    "recentPhotoVerifiedLandmarksCount": 96,
+    "districtBuildingsMidCount": 27013,
+    "landmarksCount": 1626,
+    "landmarkBuildingsCount": 1602,
+    "landmarkCutouts": 1882,
+    "recentPhotoVerifiedBuildingCount": 92,
+    "recentPhotoVerifiedLandmarksCount": 99,
     "legacyPhotoAuditPendingCount": 112,
     "proceduralLandmarksCount": 1415,
     "siteSurfacesCount": 1
@@ -3804,12 +3804,12 @@
       "sha256": "580ebdb5edd7b4e14c04f76341fe3c03773b493f5e29679487a7e7efb1ad4036"
     },
     "metro/districts/xiaoshan-low.glb": {
-      "bytes": 5672240,
-      "sha256": "e4d549ebe79f6c71ebfdc544f510ec5a6030b32d481d9c50c488923d9f7d3f29"
+      "bytes": 5687840,
+      "sha256": "2f0f807ec8ac8548e0f49a47d5fb5f9f066c57d9511ca77f55eb15ebb5a04151"
     },
     "metro/districts/xiaoshan-mid.glb": {
-      "bytes": 11174408,
-      "sha256": "2c65ed594f40a648e6e323530a0345e3e064dd021764411ea3deed14097561cb"
+      "bytes": 11156660,
+      "sha256": "7a0d1f299e07eeaae8ec3ee755bf55d43dff1b5cebedb702d6909a5ea48ae8fa"
     },
     "metro/districts/xihu-low.glb": {
       "bytes": 8440188,
@@ -4236,8 +4236,8 @@
       "sha256": "74f42f3e7a2779ec9829d49ea39bfcfe7c2d7afbfb052ca9fd0e2d3fd4d8e1ff"
     },
     "metro/r2c4/buildings/low.glb": {
-      "bytes": 8224320,
-      "sha256": "1e5b8a88470fb0ec512ad639458948d5c552659a7bd3094e5a803dc42f1e8c83"
+      "bytes": 8239912,
+      "sha256": "3bc0d0da735c8b8fa39a58cc4abe09b084820c5ae6562f75d19f19ac1d7ceace"
     },
     "metro/r2c4/buildings/mid.glb": {
       "bytes": 715576,
@@ -4814,6 +4814,6 @@
   },
   "contextEncodingAudit": {
     "file": "metro/context-color-encoding.json",
-    "sha256": "100269c53c0bef589c6b610b8ed00a037a8b0ac4ee7d0d36073fd730452a563d"
+    "sha256": "8eeab3757ca89eb45daad88c6bc258e7e03f7e168458371823bafc29027beb19"
   }
 }

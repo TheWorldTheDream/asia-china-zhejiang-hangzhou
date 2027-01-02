@@ -4,17 +4,17 @@
   "adcode": "330109",
   "name": "杭州市萧山区（钱江世纪城 · 萧山国际机场 · 亚运村 · 湘湖 · 全域）",
   "nameEn": "Xiaoshan District, Hangzhou (Century City · Xiaoshan Int'l Airport · Asian Games Village · Xianghu)",
-  "updatedAt": "2027-01-01T23:42:05Z",
+  "updatedAt": "2027-01-02T00:02:11Z",
   "summary": {
-    "heroLandmarksCount": 75,
-    "registeredLandmarksCount": 1272,
-    "recentPhotoVerifiedBuildingCount": 72,
+    "heroLandmarksCount": 78,
+    "registeredLandmarksCount": 1275,
+    "recentPhotoVerifiedBuildingCount": 75,
     "qualityCounts": {
-      "verified-recent": 75,
+      "verified-recent": 78,
       "legacy-unverified": 16,
       "procedural": 1181
     },
-    "photoCaptureCutoff": "2025-01-01",
+    "photoCaptureCutoff": "2025-01-02",
     "batchBuildingsCount": 3912
   },
   "landmarks": [
@@ -29248,6 +29248,75 @@
       ],
       "recordFile": "building/yunzhen-southeast.json",
       "glbFile": "landmarks/yunzhen-southeast.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330109-wanhe-residence-court",
+      "slug": "wanhe-residence-court",
+      "tier": "LoD3-Hero",
+      "qualityStatus": "verified-recent",
+      "name": "万和国际住宅 · 南排东侧",
+      "nameEn": "Wanhe Residences · Court",
+      "lon": 120.25223095,
+      "lat": 30.23486075,
+      "heightM": 100.5,
+      "triangles": 105034,
+      "bytes": 5599476,
+      "sha256": "762db438923e89ebbb6a6419fcfd7f8613882ad4ee94e951c0f5d741c3bcb52a",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/wanhe-residence-court.json",
+      "glbFile": "landmarks/wanhe-residence-court.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330109-wanhe-residence-east",
+      "slug": "wanhe-residence-east",
+      "tier": "LoD3-Hero",
+      "qualityStatus": "verified-recent",
+      "name": "万和国际住宅 · 北排东侧",
+      "nameEn": "Wanhe Residences · East",
+      "lon": 120.25264255,
+      "lat": 30.2353517,
+      "heightM": 103.46,
+      "triangles": 108230,
+      "bytes": 5764240,
+      "sha256": "521bed99f39441e2fb586ef52d5927e77428fdba9f300b98c498d5bdcc719af2",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/wanhe-residence-east.json",
+      "glbFile": "landmarks/wanhe-residence-east.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-330109-wanhe-residence-north",
+      "slug": "wanhe-residence-north",
+      "tier": "LoD3-Hero",
+      "qualityStatus": "verified-recent",
+      "name": "万和国际住宅 · 北排西侧",
+      "nameEn": "Wanhe Residences · North",
+      "lon": 120.25216095,
+      "lat": 30.235408725,
+      "heightM": 103.46,
+      "triangles": 108690,
+      "bytes": 5799920,
+      "sha256": "04ef49584c2640cecfe743ede8e1414ef9619a27aecb20248067eb5803d05e75",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/wanhe-residence-north.json",
+      "glbFile": "landmarks/wanhe-residence-north.glb",
       "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
     }
   ],

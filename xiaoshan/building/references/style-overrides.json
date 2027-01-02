@@ -2419,30 +2419,39 @@
     },
     "581869876": {
       "osmId": "581869876",
-      "name": "",
+      "name": "万和国际住宅 · 南排东侧",
       "archetype": "residential_balcony_tower",
       "facadeMaterial": "mat_facade_residential_balcony",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "parapet_penthouse",
-      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy",
+      "heightM": 100.5,
+      "heightSource": "https://www.kan3721.com/newhouse/show-768.html",
+      "reviewedLandmark": "wanhe-residence-court"
     },
     "581869877": {
       "osmId": "581869877",
-      "name": "",
+      "name": "万和国际住宅 · 北排东侧",
       "archetype": "residential_balcony_tower",
       "facadeMaterial": "mat_facade_residential_balcony",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "parapet_penthouse",
-      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy",
+      "heightM": 103.46,
+      "heightSource": "https://www.kan3721.com/newhouse/show-768.html",
+      "reviewedLandmark": "wanhe-residence-east"
     },
     "581869878": {
       "osmId": "581869878",
-      "name": "",
+      "name": "万和国际住宅 · 北排西侧",
       "archetype": "residential_balcony_tower",
       "facadeMaterial": "mat_facade_residential_balcony",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "parapet_penthouse",
-      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy",
+      "heightM": 103.46,
+      "heightSource": "https://www.kan3721.com/newhouse/show-768.html",
+      "reviewedLandmark": "wanhe-residence-north"
     },
     "581869879": {
       "osmId": "581869879",

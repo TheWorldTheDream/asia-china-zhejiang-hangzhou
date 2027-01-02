@@ -68,23 +68,27 @@
     "photoReferences": [
       {
         "title": "AUX全高与未来科技城天际线（2025年春）",
-        "descriptionUrl": "https://hznews.hangzhou.com.cn/chengshi/content/2026-11/08/content_9368518.htm",
+        "descriptionUrl": "https://hznews.hangzhou.com.cn/chengshi/content/2026-11/08/content_9368518_0.htm",
         "imageUrl": "https://hznews.hangzhou.com.cn/chengshi/content/2026-11/08/a7b63b3d-ac9a-491e-bbff-5d6ab74a8513.jpg",
-        "captureDate": "2025",
-        "captureDateRange": [
-          "2025-01-01",
-          "2025-12-31"
-        ],
-        "dateEvidence": "都市快报陈中秋摄影报道图注明确“2025年春天，未来科技城创景路地铁站附近…油菜花”；不是按2026年11月网页发布日期推断拍摄日。以整个2025年保守区间验收。",
+        "captureDate": "2025-02-01/2025-06-30",
+        "dateEvidence": "陈中秋摄影报道图注写明 2025 年春天，全文还记述了 2025 年 3 月在创景路地铁站附近看到同一片油菜花的经历。没有日级 EXIF。2025 年 2 月 3 日立春，杭州 5 月 12 日入夏。为涵盖节气、气象和天文季节的差异，保守采用 2 月初至 6 月底整段，未按报道发布时间推算。",
         "sourceType": "camera-photo",
         "viewType": "ground",
-        "visualInspectionDate": "2027-01-01",
+        "visualInspectionDate": "2027-01-02",
         "viewHeightEvidence": "从待开发地块的混凝土结构窗口取景，地面外景机位；相机实际高度未公布，不宣称AGL≤100m。",
         "observation": "左侧全高AUX塔圆角平冠、顶部白色AUX字、深色连续玻璃、规则水平层间带和细密竖梃明确可见；右侧为独立EFC楼群，不能与AUX共用源足迹。近地裙房被前景油菜与结构遮挡，本图不认证商场。",
         "imageSha256": "ee0caca9aff84eb1dad270143d22852c8a9b788fbda0ba8e7a5adc5bf879e227",
         "artistHtml": "都市快报记者 陈中秋 摄影报道",
         "license": "原版权方保留；仅提取建筑事实，图像像素不随模型分发。",
-        "usage": "只作建筑事实核对；不复制照片像素、广告图像或第三方网格。"
+        "usage": "只作建筑事实核对；不复制照片像素、广告图像或第三方网格。",
+        "captureInterval": [
+          "2025-02-01",
+          "2025-06-30"
+        ],
+        "captureBoundSources": [
+          "https://mdaily.hangzhou.com.cn/dskb/2025/02/03/article_detail_2_20250203A013.html",
+          "https://hznews.hangzhou.com.cn/chengshi/content/2025-05/12/content_8992364.htm"
+        ]
       }
     ],
     "unresolvedPhotoReferences": [
@@ -116,7 +120,7 @@
         "imageSha256": "e4b64636fe3d7dc518992ab1a72cb5dbecc4b38fb43e2fabb2fe3eb709ef755e"
       }
     ],
-    "photoReviewDate": "2027-01-01",
+    "photoReviewDate": "2027-01-02",
     "recentPhotoVerified": true,
     "photoReviewedSha256": "27e7f26e123bfe1250b26f31218f4dfd5eb260269d67515501028684c2a3c961",
     "reviewStatus": "recent-exterior-shaft-reviewed",

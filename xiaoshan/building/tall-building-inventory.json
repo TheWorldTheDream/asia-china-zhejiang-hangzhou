@@ -677,7 +677,52 @@
       "constructionStatus": "existing",
       "notes": "按 22 层、标准层 4.2 米估算。以同一画面中的 100 米闽商大厦校正两处实拍的屋顶投影，高度约 103 米。无竣工实测数据，可能相差数米，暂列入百米盘点。商业两层共约 12 米，屋顶围护按约 6.5 米处理。",
       "heightEstimated": true
+    },
+    {
+      "rank": 148,
+      "district": "xiaoshan",
+      "name": "万和国际住宅 · 南排东侧",
+      "heightM": 100.5,
+      "heightUrl": "https://www.kan3721.com/newhouse/show-768.html",
+      "sourceIds": [
+        "way/581869876"
+      ],
+      "landmarkId": "wanhe-residence-court",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按约 32 层估算。首层约 4.1 米，标准层约 2.96 米，屋面突出部分约 4.6 米，模型高 100.5 米。原 OSM 标 90 米，与层数和透视比对有差距。无竣工标高，误差可达数米，百米临界值待复核。",
+      "heightEstimated": true
+    },
+    {
+      "rank": 149,
+      "district": "xiaoshan",
+      "name": "万和国际住宅 · 北排东侧",
+      "heightM": 103.46,
+      "heightUrl": "https://www.kan3721.com/newhouse/show-768.html",
+      "sourceIds": [
+        "way/581869877"
+      ],
+      "landmarkId": "wanhe-residence-east",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按约 33 层估算。首层约 4.1 米，标准层约 2.96 米，屋面突出部分约 4.6 米，模型高 103.46 米。原 OSM 标 90 米，与层数和透视比对有差距。无竣工标高，误差可达数米，百米临界值待复核。",
+      "heightEstimated": true
+    },
+    {
+      "rank": 150,
+      "district": "xiaoshan",
+      "name": "万和国际住宅 · 北排西侧",
+      "heightM": 103.46,
+      "heightUrl": "https://www.kan3721.com/newhouse/show-768.html",
+      "sourceIds": [
+        "way/581869878"
+      ],
+      "landmarkId": "wanhe-residence-north",
+      "reviewStatus": "verified-recent",
+      "constructionStatus": "existing",
+      "notes": "按约 33 层估算。首层约 4.1 米，标准层约 2.96 米，屋面突出部分约 4.6 米，模型高 103.46 米。原 OSM 标 90 米，与层数和透视比对有差距。无竣工标高，误差可达数米，百米临界值待复核。",
+      "heightEstimated": true
     }
   ],
-  "count": 47
+  "count": 50
 }

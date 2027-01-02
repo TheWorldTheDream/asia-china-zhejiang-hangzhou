@@ -14,13 +14,13 @@
   ],
   "buildingCounts": {
     "lod1Total": 3912,
-    "lod2WithLandmarkCutouts": 2593,
-    "landmarkCutoutsExcluded": 1319,
+    "lod2WithLandmarkCutouts": 2590,
+    "landmarkCutoutsExcluded": 1322,
     "heightInferenceBreakdown": {
-      "osm": 1470,
+      "osm": 1467,
       "dsm": 16,
       "typology": 2321,
-      "reference": 105
+      "reference": 108
     },
     "maxInferredHeightM": 310.0
   },
@@ -80,13 +80,16 @@
   "artifacts": {
     "lod1": {
       "file": "buildings/low.glb",
-      "sha256": "ee0c1262b99a844a1257b70020eddf5d7a51dce4bd2fb05c92ccd93bffc0e272",
-      "bytes": 6540052,
-      "vertices": 129395,
-      "triangles": 68934,
-      "primitives": 18,
+      "sha256": "01f80bb01f95f4d4b43323fe63a048cc108fa0f4f2713a4ac3a307bc06c6be62",
+      "bytes": 6559356,
+      "vertices": 129716,
+      "triangles": 69099,
+      "primitives": 21,
       "materialSlots": [
         "buildings_lod1_massing",
+        "landmark_proxy__wanhe-residence-court",
+        "landmark_proxy__wanhe-residence-east",
+        "landmark_proxy__wanhe-residence-north",
         "landmark_proxy__yunzhen-northwest",
         "landmark_proxy__yunzhen-southeast",
         "landmark_proxy__hz-xs-refined-069-581848042",
@@ -109,10 +112,10 @@
     },
     "lod2": {
       "file": "buildings/mid.glb",
-      "sha256": "24e5c91dee7a5f0534e8fff3094f398540d6b28a9a6dc29d2ed3f571207c9f1f",
-      "bytes": 11713404,
-      "vertices": 302409,
-      "triangles": 153963,
+      "sha256": "72a9b87fb0a81283ef6b07498f62eab4f379a1d7a6da3d5ec3925b72550faa80",
+      "bytes": 11694252,
+      "vertices": 301905,
+      "triangles": 153711,
       "primitives": 20,
       "materialSlots": [
         "mat_glass_curtain_sky",
@@ -139,5 +142,5 @@
       "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
     }
   },
-  "verifiedAt": "2027-01-01T23:39:00Z"
+  "verifiedAt": "2027-01-01T23:57:02Z"
 }

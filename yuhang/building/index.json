@@ -4,7 +4,7 @@
   "adcode": "330110",
   "name": "杭州 · 余杭精修工作层",
   "nameEn": "Hangzhou Yuhang Landmark Work Layer",
-  "updatedAt": "2027-01-01T14:27:00Z",
+  "updatedAt": "2027-01-02T00:06:23Z",
   "summary": {
     "heroLandmarksCount": 19,
     "registeredLandmarksCount": 37,
@@ -14,7 +14,7 @@
       "legacy-unverified": 0,
       "procedural": 18
     },
-    "photoCaptureCutoff": "2025-01-01",
+    "photoCaptureCutoff": "2025-01-02",
     "batchBuildingsCount": 7895
   },
   "landmarks": [
